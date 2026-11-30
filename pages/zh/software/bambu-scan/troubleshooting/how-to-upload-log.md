@@ -4,7 +4,7 @@ title: "日志导出方法"
 description: ""
 tags: []
 created: 2026-11-26T14:02:02.620Z
-updated: 2026-11-26T14:02:02.620Z
+updated: 2026-11-30T03:35:36.696Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/how-to-upload-log
 ---
 
@@ -47,6 +47,16 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/how-to-
 |  |
 | --- |
 | 009.png |
+
+## 将日志上传到现有工单
+
+前往[服务工单](https://bambulab.cn/zh-cn/my/support/tickets?from=5)，找到您想要更新的工单，单击**回复** > **回复工单**。
+
+![查看工单-官网.png](https://wiki.bambulab.com/x1/troubleshooting/upload-log-file/%E6%9F%A5%E7%9C%8B%E5%B7%A5%E5%8D%95-%E5%AE%98%E7%BD%91.png)
+
+单击**上传打印机日志**，可上传打印机的日志文件、相关照片和视频。也可以在问题描述中添加更多描述，以帮助我们更准确地了解问题。上传完成后，单击**提交**。
+
+![pixpin_2026-11-30_11-30-37.jpg](https://wiki.bambulab.com/software/bambu-scan/troubleshooting/how-to-upload-log/pixpin_2026-11-30_11-30-37.jpg)
 
 ## 结束语
 

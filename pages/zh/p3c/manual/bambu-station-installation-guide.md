@@ -4,9 +4,11 @@ title: "拓竹工作站开箱安装指南"
 description: ""
 tags: []
 created: 2026-11-24T14:02:31.982Z
-updated: 2026-11-25T02:55:31.636Z
+updated: 2026-11-30T04:16:52.890Z
 source: https://wiki.bambulab.com/zh/p3c/manual/bambu-station-installation-guide
 ---
+
+## 视频指南
 
 ## 包装内物品
 

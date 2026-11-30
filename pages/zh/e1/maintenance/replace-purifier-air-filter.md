@@ -4,11 +4,11 @@ title: "E1 滤芯更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:32:50.913Z
-updated: 2026-11-25T02:00:20.292Z
+updated: 2026-11-30T03:18:14.714Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-air-filter
 ---
 
-## E1 滤芯 Air Filter
+## E1 空气净化器滤芯
 
 ![img_c70e22974edf.png](https://public-cdn.bblmw.com/wiki/new/e1/maintenance/replace-purifier-air-filter/zh/img_c70e22974edf.png)
 
@@ -65,8 +65,6 @@ source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-air-filter
 | --- | --- |
 | img_37b0abc4f03e.png | img_85106fa32112.png |
 | img_abde3fa4f3a5.png | img_aab4c0833a8c.png |
-| img_972273e48b9d.png | img_155d27515520.png |
-| img_5c1e7c5f18bd.png | img_b5047760c6a9.png |
 
 对于固件未适配机型，请在净化器屏幕端更新滤芯种类与寿命，具体步骤如下：
 

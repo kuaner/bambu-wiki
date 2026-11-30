@@ -4,7 +4,7 @@ title: "网格编辑"
 description: ""
 tags: []
 created: 2026-11-26T14:02:01.521Z
-updated: 2026-11-27T01:53:51.769Z
+updated: 2026-11-30T08:42:10.642Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/mesh_processing
 ---
 
@@ -93,7 +93,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/mesh_processing
 
 材质球用于定义模型表面的颜色、光泽和质感，让模型呈现逼真的视觉效果。
 
-若扫描配置中未选择“彩色扫描”，那么可以使用材质球功能，在网格上增加材质细节。
+若扫描配置中未选择“彩色扫描”，那么可以使用材质球功能，在网格上修改材质细节。
 
 ![013.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/mesh_processing/zh/013.png)
 
