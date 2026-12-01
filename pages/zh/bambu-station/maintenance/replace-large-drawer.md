@@ -4,7 +4,7 @@ title: "拓竹工作站大抽屉组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:14:06.437Z
-updated: 2026-11-24T14:14:06.437Z
+updated: 2026-11-24T14:14:07.471Z
 source: https://wiki.bambulab.com/zh/bambu-station/maintenance/replace-large-drawer
 ---
 

@@ -4,7 +4,7 @@ title: "P3C 惰轮组件更换指南"
 description: "本文主要介绍更换 P3C 惰轮组件的具体操作方式。"
 tags: []
 created: 2026-11-24T14:07:00.242Z
-updated: 2026-11-24T14:07:00.242Z
+updated: 2026-11-24T14:07:01.178Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-idler-pulley
 ---
 

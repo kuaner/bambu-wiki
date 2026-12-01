@@ -4,7 +4,7 @@ title: "项目系统"
 description: ""
 tags: []
 created: 2026-11-26T14:02:01.240Z
-updated: 2026-11-27T01:54:29.403Z
+updated: 2026-11-27T01:54:30.354Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/project-system
 ---
 

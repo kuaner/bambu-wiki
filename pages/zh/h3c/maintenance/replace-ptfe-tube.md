@@ -4,7 +4,7 @@ title: "PTFE 管更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:08:10.801Z
-updated: 2026-11-21T12:29:38.732Z
+updated: 2026-11-21T12:29:39.687Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-ptfe-tube
 ---
 

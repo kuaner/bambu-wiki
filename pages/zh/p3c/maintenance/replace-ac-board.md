@@ -4,7 +4,7 @@ title: "P3C AC 板更换指南"
 description: "本文介绍了如何更换 P3C AC 板"
 tags: []
 created: 2026-11-24T14:06:09.232Z
-updated: 2026-11-24T14:06:09.232Z
+updated: 2026-11-24T14:06:10.169Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-ac-board
 ---
 

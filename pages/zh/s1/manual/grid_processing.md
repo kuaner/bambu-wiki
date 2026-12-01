@@ -4,7 +4,7 @@ title: "网格编辑"
 description: ""
 tags: []
 created: 2026-11-26T14:00:33.727Z
-updated: 2026-11-26T14:00:33.727Z
+updated: 2026-11-26T14:00:34.840Z
 source: https://wiki.bambulab.com/zh/s1/manual/grid_processing
 ---
 

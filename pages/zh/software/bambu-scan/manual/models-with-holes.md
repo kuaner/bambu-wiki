@@ -4,7 +4,7 @@ title: "带孔模型扫描方式"
 description: "受限于扫描仪原理，并非所有孔洞都能扫描出完整数据，本文通过测试的方式介绍可适配孔洞。"
 tags: []
 created: 2026-11-26T14:02:03.920Z
-updated: 2026-11-30T09:02:19.915Z
+updated: 2026-11-30T09:02:20.949Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/models-with-holes
 ---
 

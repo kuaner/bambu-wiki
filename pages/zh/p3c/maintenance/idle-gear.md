@@ -4,7 +4,7 @@ title: "P3C XY 轴惰轮维护指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:33.723Z
-updated: 2026-11-24T14:06:33.723Z
+updated: 2026-11-24T14:06:34.707Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/idle-gear
 ---
 

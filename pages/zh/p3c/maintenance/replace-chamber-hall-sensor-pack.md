@@ -4,7 +4,7 @@ title: "P3C 框架霍尔组件包更换指南"
 description: "本文主要介绍更换 P3C 框架霍尔的具体操作方式。"
 tags: []
 created: 2026-11-24T14:06:53.733Z
-updated: 2026-11-24T14:06:53.733Z
+updated: 2026-11-24T14:06:54.779Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-chamber-hall-sensor-pack
 ---
 

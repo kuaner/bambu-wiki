@@ -4,7 +4,7 @@ title: "P3C USB-C 线 及 拖链更换指南"
 description: "本文介绍了如何更换 P3C USB-C 线 及 拖链"
 tags: []
 created: 2026-11-24T14:06:43.531Z
-updated: 2026-11-24T14:06:43.531Z
+updated: 2026-11-24T14:06:44.485Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-usb-c-cable
 ---
 

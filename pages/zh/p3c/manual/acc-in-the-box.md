@@ -4,7 +4,7 @@ title: "P3C 配件清单"
 description: "本文汇总 P3C 多色打印套装的包装配件清单及配件用途。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:07.024Z
-updated: 2026-11-24T14:02:07.024Z
+updated: 2026-11-24T14:02:07.955Z
 source: https://wiki.bambulab.com/zh/p3c/manual/acc-in-the-box
 ---
 

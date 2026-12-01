@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 首层打印质量改善"
 description: ""
 tags: []
 created: 2026-11-03T12:19:39.862Z
-updated: 2026-11-24T14:12:14.381Z
+updated: 2026-12-01T10:54:51.225Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-calibration
 ---
 
@@ -34,13 +34,13 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-cal
 
 ![PixPin20260714170511jpg](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/pixpin_2026-07-14_17-05-11.jpg)
 
-更改模型大小至 33032002 mm。
+更改模型大小至 `330 × 320 × 0.2 mm`。
 
 ![imagepng](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/image_2.png)
 
-缩小 Z 方向高度为02mm首层层高，发起打印。
+缩小 Z 方向高度为 `0.2mm` 首层层高，发起打印。
 
-注：请仔细观察打印过程，若出现因热端与热床接触导致打印板划伤，应立即断电。
+> **⚠️ 注意**：请仔细观察打印过程，若出现因热端与热床接触导致打印板划伤，应立即断电。
 
 |  |  |
 | --- | --- |

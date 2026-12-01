@@ -4,7 +4,7 @@ title: "A1 系列打印机挤出异常故障排查"
 description: "本文介绍了对 A1 系列打印机挤出异常的问题排查指引"
 tags: ["a1", "挤出"]
 created: 2023-11-08T08:24:21.273Z
-updated: 2026-11-10T08:19:31.921Z
+updated: 2026-12-01T03:59:55.453Z
 source: https://wiki.bambulab.com/zh/a1-mini/troubleshooting/how-to-check-which-part-is-clogged
 ---
 
@@ -109,11 +109,13 @@ c.重新装上热端时，**请务必正确地扣好加热组件的卡扣（请�
 
 ### 挤出机齿轮或电机异常
 
-热端并没有堵塞，但是通过观察挤出机齿轮发现齿轮明显转动异常或者停止转动，导致打印过程中无法顺利挤出耗材丝。可以拆开挤出机，观察挤出电机是否顺利转动，黄色齿轮是否有磨损或者缺齿。请参考wiki：[A1 系列挤出机清理 | Bambu Lab Wiki](extruder-clog.md)。
+若挤出电机转动异常，也会导致打印过程中无法顺利挤出耗材丝。可参考wiki：[A1 系列挤出机清理 | Bambu Lab Wiki](extruder-clog.md) 拆卸挤出机外壳，控制并观察挤出电机是否顺利转动，以及黄色齿轮是否有磨损或者缺齿。
+
+在屏幕上点击“向下箭头”。
 
 ![](https://wiki.bambulab.com/a1m/troubleshooting/nozzle-clog/%E6%8E%A7%E5%88%B6%E6%8C%A4%E5%87%BA%E6%9C%BA.jpg)
 
-**控制挤出机，手动测试挤出。**
+**控制挤出机转动，手动测试挤出。**
 
 ![](https://public-cdn.bblmw.com/wiki/new/a1/refresh_assets/1_38886238.gif)
 

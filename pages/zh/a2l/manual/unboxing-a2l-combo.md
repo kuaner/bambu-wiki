@@ -4,7 +4,7 @@ title: "A2L Combo 套装开箱指南"
 description: "本文介绍 A2L AMS 套装的开箱步骤。"
 tags: []
 created: 2026-06-01T13:00:53.625Z
-updated: 2026-08-28T06:42:59.331Z
+updated: 2026-12-01T07:49:27.968Z
 source: https://wiki.bambulab.com/zh/a2l/manual/unboxing-a2l-combo
 ---
 
@@ -39,7 +39,10 @@ source: https://wiki.bambulab.com/zh/a2l/manual/unboxing-a2l-combo
 
 ![a2l-take-out-printer-frame.webp](https://wiki.bambulab.com/a2l/unboxing/a2l-take-out-printer-frame.webp)
 
-- 取出纸卡，然后从两侧抬起并取出打印机底座，请勿拉拽扎带。将底座放在稳定平面上。  
+> **ℹ️ 说明**：因包装版本不同，龙门架的固定方式可能略有差异。请检查龙门架两侧是否有**泡棉、扎带**，若有请一并移除。  
+> ![a2l_package_update.png](https://wiki.bambulab.com/a2l/manual/unboxing/a2l_package_update.png)
+
+- 取出纸卡（若有），然后从两侧抬起并取出打印机底座，请勿拉拽扎带。将底座放在稳定平面上。  
   ![a2l-016-s02-accessories-take-out-base.png](https://public-cdn.bblmw.com/wiki/new/a2l/manual/unbox/a2l-016-s02-accessories-take-out-base.png)
 - 取出铁氟龙料管和耗材样品。  
   ![a2l-018-s02-accessories-ptfe-tubes.png](https://public-cdn.bblmw.com/wiki/new/a2l/manual/unbox/a2l-018-s02-accessories-ptfe-tubes.png)

@@ -4,11 +4,11 @@ title: "E1 外排转接件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:34:14.948Z
-updated: 2026-11-03T13:34:15.973Z
+updated: 2026-11-30T03:19:30.149Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-exhaust-hose-adapter
 ---
 
-## E1 外排转接件 Exhaust Hose Adapter
+## E1 空气净化器外排转接件
 
 ![img_5615c1b7f0e1.png](https://public-cdn.bblmw.com/wiki/new/e1/maintenance/replace-purifier-exhaust-hose-adapter/zh/img_5615c1b7f0e1.png)
 

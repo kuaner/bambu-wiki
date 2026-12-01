@@ -4,7 +4,7 @@ title: "P3C 屏幕操作指南"
 description: "本文介绍 P3C 屏幕各页面的功能与操作。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:17.629Z
-updated: 2026-11-26T01:47:35.710Z
+updated: 2026-11-26T01:47:36.629Z
 source: https://wiki.bambulab.com/zh/p3c/manual/screen-operation-guide
 ---
 

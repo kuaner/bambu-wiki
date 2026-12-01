@@ -4,7 +4,7 @@ title: "P3C AMS 左料管/右料管支架更换指南"
 description: "本文介绍了如何更换 P3C AMS 左料管/右料管支架"
 tags: []
 created: 2026-11-24T14:09:05.518Z
-updated: 2026-11-24T14:09:05.518Z
+updated: 2026-11-24T14:09:06.467Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-ptfe-tube-bracket-left
 ---
 

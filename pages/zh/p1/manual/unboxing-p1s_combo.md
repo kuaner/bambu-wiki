@@ -4,13 +4,16 @@ title: "开箱 P1S combo"
 description: "本指南提供开箱 P1S combo 的详细步骤。"
 tags: []
 created: 2023-07-10T04:19:01.449Z
-updated: 2026-08-28T06:19:39.489Z
+updated: 2026-12-01T08:07:54.276Z
 source: https://wiki.bambulab.com/zh/p1/manual/unboxing-p1s_combo
 ---
 
 **开箱视频:**
 
 建议您在打印机开箱前浏览完整视频，确保顺畅的开箱体验。
+
+> **⚠️ 注意**：因包装版本不同，视频与实际包装可能存在差异。请检查**工具头正前方框架**上是否有泡沫，若有请一并移除。  
+> ![p1s_package_revie.png](https://wiki.bambulab.com/p1/manual/p1s-combo-unboxing/p1s_package_revie.png)
 
 ## 第 1 步：开箱和拆除保护套
 
@@ -96,6 +99,9 @@ P1S 套装配件清单中包含屏幕、料盘架、耗材、备用喷嘴组件�
 | --- | --- |
 |  |  |
 
+> **ℹ️ 提示**：请检查**工具头正前方框架**上是否有泡沫，若有请一并移除。  
+> ![p1s_package_revie.png](https://wiki.bambulab.com/p1/manual/p1s-combo-unboxing/p1s_package_revie.png)
+
 - 取下其余的减震泡棉及保护胶带。
 
 |  |  |
@@ -177,7 +183,13 @@ P1S 套装配件清单中包含屏幕、料盘架、耗材、备用喷嘴组件�
 
 - 耗材识别后即可开始打印。
 
-> 您可以参考 [从料盘支架上装载打印耗材](loading-filament.md) 了解如何使用进退料功能。如需使用 AMS，请参考 [在 Bambu Studio 中使用 AMS](../../software/bambu-studio/use-ams-on-bambu-studio.md) ,了解如何使用 Bambu Studio 对 AMS 中的耗材进行耗材设置及进退料操作并发起打印。
+> **⚠️ 注意**：屏幕上的"进料"功能仅用于装载料盘支架上的耗材，**无法装载 AMS 中的耗材**。使用 AMS 中的耗材时，请在 Bambu Studio 或 Bambu Handy 中发起打印并选择已装载的耗材。
+
+> 详细操作可参考以下指南：
+>
+> - [Bambu Handy 和 Bambu Studio 绑定 P1](bind-handy-studio.md)
+> - [从料盘支架上装载打印耗材](loading-filament.md)
+> - [在 Bambu Studio 中使用 AMS](../../software/bambu-studio/use-ams-on-bambu-studio.md)
 
 ![](https://wiki.bambulab.com/p1/manual/p1s-combo-unboxing/ams-load-filament3.png)
 

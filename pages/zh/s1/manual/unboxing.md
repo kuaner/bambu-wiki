@@ -4,7 +4,7 @@ title: "S1 开箱指南"
 description: ""
 tags: []
 created: 2026-11-26T14:00:32.832Z
-updated: 2026-11-26T14:54:40.319Z
+updated: 2026-11-26T14:54:41.238Z
 source: https://wiki.bambulab.com/zh/s1/manual/unboxing
 ---
 

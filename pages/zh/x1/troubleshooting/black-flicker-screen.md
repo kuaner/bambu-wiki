@@ -4,7 +4,7 @@ title: "显示屏黑屏、闪屏故障排查"
 description: ""
 tags: []
 created: 2022-09-19T09:38:01.983Z
-updated: 2025-04-19T10:16:34.861Z
+updated: 2026-12-01T09:16:26.629Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/black-flicker-screen
 ---
 
@@ -139,6 +139,10 @@ AP 主板上的工作状态指示灯熄灭，电源指示灯（常亮）正常�
 |  |  |  |
 | --- | --- | --- |
 |  |  |  |
+
+若接口和排线外观正常，可使用酒精湿巾轻轻擦拭接口的金手指，待酒精挥发后装回屏幕，开机检查显示是否恢复正常。
+
+![](https://wiki.bambulab.com/x1/troubleshooting/black-screen/jinshouzhi.jpg)
 
 ### 四、 检查 AP 主板端的 FPC 连接器状态
 

@@ -4,7 +4,7 @@ title: "拓竹工作站小抽屉组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:14:05.281Z
-updated: 2026-11-24T14:14:05.281Z
+updated: 2026-11-24T14:14:06.238Z
 source: https://wiki.bambulab.com/zh/bambu-station/maintenance/replace-small-drawer
 ---
 

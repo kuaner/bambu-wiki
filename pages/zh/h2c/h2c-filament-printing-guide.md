@@ -4,7 +4,7 @@ title: "H2C 3D 打印耗材建议"
 description: ""
 tags: []
 created: 2025-11-18T12:41:30.116Z
-updated: 2026-11-27T03:53:21.385Z
+updated: 2026-11-27T03:53:22.289Z
 source: https://wiki.bambulab.com/zh/h2c/h2c-filament-printing-guide
 ---
 

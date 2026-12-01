@@ -4,7 +4,7 @@ title: "安全说明"
 description: ""
 tags: []
 created: 2026-11-26T14:00:35.524Z
-updated: 2026-11-26T14:00:35.524Z
+updated: 2026-11-26T14:00:36.684Z
 source: https://wiki.bambulab.com/zh/s1/manual/safety_instructions
 ---
 

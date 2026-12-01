@@ -4,7 +4,7 @@ title: "模型/点云拼接技巧"
 description: ""
 tags: []
 created: 2026-11-26T14:02:02.419Z
-updated: 2026-11-27T01:46:45.746Z
+updated: 2026-11-27T01:46:46.675Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/model-merge
 ---
 

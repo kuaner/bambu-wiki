@@ -4,7 +4,7 @@ title: "P3C 主要部件介绍"
 description: "本文介绍了 P3C 的主要部件。"
 tags: []
 created: 2026-11-24T14:02:11.832Z
-updated: 2026-11-24T14:04:09.033Z
+updated: 2026-11-24T14:04:09.945Z
 source: https://wiki.bambulab.com/zh/p3c/manual/main-components
 ---
 

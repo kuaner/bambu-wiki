@@ -4,7 +4,7 @@ title: "有线连接失败的可能原因及解法"
 description: ""
 tags: []
 created: 2026-11-26T14:01:56.417Z
-updated: 2026-11-26T14:01:56.417Z
+updated: 2026-11-26T14:01:57.426Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/wire-connection-failure
 ---
 

@@ -4,7 +4,7 @@ title: "P3C 打印头控制板更换指南"
 description: "本文介绍了如何更换 P3C 打印头控制板"
 tags: []
 created: 2026-11-24T14:06:30.419Z
-updated: 2026-11-24T15:02:03.571Z
+updated: 2026-11-24T15:02:04.556Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-tool-control-board
 ---
 

@@ -4,7 +4,7 @@ title: "S1 设备校准"
 description: ""
 tags: []
 created: 2026-11-26T14:00:36.618Z
-updated: 2026-11-26T14:00:36.618Z
+updated: 2026-11-26T14:00:38.290Z
 source: https://wiki.bambulab.com/zh/s1/manual/calibration
 ---
 

@@ -4,13 +4,13 @@ title: "X1/P1 首层打印质量改善指南"
 description: "本文介绍了如何改善 X1/P1 打印机的首层打印质量"
 tags: []
 created: 2026-08-25T07:02:15.579Z
-updated: 2026-09-09T07:05:43.834Z
+updated: 2026-12-01T04:16:13.223Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/first-layer-printing-optimization-guide
 ---
 
 ## 首层对打印质量的影响
 
-在 3D 打印过程中，首层质量对打印成功率影响显著。轻微的不平整通常不会影响最终成品，但严重的首层问题会直接拉低整体质量，甚至导致打印失败。对于 H2C 这类高精度设备，常见首层问题主要有两类：
+在 3D 打印过程中，首层质量对打印成功率影响显著。轻微的不平整通常不会影响最终成品，但严重的首层问题会直接拉低整体质量，甚至导致打印失败。常见首层问题主要有两类：
 
 1. **喷嘴离热床太近（首层过低）：**
 
@@ -45,19 +45,33 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/first-layer-printing-opt
 
 打印板上存在脏污时，也会降低耗材与打印板的附着强度，导致局部出现线条稀疏情况。我们建议定期清洗打印板，排除脏污带来影响。
 
-可参考[纹理 PEI 板清洁指南](../../filament-acc/acc/pei-plate-clean-guide.md)清洗。
-
 ![pixpin_2026-08-28_09-34-16.jpg](https://wiki.bambulab.com/fingerprints.jpg)
+
+建议打印前**使用温水 + 洗洁精 + 全新 / 无油污的海绵清洗打印板**；清洗后避免用手指直接接触打印板表面，建议从侧面手持打印板。
+
+**详细清洁方法**请参考 [纹理 PEI 板清洁指南](../../filament-acc/acc/pei-plate-clean-guide.md)。
+
+![how_to_clean_bambu_lab_build_plate.webp](https://wiki.bambulab.com/filament-acc/filament/filament-guide-material-table/how_to_clean_bambu_lab_build_plate.webp)
 
 ### 3. 热床调平
 
-在 “**设置**”——“**校准**”——“**打印校准**” 中，运行一次 **自动热床调平**。
+通过打印机屏幕执行**自动热床调平**。
 
-> **若设备发生搬运、长期搁置，或对热床拆装/更换后**，也应重新运行上述调平。
+- X1：进入 “**设置**”——“**校准**”——“**打印校准**”，运行一次**自动热床调平**。
 
 ![calzh.png](https://wiki.bambulab.com/x1/troubleshooting/first-layer-printing-optimization-guide/calzh.png)
 
-完成后可发起打印。**准备工作**也需要勾选“热床调平”，打印时设备会参考这两次的“热床调平参数”，提高首层打印质量。
+- P1：点击屏幕左侧“**设置**”，向下翻页找到“**校准**”，点击后选择“**是**”开始校准。校准项目包括振动补偿、电机降噪和自动热床调平。
+
+|  |  |
+| --- | --- |
+|  |  |
+
+> 若设备经过搬运、长期搁置，或热床拆装、更换后，也应重新运行上述调平。
+
+完成后即可发起打印。打印前请在**准备工作**中勾选“热床调平”，设备会结合上述调平参数优化首层打印质量。
+
+  
 
 ### 4. 调整 G-code
 

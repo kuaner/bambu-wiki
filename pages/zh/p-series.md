@@ -4,7 +4,7 @@ title: "P 系列"
 description: "本页面列出了所有 P 系列产品，方便您快速查找详细信息。"
 tags: []
 created: 2025-10-13T04:07:03.699Z
-updated: 2026-11-24T14:12:48.203Z
+updated: 2026-11-24T14:12:49.083Z
 source: https://wiki.bambulab.com/zh/p-series
 ---
 

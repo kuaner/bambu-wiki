@@ -4,7 +4,7 @@ title: "网格编辑"
 description: ""
 tags: []
 created: 2026-11-26T14:02:01.521Z
-updated: 2026-11-30T08:42:10.642Z
+updated: 2026-11-30T08:42:11.712Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/mesh_processing
 ---
 

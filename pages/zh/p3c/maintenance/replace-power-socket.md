@@ -4,7 +4,7 @@ title: "P3C 电源开关插座更换指南"
 description: "本文介绍了如何更换 P3C 电源开关插座"
 tags: []
 created: 2026-11-24T14:06:13.425Z
-updated: 2026-11-24T14:06:13.425Z
+updated: 2026-11-24T14:06:14.407Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-power-socket
 ---
 

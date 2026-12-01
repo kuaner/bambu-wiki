@@ -4,7 +4,7 @@ title: "P3C 喷嘴偏移校准传感器更换指南"
 description: "本文介绍了如何更换 P3C 喷嘴偏移校准传感器"
 tags: []
 created: 2026-11-24T14:06:08.229Z
-updated: 2026-11-24T14:06:08.229Z
+updated: 2026-11-24T14:06:09.195Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-nozzle-offset-calibration-sensor
 ---
 

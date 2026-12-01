@@ -4,7 +4,7 @@ title: "Bambu Lab 软件"
 description: ""
 tags: []
 created: 2022-07-28T09:52:39.762Z
-updated: 2026-11-26T14:44:41.756Z
+updated: 2026-11-26T14:44:42.787Z
 source: https://wiki.bambulab.com/zh/software
 ---
 

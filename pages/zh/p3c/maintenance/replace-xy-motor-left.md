@@ -4,7 +4,7 @@ title: "P3C XY 电机更换指南"
 description: "本文介绍 P3C 更换 XY 电机的具体操作方法。"
 tags: []
 created: 2026-11-24T14:06:53.834Z
-updated: 2026-11-24T14:06:53.834Z
+updated: 2026-11-24T14:06:54.945Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-xy-motor-left
 ---
 

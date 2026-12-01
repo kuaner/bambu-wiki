@@ -1,16 +1,17 @@
 ---
 path: zh/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right
 title: "P3C 右辅助部件冷却风扇风道"
-description: "本文介绍了如何更换 P3C 右辅助部件冷却风扇风道"
+description: "本文介绍了如何更换 P3C 右辅助部件冷却风扇及风道"
 tags: []
 created: 2026-11-24T14:06:14.821Z
-updated: 2026-11-24T14:06:14.821Z
+updated: 2026-12-01T07:19:46.504Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right
 ---
 
-## 右辅助部件冷却风扇风道
+## 右辅助部件冷却风扇及风道
 
-简述：安装于打印机腔内右侧，在冷却模式下，可提供更强的风冷支持，优化冷却条件并提升成型稳定性。右辅助部件冷却风扇风道单品中不包含辅助部件冷却风扇。
+右辅助部件冷却风扇安装于打印机腔内右侧，在冷却模式下，可提供更强的风冷支持，优化冷却条件并提升成型稳定性。  
+右辅助部件冷却风扇风道单品中不包含辅助部件冷却风扇。
 
 ![001.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right/zh/001.png)
 

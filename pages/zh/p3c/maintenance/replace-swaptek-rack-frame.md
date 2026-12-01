@@ -4,7 +4,7 @@ title: "P3C 闪切挂架框架更换指南"
 description: "本文介绍了如何更换 P3C 闪切挂架框架"
 tags: []
 created: 2026-11-24T14:06:31.823Z
-updated: 2026-11-24T14:06:31.823Z
+updated: 2026-11-24T14:06:32.942Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-frame
 ---
 

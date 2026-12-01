@@ -4,7 +4,7 @@ title: "拓竹H3C FAQ"
 description: ""
 tags: []
 created: 2026-11-03T12:11:43.654Z
-updated: 2026-11-28T12:01:28.607Z
+updated: 2026-11-28T12:01:29.660Z
 source: https://wiki.bambulab.com/zh/h3c/manual/faq
 ---
 

@@ -4,11 +4,11 @@ title: "打印机网络端口"
 description: ""
 tags: ["端口", "网络端口"]
 created: 2023-01-09T08:56:56.138Z
-updated: 2026-10-15T07:44:00.435Z
+updated: 2026-12-01T07:40:18.809Z
 source: https://wiki.bambulab.com/zh/general/printer-network-ports
 ---
 
-本页列出打印机各项功能所需的网络端口与 IP 地址。当某项功能异常时（例如发送打印任务失败、无法绑定设备、远程视频无法加载），可能是路由器或电脑防火墙阻止了相关端口或 IP，您可参照本页进行排查。
+本页列出使用打印机各项功能所需的网络端口与 IP 地址。当某项功能异常时（例如发送打印任务失败、无法绑定设备、远程视频无法加载），可能是路由器或电脑防火墙阻止了相关端口或 IP，您可参照本页进行排查。
 
 ## 端口列表
 
@@ -54,6 +54,16 @@ source: https://wiki.bambulab.com/zh/general/printer-network-ports
 | http API | - \*.bambulab.cn: 鉴于云服务的变化，我们无法在此列出所有域名。 比如： [api.bambulab.cn](http://api.bambulab.cn), [e.bambulab.cn](http://e.bambulab.cn) - \*.aliyuncs.com: 这是 aliyun oss 服务，域名参考： <https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints> | 主要云功能包括用户登录、远程打印、远程视频、固件OTA等。 |
 | MQTT | - [cn.mqtt.bambulab.com](http://cn.mqtt.bambulab.com) | 远程打印机控制/打印 |
 | 远程视频 | 鉴于视频服务器可能会发生变化，我们无法在此列出所有域名。 - [all-master-tutk.kalay.net.cn](http://all-master-tutk.kalay.net.cn) - [m1.kalay.net.cn](http://m1.kalay.net.cn) - [m2.kalay.net.cn](http://m2.kalay.net.cn) - [m3.kalay.net.cn](http://m3.kalay.net.cn) - [m4.kalay.net.cn](http://m4.kalay.net.cn) - [m5.kalay.net.cn](http://m5.kalay.net.cn) - [m6.kalay.net.cn](http://m6.kalay.net.cn) - [m7.kalay.net.cn](http://m7.kalay.net.cn) - [m8.kalay.net.cn](http://m8.kalay.net.cn) - [m9.kalay.net.cn](http://m9.kalay.net.cn) - [m10.kalay.net.cn](http://m10.kalay.net.cn) - [m11.kalay.net.cn](http://m11.kalay.net.cn) - [m-12.kalay.net.cn](http://m-12.kalay.net.cn) - [m-13.kalay.net.cn](http://m-13.kalay.net.cn) | 远程视频监控/视频文件下载 |
+| 网络插件查询与 OTA 更新 | [api.bambulab.cn](http://api.bambulab.cn) |  |
+| 网络插件安装包下载 | [public-cdn.bblmw.cn](http://public-cdn.bblmw.cn) |  |
+| API 服务与故障切换 | [api.bambulab.cn](http://api.bambulab.cn) [api.lunkuocorp.cn](http://api.lunkuocorp.cn) |  |
+| 云端设备通信（MQTT） | [cn.mqtt.bambulab.com](http://cn.mqtt.bambulab.com) |  |
+| 官网与模型社区入口 | [bambulab.cn](http://bambulab.cn) [makerworld.com.cn](http://makerworld.com.cn) |  |
+| 事件上报 | [event.bblmw.cn](http://event.bblmw.cn) |  |
+| 模型与日志文件上传 | [upload-file.bambulab.cn](http://upload-file.bambulab.cn) |  |
+| 任务与模型资源下载 | [bbl-prod-model.oss-cn-shanghai.aliyuncs.com](http://bbl-prod-model.oss-cn-shanghai.aliyuncs.com) |  |
+| 评分图片上传 | [bbl-cn-makerworld.oss-cn-shanghai.aliyuncs.com](http://bbl-cn-makerworld.oss-cn-shanghai.aliyuncs.com) |  |
+| 图片与头像 CDN | [makerworld.bblmw.cn](http://makerworld.bblmw.cn) [public-cdn.bambulab.cn](http://public-cdn.bambulab.cn) [public-cdn.bblmw.cn](http://public-cdn.bblmw.cn) [public-cdn.bblmw.com](http://public-cdn.bblmw.com) |  |
 
   
 
@@ -67,6 +77,16 @@ source: https://wiki.bambulab.com/zh/general/printer-network-ports
 | http API | - \*.bambulab.com: 鉴于云服务的变化，我们无法在此列出所有域名。 比如： [api.bambulab.com](http://api.bambulab.com), [e.bambulab.com](http://e.bambulab.com) - \*.amazonaws.com: 这是 AWS S3 服务，域名参考： <https://docs.aws.amazon.com/general/latest/gr/s3.html> | 主要云功能包括用户登录、远程打印、远程视频、固件OTA等。 |
 | MQTT | - [us.mqtt.bambulab.com](http://us.mqtt.bambulab.com) | 远程打印机控制/打印 |
 | 远程视频 | 鉴于视频服务器可能会发生变化，我们无法在此列出所有域名。 - [all-master-tutk.iotcplatform.com](http://all-master-tutk.iotcplatform.com) - [all-c-master-71spctnsfa8p5xvgkssa.iotcplatform.com](http://all-c-master-71spctnsfa8p5xvgkssa.iotcplatform.com)  - [all-c-master-tutk.iotcplatform.com](http://all-c-master-tutk.iotcplatform.com) - [m1.iotcplatform.com](http://m1.iotcplatform.com) - [m2.iotcplatform.com](http://m2.iotcplatform.com)  - [m3.iotcplatform.com](http://m3.iotcplatform.com)  - [m4.iotcplatform.com](http://m4.iotcplatform.com)  - [m5.iotcplatform.com](http://m5.iotcplatform.com)  - [m6.iotcplatform.com](http://m6.iotcplatform.com)  - [m7.iotcplatform.com](http://m7.iotcplatform.com)  - [m8.iotcplatform.com](http://m8.iotcplatform.com)  - [m9.iotcplatform.com](http://m9.iotcplatform.com)  - [m10.iotcplatform.com](http://m10.iotcplatform.com) - [m11.iotcplatform.com](http://m11.iotcplatform.com) - [m-12.iotcplatform.com](http://m-12.iotcplatform.com) - [m-13.iotcplatform.com](http://m-13.iotcplatform.com) | 远程视频监控/视频文件下载 |
+| 网络插件查询与 OTA 更新 | [api.bambulab.com](http://api.bambulab.com) |  |
+| 网络插件安装包下载 | [public-cdn.bblmw.com](http://public-cdn.bblmw.com) |  |
+| API 服务与故障切换 | [api.bambulab.com](http://api.bambulab.com) [api.lunkuocorp.com](http://api.lunkuocorp.com) |  |
+| 云端设备通信（MQTT） | [us.mqtt.bambulab.com](http://us.mqtt.bambulab.com) |  |
+| 官网与模型社区入口 | [bambulab.com](http://bambulab.com) [makerworld.com](http://makerworld.com) |  |
+| 事件上报 | [event.bblmw.com](http://event.bblmw.com) |  |
+| 模型与日志文件上传 | [s3.us-west-2.amazonaws.com](http://s3.us-west-2.amazonaws.com) |  |
+| 任务与模型资源下载 | [or-cloud-model-prod.s3.dualstack.us-west-2.amazonaws.com](http://or-cloud-model-prod.s3.dualstack.us-west-2.amazonaws.com) |  |
+| 评分图片上传 | [or-cloud-makerworld-prod.s3.us-west-2.amazonaws.com](http://or-cloud-makerworld-prod.s3.us-west-2.amazonaws.com) |  |
+| 图片与头像 CDN | [makerworld.bblmw.com](http://makerworld.bblmw.com) [public-cdn.bblmw.com](http://public-cdn.bblmw.com) |  |
 
   
 

@@ -4,7 +4,7 @@ title: "拓竹工作站 L DIY 侧板加工与更换指南"
 description: "本文介绍如何使用拓竹 R1 将木质板材加工为拓竹工作站 L 的洞洞板侧板，并安装至工作站两侧。"
 tags: []
 created: 2026-11-08T09:27:24.838Z
-updated: 2026-11-27T04:14:43.560Z
+updated: 2026-11-27T04:14:44.487Z
 source: https://wiki.bambulab.com/zh/h3c/manual/bambu-station-diy-side-panel
 ---
 

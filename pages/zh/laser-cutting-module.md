@@ -4,7 +4,7 @@ title: "激光和刀切"
 description: ""
 tags: []
 created: 2026-06-01T12:53:42.258Z
-updated: 2026-11-23T03:23:08.636Z
+updated: 2026-11-23T03:23:09.631Z
 source: https://wiki.bambulab.com/zh/laser-cutting-module
 ---
 

@@ -4,7 +4,7 @@ title: "P3C 右后内衬更换指南"
 description: "本指南主要介绍更换 P3C 左后内衬的具体操作方式。"
 tags: []
 created: 2026-11-24T14:07:00.935Z
-updated: 2026-11-24T14:07:00.935Z
+updated: 2026-11-24T14:07:01.918Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-chamber-liner-back-right
 ---
 

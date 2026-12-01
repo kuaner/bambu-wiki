@@ -4,7 +4,7 @@ title: "P3C AMS 主板更换指南"
 description: "本文介绍了如何更换 P3C AMS 主板"
 tags: []
 created: 2026-11-24T14:09:00.419Z
-updated: 2026-11-24T14:09:00.419Z
+updated: 2026-11-24T14:09:01.357Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-mainboard
 ---
 

@@ -4,7 +4,7 @@ title: "模型上传准则"
 description: "该指南旨在明晰MakerWorld社区模型的内容合规要求"
 tags: ["makerworld"]
 created: 2026-04-07T03:52:02.215Z
-updated: 2026-11-25T03:39:50.737Z
+updated: 2026-11-25T03:39:51.566Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/model-upload-guidelines
 ---
 

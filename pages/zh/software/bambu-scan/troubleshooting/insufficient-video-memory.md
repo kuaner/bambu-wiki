@@ -4,7 +4,7 @@ title: "显存不足的可能原因及解法"
 description: ""
 tags: []
 created: 2026-11-26T14:02:06.024Z
-updated: 2026-11-26T14:02:06.024Z
+updated: 2026-11-26T14:02:07.223Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/insufficient-video-memory
 ---
 

@@ -4,7 +4,7 @@ title: "S1 装箱指南"
 description: ""
 tags: []
 created: 2026-11-26T14:00:37.817Z
-updated: 2026-11-26T14:00:37.817Z
+updated: 2026-11-26T14:00:39.079Z
 source: https://wiki.bambulab.com/zh/s1/manual/packing
 ---
 

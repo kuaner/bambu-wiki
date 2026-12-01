@@ -4,7 +4,7 @@ title: "P3C 屏幕及 FPC 排线更换指南"
 description: "本文介绍了如何更换 P3C 屏幕及 FPC 排线"
 tags: []
 created: 2026-11-24T14:06:13.720Z
-updated: 2026-11-24T14:06:13.720Z
+updated: 2026-11-24T14:06:14.769Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-touchscreen
 ---
 

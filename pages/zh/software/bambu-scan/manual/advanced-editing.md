@@ -4,7 +4,7 @@ title: "高级编辑功能"
 description: ""
 tags: []
 created: 2026-11-26T14:02:10.225Z
-updated: 2026-11-27T01:20:26.838Z
+updated: 2026-11-27T01:20:27.762Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 ---
 

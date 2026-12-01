@@ -4,7 +4,7 @@ title: "P3C AMS 前横梁及左框架/右框架更换指南"
 description: "本文介绍了如何更换 P3C AMS 前横梁及左框架/右框架"
 tags: []
 created: 2026-11-24T14:09:09.816Z
-updated: 2026-11-24T14:09:09.816Z
+updated: 2026-11-24T14:09:10.721Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-front-beam
 ---
 

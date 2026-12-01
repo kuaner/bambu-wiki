@@ -4,7 +4,7 @@ title: "无线连接失败的可能原因及解法"
 description: ""
 tags: []
 created: 2026-11-26T14:02:04.721Z
-updated: 2026-11-26T14:02:04.721Z
+updated: 2026-11-26T14:02:05.852Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/wireless-connection-failure
 ---
 

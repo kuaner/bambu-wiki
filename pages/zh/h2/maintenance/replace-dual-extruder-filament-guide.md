@@ -4,7 +4,7 @@ title: "更换 H2D 挤出机前盖导向"
 description: "本文介绍如何更换 H2D 挤出机前盖导向"
 tags: []
 created: 2025-03-25T09:18:27.922Z
-updated: 2026-08-28T08:33:44.557Z
+updated: 2026-12-01T06:49:53.369Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-dual-extruder-filament-guide
 ---
 
@@ -60,7 +60,7 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/replace-dual-extruder-filame
 
 用手指向上抵住黑色热端连接件，同时按压左切刀刀柄，使左切刀从切刀螺丝附近的开口槽中脱出一点，然后从前盖导向右下角向外用力撬出前盖导向。
 
-![向上顶住.png](https://wiki.bambulab.com/h2/maintenance/replace-dual-extruder-filament-guide/%E5%90%91%E4%B8%8A%E9%A1%B6%E4%BD%8F.png)
+![up-revise.png](https://wiki.bambulab.com/h2/troubleshooting/excluder_assembly_zh/up-revise.png)
 
 ![拆下前盖导向.webp](https://wiki.bambulab.com/h2/maintenance/replace-dual-extruder-filament-guide/%E6%8B%86%E4%B8%8B%E5%89%8D%E7%9B%96%E5%AF%BC%E5%90%91.webp)
 

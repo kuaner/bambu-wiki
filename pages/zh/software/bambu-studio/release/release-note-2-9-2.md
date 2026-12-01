@@ -4,7 +4,7 @@ title: "Bambu Studio 2.9.2 版本说明"
 description: ""
 tags: []
 created: 2026-11-24T14:02:25.837Z
-updated: 2026-11-25T06:46:50.425Z
+updated: 2026-11-25T06:46:51.332Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-9-2
 ---
 

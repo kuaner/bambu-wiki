@@ -4,7 +4,7 @@ title: "激光切割连接点参数设置指南"
 description: "本文介绍如何在 Bambu Suite 中设置激光切割的连接点参数，以兼顾加工时的工件固定与后续拆卸质量。"
 tags: ["h2", "r1"]
 created: 2026-11-17T06:26:51.206Z
-updated: 2026-11-23T03:21:06.293Z
+updated: 2026-11-23T03:21:07.251Z
 source: https://wiki.bambulab.com/zh/r1/manual/laser-cut-tab-parameter-guide
 ---
 

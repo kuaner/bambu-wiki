@@ -4,7 +4,7 @@ title: "AMS 3P PTFE 管更换指南"
 description: "本文主要介绍 AMS 3P PTFE 和 FEP 料管更换的具体操作方式。"
 tags: []
 created: 2026-11-24T14:06:55.123Z
-updated: 2026-11-24T14:06:55.123Z
+updated: 2026-11-24T14:06:56.090Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-ptfe-tube
 ---
 

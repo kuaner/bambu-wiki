@@ -4,7 +4,7 @@ title: "S1 FAQ"
 description: ""
 tags: []
 created: 2026-11-26T14:00:37.024Z
-updated: 2026-11-27T04:02:27.192Z
+updated: 2026-11-27T04:02:28.177Z
 source: https://wiki.bambulab.com/zh/s1/manual/faq
 ---
 

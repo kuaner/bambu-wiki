@@ -4,7 +4,7 @@ title: "Swaptek 闪切系统工作流程介绍"
 description: "本文 Swaptek 闪切系统的工作流程。"
 tags: []
 created: 2026-11-03T12:10:02.972Z
-updated: 2026-11-25T02:17:00.010Z
+updated: 2026-11-25T02:17:00.967Z
 source: https://wiki.bambulab.com/zh/h3c/manual/swaptek-workflow-and-function
 ---
 

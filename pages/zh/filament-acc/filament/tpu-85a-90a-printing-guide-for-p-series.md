@@ -4,7 +4,7 @@ title: "P2S/P1系列 TPU 打印指南"
 description: "使用 P1 系列/P2S 打印机打印 TPU 耗材的指南"
 tags: []
 created: 2025-03-07T02:37:44.822Z
-updated: 2026-11-27T07:45:31.824Z
+updated: 2026-11-27T07:45:32.765Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/tpu-85a-90a-printing-guide-for-p-series
 ---
 

@@ -4,7 +4,7 @@ title: "P3C MC 板更换指南"
 description: "本文介绍了如何更换 P3C MC 板"
 tags: []
 created: 2026-11-24T14:06:07.831Z
-updated: 2026-11-24T14:06:07.831Z
+updated: 2026-11-24T14:06:08.770Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-mc-board
 ---
 

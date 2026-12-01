@@ -4,7 +4,7 @@ title: "透明/反光/深黑色物体扫描方式"
 description: "扫描仪扫描表面材质特殊的物体时，通常需要进行一些前处理工作，本文将介绍如何开始扫描。"
 tags: []
 created: 2026-11-26T14:02:10.317Z
-updated: 2026-11-30T09:02:22.693Z
+updated: 2026-11-30T09:02:23.751Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/transparent-reflective-dark-objects
 ---
 

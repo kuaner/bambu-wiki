@@ -4,7 +4,7 @@ title: "更换 H2D & H2C 堵嘴磁铁支架"
 description: "本文介绍如何更换 H2D & H2C 堵嘴磁铁支架"
 tags: []
 created: 2025-03-25T09:02:49.510Z
-updated: 2026-11-27T03:29:44.797Z
+updated: 2026-11-27T03:29:45.725Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-nozzle-blocker-magnet-bracket
 ---
 

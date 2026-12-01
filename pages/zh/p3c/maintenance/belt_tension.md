@@ -4,7 +4,7 @@ title: "P3C 同步带张紧"
 description: ""
 tags: []
 created: 2026-11-24T14:06:30.917Z
-updated: 2026-11-24T14:06:30.917Z
+updated: 2026-11-24T14:06:31.860Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/belt_tension
 ---
 

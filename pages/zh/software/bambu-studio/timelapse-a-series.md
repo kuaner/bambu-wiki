@@ -4,7 +4,7 @@ title: "A 系列延时摄影介绍"
 description: "本文介绍了 A 系列 i3 结构打印机的延时摄影功能"
 tags: []
 created: 2026-06-29T07:29:51.167Z
-updated: 2026-08-28T06:47:40.072Z
+updated: 2026-12-01T09:49:20.420Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/timelapse-a-series
 ---
 
@@ -28,7 +28,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/timelapse-a-series
 
 延时摄影分为**传统模式**和**平滑模式**。无论开启哪种模式，热床和工具头均会移动至固定位置后再进行拍照。
 
-### 传统模式
+### 即拍模式
 
 在传统模式下，拍摄快照会造成停顿漏料，且由于没有擦料塔吸收漏料，容易影响打印效果。因此，切片算法会尽量将漏料缺陷隐藏在填充区域内，以保证表面质量。
 

@@ -4,7 +4,7 @@ title: "Bambu Scan"
 description: ""
 tags: []
 created: 2026-11-26T14:02:08.018Z
-updated: 2026-11-26T14:58:34.843Z
+updated: 2026-11-26T14:58:35.772Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan
 ---
 

@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-hotend
-title: "热端更换指南"
+title: "拓竹H3C 热端更换指南"
 description: "本文介绍了如何更换热端。"
 tags: []
 created: 2026-11-03T12:37:04.289Z
-updated: 2026-11-19T13:37:59.401Z
+updated: 2026-12-01T09:34:08.149Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-hotend
 ---
 

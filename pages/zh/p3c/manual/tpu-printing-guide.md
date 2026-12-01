@@ -4,7 +4,7 @@ title: "P3C TPU 打印指南"
 description: "本文介绍了如何使用 P3C 打印 TPU 耗材。"
 tags: []
 created: 2026-11-24T14:02:15.540Z
-updated: 2026-11-30T10:59:50.471Z
+updated: 2026-11-30T10:59:51.497Z
 source: https://wiki.bambulab.com/zh/p3c/manual/tpu-printing-guide
 ---
 

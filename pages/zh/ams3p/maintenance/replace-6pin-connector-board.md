@@ -4,7 +4,7 @@ title: "P3C AMS 6-pin接口板更换指南"
 description: "本文介绍了如何更换 P3C AMS 6-pin接口板"
 tags: []
 created: 2026-11-24T14:09:05.424Z
-updated: 2026-11-24T14:09:05.424Z
+updated: 2026-11-24T14:09:06.369Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-6pin-connector-board
 ---
 

@@ -4,7 +4,7 @@ title: "S1 首次使用"
 description: "首次开机前，建议使用充电设备将电量充满，保证使用体验。"
 tags: []
 created: 2026-11-26T14:00:51.427Z
-updated: 2026-11-30T08:34:40.931Z
+updated: 2026-11-30T08:34:41.963Z
 source: https://wiki.bambulab.com/zh/s1/manual/first-scan
 ---
 

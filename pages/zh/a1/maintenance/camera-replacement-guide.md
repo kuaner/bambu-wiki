@@ -4,7 +4,7 @@ title: "A1 摄像头更换指南"
 description: "更换 A1 摄像头的操作步骤"
 tags: ["a1"]
 created: 2024-09-26T07:49:13.019Z
-updated: 2026-11-03T09:41:54.229Z
+updated: 2026-12-01T07:36:01.548Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/camera-replacement-guide
 ---
 
@@ -55,6 +55,8 @@ A1 摄像头有三种功能：录像、远程直播和延时摄影。
 ### 步骤 2：移除摄像头
 
 参考下图从摄像头下方用力推动使其旋转一定的角度，然后断开摄像头连接线，将摄像头取下；
+
+> 当前版本的摄像头组件没有镜头膜，直接更换即可。
 
 |  |  |
 | --- | --- |

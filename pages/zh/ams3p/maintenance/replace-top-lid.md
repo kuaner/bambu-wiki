@@ -4,7 +4,7 @@ title: "P3C AMS 上盖更换指南"
 description: "本文介绍了如何更换 P3C AMS 上盖"
 tags: []
 created: 2026-11-24T14:09:02.920Z
-updated: 2026-11-24T14:09:02.920Z
+updated: 2026-11-24T14:09:03.879Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-top-lid
 ---
 

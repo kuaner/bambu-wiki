@@ -4,7 +4,7 @@ title: "P3C AMS 3P 支架外壳更换指南"
 description: "本文介绍了如何更换 P3C AMS 3P 支架外壳"
 tags: []
 created: 2026-11-24T14:09:03.123Z
-updated: 2026-11-24T14:09:03.123Z
+updated: 2026-11-24T14:09:04.068Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-right-panel
 ---
 

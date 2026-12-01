@@ -4,7 +4,7 @@ title: "P3C 连接多台 AMS 指南"
 description: "本文介绍如何为 P3C 连接多台 AMS。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:06.534Z
-updated: 2026-11-24T14:02:06.534Z
+updated: 2026-11-24T14:02:07.433Z
 source: https://wiki.bambulab.com/zh/p3c/manual/ams-connection-guide
 ---
 

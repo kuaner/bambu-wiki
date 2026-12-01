@@ -4,7 +4,7 @@ title: "XY 轴皮带更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:24.251Z
-updated: 2026-11-30T08:44:13.047Z
+updated: 2026-11-30T08:44:14.109Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-xy-belt
 ---
 

@@ -1,10 +1,10 @@
 ---
 path: zh/software/bambu-studio/timelapse-xp-series
-title: " X1 / P1 / P2S / H2S 延时摄影介绍"
-description: "本文介绍了  X1 / P1 / P2S / H2S  等 Corexy 结构单喷嘴打印机的延时摄影功能"
+title: " X1 / P1 / P2S / H2S / P3C /拓竹H3C 延时摄影介绍"
+description: "本文介绍了  X1 / P1 / P2S / H2S/ P3C /拓竹H3C  等 Corexy 结构单喷嘴打印机的延时摄影功能"
 tags: []
 created: 2026-06-30T02:19:09.582Z
-updated: 2026-08-28T06:47:43.281Z
+updated: 2026-12-01T09:51:15.273Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/timelapse-xp-series
 ---
 
@@ -16,7 +16,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/timelapse-xp-series
 
 根据切换策略的不同，延时摄影可分为传统模式和平滑模式两种。
 
-### 传统模式
+### 即拍模式
 
 在传统模式下，打印机会在每层打印完成后直接拍摄快照，以下为双喷嘴打印机使用单喷嘴打印的延时摄影。
 

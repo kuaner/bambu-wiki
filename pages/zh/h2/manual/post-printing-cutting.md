@@ -4,7 +4,7 @@ title: "拓竹H3C / H2D 打印后刀切功能指南"
 description: ""
 tags: []
 created: 2025-04-29T13:21:46.596Z
-updated: 2026-11-27T01:24:20.038Z
+updated: 2026-11-27T01:24:20.984Z
 source: https://wiki.bambulab.com/zh/h2/manual/post-printing-cutting
 ---
 

@@ -4,7 +4,7 @@ title: "P3C 进料失败排查指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:13.429Z
-updated: 2026-11-24T14:06:13.429Z
+updated: 2026-11-24T14:06:14.464Z
 source: https://wiki.bambulab.com/zh/p3c/troubleshooting/clear-filament-jam
 ---
 

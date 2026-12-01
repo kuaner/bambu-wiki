@@ -4,7 +4,7 @@ title: "更换 AMS HT RFID 线圈"
 description: "本文将详细为您介绍更换 AMS HT RFID 线圈的详细步骤和注意事项"
 tags: []
 created: 2025-10-28T02:40:41.078Z
-updated: 2026-11-23T02:48:26.093Z
+updated: 2026-11-23T02:48:27.072Z
 source: https://wiki.bambulab.com/zh/ams-ht/maintenance/replace-rfid-coil
 ---
 

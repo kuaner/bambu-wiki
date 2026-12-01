@@ -4,7 +4,7 @@ title: "术语表"
 description: "本页包含 Bambu Lab 硬件和软件产品中使用的各种术语。"
 tags: []
 created: 2022-08-16T04:41:56.342Z
-updated: 2026-11-26T14:36:28.089Z
+updated: 2026-11-26T14:36:29.085Z
 source: https://wiki.bambulab.com/zh/glossary
 ---
 

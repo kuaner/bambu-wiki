@@ -4,7 +4,7 @@ title: "高级编辑功能"
 description: ""
 tags: []
 created: 2026-11-26T14:00:45.627Z
-updated: 2026-11-26T14:00:45.627Z
+updated: 2026-11-26T14:00:46.742Z
 source: https://wiki.bambulab.com/zh/s1/manual/advanced-editing
 ---
 

@@ -4,7 +4,7 @@ title: "P3C 右/左 LED 灯条更换指南"
 description: "本文介绍 P3C 右/左 LED 灯条、灯条盖更换的具体操作方式。"
 tags: []
 created: 2026-11-24T14:06:49.120Z
-updated: 2026-11-24T14:06:49.120Z
+updated: 2026-11-24T14:06:50.064Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-top-chamber-led-right
 ---
 

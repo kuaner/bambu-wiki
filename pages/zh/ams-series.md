@@ -4,7 +4,7 @@ title: "AMS 系列"
 description: "本页面列出了所有AMS系列产品，方便您快速查找详细信息。"
 tags: []
 created: 2025-07-10T08:42:05.901Z
-updated: 2026-11-24T14:12:50.300Z
+updated: 2026-11-24T14:12:51.159Z
 source: https://wiki.bambulab.com/zh/ams-series
 ---
 

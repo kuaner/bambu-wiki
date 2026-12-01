@@ -4,7 +4,7 @@ title: "AMS 3P 舱体拆除与安装指南"
 description: ""
 tags: []
 created: 2026-11-24T14:09:02.525Z
-updated: 2026-11-24T14:09:02.525Z
+updated: 2026-11-24T14:09:03.490Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-chamber
 ---
 

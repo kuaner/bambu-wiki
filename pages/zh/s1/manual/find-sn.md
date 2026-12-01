@@ -4,7 +4,7 @@ title: "SN 查询方式"
 description: ""
 tags: []
 created: 2026-11-26T14:00:35.620Z
-updated: 2026-11-26T14:00:35.620Z
+updated: 2026-11-26T14:00:36.778Z
 source: https://wiki.bambulab.com/zh/s1/manual/find-sn
 ---
 

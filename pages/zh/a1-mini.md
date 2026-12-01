@@ -4,7 +4,7 @@ title: "A1 mini"
 description: ""
 tags: ["a1 mini"]
 created: 2023-09-20T13:13:46.125Z
-updated: 2026-11-13T11:13:09.715Z
+updated: 2026-11-30T03:14:08.393Z
 source: https://wiki.bambulab.com/zh/a1-mini
 ---
 
@@ -81,7 +81,6 @@ source: https://wiki.bambulab.com/zh/a1-mini
 - [缠料检测功能](ams-lite/manual/filament-tangle-monitoring-intro.md)
 - [裹头检测功能](manual/nozzle-warp-detection.md)
 - [打印板检测](manual/build-plate-detection.md)
-- [MIDI to A1 mini 使用指南](A1-mini/Midi.md)
 - [空打检测](ams-lite/manual/air-printing-detection.md)
 
 ## 💡 故障排除和解决方案

@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 配件模型介绍"
 description: "本文介绍适用于拓竹H3C 和 P3C 打印机的配件类模型"
 tags: []
 created: 2026-11-03T12:11:49.291Z
-updated: 2026-11-25T06:05:43.692Z
+updated: 2026-11-25T06:05:44.599Z
 source: https://wiki.bambulab.com/zh/h3c/manual/internal-print-files
 ---
 

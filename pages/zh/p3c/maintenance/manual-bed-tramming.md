@@ -4,7 +4,7 @@ title: "P3C 手动调平"
 description: ""
 tags: []
 created: 2026-11-24T14:06:30.435Z
-updated: 2026-11-24T14:06:30.435Z
+updated: 2026-11-24T14:06:31.390Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/manual-bed-tramming
 ---
 

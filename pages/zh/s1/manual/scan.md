@@ -4,7 +4,7 @@ title: "扫描"
 description: ""
 tags: []
 created: 2026-11-26T14:00:36.822Z
-updated: 2026-11-26T14:00:36.822Z
+updated: 2026-11-26T14:00:38.505Z
 source: https://wiki.bambulab.com/zh/s1/manual/scan
 ---
 

@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 热端堵塞清理指南"
 description: ""
 tags: []
 created: 2026-11-03T12:06:23.604Z
-updated: 2026-11-24T14:11:33.793Z
+updated: 2026-11-24T14:11:34.760Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/unclogging
 ---
 

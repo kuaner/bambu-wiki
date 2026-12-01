@@ -4,7 +4,7 @@ title: "标记点使用教程"
 description: "扫描前使用标记点，可提高扫描拼接精度以及流利度。本文将介绍如何使用标记点。"
 tags: []
 created: 2026-11-26T14:00:42.317Z
-updated: 2026-11-30T09:02:24.728Z
+updated: 2026-11-30T09:02:25.763Z
 source: https://wiki.bambulab.com/zh/s1/manual/marker
 ---
 

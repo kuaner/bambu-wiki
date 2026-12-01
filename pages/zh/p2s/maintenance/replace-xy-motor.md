@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  XY 电机"
 description: ""
 tags: []
 created: 2025-10-14T13:14:02.903Z
-updated: 2026-08-28T08:42:28.107Z
+updated: 2026-12-01T09:23:11.879Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-xy-motor
 ---
 
@@ -81,7 +81,9 @@ XY 电机是安装在打印机背部，用于驱动工具头完成 XY 方向移�
 
 #### 步骤 5：移除 A 电机
 
-1. A 电机由 4 颗螺丝固定，其中两颗明显可见，另外两颗需要用较长的 H2.0 内六角螺丝刀从上往下穿到螺丝位置。使用 H2.0 内六角扳手移除这四颗螺丝，在移除最后一颗螺丝时，请用手扶住电机，避免电机掉落；
+1. 使用 H2.0 内六角扳手移除 A 电机的 4 颗固定螺丝。其中 2 颗螺丝（1#、2#）需使用较长的扳手**从上方穿破泡棉，再向下伸至螺丝位置**。
+
+> **ℹ️ 提示**：移除最后一颗螺丝时，请**用手扶住电机**，避免电机掉落。
 
 ![09_009.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-xy-motor/09_009.png)
 

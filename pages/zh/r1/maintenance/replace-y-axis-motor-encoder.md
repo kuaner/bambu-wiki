@@ -4,7 +4,7 @@ title: "Y 电机编码板更换指南"
 description: ""
 tags: []
 created: 2026-09-22T13:10:49.066Z
-updated: 2026-11-24T06:06:16.638Z
+updated: 2026-11-24T06:06:17.562Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-y-axis-motor-encoder
 ---
 

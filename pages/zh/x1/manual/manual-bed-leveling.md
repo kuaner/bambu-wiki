@@ -4,7 +4,7 @@ title: "X1/P1 系列热床手动调平"
 description: "介绍如何对 X1/P1 系列打印机的热床进行手动调平。"
 tags: ["手动调平", "热床"]
 created: 2022-11-02T09:28:11.494Z
-updated: 2026-11-23T02:27:11.660Z
+updated: 2026-11-23T02:27:12.640Z
 source: https://wiki.bambulab.com/zh/x1/manual/manual-bed-leveling
 ---
 

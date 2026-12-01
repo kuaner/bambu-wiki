@@ -4,7 +4,7 @@ title: "AMS 3 余量估计功能介绍"
 description: ""
 tags: []
 created: 2026-11-03T13:24:13.251Z
-updated: 2026-11-25T02:19:17.643Z
+updated: 2026-11-25T02:19:18.593Z
 source: https://wiki.bambulab.com/zh/ams3/manual/filament-remaining-estimation
 ---
 

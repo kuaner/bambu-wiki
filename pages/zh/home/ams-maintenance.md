@@ -4,11 +4,11 @@ title: "AMS 系列机器维护"
 description: ""
 tags: ["ams", "ams 2 pro", "ams ht", "ams lite"]
 created: 2025-12-18T03:50:39.413Z
-updated: 2025-12-24T12:18:39.725Z
+updated: 2026-11-30T03:19:28.649Z
 source: https://wiki.bambulab.com/zh/home/ams-maintenance
 ---
 
-自动供料系统（AMS）是复杂的机电系统产品，由非常多的传感器，电子器件，执行器和机械构件组成。
+AMS 是复杂的机电系统产品，由非常多的传感器，电子器件，执行器和机械构件组成。
 
 长期使用时，部分零件的磨损是不可避免的。正常的维护可以减轻它们的磨损并延长整个打印机的寿命。
 

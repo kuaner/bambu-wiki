@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 如何手动解锁工具头上的打印头"
 description: "本文将介绍如何手动解锁工具头上的打印头"
 tags: []
 created: 2026-11-09T02:52:41.119Z
-updated: 2026-11-28T12:04:35.970Z
+updated: 2026-11-28T12:04:36.851Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/how-to-place-printtool
 ---
 

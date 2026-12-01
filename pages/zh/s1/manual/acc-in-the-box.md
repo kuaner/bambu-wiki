@@ -4,7 +4,7 @@ title: "S1 包装清单"
 description: ""
 tags: []
 created: 2026-11-26T14:00:35.921Z
-updated: 2026-11-26T14:20:34.223Z
+updated: 2026-11-26T14:20:35.275Z
 source: https://wiki.bambulab.com/zh/s1/manual/acc-in-the-box
 ---
 

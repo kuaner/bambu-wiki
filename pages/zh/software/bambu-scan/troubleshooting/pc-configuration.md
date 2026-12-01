@@ -4,7 +4,7 @@ title: "电脑配置说明"
 description: ""
 tags: []
 created: 2026-11-26T14:02:00.419Z
-updated: 2026-11-26T14:02:00.419Z
+updated: 2026-11-26T14:02:01.520Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/pc-configuration
 ---
 

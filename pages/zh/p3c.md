@@ -4,7 +4,7 @@ title: "P3C"
 description: ""
 tags: []
 created: 2026-11-24T14:11:32.521Z
-updated: 2026-11-27T01:38:18.607Z
+updated: 2026-11-27T01:38:19.531Z
 source: https://wiki.bambulab.com/zh/p3c
 ---
 

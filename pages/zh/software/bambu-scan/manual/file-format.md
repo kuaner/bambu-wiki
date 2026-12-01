@@ -4,7 +4,7 @@ title: "文件格式"
 description: "Bambu Scan 支持以下文件格式。"
 tags: []
 created: 2026-11-26T14:02:06.220Z
-updated: 2026-11-27T02:37:51.988Z
+updated: 2026-11-27T02:37:52.889Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/file-format
 ---
 

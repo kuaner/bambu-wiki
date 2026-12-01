@@ -4,7 +4,7 @@ title: "R1 LED 灯套件更换指南"
 description: ""
 tags: []
 created: 2026-11-27T08:02:48.909Z
-updated: 2026-11-27T08:56:20.231Z
+updated: 2026-11-27T08:56:21.285Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-led-lighting-kit
 ---
 

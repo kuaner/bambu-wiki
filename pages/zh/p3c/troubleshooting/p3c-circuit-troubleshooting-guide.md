@@ -4,7 +4,7 @@ title: "P3C 电路排查指南-设备无法开机工作"
 description: ""
 tags: []
 created: 2026-11-24T14:06:26.128Z
-updated: 2026-11-24T14:06:26.128Z
+updated: 2026-11-24T14:06:27.100Z
 source: https://wiki.bambulab.com/zh/p3c/troubleshooting/p3c-circuit-troubleshooting-guide
 ---
 

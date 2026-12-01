@@ -4,7 +4,7 @@ title: "AMS 3P RFID 线圈更换指南"
 description: "本文介绍了如何更换 P3C AMS RFID 线圈-实心/AMS RFID 线圈-空心（短线）/AMS RFID 线圈-空心（长线）"
 tags: []
 created: 2026-11-24T14:09:11.828Z
-updated: 2026-11-24T14:09:11.828Z
+updated: 2026-11-24T14:09:12.802Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-rfid-reader-solid-short-cord
 ---
 

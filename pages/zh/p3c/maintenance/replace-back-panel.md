@@ -4,7 +4,7 @@ title: "P3C 背板更换指南"
 description: "本文介绍了如何更换 P3C 背板"
 tags: []
 created: 2026-11-24T14:06:10.333Z
-updated: 2026-11-24T14:06:10.333Z
+updated: 2026-11-24T14:06:11.300Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-back-panel
 ---
 

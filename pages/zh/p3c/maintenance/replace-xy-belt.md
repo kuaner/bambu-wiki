@@ -4,7 +4,7 @@ title: "P3C XY 轴皮带更换指南"
 description: "本文介绍 P3C XY 轴皮带更换的具体操作方式。"
 tags: []
 created: 2026-11-24T14:06:51.919Z
-updated: 2026-11-24T14:06:51.919Z
+updated: 2026-11-24T14:06:52.863Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-xy-belt
 ---
 

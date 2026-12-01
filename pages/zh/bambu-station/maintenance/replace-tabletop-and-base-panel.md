@@ -4,7 +4,7 @@ title: "拓竹工作站木质面板组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:14:09.872Z
-updated: 2026-11-24T14:14:09.872Z
+updated: 2026-11-24T14:14:10.754Z
 source: https://wiki.bambulab.com/zh/bambu-station/maintenance/replace-tabletop-and-base-panel
 ---
 

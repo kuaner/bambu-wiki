@@ -4,11 +4,11 @@ title: "风管更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:34:21.311Z
-updated: 2026-11-03T13:34:22.299Z
+updated: 2026-11-30T03:20:16.406Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-exhaust-hose
 ---
 
-## 风管 Exhaust Hose
+## E1 空气净化器风管
 
 ![img_893481edb279.png](https://public-cdn.bblmw.com/wiki/new/e1/maintenance/replace-purifier-exhaust-hose/zh/img_893481edb279.png)
 

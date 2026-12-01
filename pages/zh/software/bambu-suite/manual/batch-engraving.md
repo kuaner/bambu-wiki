@@ -4,7 +4,7 @@ title: "批量雕刻功能使用指南"
 description: ""
 tags: []
 created: 2025-03-25T13:01:19.878Z
-updated: 2026-11-27T07:15:29.480Z
+updated: 2026-11-27T07:15:30.557Z
 source: https://wiki.bambulab.com/zh/software/bambu-suite/manual/batch-engraving
 ---
 

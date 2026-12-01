@@ -4,7 +4,7 @@ title: "扫描配置和扫描相关功能"
 description: ""
 tags: []
 created: 2026-11-26T14:02:07.925Z
-updated: 2026-11-30T08:41:42.155Z
+updated: 2026-12-01T06:07:39.983Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/scan
 ---
 
@@ -91,6 +91,10 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/scan
 ### 彩色扫描
 
 混合勾选“纹理特征”或“几何特征”时，可开启彩色扫描。扫描过程中 ，RGB 相机将同时获取物体上的颜色分布，并作用于生成的点云中，后续生成网格时可以选择是否贴图。目前所有扫描模式均支持彩色扫描（包含蓝色激光纯标记点模式）。
+
+支持输出彩色三维数据包，包含：obj 三维模型文件 + mtl 材质信息文件 + png 贴图文件。其中，贴图的水平、垂直分辨率为固定的96dpi，像素尺寸随扫描物体实际尺寸自适应。
+
+示例：约 383mm×484mm 平整桌面，采用红外散斑-纹理拼接模式，扫描采集，输出贴图分辨率为 4420×5166 像素（宽 4420px，高 5166px）。
 
 > 注意：
 >

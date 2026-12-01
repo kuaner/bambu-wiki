@@ -4,7 +4,7 @@ title: "拓竹H3C / P3C 画笔加工介绍"
 description: ""
 tags: []
 created: 2026-11-03T12:12:28.711Z
-updated: 2026-11-25T02:23:16.242Z
+updated: 2026-11-25T02:23:17.201Z
 source: https://wiki.bambulab.com/zh/h3c/manual/drawtool-guide
 ---
 

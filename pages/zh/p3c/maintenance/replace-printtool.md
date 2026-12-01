@@ -4,7 +4,7 @@ title: "P3C 打印头组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:20.420Z
-updated: 2026-11-30T10:57:35.893Z
+updated: 2026-11-30T10:57:36.930Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 ---
 

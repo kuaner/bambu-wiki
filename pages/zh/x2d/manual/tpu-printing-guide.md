@@ -4,7 +4,7 @@ title: "X2D TPU 打印指南"
 description: "本文介绍了如何使用 X2D 打印 TPU 95A  HF、TPU 90A  和 TPU 85A "
 tags: []
 created: 2026-04-14T13:20:30.650Z
-updated: 2026-08-28T06:41:23.758Z
+updated: 2026-12-01T03:52:13.101Z
 source: https://wiki.bambulab.com/zh/x2d/manual/tpu-printing-guide
 ---
 
@@ -131,7 +131,7 @@ TPU 具有较强的吸湿性，在自然环境中容易吸收水分。若含有�
 > 请提前打印置顶支架并安装；X2D 与 P2S 机型尺寸一致，可在 MakerWorld 下载相关模型。推荐模型：[P2S/P1S 顶部料卷支架 TPU](https://makerworld.com.cn/zh/models/1883209-p2s-p1s-ding-bu-liao-juan-zhi-jia-tpu#profileId-2173759)  
 > ![](https://public-cdn.bblmw.com/wiki/new/x2d/manual/tpu-printing-guide/034.png)
 
-1. 打开工具头前盖，断开主热端处料管；
+1. 打开工具头前盖，按压气动接头，拔下主热端处料管；
 
 |  |  |
 | --- | --- |

@@ -4,7 +4,7 @@ title: "内存不足的可能原因及解法"
 description: "Bambu Scan在扫描、点云融合（完成）及生成网格等过程中需要占用一定的系统内存。随着点云数据规模和模型复杂度增加，所需内存也可能相应增加。如果遇到内存不足、处理失败等问题，可参考以下方法进行排查和优化。"
 tags: []
 created: 2026-11-26T14:01:59.623Z
-updated: 2026-11-26T14:01:59.623Z
+updated: 2026-11-26T14:02:00.679Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/insufficient-memory
 ---
 

@@ -4,7 +4,7 @@ title: "P3C AMS 电路板装饰盖更换指南"
 description: "本文介绍了如何更换 P3C AMS 电路板装饰盖"
 tags: []
 created: 2026-11-24T14:09:01.724Z
-updated: 2026-11-24T14:09:01.724Z
+updated: 2026-11-24T14:09:02.693Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-circuit-board-trim
 ---
 

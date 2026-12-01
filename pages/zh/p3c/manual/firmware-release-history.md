@@ -4,7 +4,7 @@ title: "P3C 固件发布记录"
 description: "本文记录 P3C 固件版本的更新内容。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:00:51.781Z
-updated: 2026-11-24T14:19:26.434Z
+updated: 2026-11-24T14:19:27.339Z
 source: https://wiki.bambulab.com/zh/p3c/manual/firmware-release-history
 ---
 

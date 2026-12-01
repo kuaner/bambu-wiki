@@ -4,7 +4,7 @@ title: "拓竹工作站废料滑梯模型安装指南"
 description: "本文为您介绍如何安装 P3C 拓竹工作站废料滑梯模型。安装后，打印过程中产生的废料可通过滑梯落入收纳盒，便于集中清理。"
 tags: []
 created: 2026-11-24T14:14:02.027Z
-updated: 2026-11-24T14:14:02.027Z
+updated: 2026-11-24T14:14:02.927Z
 source: https://wiki.bambulab.com/zh/bambu-station/manual/p3c-purge-chute-guide
 ---
 

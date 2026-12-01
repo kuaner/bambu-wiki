@@ -4,7 +4,7 @@ title: "P3C 定期清洁维护"
 description: ""
 tags: []
 created: 2026-11-24T14:06:39.423Z
-updated: 2026-11-24T14:06:39.423Z
+updated: 2026-11-24T14:06:40.348Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/periodic-maintenance
 ---
 

@@ -4,7 +4,7 @@ title: "主页"
 description: ""
 tags: []
 created: 2022-07-27T15:03:58.612Z
-updated: 2026-11-26T14:27:03.481Z
+updated: 2026-11-30T06:05:44.970Z
 source: https://wiki.bambulab.com/zh/home
 ---
 

@@ -4,11 +4,11 @@ title: "E1 风管转接口更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:34:18.371Z
-updated: 2026-11-03T13:34:19.507Z
+updated: 2026-11-30T03:19:52.875Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-exhaust-hose-connector
 ---
 
-## E1 风管转接口 Exhaust Hose Connector
+## E1 空气净化器风管转接口
 
 ![img_8422e0d19c24.png](https://public-cdn.bblmw.com/wiki/new/e1/maintenance/replace-purifier-exhaust-hose-connector/zh/img_8422e0d19c24.png)
 

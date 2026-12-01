@@ -4,11 +4,11 @@ title: "E1 后盖更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:34:11.534Z
-updated: 2026-11-03T13:34:12.543Z
+updated: 2026-11-30T03:19:00.230Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-back-cover
 ---
 
-## E1 后盖 Back Cover
+## E1 后盖
 
 ![img_0ecd9bd10165.png](https://public-cdn.bblmw.com/wiki/new/e1/maintenance/replace-purifier-back-cover/zh/img_0ecd9bd10165.png)
 

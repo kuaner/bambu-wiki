@@ -4,7 +4,7 @@ title: "P3C TH 板更换指南"
 description: "本文介绍了如何更换 P3C TH 板"
 tags: []
 created: 2026-11-24T14:06:27.623Z
-updated: 2026-11-24T14:06:27.623Z
+updated: 2026-11-24T14:06:28.584Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-th-board
 ---
 

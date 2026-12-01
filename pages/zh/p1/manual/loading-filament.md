@@ -4,7 +4,7 @@ title: "从料盘支架上装载打印耗材"
 description: "本指南将介绍如何在 P1 系列打印机上从料盘支架装载打印耗材。"
 tags: ["p1"]
 created: 2022-12-20T03:25:33.053Z
-updated: 2026-08-28T08:23:56.740Z
+updated: 2026-12-01T03:42:15.608Z
 source: https://wiki.bambulab.com/zh/p1/manual/loading-filament
 ---
 
@@ -22,7 +22,7 @@ source: https://wiki.bambulab.com/zh/p1/manual/loading-filament
 
 在屏幕上选择"进料"。
 
-> *请注意，此功能仅可以装载料盘支架上的耗材。如果想要使用 AMS 中的耗材，您可以在 Bambu Studio 或 Bambu Handy 中发起打印，即可选择使用 AMS 中的具体耗材。但是，您首先需要在 AMS 装载所需耗材：*
+> **⚠️ 注意**：屏幕进料**仅能装载料盘支架上的耗材**。如果想要使用 AMS 中的耗材，您可以在 Bambu Studio 或 Bambu Handy 中发起打印，即可选择使用 AMS 中的具体耗材。但是，您**首先需要在 AMS 装载所需耗材**：
 >
 > *1. 放置耗材至 AMS 中。*
 >

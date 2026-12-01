@@ -4,7 +4,7 @@ title: "Bambu Suite 版本说明"
 description: ""
 tags: []
 created: 2025-03-26T03:37:10.764Z
-updated: 2026-11-24T14:23:42.772Z
+updated: 2026-11-24T14:23:43.714Z
 source: https://wiki.bambulab.com/zh/software/bambu-suite/release-notes
 ---
 

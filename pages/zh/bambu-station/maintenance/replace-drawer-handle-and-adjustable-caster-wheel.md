@@ -4,7 +4,7 @@ title: "拓竹工作站抽屉把手与可调万向轮更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:13:59.920Z
-updated: 2026-11-24T14:13:59.920Z
+updated: 2026-11-24T14:14:00.856Z
 source: https://wiki.bambulab.com/zh/bambu-station/maintenance/replace-drawer-handle-and-adjustable-caster-wheel
 ---
 

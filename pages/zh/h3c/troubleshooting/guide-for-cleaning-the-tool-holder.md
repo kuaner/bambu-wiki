@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 工具定位槽粘料清理指南"
 description: ""
 tags: []
 created: 2026-11-03T12:06:35.019Z
-updated: 2026-11-24T14:19:15.628Z
+updated: 2026-11-24T14:19:16.606Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/guide-for-cleaning-the-tool-holder
 ---
 

@@ -4,7 +4,7 @@ title: "钟表机芯套件_ZC037使用指南"
 description: ""
 tags: ["zc037"]
 created: 2026-10-29T02:23:21.835Z
-updated: 2026-11-23T10:10:45.541Z
+updated: 2026-11-23T10:10:46.574Z
 source: https://wiki.bambulab.com/zh/makerworld/makers_supply/ZC037/user_guide
 ---
 

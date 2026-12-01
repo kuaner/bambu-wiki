@@ -4,7 +4,7 @@ title: "P3C 打印头控制转接板更换指南"
 description: "本文介绍了如何更换 P3C 打印头控制转接板"
 tags: []
 created: 2026-11-24T14:06:30.322Z
-updated: 2026-11-24T14:29:29.496Z
+updated: 2026-11-24T14:29:30.460Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-tool-control-bridge-board
 ---
 

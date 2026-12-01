@@ -4,7 +4,7 @@ title: "P3C 辅助部件冷却风扇加装指南"
 description: "本文介绍了如何加装 P3C 辅助部件冷却风扇"
 tags: []
 created: 2026-11-24T14:06:08.536Z
-updated: 2026-11-24T14:06:08.536Z
+updated: 2026-11-24T14:06:09.469Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-auxiliary-part-cooling-fan
 ---
 

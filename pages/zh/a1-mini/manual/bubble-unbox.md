@@ -4,7 +4,7 @@ title: "A1 mini 泡泡罩 | 开箱指南"
 description: ""
 tags: ["\"a1 mini"]
 created: 2026-11-11T04:18:57.166Z
-updated: 2026-11-24T03:26:47.995Z
+updated: 2026-11-24T03:26:48.821Z
 source: https://wiki.bambulab.com/zh/a1-mini/manual/bubble-unbox
 ---
 

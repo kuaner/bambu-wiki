@@ -4,7 +4,7 @@ title: "P3C 空气滤芯更换指南"
 description: "本文介绍了如何更换 P3C 空气滤芯"
 tags: []
 created: 2026-11-24T14:06:04.825Z
-updated: 2026-11-24T14:06:04.825Z
+updated: 2026-11-24T14:06:05.715Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-air-filter
 ---
 

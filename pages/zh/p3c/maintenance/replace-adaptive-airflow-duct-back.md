@@ -4,7 +4,7 @@ title: "P3C 后自适应风道组件更换指南"
 description: "本文介绍了如何更换 P3C 后自适应风道组件"
 tags: []
 created: 2026-11-24T14:06:06.225Z
-updated: 2026-11-24T14:06:06.225Z
+updated: 2026-11-24T14:06:07.182Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-adaptive-airflow-duct-back
 ---
 

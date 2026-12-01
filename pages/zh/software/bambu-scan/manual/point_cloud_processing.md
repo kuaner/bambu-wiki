@@ -4,7 +4,7 @@ title: "点云编辑"
 description: ""
 tags: []
 created: 2026-11-26T14:02:05.519Z
-updated: 2026-11-27T01:20:35.966Z
+updated: 2026-11-27T01:20:36.886Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/point_cloud_processing
 ---
 

@@ -4,7 +4,7 @@ title: "Bambu Scan 版本说明"
 description: ""
 tags: []
 created: 2026-11-26T14:01:56.919Z
-updated: 2026-11-26T14:01:56.919Z
+updated: 2026-11-26T14:01:57.960Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/release-notes
 ---
 

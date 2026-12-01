@@ -4,7 +4,7 @@ title: "P3C AMS 主料管支架更换指南"
 description: "本文介绍了如何更换 P3C AMS 主料管支架"
 tags: []
 created: 2026-11-24T14:09:05.323Z
-updated: 2026-11-24T14:09:05.323Z
+updated: 2026-11-24T14:09:06.275Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-ptfe-tube-bracket-main
 ---
 

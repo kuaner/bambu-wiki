@@ -4,7 +4,7 @@ title: "拓竹工作站抽屉底板更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:14:05.028Z
-updated: 2026-11-24T14:14:05.028Z
+updated: 2026-11-24T14:14:05.947Z
 source: https://wiki.bambulab.com/zh/bambu-station/maintenance/replace-drawer-bottom-panel
 ---
 

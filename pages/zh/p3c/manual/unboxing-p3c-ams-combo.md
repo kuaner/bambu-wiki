@@ -4,7 +4,7 @@ title: "P3C AMS 套装开箱指南"
 description: "本文介绍 P3C、AMS 3P 的开箱及安装方法。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:24.544Z
-updated: 2026-11-25T07:16:39.055Z
+updated: 2026-11-25T07:16:39.949Z
 source: https://wiki.bambulab.com/zh/p3c/manual/unboxing-p3c-ams-combo
 ---
 

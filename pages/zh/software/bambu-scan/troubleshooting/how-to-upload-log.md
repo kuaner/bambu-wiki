@@ -4,7 +4,7 @@ title: "日志导出方法"
 description: ""
 tags: []
 created: 2026-11-26T14:02:02.620Z
-updated: 2026-11-30T03:35:36.696Z
+updated: 2026-11-30T03:35:37.745Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/how-to-upload-log
 ---
 

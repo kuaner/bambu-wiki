@@ -4,7 +4,7 @@ title: "AMS 3P 俯视摄像头更换指南"
 description: "本文介绍 AMS 3P 俯视摄像头加装和拆卸的具体操作方式。"
 tags: []
 created: 2026-11-24T14:07:01.033Z
-updated: 2026-11-24T14:07:01.033Z
+updated: 2026-11-24T14:07:01.983Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-birdseye-camera
 ---
 

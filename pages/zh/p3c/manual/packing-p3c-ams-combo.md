@@ -4,7 +4,7 @@ title: "P3C AMS 套装装箱指南"
 description: "本文介绍 P3C、AMS 3P 的包装方法。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:20.621Z
-updated: 2026-11-24T14:02:20.621Z
+updated: 2026-11-24T14:02:21.563Z
 source: https://wiki.bambulab.com/zh/p3c/manual/packing-p3c-ams-combo
 ---
 

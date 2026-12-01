@@ -4,7 +4,7 @@ title: "P3C 外挂进料指南"
 description: "本文介绍如何使用 P3C 外挂料盘进料。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:09.668Z
-updated: 2026-11-26T01:50:16.975Z
+updated: 2026-11-26T01:50:17.949Z
 source: https://wiki.bambulab.com/zh/p3c/manual/print-with-external-spool
 ---
 

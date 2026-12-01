@@ -4,7 +4,7 @@ title: "扫描预设以及封装预设"
 description: ""
 tags: []
 created: 2026-11-26T14:01:57.617Z
-updated: 2026-11-27T01:57:31.038Z
+updated: 2026-11-27T01:57:31.975Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/scan-and-encapsulation-presets
 ---
 

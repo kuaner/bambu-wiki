@@ -4,7 +4,7 @@ title: "离线升级固件"
 description: ""
 tags: []
 created: 2024-07-22T06:58:16.796Z
-updated: 2026-11-25T03:10:31.868Z
+updated: 2026-11-25T03:10:32.772Z
 source: https://wiki.bambulab.com/zh/general/update-firmware-from-sd-card
 ---
 

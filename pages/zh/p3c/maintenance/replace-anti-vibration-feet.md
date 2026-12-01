@@ -4,7 +4,7 @@ title: "P3C 脚垫更换指南"
 description: "本文介绍了如何更换 P3C 脚垫"
 tags: []
 created: 2026-11-24T14:06:26.729Z
-updated: 2026-11-24T14:06:26.729Z
+updated: 2026-11-24T14:06:27.641Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-anti-vibration-feet
 ---
 

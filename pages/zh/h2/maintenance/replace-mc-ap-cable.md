@@ -4,7 +4,7 @@ title: "更换 H2 系列 MC-AP 线"
 description: "本文介绍如何更换 H2 系列 MC-AP 线"
 tags: []
 created: 2025-03-25T11:53:49.152Z
-updated: 2026-11-24T09:52:51.502Z
+updated: 2026-11-24T09:52:52.455Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-mc-ap-cable
 ---
 

@@ -4,7 +4,7 @@ title: "P3C 热床组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:52.423Z
-updated: 2026-11-25T03:51:10.400Z
+updated: 2026-11-25T03:51:11.333Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-heatbed-assembly
 ---
 

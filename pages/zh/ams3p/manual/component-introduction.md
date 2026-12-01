@@ -4,13 +4,13 @@ title: "AMS 3P 部件介绍"
 description: "本文介绍了 AMS 3P 的主要部件及功能。"
 tags: []
 created: 2026-11-24T14:03:56.359Z
-updated: 2026-11-24T14:03:56.359Z
+updated: 2026-11-30T11:32:15.392Z
 source: https://wiki.bambulab.com/zh/ams3p/manual/component-introduction
 ---
 
 ## AMS 3P
 
-AMS 3P 是适配 P3C 的智能供料设备，可实现多色 / 多材料打印、自动续料，还具备耗材烘干防潮保护、RFID 耗材识别等功能，能减少手动操作，提升打印效率与智能化程度。本文将介绍 AMS 3P 的主要部件及功能。
+AMS 3P 是适配 P3C 的智能供料设备，可实现多色 / 多材料打印、自动续料，还具备耗材烘干防潮保护、RFID 耗材识别等功能，提升打印效率与智能化程度。本文将介绍 AMS 3P 的主要部件及功能。
 
 ![ams_3p_____-image-11.png](https://public-cdn.bblmw.com/wiki/new/ams3p/manual/component-introduction/zh/ams_3p_____-image-11.png)
 

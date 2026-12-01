@@ -4,7 +4,7 @@ title: "AMS 3P（舱体和支架一体）更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:40.325Z
-updated: 2026-11-24T14:06:40.325Z
+updated: 2026-11-24T14:06:41.256Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-ams3p
 ---
 

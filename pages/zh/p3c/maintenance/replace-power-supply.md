@@ -4,7 +4,7 @@ title: "P3C 电源更换指南"
 description: "本文介绍了如何更换 P3C 电源"
 tags: []
 created: 2026-11-24T14:06:12.321Z
-updated: 2026-11-24T14:06:12.321Z
+updated: 2026-11-24T14:06:13.261Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-power-supply
 ---
 

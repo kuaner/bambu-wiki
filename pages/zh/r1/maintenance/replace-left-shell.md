@@ -4,7 +4,7 @@ title: "R1 左壳体更换指南"
 description: ""
 tags: []
 created: 2026-10-10T10:07:38.850Z
-updated: 2026-11-25T04:40:28.278Z
+updated: 2026-11-25T04:40:29.199Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-left-shell
 ---
 

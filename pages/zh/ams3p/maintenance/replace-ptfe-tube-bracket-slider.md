@@ -4,7 +4,7 @@ title: "P3C AMS 料管支架滑块更换指南"
 description: "本文介绍了如何更换 P3C AMS 料管支架滑块"
 tags: []
 created: 2026-11-24T14:09:04.342Z
-updated: 2026-11-24T14:09:04.342Z
+updated: 2026-11-24T14:09:05.297Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-ptfe-tube-bracket-slider
 ---
 

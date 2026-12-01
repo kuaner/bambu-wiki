@@ -4,7 +4,7 @@ title: "S1 LED 灯状态介绍"
 description: " 了解并正确辨识这些信号，可帮助您快速判断设备状态。"
 tags: []
 created: 2026-11-26T14:00:30.016Z
-updated: 2026-11-26T14:00:30.016Z
+updated: 2026-11-26T14:00:31.075Z
 source: https://wiki.bambulab.com/zh/s1/manual/led-status
 ---
 

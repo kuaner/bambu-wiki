@@ -4,7 +4,7 @@ title: "P3C Z 电机更换指南"
 description: "本文主要介绍更换 P3C Z 电机的具体操作方法。"
 tags: []
 created: 2026-11-24T14:06:50.330Z
-updated: 2026-11-24T14:06:50.330Z
+updated: 2026-11-24T14:06:51.241Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-z-motor
 ---
 

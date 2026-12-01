@@ -4,7 +4,7 @@ title: "打印配置上传准则"
 description: ""
 tags: []
 created: 2024-05-08T09:09:59.221Z
-updated: 2026-11-25T03:47:49.799Z
+updated: 2026-11-25T03:47:50.629Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/print-profile-upload
 ---
 

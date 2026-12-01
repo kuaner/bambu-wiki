@@ -4,7 +4,7 @@ title: "H2D /  H2D Pro / H2C / X2D 延时摄影介绍"
 description: "本文介绍了 H2D、H2D Pro、H2C、X2D 等 CoreXY 结构多喷嘴打印机的延时摄影功能"
 tags: []
 created: 2025-03-25T05:10:57.539Z
-updated: 2026-08-28T06:21:19.123Z
+updated: 2026-12-01T09:47:41.255Z
 source: https://wiki.bambulab.com/zh/h2/manual/time-lapse-function
 ---
 
@@ -24,7 +24,7 @@ source: https://wiki.bambulab.com/zh/h2/manual/time-lapse-function
 
 因此，为了成功拍摄延时视频，双喷嘴打印机会在延时摄影拍照时，将热床切换至同一个喷嘴高度，且尽可能减少不必要的喷嘴切换。根据切换策略的不同，延时摄影可分为传统模式和平滑模式两种。
 
-### 传统模式
+### 即拍模式
 
 在传统模式下，打印机会在每层打印完成后直接拍摄快照，以下为双喷嘴打印机使用单喷嘴打印的延时摄影。
 

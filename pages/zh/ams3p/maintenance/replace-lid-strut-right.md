@@ -4,7 +4,7 @@ title: "P3C AMS 右撑杆组件/AMS 左撑杆组件更换指南"
 description: "本文介绍了如何更换 P3C AMS 右撑杆组件/AMS 左撑杆组件"
 tags: []
 created: 2026-11-24T14:09:08.432Z
-updated: 2026-11-24T14:09:08.432Z
+updated: 2026-11-24T14:09:09.418Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-lid-strut-right
 ---
 

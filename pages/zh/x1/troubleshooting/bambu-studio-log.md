@@ -4,7 +4,7 @@ title: "导出Bambu PC 软件日志"
 description: ""
 tags: []
 created: 2022-08-26T07:54:36.304Z
-updated: 2026-11-26T10:45:35.954Z
+updated: 2026-11-26T10:45:36.906Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/bambu-studio-log
 ---
 

@@ -4,7 +4,7 @@ title: "薄壁件扫描技巧"
 description: "扫描薄壁件时最容易出现特征丢失的问题，本文将介绍如何扫描薄壁件。"
 tags: []
 created: 2026-11-26T14:02:02.219Z
-updated: 2026-11-30T09:02:40.187Z
+updated: 2026-11-30T09:02:41.218Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/thin-walled-object
 ---
 

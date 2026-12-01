@@ -4,7 +4,7 @@ title: "AMS HT"
 description: ""
 tags: []
 created: 2025-03-25T02:02:04.119Z
-updated: 2026-07-03T08:54:54.870Z
+updated: 2026-12-01T10:20:06.090Z
 source: https://wiki.bambulab.com/zh/ams-ht
 ---
 
@@ -14,7 +14,7 @@ source: https://wiki.bambulab.com/zh/ams-ht
 
 ## ⚡ 快速入门
 
-- [快速入门指南](https://bambulab.com/zh/support/documentation)
+- [快速入门指南](https://bambulab.com/zh/support/documentation/961637806843555840)
 - [AMS HT 工作流程和功能介绍](Intr-to-ams-ht-workflow-and-features.md)
 - [AMS HT 模块介绍和连接配置](manual/intro-and-connection-guide.md)
 - [AMS 温馨提示](knowledge-sharing/notes-ams.md)

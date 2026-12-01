@@ -4,7 +4,7 @@ title: "R1 包装清单"
 description: "本文介绍 R1 包装内配件及用途说明。"
 tags: []
 created: 2026-09-22T13:10:38.779Z
-updated: 2026-11-24T09:16:03.552Z
+updated: 2026-11-24T09:16:04.481Z
 source: https://wiki.bambulab.com/zh/r1/manual/acc-in-the-box
 ---
 

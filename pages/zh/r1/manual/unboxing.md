@@ -4,7 +4,7 @@ title: "R1 开箱指南"
 description: "本文介绍了 R1 的开箱指南，包含解锁固定件、安装排烟风扇、首次注水等流程。"
 tags: []
 created: 2026-09-22T13:09:34.418Z
-updated: 2026-11-24T09:24:39.428Z
+updated: 2026-11-24T09:24:40.375Z
 source: https://wiki.bambulab.com/zh/r1/manual/unboxing
 ---
 

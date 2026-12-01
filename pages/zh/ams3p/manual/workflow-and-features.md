@@ -4,7 +4,7 @@ title: "AMS 3P 工作流程和功能介绍"
 description: "本文将介绍 AMS 3P 的主要功能和工作流程。"
 tags: []
 created: 2026-11-24T14:03:58.411Z
-updated: 2026-11-24T14:03:58.411Z
+updated: 2026-11-24T14:03:59.336Z
 source: https://wiki.bambulab.com/zh/ams3p/manual/workflow-and-features
 ---
 

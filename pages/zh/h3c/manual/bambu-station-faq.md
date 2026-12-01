@@ -4,7 +4,7 @@ title: "拓竹工作站 L 常见问答"
 description: ""
 tags: []
 created: 2026-11-05T01:39:44.567Z
-updated: 2026-11-20T10:02:01.155Z
+updated: 2026-11-20T10:02:02.162Z
 source: https://wiki.bambulab.com/zh/h3c/manual/bambu-station-faq
 ---
 

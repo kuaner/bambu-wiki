@@ -4,7 +4,7 @@ title: "R1 气泵更换指南"
 description: ""
 tags: []
 created: 2026-10-10T10:04:47.705Z
-updated: 2026-11-26T03:13:57.496Z
+updated: 2026-11-26T03:13:58.404Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-air-pump
 ---
 

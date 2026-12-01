@@ -4,7 +4,7 @@ title: "拓竹H3C 与AMS料管中断裂耗材的清理"
 description: ""
 tags: []
 created: 2026-11-03T12:07:11.841Z
-updated: 2026-11-27T03:50:35.774Z
+updated: 2026-11-27T03:50:36.714Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/clear-filament-jam
 ---
 

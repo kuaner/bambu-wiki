@@ -4,7 +4,7 @@ title: "平面加工头（刀切头／画笔头）定期维护建议"
 description: ""
 tags: []
 created: 2026-11-03T12:49:42.697Z
-updated: 2026-11-23T07:22:42.449Z
+updated: 2026-11-23T07:22:43.479Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/craft-tool
 ---
 

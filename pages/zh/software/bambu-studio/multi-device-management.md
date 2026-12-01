@@ -4,7 +4,7 @@ title: "多设备管理"
 description: ""
 tags: []
 created: 2024-04-23T08:19:25.057Z
-updated: 2026-08-28T06:20:39.660Z
+updated: 2026-12-01T10:16:33.410Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/multi-device-management
 ---
 
@@ -42,7 +42,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/multi-device-manageme
 
 ### 监测设备状态
 
-![](https://wiki.bambulab.com/bambu-studio/manual/multi-devices/monitoring_device_status.png)
+![](https://wiki.bambulab.com/bambu-studio/manual/multi-devices/pixpin_2026-12-01_18-14-53.jpg)
 
 在"设备”页面，你可以查看某一个设备的状态。
 

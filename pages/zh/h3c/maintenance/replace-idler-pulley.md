@@ -4,7 +4,7 @@ title: "惰轮组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:48:06.643Z
-updated: 2026-11-22T08:41:48.626Z
+updated: 2026-11-30T12:20:35.499Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-idler-pulley
 ---
 
@@ -12,15 +12,15 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-idler-pulley
 
 本指南所述惰轮组件，是指 XY 同步皮带路径上使用的 10 个较容易更换的惰轮：
 
-1. 安装在打印机后立柱两侧的惰轮组件，共 4 个；
+1. 安装在打印机后立柱两侧的惰轮组件(直径 15 mm)，共 4 个；
 
 |  |  |
 | --- | --- |
 | 图 | 图 |
 
-2. 安装在打印机前立柱两侧的惰轮组件，共 2 个；  
+2. 安装在打印机前立柱两侧的惰轮组件(直径 15 mm) ，共 2 个；  
    ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-idler-pulley/zh/17__________idler_pulley_replacement_guide_aa805d23c2.jpg)
-3. 安装在左侧 Y 滑车上的惰轮组件，共 4 个（ 靠上的 2 个 适用本指南，靠下的 2 个只能在将 X 轴组件拆下后再处理。 ）
+3. 安装在左侧 Y 滑车上的惰轮组件(直径 13 mm)，共 4 个（ 比上面提到的两种惰轮的直径要小，靠上的 2 个 适用本指南，靠下的 2 个只能在将 X 轴组件拆下后再处理。 ）
 
 |  |  |
 | --- | --- |

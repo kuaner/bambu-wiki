@@ -4,7 +4,7 @@ title: "挤出电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:57.310Z
-updated: 2026-11-24T11:56:15.659Z
+updated: 2026-12-01T07:32:28.767Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2521-extruder-servo-motor
 ---
 
@@ -74,7 +74,7 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2521-extruder-servo
 > 重要：
 >
 > 1. 轴承螺丝上的弹片不可缺少，请注意保管，并确保在组装时有带上弹片；
-> 2. 弹片的方向：三点式的弹片（如图），触点必须朝向轴承；四点式弹片，不用区分方向。
+> 2. 弹片的方向：触点必须朝向轴承。
 
 |  |  |
 | --- | --- |

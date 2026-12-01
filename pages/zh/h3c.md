@@ -4,7 +4,7 @@ title: "拓竹H3C"
 description: ""
 tags: []
 created: 2026-11-02T07:17:52.824Z
-updated: 2026-11-27T01:38:03.315Z
+updated: 2026-11-27T01:38:04.357Z
 source: https://wiki.bambulab.com/zh/h3c
 ---
 

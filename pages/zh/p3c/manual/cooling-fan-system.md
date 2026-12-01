@@ -4,7 +4,7 @@ title: "P3C 风扇介绍"
 description: "本文介绍 P3C 的风扇与散热系统。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:00.434Z
-updated: 2026-11-24T14:02:00.434Z
+updated: 2026-11-24T14:02:01.427Z
 source: https://wiki.bambulab.com/zh/p3c/manual/cooling-fan-system
 ---
 

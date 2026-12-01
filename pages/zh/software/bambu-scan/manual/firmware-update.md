@@ -4,7 +4,7 @@ title: "S1 固件升级"
 description: ""
 tags: []
 created: 2026-11-26T14:02:04.725Z
-updated: 2026-11-26T14:02:04.725Z
+updated: 2026-11-26T14:02:05.898Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/firmware-update
 ---
 
