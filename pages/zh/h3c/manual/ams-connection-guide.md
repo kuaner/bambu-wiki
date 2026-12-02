@@ -4,7 +4,7 @@ title: "拓竹H3C 外接多台 AMS 指南"
 description: ""
 tags: []
 created: 2026-11-03T13:20:11.389Z
-updated: 2026-11-11T01:28:59.307Z
+updated: 2026-12-01T13:26:38.895Z
 source: https://wiki.bambulab.com/zh/h3c/manual/ams-connection-guide
 ---
 
@@ -184,6 +184,8 @@ AMS ID 由打印机根据线缆连接顺序自动分配。若连接时未按照*
 具体的操作方案和注意事项如下：  
 **1. 硬件改装方案（实现“两进一出”）**  
 要在同一个打印任务中同时调用两台 AMS 供料，为了避免平常频繁手动插拔气动接头，您需要在硬件上加装 Y 通（或类似转接件）：将目前 1 号打印头料管上的气动接头改装为 Y 通（或类似产品），为 1 号头提供两个进料入口。
+
+![4-in-1.jpg](https://wiki.bambulab.com/h3c/manual/ams-connection-guide/4-in-1.jpg)
 
 > 改装提示：
 >
