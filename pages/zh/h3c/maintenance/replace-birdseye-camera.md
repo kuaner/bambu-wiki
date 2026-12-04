@@ -4,7 +4,7 @@ title: "俯视摄像头更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:38:02.460Z
-updated: 2026-11-10T11:48:53.180Z
+updated: 2026-12-03T14:09:23.546Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-birdseye-camera
 ---
 
@@ -22,6 +22,11 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-birdseye-camera
 > 2. 卡扣**螺丝选用**：市面机器卡扣螺丝分 2 种型号，配件内附 2 颗对应备用螺丝。请务必使用**原装同规格螺丝**固定（例如：原机为细长螺丝(H1.5)，更换时须选用同款细长螺丝(H1.5)），确保安装稳固。
 >
 > ![002.jpg](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-birdseye-camera/zh/002.jpg)
+
+## 拆装提示
+
+> 将俯视摄像头线缆连接到 AP 板时，请注意接头有凸点的一面朝外！  
+> ![pixpin_2026-12-03_22-00-33.jpg](https://wiki.bambulab.com/p3c/manual/pixpin_2026-12-03_22-00-33.jpg)
 
 ## 何时更换
 

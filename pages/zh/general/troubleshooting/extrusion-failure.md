@@ -4,7 +4,7 @@ title: "打印中挤出失败故障排查"
 description: "本文介绍打印过程中挤出失败的常见现象，并提供针对不同打印机型号的系统化排查步骤。"
 tags: []
 created: 2026-09-02T04:14:20.442Z
-updated: 2026-12-01T08:36:46.747Z
+updated: 2026-12-03T09:03:51.150Z
 source: https://wiki.bambulab.com/zh/general/troubleshooting/extrusion-failure
 ---
 

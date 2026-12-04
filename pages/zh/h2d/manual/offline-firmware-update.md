@@ -1,24 +1,26 @@
 ---
 path: zh/h2d/manual/offline-firmware-update
-title: "通过 U 盘离线升级固件 —— H2 系列"
+title: "通过 U 盘离线升级固件 —— H2 系列、拓竹H3C、P3C"
 description: ""
 tags: []
 created: 2025-05-29T11:17:00.093Z
-updated: 2026-04-30T09:24:15.426Z
+updated: 2026-12-02T03:28:53.193Z
 source: https://wiki.bambulab.com/zh/h2d/manual/offline-firmware-update
 ---
 
 ## 何时使用
 
-- 当 H2D 不联网、无法访问拓竹云服务时，可通过 U 盘和离线升级包升级打印机固件；
+- 当 H2 系列、拓竹H3C、P3C 不联网、无法访问拓竹云服务时，可通过 U 盘和离线升级包升级打印机固件；
 - 需要回退至历史固件版本时。
 - 如果您在将打印机升级到最新版本时未使用 AMS Hub，那么在后续接入 AMS Hub 后，也需要通过 U 盘和离线升级包**将 AMS Hub 升级至最新版本**。
 
 ## 操作步骤
 
+> 本文以 H2D 为例，进行演示。
+
 ### 步骤 1：格式化 U 盘
 
-- 将 U 盘插入 H2D 中；
+- 将 U 盘插入机器中；
 
 ![](https://wiki.bambulab.com/h2/manual/usb-pecifications-and-usage-recommendations/image-10.png)
 

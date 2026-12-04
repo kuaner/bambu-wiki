@@ -4,7 +4,7 @@ title: "更换 X1 系列打印机 AC 板"
 description: "本指南介绍更换 X1 系列打印机 AC 板的详细步骤。"
 tags: ["x1", "ac 电源板"]
 created: 2022-08-04T14:12:57.818Z
-updated: 2026-04-29T08:58:40.371Z
+updated: 2026-12-03T02:41:32.235Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replace-ac-board
 ---
 
@@ -98,25 +98,38 @@ source: https://wiki.bambulab.com/zh/x1/maintenance/replace-ac-board
 
 ### 步骤 8 - 安装 AC 电源电路板
 
-将 AC 电源板安装到内衬对应的位置上，用 4 颗螺丝进行固定。
+> 最新的 AC 板包装中增加云母片，对折过程中可能产生掉屑，属于正常情况。  
+> {.is-info}  
+> 取出云母片，并将云母片对折成方盒结构，
 
 |  |  |
 | --- | --- |
-|  |  |
+| yunmu1.jpg | yunmu2.jpg |
+
+再将新 AC 板放在云母片上。  
+![yunmu3.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/yunmu3.jpg)
+
+将 AC 电源板安装到内衬对应的位置上，用 4 颗螺丝进行固定。
+
+![anzhuang1.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/anzhuang1.jpg)
 
 ### 步骤 9 -连接电缆
 
-连接 AC-MC 连接电缆，连接 3 根电源线并拧紧螺丝，合上接口盖。
+连接 AC-MC 连接电缆，以及 3 根电源线并拧紧固定螺丝，合上接口盖。
 
-|  |  |
-| --- | --- |
-|  |  |
+![anzhuang2.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/anzhuang2.jpg)
 
 ### 步骤 10 -连接热床电源线
 
-连接热床电源线。
+检查热床电源线插头，如有问题需要先进行处理。然后插到 AC 板对应接口上，装好保护胶套。
 
-![](https://wiki.bambulab.com/p1/maintenance/ac-board/connect_the_power_sockets.jpg)
+|  |  |
+| --- | --- |
+|  | anzhuang2.jpg |
+
+完成以上步骤后，盖上云母片。
+
+![anzhuang2.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/anzhuang4.jpg)
 
 ### 步骤 11 -安装电源模块保护盖
 

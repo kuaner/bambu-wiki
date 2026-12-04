@@ -4,7 +4,7 @@ title: "拓竹H3C AMS 套装开箱指南"
 description: "本文介绍拓竹H3C 和 AMS 3H 的开箱及安装步骤。"
 tags: []
 created: 2026-11-03T12:11:10.268Z
-updated: 2026-11-18T09:48:16.687Z
+updated: 2026-12-02T10:38:29.905Z
 source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 ---
 
@@ -35,6 +35,11 @@ source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 3. 请注意检查打印头安装状态，确保热端和泊位磁铁完全到位。  
    ![intall-printtool-comparison.png](https://wiki.bambulab.com/h3c/manual/unboxing-guide/intall-printtool-comparison.png)  
    ![correct-printtool.webp](https://wiki.bambulab.com/h3c/manual/unboxing-guide/correct-printtool.webp)
+4. 在开箱解锁热床螺丝时，该磁铁可能被机箱内的 3 根光轴或 3 根丝杆（任意位置）吸附，导致 Z 轴电机无法正常旋转。**请检查上述部位是否有磁铁残留，取下即可恢复。**
+
+|  |  |
+| --- | --- |
+| 027.png | 028.png |
 
 ## 包装内配件
 

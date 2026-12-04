@@ -4,7 +4,7 @@ title: "P3C AMS 主板更换指南"
 description: "本文介绍了如何更换 P3C AMS 主板"
 tags: []
 created: 2026-11-24T14:09:00.419Z
-updated: 2026-11-24T14:09:01.357Z
+updated: 2026-12-03T08:29:10.702Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-mainboard
 ---
 
@@ -77,6 +77,13 @@ source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-mainboard
 AMS 主板线缆说明如下：
 
 ![008.png](https://public-cdn.bblmw.com/wiki/new/ams3p/maintenance/replace-mainboard/zh/008.png)
+
+| 序号 | 接口说明 | 序号 | 接口说明 |
+| --- | --- | --- | --- |
+| 1 | RFID线圈-空心-短线（R3） | 5 | RFID线圈-实心（R2） |
+| 2 | RFID线圈-空心-短线（R4） | 6 | AMS 6-pin 接口板 |
+| 3 | RFID线圈-空心-短线（R5） | 7 | RFID线圈-空心-长线（R1） |
+| 4 | 温湿度传感器 |  |  |
 
 ### 步骤 2. 装回 AMS 主板装饰盖；
 

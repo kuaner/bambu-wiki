@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 堵塞（挤出阻力异常或者空打）排查指南"
 description: "当设备提示挤出阻力异常，或出现悬空打印时，可参考本文进行排查。"
 tags: []
 created: 2026-11-03T12:57:47.714Z
-updated: 2026-11-24T14:11:53.475Z
+updated: 2026-12-02T09:20:58.286Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/clogging
 ---
 
@@ -37,21 +37,53 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/clogging
 
 ![new3.jpeg](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/clogging/zh/new3.jpeg)
 
-### 步骤 2. 检查料盘转动是否顺畅
+### 步骤2. 检查耗材状态
 
-尝试转动料盘。
+1. 检查耗材是否陷入内部。
 
-![003.webp](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/clogging/zh/003.webp)
+> 注意该情况并非耗材缠绕。
 
-若料盘转动不畅，请重新安装料盘并检查耗材支撑轴是否受损。
+![haocaikazhu.jpg](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300-0900-0002-0001/haocaikazhu.jpg)
 
-![004.png](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/clogging/zh/004.png)
+若耗材陷入内部，请先绕出内陷的耗材。  
+![jiekaihaocai.gif](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300-0900-0002-0001/jiekaihaocai.gif)
 
-料盘过宽会与槽位发生剐蹭，也会增加进料阻力，通常料盘宽度为 65mm 左右。
+取出后用力按压耗材，确保耗材填满与料盘之间的缝隙。
 
-![005.jpg](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/clogging/zh/005.jpg)
+![anya.gif](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300-0900-0002-0001/anya.gif)
 
-若无以上异常情况，可进行下一步骤。
+2. 滚动料盘，检查转动是否顺畅。
+
+正常阻力下，料盘能够因惯性继续旋转一定角度。而阻力过大或异常时，料盘转动会出现卡涩。
+
+![zhuandongshunchang.gif](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300-0900-0002-0001/zhuandongshunchang.gif)
+
+转动出现卡涩时，请检查如下内容。
+
+- 支撑轴是否受损或安装错误。  
+  可轻轻按压支撑轴，确保安装到位；再滚动支撑轴，确保转动顺畅。若支撑轴转动卡涩或损坏，请及时更换。
+
+![006.png](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/hmscode/0300_0900_0002_0007/zh/006.png)
+
+- 检查料盘是否放歪。料盘轻度歪斜会卡在限位块上，虽然能够转动料盘，但阻力较大。
+
+|  |  |
+| --- | --- |
+|  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+
+- AMS 3H 支持的料盘宽度:50mm-68mm 直径:197mm-202mm，若该耗材经过烘干，还需检查料盘是否膨胀变宽。如果出现膨胀，大于68mm，导致料盘旋转受阻，建议使用外挂料盘打印这盘耗材。
+
+  例如：烘干前，料盘外沿宽度约为 65.4 mm。在烘干过程中，耗材受热膨胀会导致料盘变形，因此烘干后料盘边缘宽度可能增大到约 69.4 mm，超出料盘支持的宽度范围。
+
+|  |
+| --- |
+| 烘干前后料盘涨大对比 |
+
+3. **建议使用塑料材质的耗材料盘**，以便料盘在 AMS 内正常地工作。如果您选择使用纸料盘，建议搭配[料盘适配器](https://makerworld.com/zh/models/474947?from=search#profileId-385594)/[料盘适配环](https://makerworld.com/zh/models/164562?from=search#profileId-180726)，以降低滑盘和碎屑残留的风险。
 
 ### 步骤 3. 检查挤出轮
 

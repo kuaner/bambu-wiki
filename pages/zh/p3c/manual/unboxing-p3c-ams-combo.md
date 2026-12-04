@@ -4,7 +4,7 @@ title: "P3C AMS 套装开箱指南"
 description: "本文介绍 P3C、AMS 3P 的开箱及安装方法。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:24.544Z
-updated: 2026-11-25T07:16:39.949Z
+updated: 2026-12-02T10:34:19.428Z
 source: https://wiki.bambulab.com/zh/p3c/manual/unboxing-p3c-ams-combo
 ---
 
@@ -51,6 +51,12 @@ source: https://wiki.bambulab.com/zh/p3c/manual/unboxing-p3c-ams-combo
 ![005.webp](https://public-cdn.bblmw.com/wiki/new/p3c/manual/unboxing-p3c-ams-combo/zh/005.webp)
 
 锁紧该螺丝后，Z 同步带的张力不再自动补偿。建议每 2 个月检查一次同步带张紧情况。如果打印时出现首层异常或 Z 方向纹路，请执行一次 Z 同步带张紧。详细步骤请参见 [同步带张紧](../maintenance/belt_tension.md)。
+
+4. 在开箱解锁热床螺丝时，该磁铁可能被机箱内的 3 根光轴或 3 根丝杆（任意位置）吸附，导致 Z 轴电机无法正常旋转。\*\*请检查上述部位是否有磁铁残留，取下即可恢复。\*\*
+
+|  |  |
+| --- | --- |
+| 027.png | 028.png |
 
 ## 视频指南
 

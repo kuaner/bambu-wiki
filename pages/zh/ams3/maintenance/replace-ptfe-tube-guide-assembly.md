@@ -4,7 +4,7 @@ title: "AMS 料管导向组件及料管连接件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:25:02.923Z
-updated: 2026-11-03T13:25:03.976Z
+updated: 2026-12-03T12:43:03.569Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ptfe-tube-guide-assembly
 ---
 
@@ -55,7 +55,7 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ptfe-tube-guide-as
 
 ### 第 3 步 移除料管连接件（单独更换时使用）
 
-导向组件上安装了 4 个直列料管连接件（其中一个少装气动接头）和 1 个分叉料管连接件，需要单独更换时，可参考本步骤。  
+导向组件上安装了 4 个直列料管连接件（其中一个少装气动接头）和 1 个分岔料管连接件，需要单独更换时，可参考本步骤。  
 ![图](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-ptfe-tube-guide-assembly/zh/31__________ptfe_tube_connector_replacement_guide_9e25c4bb73.jpg)
 
 连接件均通过 2 颗螺丝固定到导向组件上，使用 H2.0 内六角扳手移除螺丝后，即可取下连接件。  

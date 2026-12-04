@@ -4,7 +4,7 @@ title: "打印结束后的工作（取下模型、清洁打印板、外观处理
 description: "本文介绍了 3D 打印完成后的全套收尾与后处理操作。"
 tags: []
 created: 2023-09-08T02:59:40.384Z
-updated: 2026-09-28T06:29:46.460Z
+updated: 2026-12-03T09:39:15.202Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 ---
 
@@ -97,6 +97,14 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 - **表面粗糙、光泽度低、层纹明显等问题**：可以先打磨模型，再用适当的溶剂抛光；或选用合适的清漆、光油为表面附上一层涂层。
 
 > **⚠️ 注意：** 本行业常用的溶剂有丙酮、二氯甲烷、甲苯等，它们均有一定毒性且易燃，使用前请务必查阅使用说明，并注意操作安全。
+
+### 4. 消除底部白痕
+
+模型底面和打印板之间粘结过于牢固时，用力取模可能导致底面出现受拉的白色痕迹。这是打印件受力后产生的正常现象，PLA、PETG、ABS 都常见，深色料更明显。只需使用防风打火机快速烫烧即可，注意安全。
+
+> 长时间烫烧可能导致模型受损，建议短时间多次数进行操作。
+
+![20261203-172542.jpg](https://wiki.bambulab.com/filament-acc/acc/print-finish-adv/20261203-172542.jpg)
 
 ## 给模型退火
 

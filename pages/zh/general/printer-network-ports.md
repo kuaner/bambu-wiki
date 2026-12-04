@@ -4,7 +4,7 @@ title: "打印机网络端口"
 description: ""
 tags: ["端口", "网络端口"]
 created: 2023-01-09T08:56:56.138Z
-updated: 2026-12-01T07:40:18.809Z
+updated: 2026-12-03T03:30:11.116Z
 source: https://wiki.bambulab.com/zh/general/printer-network-ports
 ---
 
@@ -18,7 +18,7 @@ source: https://wiki.bambulab.com/zh/general/printer-network-ports
 | MQTT | 8883 | TCP | 云模式（Cloud mode） |
 | Remote video 远程视频 | 8000/21047/1000/443/8443 | TCP | 云模式（Cloud mode） |
 | Remote video 远程视频 | 10001~10512/5888~5889/4000~4100 /8443/8130/3478~3989 | UDP | 云模式（Cloud mode） |
-| Device binding 设备绑定 | 3000 | TCP | 云模式（Cloud mode） |
+| Device binding 设备绑定 | 3000/3002 | TCP | 云模式（Cloud mode）/局域网模式（LAN mode） |
 | Device discovering 设备发现 | 1990/2021 | SSDP. multicast/broadcast | 云模式/局域网模式（Cloud/LAN mode） |
 | LAN mode MQTT | 8883 | TCP | 局域网模式（LAN mode） |
 | LAN mode FTP | 990/50000~50100 | TCP | 局域网模式（LAN mode） |

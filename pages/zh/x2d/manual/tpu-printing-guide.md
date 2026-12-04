@@ -4,7 +4,7 @@ title: "X2D TPU 打印指南"
 description: "本文介绍了如何使用 X2D 打印 TPU 95A  HF、TPU 90A  和 TPU 85A "
 tags: []
 created: 2026-04-14T13:20:30.650Z
-updated: 2026-12-01T03:52:13.101Z
+updated: 2026-12-02T02:25:47.087Z
 source: https://wiki.bambulab.com/zh/x2d/manual/tpu-printing-guide
 ---
 

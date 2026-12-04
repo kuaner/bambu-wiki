@@ -4,7 +4,7 @@ title: "Z 电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:59.171Z
-updated: 2026-11-03T12:48:30.501Z
+updated: 2026-12-03T13:27:41.055Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-z-motor
 ---
 
@@ -33,7 +33,7 @@ Z 电机是安装在打印机背部，用于驱动热床完成 Z 方向移动的
 ## 拆装提示
 
 > 1. 顶部螺丝的拆装需要提前移除 AMS 3H，请参考 WIKI： [AMS 3H 拆除与安装指南](replace-ams3.md)，将 AMS 3H 从打印机上移除和重新安装，本指南的操作均在已移除 AMS 3H 的场景下进行。
-> 2. 为了确定更换配件后，热床高度的同步，在开始进行产品拆装前，需要将热床下降到底部，并对滑块进行锁定，本指南是基于热床滑块已锁定的前提下进行的。锁定的方法有以下两种，请根据条件进行选用：  
+> 2. 为了保证更换配件后，热床高度的同步，在开始进行产品拆装前，需要将热床下降到底部，并对滑块进行锁定，本指南是基于热床滑块已锁定的前提下进行的。锁定的方法有以下两种，请根据条件进行选用：  
 >    方法一：保留产品开箱时锁定热床的固定支架来锁定热床。  
 >    ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-z-motor/zh/12_z________z_motor_replacement_guide_fc554e7a4e.jpg)
 

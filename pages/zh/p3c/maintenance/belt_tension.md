@@ -1,10 +1,10 @@
 ---
 path: zh/p3c/maintenance/belt_tension
 title: "P3C 同步带张紧"
-description: ""
+description: "本指南介绍拓竹 P3C 打印机 XY 和 Z 同步带的张紧方法、所需工具及操作注意事项，并指导您在张紧后完成振动补偿校准，以保持稳定的打印质量。"
 tags: []
 created: 2026-11-24T14:06:30.917Z
-updated: 2026-11-24T14:06:31.860Z
+updated: 2026-12-03T07:45:12.762Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/belt_tension
 ---
 

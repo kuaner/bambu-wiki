@@ -4,7 +4,7 @@ title: "AMS 3P 部件介绍"
 description: "本文介绍了 AMS 3P 的主要部件及功能。"
 tags: []
 created: 2026-11-24T14:03:56.359Z
-updated: 2026-11-30T11:32:15.392Z
+updated: 2026-12-02T06:10:51.151Z
 source: https://wiki.bambulab.com/zh/ams3p/manual/component-introduction
 ---
 
@@ -62,11 +62,11 @@ AMS 3P 有左右两个撑杆组件，完全打开 AMS 上盖后松手，撑杆�
 
 ## 耗材信息读取
 
-AMS 3P 配备了 6 个线圈（前面 3 个，后面 3 个），可以识别 Bambu Lab 官方耗材上的标签，并支持耗材自动续料等功能。
+AMS 3P 配备了 5 个线圈（前面 2 个，后面 3 个），可以识别 Bambu Lab 官方耗材上的标签，并支持耗材自动续料等功能。
 
 与传统 AMS 不同，将料盘放入槽位后，进入打印机屏幕的耗材页，点击左下角刷新键即可自动读取耗材信息。
 
-![ams_3p_____-image-2.png](https://public-cdn.bblmw.com/wiki/new/ams3p/manual/component-introduction/zh/ams_3p_____-image-2.png)
+![ams3p_compressed.jpg](https://wiki.bambulab.com/p3c/manual/component-introduction/ams3p_compressed.jpg)
 
 ## 烘干防潮系统
 

@@ -4,7 +4,7 @@ title: "AMS lite 五通组件/料管拓展口无法固定料管修复指南"
 description: "本文介绍了如何修复 AMS lite 五通组件/料管拓展口无法固定料管的问题"
 tags: ["五通组件", "料管拓展口", "ams lite"]
 created: 2024-07-26T06:56:04.910Z
-updated: 2026-08-28T08:29:24.240Z
+updated: 2026-12-03T08:05:52.968Z
 source: https://wiki.bambulab.com/zh/a1/troubleshooting/ams-lite-filament-hub-cannot-hold-tube
 ---
 
@@ -25,6 +25,7 @@ source: https://wiki.bambulab.com/zh/a1/troubleshooting/ams-lite-filament-hub-ca
 - 平头镊子
 - AMS lite 五通组件/料管拓展口
 - 5-10分钟
+- 防护手套
 
 ## 安全提示
 
@@ -51,6 +52,8 @@ source: https://wiki.bambulab.com/zh/a1/troubleshooting/ams-lite-filament-hub-ca
 |  |  |
 
 ### 3. 从中取出五通金属弹片
+
+> 注意金属弹片较为锋利，取用时请注意佩戴防护手套或使用镊子等工具。
 
 ![](https://wiki.bambulab.com/a1/troubleshooting/ams-lite-hub-holding-tube-fail/take-out-spring.jpg)
 

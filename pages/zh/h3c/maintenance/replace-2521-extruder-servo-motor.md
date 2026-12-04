@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-2521-extruder-servo-motor
-title: "挤出电机更换指南"
+title: "拓竹H3C/P3C 挤出电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:57.310Z
-updated: 2026-12-01T07:32:28.767Z
+updated: 2026-12-03T03:04:43.043Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2521-extruder-servo-motor
 ---
 
