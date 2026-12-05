@@ -4,7 +4,7 @@ title: "P3C 闪切挂架更换指南"
 description: "本文介绍了如何更换 P3C 闪切挂架"
 tags: []
 created: 2026-11-24T14:06:30.930Z
-updated: 2026-11-24T14:06:31.938Z
+updated: 2026-12-04T08:39:00.741Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack
 ---
 
@@ -32,6 +32,9 @@ HMS 报错且经 Bambulab 技术团队确认需更换的。
 ## 拆装提示
 
 > 本指南是在已移除 AMS 的情况下进行的，请先参考 WiKi：[AMS 3P 拆装指南](replace-ams3p.md) 完成对AMS的移除。
+
+> 更换闪切挂架、闪切挂架框架或闪切挂架控制板后，需运行下方特定的 G-code 文件重置挂架位置传感器标定参数！  
+> [sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
 
 ## 移除闪切挂架
 
@@ -107,9 +110,14 @@ HMS 报错且经 Bambulab 技术团队确认需更换的。
 | --- | --- |
 | 018.png | 019.png |
 
+### 步骤 4. 运行 G-code 文件
+
+重新安装好 AMS 3P 后，请打开打印机，下载并运行下方特定的 G-code 文件重置挂架位置传感器标定参数。  
+[sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
+
 ## 功能验证
 
-启动打印机，执行一次挂架对位校准，能正常完成即可。
+执行一次挂架对位校准，能正常完成即可。
 
 ![020.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-swaptek-rack/zh/020.png)
 

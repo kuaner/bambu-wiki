@@ -4,7 +4,7 @@ title: "部分批次 AMS 2 Pro 上下料组件售后方案常见问题"
 description: ""
 tags: []
 created: 2026-10-26T07:05:48.841Z
-updated: 2026-10-27T08:05:06.825Z
+updated: 2026-12-04T07:10:31.686Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/troubleshooting/feeder-unit-after-sales-faq
 ---
 
@@ -69,6 +69,13 @@ source: https://wiki.bambulab.com/zh/ams-2-pro/troubleshooting/feeder-unit-after
 
 收到新组件后，您可直接更换，也可根据原组件的磨损情况决定更换时间。  
 在收到组件前，如果您的设备出现齿轮磨粉/上下料异常问题，请点击[工单](https://bambulab.cn/zh-cn/my/support/tickets)联系售后进行确认。
+
+**特别说明**：日常使用 AMS 期间，也需要对齿轮进行润滑，缺少润滑同样可能产生磨损。我们将介绍最简单的方式，引导您完成润滑工作。
+
+用一小截耗材取少量润滑脂，伸向上下料组件齿轮，将润滑脂均匀涂抹在齿轮表面上。
+
+![runhuazhi.gif](https://wiki.bambulab.com/ams-2-pro/troubleshooting/feeder-unit-after-sales-faq/runhuazhi.gif)  
+![tumo.gif](https://wiki.bambulab.com/ams-2-pro/troubleshooting/feeder-unit-after-sales-faq/tumo.gif)
 
 ## 三、登记与发货进度
 

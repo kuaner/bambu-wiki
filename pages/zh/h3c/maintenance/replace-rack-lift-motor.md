@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-rack-lift-motor
-title: "挂架升降电机更换指南"
+title: "拓竹H3C 挂架升降电机/框架更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:45:29.814Z
-updated: 2026-11-03T12:48:30.501Z
+updated: 2026-12-05T04:32:25.831Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-rack-lift-motor
 ---
 
@@ -114,6 +114,16 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-rack-lift-motor
 
 请参考 WIKI：[闪切挂架更换指南](replace-swaptek-rack.md)，将闪切挂架重新装回打印机。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-rack-lift-motor/zh/05_____________chamber_hall_sensor_pack_replacement_guide_9c3e5bdefb.jpg)
+
+### 第 5 步 运行标定 （仅更换闪切挂架框架时用）
+
+> 注意：如果不是更换需要重新标定的配件，请不要运行 Gcode, 可能会导致损坏或出现不可预知的错误。
+
+- 下载以下 Gcode 并在打印机上运行该 G-code 文件：
+
+[sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
+
+- 运行后没有 HMS 报错，则操作正常。
 
 ## 功能验证
 

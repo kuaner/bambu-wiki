@@ -4,7 +4,7 @@ title: "拓竹打印机内置模型"
 description: ""
 tags: []
 created: 2023-03-13T04:21:53.769Z
-updated: 2026-08-28T08:24:00.135Z
+updated: 2026-12-04T06:38:05.704Z
 source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 ---
 
@@ -125,6 +125,10 @@ source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 
 ### 切片文件
 
+#### P3C
+
+[点击此处](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/p3c-internal-sliced-files.zip)下载拓竹 P3C 打印机的内置切片文件
+
 #### P2S
 
 [点击此处](https://public-cdn.bambulab.com/wiki/model/P2S-internal-sliced-files.zip)下载拓竹 P2S 打印机的内置切片文件
@@ -202,6 +206,33 @@ source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 [**Bambu Lab Screw Gauge**](https://makerworld.com.cn/zh/models/125819)
 
 ![](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambu-screw-gauge.jpg)
+
+[**Bambu Spool\_1.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_1.3mf)  
+![bambulabh3c-bambu_spool_1.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_1.jpg)
+
+[**Bambu Spool\_2.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_2.3mf)  
+![bambulabh3c-bambu_spool_2.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_2.jpg)
+
+[**Lubricant brush.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-lubricant-brush.3mf)  
+![bambulabh3c-lubricant-brush.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-lubricant-brush.jpg)
+
+[Multi color tugboat.3mf](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/p3c-multi-color-tugboat.3mf)  
+![p3c-multi-color-tugboat.png](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/p3c-multi-color-tugboat.png)
+
+[**Rack stopper for maintenance.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-rack-stopper-for-maintenance.3mf)  
+![bambulabh3c-rack-stopper-for-maintenance.png](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-rack-stopper-for-maintenance.png)
+
+[**Bambu Lab Scraper Grip**](https://makerworld.com.cn/zh/models/125813)  
+![h2d_scraper_grip.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/h2d_scraper_grip.jpg)
+
+[**Speedboatrace bambu pla basic.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-speedboatrace_bambu-pla-basic.3mf)  
+![bambulabh3c-speedboatrace_bambu-pla-basic.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-speedboatrace_bambu-pla-basic.jpg)
+
+[**Spool holder.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-spool-holder.3mf)  
+![bambulabh3c-spool-holder.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-spool-holder.jpg)
+
+[**Wiper.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-wiper.3mf)  
+![bambulabh3c-wiper.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-wiper.jpg)
 
 ## 拓竹 A2L 打印机
 
@@ -302,6 +333,44 @@ source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 
 [**Bambu Lab Swatch Display Board**](https://makerworld.com.cn/zh/models/125821)  
 ![swatch_a1.png](https://wiki.bambulab.com/a1mini-models/swatch_a1.png)
+
+## 拓竹H3C 打印机
+
+### 切片文件
+
+[点击此处](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-internal-sliced-files-2.zip)下载拓竹H3C 打印机的内置切片文件
+
+### STL 文件
+
+[75a wrist cushion fast print.3mf](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-75a-wrist-cushion-fast-print.3mf)  
+![bambulabh3c-75a-wrist-cushion-fast-print.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-75a-wrist-cushion-fast-print.jpg)
+
+[**Bambu Spool\_1.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_1.3mf)  
+![bambulabh3c-bambu_spool_1.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_1.jpg)
+
+[**Bambu Spool\_2.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_2.3mf)  
+![bambulabh3c-bambu_spool_2.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-bambu_spool_2.jpg)
+
+[**Lubricant brush.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-lubricant-brush.3mf)  
+![bambulabh3c-lubricant-brush.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-lubricant-brush.jpg)
+
+[**Multi color tugboat.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-multi-color-tugboat.3mf)  
+![bambulabh3c-multi-color-tugboat.png](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-multi-color-tugboat.png)
+
+[**Rack stopper for maintenance.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-rack-stopper-for-maintenance.3mf)  
+![bambulabh3c-rack-stopper-for-maintenance.png](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-rack-stopper-for-maintenance.png)
+
+[**Bambu Lab Scraper Grip**](https://makerworld.com.cn/zh/models/125813)  
+![h2d_scraper_grip.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/h2d_scraper_grip.jpg)
+
+[**Speedboatrace bambu pla basic.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-speedboatrace_bambu-pla-basic.3mf)  
+![bambulabh3c-speedboatrace_bambu-pla-basic.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-speedboatrace_bambu-pla-basic.jpg)
+
+[**Spool holder.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-spool-holder.3mf)  
+![bambulabh3c-spool-holder.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-spool-holder.jpg)
+
+[**Wiper.3mf**](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-wiper.3mf)  
+![bambulabh3c-wiper.jpg](https://wiki.bambulab.com/knowledge-sharing/stl-files/images/bambulabh3c-wiper.jpg)
 
 ## 拓竹 H2 系列打印机
 

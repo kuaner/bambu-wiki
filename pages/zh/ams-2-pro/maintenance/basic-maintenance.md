@@ -4,7 +4,7 @@ title: "AMS 2 Pro 定期清洁维护建议"
 description: "本文档介绍 AMS 2 Pro 的维护周期和保养方法。"
 tags: ["ams 2 pro"]
 created: 2025-11-26T07:46:53.919Z
-updated: 2026-07-09T10:36:52.695Z
+updated: 2026-12-04T07:14:15.598Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/maintenance/basic-maintenance
 ---
 
@@ -101,6 +101,13 @@ AMS 2 Pro 的正常运行要求关键部件清洁和完好，包括 PTFE 管、�
 **同时检查是否存在变形或损伤，以减少进料阻力并避免电机过载错误的发生。**
 
 ![AMS2 Pro PTFE tube wear](https://wiki.bambulab.com/ams-2-pro/maintenance/routine-maintenance/ams2pro-feeder-funnel.jpeg)
+
+### 维护
+
+上下料组件的齿轮需定期维护，用一小截耗材取少量润滑脂，伸向上下料组件齿轮，将润滑脂均匀涂抹在齿轮表面上。
+
+![runhuazhi.gif](https://wiki.bambulab.com/ams-2-pro/troubleshooting/feeder-unit-after-sales-faq/runhuazhi.gif)  
+![tumo.gif](https://wiki.bambulab.com/ams-2-pro/troubleshooting/feeder-unit-after-sales-faq/tumo.gif)
 
 ## 主动支撑轴组件
 

@@ -4,7 +4,7 @@ title: "P3C 闪切挂架控制板更换指南"
 description: "本文主要介绍更换 P3C 闪切挂架控制板的具体操作方式。"
 tags: []
 created: 2026-11-24T14:06:52.717Z
-updated: 2026-11-24T14:06:53.699Z
+updated: 2026-12-04T08:36:46.509Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-control-board
 ---
 
@@ -40,6 +40,11 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-contro
 > 在对打印机及其电子设备（包括工具头线缆）进行任何维护工作之前，请关闭打印机电源并断开电源连接，以避免发生屏幕误触或电路短路从而引起额外的电子设备损坏和安全隐患。
 >
 > 在您对打印机进行维护或故障排查时，请先确认热端和热床的温度，避免在高温状态下操作，如果必须在高温状态下操作，请佩戴好隔热手套，以确保安全有效地执行维护工作。
+
+## 拆装提示
+
+> 更换闪切挂架、闪切挂架框架或闪切挂架控制板后，需运行下方特定的 G-code 文件重置挂架位置传感器标定参数！  
+> [sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
 
 ## 移除闪切挂架控制板
 
@@ -97,9 +102,14 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-contro
 | --- | --- |
 | 013.png | 014.png |
 
+### 步骤 3. 运行 G-code 文件
+
+启动打印机，下载并运行下方特定的 G-code 文件重置挂架位置传感器标定参数。  
+[sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
+
 ## 功能验证
 
-启动打印机，打印机自检过程没有弹出关联报错。
+打印机自检过程没有弹出关联报错。
 
 ## 所涉及到的螺丝（非必要）
 

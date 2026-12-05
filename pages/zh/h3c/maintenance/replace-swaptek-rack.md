@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-swaptek-rack
-title: "闪切挂架更换指南"
+title: "拓竹H3C 闪切挂架更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:45:55.368Z
-updated: 2026-11-05T10:01:33.759Z
+updated: 2026-12-05T04:33:22.131Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-swaptek-rack
 ---
 
@@ -170,6 +170,16 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-swaptek-rack
 
 请参考 WIKI: [视窗更换指南](replace-side-glass-left.md)，安装右侧视窗。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-swaptek-rack/zh/15_____________swaptek_rack_control_board_replacement_guide_5aa3f7fb53.jpg)
+
+### 第 5 步 运行标定 （仅更换时用）
+
+> 注意：如果不是更换需要重新标定的配件，请不要运行 Gcode, 可能会导致损坏或出现不可预知的错误。
+
+- 下载以下 Gcode 并在打印机上运行该 G-code 文件：
+
+[sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
+
+- 运行后没有 HMS 报错，则操作正常。
 
 ## 功能验证
 

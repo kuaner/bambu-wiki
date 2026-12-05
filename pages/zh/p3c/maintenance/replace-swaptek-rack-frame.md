@@ -4,7 +4,7 @@ title: "P3C 闪切挂架框架更换指南"
 description: "本文介绍了如何更换 P3C 闪切挂架框架"
 tags: []
 created: 2026-11-24T14:06:31.823Z
-updated: 2026-11-24T14:06:32.942Z
+updated: 2026-12-04T08:39:34.105Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-frame
 ---
 
@@ -30,6 +30,11 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-frame
 > 在对打印机及其电子设备（包括工具头线缆）进行任何维护工作之前，请关闭打印机电源并断开电源连接，以避免发生屏幕误触或电路短路从而引起额外的电子设备损坏和安全隐患。
 >
 > 在您对打印机进行维护或故障排查时，请先确认热端和热床的温度，避免在高温状态下操作，如果必须在高温状态下操作，请佩戴好隔热手套，以确保安全有效地执行维护工作。
+
+## 拆装提示
+
+> 更换闪切挂架、闪切挂架框架或闪切挂架控制板后，需运行下方特定的 G-code 文件重置挂架位置传感器标定参数！  
+> [sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
 
 ## 移除闪切挂架框架
 
@@ -110,6 +115,11 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-frame
 请您参考WiKi：[P3C 闪切挂架更换指南](replace-swaptek-rack.md)，完成闪切挂架的安装。
 
 ![020.webp](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-swaptek-rack-frame/zh/020.webp)
+
+### 步骤 4. 运行 G-code 文件
+
+重新安装好 AMS 3P 后，请打开打印机，下载并运行下方特定的 G-code 文件重置挂架位置传感器标定参数。  
+[sensor\_hall\_cali.gcode](https://wiki.bambulab.com/h3c/hmscode/0300_e200_0001_0002/sensor_hall_cali.gcode)
 
 ## 功能验证
 

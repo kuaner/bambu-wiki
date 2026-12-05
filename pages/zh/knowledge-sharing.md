@@ -4,9 +4,21 @@ title: "知识分享"
 description: ""
 tags: []
 created: 2022-07-28T10:19:10.545Z
-updated: 2026-11-03T11:11:22.742Z
+updated: 2026-12-04T09:55:14.507Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing
 ---
+
+## 沙盘幕后故事
+
+每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。
+
+- [沙盘幕后故事 01： 当设计留下痕迹](behindtheprint/behind-the-print-01.md)
+- [沙盘幕后故事 02： 3D 打印草地的艺术](behindtheprint/behind-the-print-02.md)
+- [沙盘幕后故事 03：不完美之美](behindtheprint/behind-the-print-03.md)
+- [沙盘幕后故事 04：深入了解](behindtheprint/behind-the-print-04.md)
+- [沙盘幕后故事 05：光，让我们看到真相](behindtheprint/behind-the-print-05.md)
+- [沙盘幕后故事 06：隐藏的角度](behindtheprint/behind-the-print-06.md)
+- [沙盘幕后故事 07：跑道打印，一波三折](behindtheprint/behind-the-print-07.md)
 
 ## 3D 实用打印技巧
 

@@ -4,9 +4,90 @@ title: "Wiki 新页面和内容更新"
 description: "本页包含更新日志，显示最近 Wiki 里新发布或有更改的页面。"
 tags: ["更新"]
 created: 2024-05-06T08:21:04.998Z
-updated: 2026-11-27T10:26:22.690Z
+updated: 2026-12-04T10:21:23.844Z
 source: https://wiki.bambulab.com/zh/new-and-updates
 ---
+
+## 2026-W49
+
+### 新页面
+
+| 标题+URL | Wiki 简介 | 分类 |
+| --- | --- | --- |
+| [HMS\_0300-0200-0001-0007: 右挤出机喷嘴温控异常，温度传感器可能开路。](h2c/troubleshooting/hmscode/0300_0200_0001_0007.md) | 介绍 H2D/H2C 右挤出机喷嘴温控异常、温度传感器可能开路的原因判断与排查步骤。 | H2D,H2C |
+| [HMS\_0300-1E00-0001-0002: 左挤出机喷嘴温控异常，加热器可能开路。](h2c/troubleshooting/hmscode/0300_1E00_0001_0002.md) | 介绍左挤出机喷嘴温控异常、加热器可能开路的可能原因及故障排查处理流程。 | H2D,H2C |
+| [HMS\_0300-3300-0001-0001: 腔体外排风扇转速过低或停转，可能被杂物卡住或连接器未插好。](h2c/troubleshooting/hmscode/0300_3300_0001_0001.md) | 介绍腔体外排风扇转速过低或停转报错的成因，并提供风扇清洁、线缆重插与更换排查步骤。 | H2D,H2C |
+| [HMS\_2900-0000-0003-0001: 滤芯剩余寿命不足，请及时更换。](h2c/troubleshooting/hmscode/2900_0000_0003_0001.md) | 介绍 H2C 外接 E1 净化器出现滤芯寿命不足报错的原因、滤芯更换周期及更换后重置方法。 | H2C |
+| [Bambu Suite V1.6.1.1 版本说明](software/bambu-suite/release-notes/v01-06-01-01.md) | 介绍 Bambu Suite V1.6.1.1 的问题修复，包括登录闪退及 R1 激光切割位置偏移问题。 | / |
+| [HMS\_0300-2500-0001-0004: 右侧挤出机的涡流传感器信号异常，可能传感器已损坏或MC-TH通信异常。](x2d/troubleshooting/hmscode/0300_2500_0001_0004.md) | 介绍 X2D 右侧挤出机涡流传感器信号异常报错的可能原因及排查处理步骤。 | X2D |
+| [拓竹H3C/P3C 打印机网络连接指南](h3c/manual/h3c-network-connection-guide.md) | 介绍 拓竹H3C 与 P3C 系列打印机连接无线网络的方法，并提供连接异常排查建议。 | 拓竹H3C,P3C 系列 |
+| [贴形填充与周期性修改器](software/bambu-studio/conformal-infill.md) | 介绍贴形填充与周期性修改器的功能、参数设置，以及在鞋类模型中的应用示例。 | / |
+
+### 更新页面
+
+| 标题+URL | 更新简要 | 关键词搜索 | 分类 |
+| --- | --- | --- | --- |
+| [P3C AMS 主板更换指南](ams3p/maintenance/replace-mainboard.md) | 补充主板各接口序号与对应连接说明表。 | 主板接口 | AMS |
+| [拓竹打印机内置模型](general/bbl-printer-internal-sliced-files.md) | 补充 P3C 与 拓竹H3C 打印机的内置切片文件及 STL 模型下载 | P3C | H2D |
+| [拓竹H3C AMS 套装开箱指南](h3c/manual/unboxing-h3c-ams-combo.md) | 补充热床螺丝解锁时磁铁吸附光轴/丝杆致Z轴异常的排查说明 | 磁铁 | AMS |
+| [P3C 打印头组件更换指南](p3c/maintenance/replace-printtool.md) | 补充打印头线径规格及 2.85 mm 安装位与 TPU 进料限制说明 | 2.85 mm 打印头 | / |
+| [P3C 常见问题](p3c/manual/faq.md) | 补充不同套装额外打印头是否预装的说明，并更新套筒工具用途描述 | 打印头 | / |
+| [P3C TPU 打印指南](p3c/manual/tpu-printing-guide.md) | 更新 2.85 mm 打印头安装说明，明确可安装至 1、3、4、5、7 号位。 | 打印头 | 耗材 |
+| [P3C AMS 套装开箱指南](p3c/manual/unboxing-p3c-ams-combo.md) | 补充磁铁吸附光轴或丝杆致 Z 轴电机异常的排查说明。 | 磁铁 | AMS |
+| [E1 空气净化器开箱和安装指南](e1/manual/unboxing-installation-guide.md) | 更新推荐耗材，改为支持 PETG 或 PLA 打印模型。 | 推荐耗材 | A1 mini,H2D,H2S,P2S |
+| [俯视摄像头更换指南](h3c/maintenance/replace-birdseye-camera.md) | 补充俯视摄像头线缆连接 AP 板时接头朝向提示。 | 俯视摄像头 | / |
+| [AMS 3P 俯视摄像头更换指南](p3c/maintenance/replace-birdseye-camera.md) | 补充俯视摄像头线缆连接 AP 板时接头朝向提示。 | 俯视摄像头 | AMS |
+| [惰轮组件更换指南](h3c/maintenance/replace-idler-pulley.md) | 补充不同位置惰轮组件的直径规格说明 | 惰轮组件 | / |
+| [XY 轴皮带更换指南](h3c/maintenance/replace-xy-belt.md) | 补充 XY 轴皮带规格参数：1.5GT、宽 9 mm、长 1832 mm。 | XY轴皮带规格 | H2C |
+| [拓竹H3C FAQ](h3c/manual/faq.md) | 更新套筒小工具的随附位置，并补充其用于手动解锁工具头电机及参考指南。 | 套筒小工具 | 拓竹H3C |
+| [如何将日志文件上传到现有工单](x1/troubleshooting/update-log-to-a-ticket.md) | 更新适用机型表述，拓竹H3C 扩展为 拓竹H3C/P3C 打印机。 | 日志上传 | X1 |
+| [X2D 定期清洁维护建议](x2d/maintenance/periodic-maintenance.md) | 更新工具头侧面齿轮清洁后的润滑材料说明，由润滑油改为润滑脂。 | 润滑脂 | X2D |
+| [AMS lite 五通组件/料管拓展口无法固定料管修复指南](a1/troubleshooting/ams-lite-filament-hub-cannot-hold-tube.md) | 补充拆解五通组件时佩戴防护手套的安全提示。 | 防护手套 | AMS |
+| [打印结束后的工作（取下模型、清洁打印板、外观处理、退火、胶水粘结等）](filament-acc/acc/print-finish-adv.md) | 补充消除模型底部白痕的方法及操作注意事项。 | 底部白痕 | 耗材 |
+| [打印机网络端口](general/printer-network-ports.md) | 更新设备绑定端口，并补充中国区/海外服务域名与上传下载地址 | 网络端口 | / |
+| [H2D / H2D Pro / H2C / X2D 延时摄影介绍](h2/manual/time-lapse-function.md) | 更新延时摄影模式标题，将“传统模式”改为“即拍模式”。 | 即拍模式 | H2D,H2D Pro,H2C,X2D |
+| [HMS\_0500-0300-0001-0004: 缓冲器模块工作异常，请重启设备。](h2/troubleshooting/hmscode/0500_0300_0001_0004.md) | 更新缓冲器故障排查流程，并补充气泵与缓冲器共用通讯链路的说明。 | 缓冲器 | H2D,H2D Pro,H2S,H2C |
+| [拓竹H3C/P3C 堵塞（挤出阻力异常或者空打）排查指南](h3c/troubleshooting/clogging.md) | 补充耗材内陷、料盘摆放/宽度及纸料盘适配排查说明 | 堵塞排查 | H2D,AMS |
+| [拓竹H3C/P3C 首层打印质量改善](h3c/troubleshooting/first-layer-quality-calibration.md) | 更新首层测试模型尺寸，补充 P3C 对应尺寸参数。 | 首层打印质量改善 | H2C,P2S |
+| [拓竹H3C 电路排查指南-设备无法开机工作](h3c/troubleshooting/h3c-circuit-troubleshooting-guide.md) | 更新电路排查结论，补充线缆重连与MC板连接器检查建议 | MC板 | H2C |
+| [HMS\_0300-0900-0002-0001：1 号打印头挤出阻力过大，可能由耗材缠料或料盘转动卡顿导致；也可进入「工具&挤出机」页面，将打印头放回挂架后，检查挤出机内部是否堵塞。](h3c/troubleshooting/hmscode/0300_0900_0002_0001.md) | 更新 AMS 排查步骤，补充耗材内陷、料盘卡涩与纸盘适配处理说明 | AMS 缠料 | H2D,AMS |
+| [HMS\_0300-0900-0002-0002：挤出阻力异常，可能堵头或者有耗材卡在工具头内。](h3c/troubleshooting/hmscode/0300_0900_0002_0002.md) | 补充耗材内陷、料盘转动阻力及 AMS 3H 料盘适配检查说明。 | AMS 3H | H2D, AMS |
+| [HMS\_0300-0900-0002-0007: 检测到空打，请排查 1 号槽内耗材是否缠料、挤出轮处的耗材是否磨料、喷嘴是否堵头等。](h3c/troubleshooting/hmscode/0300_0900_0002_0007.md) | 补充 AMS 槽位耗材内陷、料盘卡涩与料盘规格不符的排查处理。 | AMS 3H | H2D,AMS |
+| [更换 P1 系列打印机 AC 板](p1/maintenance/ac-board.md) | 补充 AC 板安装时云母片的折叠、覆盖说明及配图 | 云母片 | P1 系列 |
+| [转盘与无线网卡介绍](s1/manual/accessory.md) | 补充无线扫描在 5m 范围及遮挡情况下的帧率说明。 | 扫描帧率 | / |
+| [S1 FAQ](s1/manual/faq.md) | 更新无线网卡/线缆转接要求，并补充扫描软件无需登录云端 | USB 3.2 Gen1 | / |
+| [S1 首次使用](s1/manual/first-scan.md) | 更新首次使用要求，并补充激光安全与文件命名注意事项 | 激光安全 | / |
+| [标记点使用教程](s1/manual/marker.md) | 更新标记点拼接与背景平面说明，并补充激光扫描安全提示 | 标记点拼接 | / |
+| [人体/人脸扫描](software/bambu-scan/manual/human-body-scan.md) | 更新人体扫描激光安全说明，并补充配饰与头发扫描要求 | 人体扫描 | / |
+| [扫描配置和扫描相关功能](software/bambu-scan/manual/scan.md) | 补充混合/标记点拼接条件及彩色数据包输出说明，更新散斑投影适用对象 | 标记点拼接 | / |
+| [透明/反光/深黑色物体扫描方式](software/bambu-scan/manual/transparent-reflective-dark-objects.md) | 补充特殊物体建议使用蓝色激光模式和标记点拼接，并更新激光安全说明。 | 蓝色激光模式 | / |
+| [日志导出方法](software/bambu-scan/troubleshooting/how-to-upload-log.md) | 补充将日志上传到现有工单的操作说明。 | 工单 | X1 系列 |
+| [延时摄影介绍](software/bambu-studio/Timelapse.md) | 更新支持机型列表，加入 P3C 和 拓竹H3C。 | 延时摄影 | P2S,H2S,X1 |
+| [A 系列延时摄影介绍](software/bambu-studio/timelapse-a-series.md) | 更新延时摄影模式小节标题，由“传统模式”改为“即拍模式”。 | 即拍模式 | A 系列 |
+| [X1 / P1 / P2S / H2S / P3C /拓竹H3C 延时摄影介绍](software/bambu-studio/timelapse-xp-series.md) | 更新延时摄影模式小节标题，由“传统模式”改为“即拍模式”。 | 延时摄影 | X1,P2S,H2S |
+| [Bambu Suite 版本说明](software/bambu-suite/release-notes.md) | 补充 V1.6.1.01 版本说明入口及 V1.6.1.00 的 Windows、macOS 下载链接 | Bambu Suite V1.6.1.01 | / |
+| [更换 X1 系列打印机 AC 板](x1/maintenance/replace-ac-board.md) | 补充 AC 板安装云母片的包装与覆盖步骤，并更新热床电源线连接检查要求。 | 云母片 | X1 系列 |
+| [HMS\_0500-0200-0002-0001: 设备连接服务器失败，请检查网络连接。](x1/troubleshooting/hmscode/0500_0200_0002_0001.md) | 补充 拓竹H3C/P3C 联网指南故障排除链接 | 联网指南 | / |
+| [HMS\_0500-0500-0001-0007: MQTT 命令校验失败，请更新 Studio 或 Handy。](x1/troubleshooting/hmscode/0500_0500_0001_0007.md) | 更新 Handy 最低版本要求，并补充 Bambu Suite 更新方法。 | Bambu Suite | X1 |
+| [HMS\_12FF-2000-0002-0001: 检测到料盘支架耗材用完，请放置新料。](x1/troubleshooting/hmscode/12FF_2000_0002_0001.md) | 补充耗材未用尽时的断料与霍尔开关排查步骤，并更新报错描述。 | 霍尔开关故障排查指南 | X1 |
+| [HMS\_12FF-2000-0002-0002: 料盘支架耗材为空，请放置新料。](x1/troubleshooting/hmscode/12FF_2000_0002_0002.md) | 补充该报错的故障描述及耗材用尽/断料、霍尔开关排查步骤。 | 霍尔开关 | X1 |
+| [X2D TPU 打印指南](x2d/manual/tpu-printing-guide.md) | 更新主热端料管拆卸表述，并更换配图与视频链接。 | TPU打印 | 耗材 |
+| [AMS 3P 部件介绍](ams3p/manual/component-introduction.md) | 更新 AMS 3P 线圈数量说明为前2后3共5个 | AMS 3P | AMS |
+| [通过 U 盘离线升级固件 —— H2 系列、拓竹H3C、P3C](h2d/manual/offline-firmware-update.md) | 更新离线升级适用机型范围，并补充说明以 H2D 为例演示。 | 离线升级固件 | H2D |
+| [HMS\_0300-1800-0001-0005：Z轴电机转动受阻，请检查Z滑块和Z同步带轮是否有异物卡住，或热床打印板是否放置不正导致与周边结构发生碰撞。](h3c/troubleshooting/hmscode/0300_1800_0001_0005.md) | 补充磁铁吸附在光轴或丝杆导致Z轴受阻的排查方法，并更新步骤表述。 | 磁铁 | AMS |
+| [HMS\_0300-E000-0001-0002：挂架电机异常，请重启打印机。](h3c/troubleshooting/hmscode/0300_E000_0001_0002.md) | 补充挂架电机线缆拔插排查步骤，并顺延更换控制板为下一步。 | 挂架电机线缆 | / |
+| [HMS\_0501-0400-0003-0004：请清洁并润滑：X轴光杆、Y轴光杆、Z轴光杆。](h3c/troubleshooting/hmscode/0501_0400_0003_0004.md) | 补充故障排除中 XYZ 轴润滑指南链接。 | XYZ 轴润滑指南 | H2C |
+| [HMS\_1A00-E400-0001-0065: Rack position sensor verification failed.](h3c/troubleshooting/hmscode/1A00_E400_0001_0065.md) | 补充该 HMS 故障现象、可能原因及异物/传感器连接排查步骤。 | 挂架位置传感器 | AMS |
+| [P3C](p3c.md) | 补充多项 P3C 维修更换指南入口链接 | P3C | AMS |
+| [A2L 单机开箱指南](a2l/manual/unboxing-a2l.md) | 补充不同包装版本下龙门架泡棉、扎带的检查与移除说明。 | 龙门架固定方式 | A2L |
+| [A2L Combo 套装开箱指南](a2l/manual/unboxing-a2l-combo.md) | 补充不同包装版本下龙门架固定件的检查与移除说明。 | 龙门架固定方式 | A2L |
+| [创建自定义材料预设](bambu-studio/create-filament.md) | 补充 Bambu Studio 创建自定义材料、预设另存及预设包导入导出说明 | 自定义材料 | AMS |
+| [开箱 P1S](p1/manual/unboxing-p1s.md) | 补充开箱时检查并移除工具头前方框架泡沫的提示。 | 泡沫 | P1S |
+| [开箱 P1S combo](p1/manual/unboxing-p1s_combo.md) | 补充包装差异与移除工具头前方泡沫提示，更新 AMS 进料说明。 | AMS | P1S, AMS |
+| [P1S 烘干版套装开箱指南](p1s/manual/unboxing-p1s_ams_2_pro_combo.md) | 补充包装变更后的泡沫检查与移除提示。 | 泡沫 | P1S |
+| [P2S 包装清单](p2s/manual/acc-in-the-box.md) | 更新 P2S 搭配 AMS 2 Pro 时预装供料缓冲器的包装说明与配图。 | 供料缓冲器 | P2S, AMS 2 Pro |
+| [HMS\_0500-0300-0002-000E: 检测到部分配件与打印机固件版本不匹配，可能影响正常使用。请在联网后前往“固件”页面进行升级。也可查看wiki进行离线升级。](h2/troubleshooting/hmscode/0500_0300_0002_000E.md) | 补充刀切工具、热端、AMS 3H等配件固件异常对应报错代码。 | AMS 3H | AMS |
+| [HMS\_1A00-2100-0002-0061：挂架对位校准失败，未检测到1号工具定位磁铁。可能是工具未安装到泊位或挂架位置异常。](h3c/troubleshooting/hmscode/1A00_2100_0002_0061.md) | 补充该 HMS 故障成因说明及磁铁、扫描范围、XY框架排查步骤 | 挂架对位校准失败 | H2C |
 
 ## 2026-W48
 

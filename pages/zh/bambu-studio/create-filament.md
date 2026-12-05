@@ -4,90 +4,110 @@ title: "创建自定义材料预设"
 description: ""
 tags: ["bambu studio", "预设", "自定义材料", "自建材料"]
 created: 2024-03-27T11:26:50.404Z
-updated: 2026-03-30T06:26:19.052Z
+updated: 2026-12-04T07:02:25.704Z
 source: https://wiki.bambulab.com/zh/bambu-studio/create-filament
 ---
 
-# 在Bambu Studio中创建自定义材料
+## 在 Bambu Studio 中创建自定义材料与预设文件
 
-在过去，添加新的材料依赖于Bambu Studio的开发人员添加预设来实现，通常增加新预设可能需要等待较长的时间。Bambu Studio提供了两种方法来直接创建自定义材料，可以参考本文介绍的操作步骤来创建它们：
+Bambu Studio 中的耗材分为两大类：
 
-## 方法一
+1. **内置的耗材库**：包含官方 Bambu 系列耗材 和 基础 Generic 耗材，用户下载软件之后可以直接使用
+2. **第三方耗材与自定义耗材**：
 
-### 创建材料
+- 软件内置中包含一些第三方耗材，支持特定的机型使用；用户也可以从第三方耗材厂商处获得耗材预设包，导入软件之后正常使用
+- 自定义耗材：软件支持用户复制已有耗材的配置参数，创建自定义耗材去使用
 
-在耗材丝页面，点击**设置图标——自建材料——新建。**
+下面主要介绍用户创建自定义耗材、创建用户自定义预设文件与导入耗材预设包的流程与常见问题解答。
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/耗材丝页面选择自建材料.png)
+## 一、创建自定义材料
 
-填写材料的基本信息，如供应商、类型、系列等，然后选择“基于当前材料创建”，下面的列表会出现您当前已添加并拥有你选择材料类型的打印机。选择对应的打印机型号后，我们将为每个选择的打印机创建一个用户材料预设。
+1. 在耗材丝页面，点击「**设置**」→「**自定义材料**」→ 「**新建自定义材料**」。
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/基于当前材料创建预设1.png)
+![001.png](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/001.png)
 
-如果您希望将相同类型的系统预设和用户材料预设合并为一个新材料，请选择“复制当前材料预设”。
+2. 填写材料的基本信息，如供应商、类型、系列等，选择不同的方式去创建耗材配置信息：
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/复制当前材料创建预设1.png)
+- **仅为我当前连接的打印机创建**：需要连接一台打印机，直接为当前连接的打印创建自定义耗材的参数配置。
+- **基于当前耗材类型创建**：可以复用一个已有耗材配置文件，为多个不同的打印创建一样的自定义耗材的参数配置。
+- **复制当前材料类型的预设**：可以选择多个不同类型的打印机，为每台机型分别选择一个现有耗材配置进行复制，各机型的耗材参数相互独立。
 
-之后，在耗材丝下拉列表中可以看到新创建的材料。新材料预设的命名格式如下：“供应商 类型 系列@打印机型号”
+![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/002.png)
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/在用户配置列表里看到新增耗材1.png)
+> **ℹ️ 提示**：自定义耗材预设文件与打印机、喷嘴直径一一绑定，在创建时注意选择所使用的打印机与喷嘴直径正确。
 
-在耗材丝设置页面修改所需的材料打印参数并保存，自定义材料就创建成功了。
+3. 编辑、删除预设
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/修改耗材丝设置并保存2.png)
+如果想要查看、编辑或删除已经创建的「**自定义材料**」配置，可以在以下编辑页面操作。该页面支持「**编辑预设**」、「**移除**」和「**添加预设**」文件。其中，「**添加预设**」功能支持用户新增该自定义耗材的预设文件。
 
-### 编辑、删除预设
+|  |  |
+| --- | --- |
+|  |  |
 
-如果您在Bambu Studio添加了一台新的打印机，并且想要为此材料创建一个新的打印机预设，或者如果您想要删除您已经创建的材料预设，您可以访问编辑页面来执行这些操作。
+与内置的耗材库一样，用上述方法创建的**自定义材料**可以在打印机 AMS 上选择并使用。这项功能在固件更新到`1.6.6`及以上的版本可用。
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/点击编辑自定义材料.png)
+![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/005.jpg)
 
-我们可以看到，这个界面分为两部分，一部分包含了材料的基本信息，另一部分包含了材料的详细信息和相关功能，包括预设信息显示，添加预设，删除材料。
+## 二、根据已有材料另存为新预设
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/编辑材料页面.png)
+在耗材丝设置中，选择当前已有的耗材丝编辑，修改参数后另存，也可以创建一个新的材料预设。用该方法可以保存为「**用户预设**」或者「**项目预设**」：
 
-当您想要将此材料预设添加到新打印机或为现有打印机创建新的预设时，请单击“+添加预设”按钮，选择要添加的打印机，并选择适当的基本预设。点击“确定”按钮将更新预设树。
+- **用户预设**：保存在用户账号下作为用户的预设文件，在其他项目中也可以正常使用。
+- **项目预设**：仅会被保存在当前的这个项目（3mf）中，在其他项目中不可用，也不会保存在用户账号下。
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/为新打印机添加预设.png)
+![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/006.png)
 
-如果你不再需要这个材料，你可以点击左下角的“删除材料”按钮，这将删除与这个材料相关的所有预设。
+如果需要删除预设，可以在耗材丝设置里，点击“**删除此预设**”来删除它
 
-### 同步自定义材料
+![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/007.png)
 
-和系统预设材料一样，用这个方法创建的**自定义材料可以在 X1 和 X1C 打印机AMS上选择并开始打印。这项功能在固件更新到1.6.6版本及之后版本可用。**
+## 三、导入/导出耗材预设包
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/x1显示屏显示自定义耗材.jpg)
+软件支持用户直接导入导出预设包，操作如下图：
 
-且用该方法创建的预设，你可以Studio设备页面里，把AMS的槽位的材料信息选择成刚创建的自定义材料。
+|  |  |
+| --- | --- |
+|  |  |
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/studio的耗材丝列表里选中.png)
+> **ℹ️ 提示**：更多详细信息，您可以参考：[导出打印机预设、材料预设和工艺预设](export-filament.md)
 
-也可以在耗材丝页面，点击同步材料，把AMS中的自定义材料信息同步到耗材丝列表里。
+## 四、同步自定义材料
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/同步ams材料列表.png)
+当用户在“**偏好设置**”中启用同步用户预设时，新创建的材料预设将被上传到云服务器，方便用户在其他端登录账号之后查看账号下的耗材相关文件。
 
-## 方法二
+目前服务器只能存储有限数量的用户预设，**只支持20个打印机预设，100个工艺预设和200个材料预设**。当所有用户预设超过上述限制时，新创建或导入的预设将只保存在本地。
 
-### 根据已有材料另存为新预设
+![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/%E9%A2%84%E8%AE%BE%E6%95%B0%E9%87%8F%E8%B6%85%E8%BF%87%E4%B8%8A%E9%99%90%E5%8F%B3%E4%B8%8B%E8%A7%92%E6%8F%90%E9%86%92.jpg)
 
-在耗材丝设置中，选择当前已有的耗材丝设置，修改参数后另存为，也可以创建一个新的自定义材料。用该方法可以保存为**用户预设**或者**项目预设**，**如果保存为项目预设，它仅会被保存在当前的这个项目（3mf）中。不过该方法一次只能为一个打印机预设创建自定义材料，无法批量创建。**
+## 五、常见问题
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/耗材丝页面另存为新材料.png)
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/项目预设.png)
+### 1. 耗材类型与预设的关系
 
-**相比方法一，方法二是在已有材料预设的情况下快速修改并创建新预设的最快方式。但是用方法二创建的材料，无法像方法一中创建的自建材料成为系统级别的材料预设，所以无法将它同步到打印机中。也无法在Studio的设备页面为AMS插槽选择该材料并将其同步到耗材丝列表中。**
+耗材类型主要指一个耗材的大类与小类分别是什么，预设指的是该耗材在特定喷嘴直径的打印机专用的参数配置文件。
 
-### 删除预设
+例如：
 
-用这种方法创建的材料，可以在耗材丝设置里，点击“删除此预设”来删除它。
+- `PLA basic` 是耗材类型，大类是 PLA ，小类是 basic
+- `Bambu PLA Basic @BBL H3C 0.2 nozzle` 表示该 PLA basic 在拓竹H3C 的 `0.2 mm` 喷嘴的参数配置文件，软件显示为预设
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/删除此预设.png)
+耗材类型依赖预设文件存在，任何耗材都会有至少一个预设文件去定义该和耗材的参数信息。
 
-# 云端用户预设限制
+### 2. 创建的自定义耗材在设备页编辑耗材时显示不支持
 
-当你在“偏好设置”中启用同步用户预设时，新创建的材料预设将被上传到云服务器。但是，服务器只能存储有限数量的用户预设。**目前我们只支持20个打印机预设，100个工艺预设和200个材料预设。**当所有用户预设超过上述限制时，新创建或导入的预设将只保存在本地，不能与其他计算机上当前帐户下的用户预设同步。在这种情况下，Studio将会有提示。
+在创建自定义耗材的时候需要用户去勾选打印机与喷嘴，设备页面严格根据当前打印机的类型与喷嘴直径去筛选对应的耗材预设文件，如果打印机或喷嘴对不上表示该耗材不支持当前的配置，需要用户在自定义耗材页面查看是否创建的符合当前打印机状态的预设文件
 
-不过您可以通过导出和导入预设来手动同步多台计算机上的预设。
+例如：
 
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/材料数量超过上限弹窗.jpg)
-![](https://wiki.bambulab.com/bambu-studio/parameter/create-custom-filament/预设数量超过上限右下角提醒.jpg)
+- 用户创建了 `TEST PLA aaa @BBL H3C 0.2 nozzle`，那么该耗材只能在拓竹H3C 的 `0.2 mm` 喷嘴可用，拓竹H3C 的 `0.4 mm` 喷嘴不可用，H2D 的 `0.2 mm` 喷嘴也不可用
+
+### 3. 软件提示配置文件有误或损坏，暂不可使用
+
+软件在检查耗材配置文件时对文件结构数据有一些判断的数据，如果导入了字段类型不对、数据为空等，软件无法识别到耗材类型，无法正常匹配。此时用户可以在配置文件夹下的 “user\xxx\filament” 文件下中找到对应的耗材文件，查看一下数据是否合理：
+
+材料文件本身是否有这些数据，且不为空：`nozzle\_temp\_min`、`nozzle\_temp\_max`、`setting\_id`
+
+## 结束语
+
+> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
+> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
+> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -1,17 +1,17 @@
 ---
 path: zh/h3c/maintenance/replace-xy-belt
-title: "XY 轴皮带更换指南"
+title: "拓竹H3C XY 轴皮带更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:24.251Z
-updated: 2026-12-04T02:30:31.379Z
+updated: 2026-12-05T04:25:53.365Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-xy-belt
 ---
 
 ## XY 轴皮带
 
 安装在拓竹H3C 打印机上的开口同步皮带，一共有两条，它们将 X/Y 电机和工具头连接起来并驱动工具头在 X/Y 方向的移动。  
-（1.5GT，宽 9 mm，长 1832mm）
+（1.5GT，宽 9 mm，长 1835mm）
 
 ## 何时更换
 
