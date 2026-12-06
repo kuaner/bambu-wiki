@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-chamber-temperature-sensor
-title: "腔温传感器更换指南"
+title: "拓竹H3C 腔温传感器更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:44:30.720Z
-updated: 2026-11-03T12:48:30.501Z
+updated: 2026-12-05T04:29:29.249Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-chamber-temperature-sensor
 ---
 

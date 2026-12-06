@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-ac-board
-title: "AC 板更换指南"
+title: "拓竹H3C AC 板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:34.025Z
-updated: 2026-11-03T12:41:35.064Z
+updated: 2026-12-05T04:21:57.625Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-ac-board
 ---
 

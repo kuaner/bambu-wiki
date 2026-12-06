@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-tool-reader
-title: "工具识别传感器更换指南"
+title: "拓竹H3C/P3C 工具识别传感器更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:57.748Z
-updated: 2026-11-03T13:06:58.820Z
+updated: 2026-12-05T08:03:13.702Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-tool-reader
 ---
 

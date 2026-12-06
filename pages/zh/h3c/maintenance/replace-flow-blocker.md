@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-flow-blocker
-title: "堵嘴组件更换指南"
+title: "拓竹H3C 堵嘴组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:44:51.468Z
-updated: 2026-11-26T07:45:09.209Z
+updated: 2026-12-05T04:30:10.352Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-flow-blocker
 ---
 

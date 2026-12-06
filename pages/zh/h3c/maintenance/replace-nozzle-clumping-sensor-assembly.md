@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-nozzle-clumping-sensor-assembly
-title: "裹头检测组件更换指南"
+title: "拓竹H3C 裹头检测组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:46:45.578Z
-updated: 2026-11-03T12:47:22.769Z
+updated: 2026-12-05T04:38:37.535Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-nozzle-clumping-sensor-assembly
 ---
 

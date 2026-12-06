@@ -4,11 +4,11 @@ title: "更换 H2 系列状态灯"
 description: "本文介绍了如何更换 H2 系列状态灯"
 tags: []
 created: 2025-03-28T06:15:12.294Z
-updated: 2026-08-28T08:34:55.079Z
+updated: 2026-12-05T08:29:40.548Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-h2-status-indicator
 ---
 
-> **注意**：本页面以 H2D 机器为例。**H2S 和 H2C 的更换步骤完全相同**。
+> **注意**：本页面以 H2D 机器为例。H2S 和 H2C 的更换步骤完全相同，拓竹H3C 操作步骤也基本一样，如有需要，可点击以下链接查看：[拓竹H3C 状态指示灯更换指南](../../h3c/maintenance/replace-status-indicator.md)。
 
 ## 状态灯
 

@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-back-panel
-title: "背板更换指南"
+title: "拓竹H3C 背板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:40:31.131Z
-updated: 2026-11-03T12:40:32.154Z
+updated: 2026-12-05T04:18:48.461Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-back-panel
 ---
 

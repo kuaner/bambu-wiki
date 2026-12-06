@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-anti-vibration-feet
-title: "悬浮阻尼脚垫更换指南"
+title: "拓竹H3C 悬浮阻尼脚垫更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:44:08.314Z
-updated: 2026-11-04T11:58:01.407Z
+updated: 2026-12-05T04:27:42.455Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-anti-vibration-feet
 ---
 

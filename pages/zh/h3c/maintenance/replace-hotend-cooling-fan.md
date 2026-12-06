@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-hotend-cooling-fan
-title: "热端风扇更换指南"
+title: "拓竹H3C 热端风扇更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:46:55.049Z
-updated: 2026-11-03T12:46:56.078Z
+updated: 2026-12-05T04:39:02.119Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-hotend-cooling-fan
 ---
 

@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-tool-holder
-title: "工具定位槽更换指南"
+title: "拓竹H3C 工具定位槽更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:15.297Z
-updated: 2026-11-03T12:47:16.332Z
+updated: 2026-12-05T04:39:58.916Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-tool-holder
 ---
 

@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-toollock-assembly
-title: "锁紧组件更换指南"
+title: "拓竹H3C 锁紧组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:05.828Z
-updated: 2026-11-23T06:54:05.136Z
+updated: 2026-12-05T04:39:44.067Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-toollock-assembly
 ---
 

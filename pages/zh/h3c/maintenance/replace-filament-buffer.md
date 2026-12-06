@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-filament-buffer
-title: "缓冲器/ 6pin 接口板更换指南"
+title: "拓竹H3C 缓冲器/ AMS 3H 6pin 接口板更换指南"
 description: ">"
 tags: []
 created: 2026-11-03T12:40:21.574Z
-updated: 2026-11-10T08:47:06.000Z
+updated: 2026-12-05T04:18:04.952Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-filament-buffer
 ---
 

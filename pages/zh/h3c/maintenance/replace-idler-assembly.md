@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-idler-assembly
-title: "从动轮组件更换指南"
+title: "拓竹H3C 从动轮组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:36.336Z
-updated: 2026-11-18T09:29:09.720Z
+updated: 2026-12-05T04:40:56.588Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-idler-assembly
 ---
 

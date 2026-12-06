@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-chamber-hall-sensor-pack
-title: "框架霍尔组件包更换指南"
+title: "拓竹H3C 框架霍尔组件包更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:44:41.521Z
-updated: 2026-11-03T12:48:30.501Z
+updated: 2026-12-05T04:29:51.834Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-chamber-hall-sensor-pack
 ---
 

@@ -4,11 +4,11 @@ title: "电源更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:24.328Z
-updated: 2026-11-03T12:41:25.390Z
+updated: 2026-12-05T04:21:35.186Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-power-supply
 ---
 
-## 电源
+## 拓竹H3C 电源
 
 打印机的电源是一个输入电压为 AC 100-240V，输出电压为 DC 24V 的电源转换器，它为整台打印机直流供电。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-power-supply/zh/105________power_supply_replacement_guide_27e7638438.jpg)

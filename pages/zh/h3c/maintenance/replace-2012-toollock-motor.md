@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-2012-toollock-motor
-title: "锁紧电机更换指南"
+title: "拓竹H3C/P3C 锁紧电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:53.807Z
-updated: 2026-11-10T08:47:04.972Z
+updated: 2026-12-05T08:20:47.957Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2012-toollock-motor
 ---
 

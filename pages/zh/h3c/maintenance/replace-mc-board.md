@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-mc-board
-title: "MC 板更换指南"
+title: "拓竹H3C MC 板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:43.333Z
-updated: 2026-11-05T02:37:28.260Z
+updated: 2026-12-05T04:22:16.555Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-mc-board
 ---
 

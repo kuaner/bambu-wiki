@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-side-panel-right
-title: "右侧板更换指南"
+title: "拓竹H3C 右侧板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:40:01.876Z
-updated: 2026-11-03T12:48:30.501Z
+updated: 2026-12-05T04:15:58.507Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-side-panel-right
 ---
 

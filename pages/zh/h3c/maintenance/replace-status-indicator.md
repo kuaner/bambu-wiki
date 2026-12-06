@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-status-indicator
-title: "状态指示灯更换指南"
+title: "拓竹H3C 状态指示灯更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:48:16.079Z
-updated: 2026-11-03T12:48:17.146Z
+updated: 2026-12-05T08:23:54.975Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-status-indicator
 ---
 

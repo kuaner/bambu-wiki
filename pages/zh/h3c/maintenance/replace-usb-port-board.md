@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-usb-port-board
-title: "USB 接口板更换指南"
+title: "拓竹H3C USB 接口板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:39:06.852Z
-updated: 2026-11-03T12:39:07.902Z
+updated: 2026-12-05T04:14:13.745Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-usb-port-board
 ---
 

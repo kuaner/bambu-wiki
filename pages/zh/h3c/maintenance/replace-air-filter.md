@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-air-filter
-title: "空气滤芯更换指南"
+title: "拓竹H3C 空气滤芯更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:42:41.757Z
-updated: 2026-11-18T07:06:32.603Z
+updated: 2026-12-05T04:24:09.996Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-air-filter
 ---
 

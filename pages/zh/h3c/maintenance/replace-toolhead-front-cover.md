@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-toolhead-front-cover
-title: "工具头外壳 (前盖/后盖) 更换指南"
+title: "拓竹H3C 工具头外壳 (前盖/后盖) 更换指南"
 description: ">"
 tags: []
 created: 2026-11-03T12:45:07.963Z
-updated: 2026-11-03T12:45:09.015Z
+updated: 2026-12-05T04:31:05.238Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-toolhead-front-cover
 ---
 

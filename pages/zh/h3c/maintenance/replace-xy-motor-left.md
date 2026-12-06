@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-xy-motor-left
-title: "XY电机-左 / XY电机-右 更换指南"
+title: "拓竹H3C XY电机-左 / XY电机-右 更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:47.493Z
-updated: 2026-11-03T12:48:30.501Z
+updated: 2026-12-05T04:26:50.015Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-xy-motor-left
 ---
 

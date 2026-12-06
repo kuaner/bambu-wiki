@@ -1,14 +1,14 @@
 ---
 path: zh/h3c/maintenance/replace-silicone-sock-for-hotend
-title: "热端硅胶套更换指南"
+title: "拓竹H3C 热端硅胶套更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:46.425Z
-updated: 2026-11-03T13:06:47.469Z
+updated: 2026-12-05T04:36:43.938Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-silicone-sock-for-hotend
 ---
 
-## 热端硅胶套
+## 拓竹H3C 热端硅胶套
 
 热端硅胶套（如图 序号1 所示）是安装在热端喷嘴尖端的硅胶制品，用于保证喷嘴温度的稳定。  
 喉管位置也配备有喉管硅胶套（如图 序号 2 所示），正常使用情况下，一般不容易损坏，避免无故障拆装喉管硅胶套。  

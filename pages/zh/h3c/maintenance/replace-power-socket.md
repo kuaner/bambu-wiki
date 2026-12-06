@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-power-socket
-title: "电源开关插座更换指南"
+title: "拓竹H3C 电源开关插座更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:05.941Z
-updated: 2026-11-03T12:41:06.989Z
+updated: 2026-12-05T04:20:59.906Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-power-socket
 ---
 

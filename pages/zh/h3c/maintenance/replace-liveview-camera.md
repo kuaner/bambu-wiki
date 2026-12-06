@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-liveview-camera
-title: "实况摄像头更换指南"
+title: "拓竹H3C 实况摄像头更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:42:52.209Z
-updated: 2026-11-03T12:48:30.501Z
+updated: 2026-12-05T04:24:26.220Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-liveview-camera
 ---
 

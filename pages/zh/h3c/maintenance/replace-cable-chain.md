@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-cable-chain
-title: "USB-C 线 及 拖链更换指南"
+title: "拓竹H3C USB-C 线 及 拖链更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:46:24.655Z
-updated: 2026-11-03T12:46:25.761Z
+updated: 2026-12-05T04:38:03.797Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-cable-chain
 ---
 

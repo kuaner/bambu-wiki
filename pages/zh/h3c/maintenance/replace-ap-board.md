@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-ap-board
-title: "AP 板更换指南"
+title: "拓竹H3C AP 板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:39:44.453Z
-updated: 2026-11-03T12:39:45.518Z
+updated: 2026-12-05T04:15:33.238Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-ap-board
 ---
 

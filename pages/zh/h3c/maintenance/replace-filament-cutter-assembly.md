@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-filament-cutter-assembly
-title: "打印头切料组件更换指南"
+title: "拓竹H3C 打印头切料组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:49.398Z
-updated: 2026-11-03T13:06:50.474Z
+updated: 2026-12-05T04:35:57.465Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-filament-cutter-assembly
 ---
 

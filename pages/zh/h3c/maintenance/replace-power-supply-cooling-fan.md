@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-power-supply-cooling-fan
-title: "电源散热风扇更换指南"
+title: "拓竹H3C 电源散热风扇更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:14.972Z
-updated: 2026-11-03T12:41:15.998Z
+updated: 2026-12-05T04:21:17.298Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-power-supply-cooling-fan
 ---
 

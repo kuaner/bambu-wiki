@@ -4,11 +4,11 @@ title: "工具头切料组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:46:04.781Z
-updated: 2026-11-03T12:46:05.797Z
+updated: 2026-12-05T04:37:25.431Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-cutter-push-arm-assembly
 ---
 
-## 工具头切料组件
+## 拓竹H3C 工具头切料组件
 
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-cutter-push-arm-assembly/zh/42_____________cutter_push_arm_assembly_replacement_guide_1f39cec9c0.jpg)
 

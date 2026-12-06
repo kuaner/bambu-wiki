@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-front-door-mounting-kit
-title: "前门安装配件更换指南"
+title: "拓竹H3C 前门安装配件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:39:24.157Z
-updated: 2026-11-03T12:39:25.222Z
+updated: 2026-12-05T04:14:43.795Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-front-door-mounting-kit
 ---
 

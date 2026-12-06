@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-part-cooling-fan
-title: "部件冷却风扇更换指南"
+title: "拓竹H3C 部件冷却风扇更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:45:18.846Z
-updated: 2026-11-03T12:45:19.873Z
+updated: 2026-12-05T04:31:31.011Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-part-cooling-fan
 ---
 
