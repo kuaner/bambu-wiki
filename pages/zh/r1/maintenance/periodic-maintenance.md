@@ -4,7 +4,7 @@ title: "R1 定期维护建议"
 description: "本文将介绍设备上需要定期维护的部件以及方式。"
 tags: []
 created: 2026-09-22T12:51:34.323Z
-updated: 2026-09-28T01:41:18.725Z
+updated: 2026-12-07T07:52:07.272Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/periodic-maintenance
 ---
 
@@ -22,8 +22,6 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/periodic-maintenance
 ## 安全提示
 
 > 在对激光切割机及其电子设备（包括工具头线缆）进行任何维护前，请先关闭设备电源并断开电源连接，以防屏幕误触或电路短路造成额外的设备损坏与安全隐患。维护或排查故障前，请确认相关部件已冷却。
-
-## 视频教程
 
 ## 维护周期
 
@@ -158,9 +156,3 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/periodic-maintenance
 使用清洁湿巾擦拭表面污渍，确保表面干净后装回设备，再装回工具头前盖。
 
 ![021.png](https://public-cdn.bblmw.com/wiki/new/r1/maintenance/periodic-maintenance/zh/021.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

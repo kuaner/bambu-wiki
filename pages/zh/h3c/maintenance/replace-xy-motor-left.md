@@ -4,7 +4,7 @@ title: "拓竹H3C XY电机-左 / XY电机-右 更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:47.493Z
-updated: 2026-12-05T04:26:50.015Z
+updated: 2026-12-07T07:53:29.253Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-xy-motor-left
 ---
 
@@ -166,9 +166,3 @@ XY 电机是安装在打印机背部，用于驱动工具头完成 X/Y 方向移
 ## 功能验证
 
 启动打印机，执行一次回零操作，能正常完成即可。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

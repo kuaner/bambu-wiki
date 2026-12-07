@@ -4,7 +4,7 @@ title: "拓竹H3C LED灯条及导光板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:25.045Z
-updated: 2026-12-05T04:25:19.375Z
+updated: 2026-12-07T07:53:28.435Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-top-chamber-led-right
 ---
 
@@ -153,9 +153,3 @@ LED 灯条盖是通过卡扣固定的，对齐槽位边沿推到位即可完成�
 ## 功能验证
 
 连接电源，启动打印机，在屏幕上点击 LED 灯的图标，确认能正常开启或关闭 LED 灯，且亮起的 LED 无异常。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

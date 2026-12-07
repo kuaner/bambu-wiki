@@ -4,7 +4,7 @@ title: "R1 打印后激光切割指南"
 description: ""
 tags: []
 created: 2026-12-04T11:45:57.528Z
-updated: 2026-12-04T12:47:13.920Z
+updated: 2026-12-07T07:57:03.102Z
 source: https://wiki.bambulab.com/zh/r1/manual/post-printing-cutting
 ---
 
@@ -149,9 +149,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/post-printing-cutting
    - **防止材料移位**：对于纸张、贴纸等易被气流吹动的材料，可用磁铁或纸胶带固定，避免加工时发生位移。
 4. **参数测试**：更换材料、厚度或批次后，请重新测试参数。
 5. **校准**：切割精度下降时，可以参考Wiki，先执行[自动光路校准](laser-alignment-guide.md)；再执行[视觉精度校准](visual-accuracy-calibration.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

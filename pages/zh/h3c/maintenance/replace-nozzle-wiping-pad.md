@@ -4,7 +4,7 @@ title: "拓竹H3C 擦嘴块更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:40:48.210Z
-updated: 2026-12-05T04:19:53.477Z
+updated: 2026-12-07T07:53:21.586Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-nozzle-wiping-pad
 ---
 
@@ -42,9 +42,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-nozzle-wiping-pad
 ## 功能验证
 
 请启动打印并在打印开始后仔细观察擦嘴块；如果擦嘴块已安装到位，喷嘴将按预期进行清洁。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

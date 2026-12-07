@@ -1,10 +1,10 @@
 ---
 path: zh/a2l/maintenance/replace-heatbed-unit
 title: "A2L 更换热床组件"
-description: "本文介绍了如何更换 A2L 热床组件"
+description: ""
 tags: []
-created: 2026-06-01T13:15:06.763Z
-updated: 2026-09-17T10:52:37.435Z
+created: 2026-06-01T13:15:06.834Z
+updated: 2026-12-07T07:51:14.610Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-heatbed-unit
 ---
 
@@ -71,7 +71,7 @@ A2L 热床
 使用 H2.0 螺丝刀拧出图示四颗螺丝，取下热床组件。  
 ![rc007.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc007.jpg)
 
-## **安装教程**
+## **拆卸教程**
 
 ### 1. 安装热床
 
@@ -108,9 +108,3 @@ A2L 热床
 ## 功能验证
 
 开启打印机电源，将热床温度调整到65℃，热床正常升温并维持在65℃即证明安装正确。操作完成后请将热床温度调整回0℃。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

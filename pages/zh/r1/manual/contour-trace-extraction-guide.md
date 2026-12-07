@@ -4,7 +4,7 @@ title: "Bambu Suite 循边提取功能介绍"
 description: "本文介绍了 Bambu Suite 循边提取功能"
 tags: []
 created: 2026-09-22T12:49:09.690Z
-updated: 2026-09-22T12:49:10.938Z
+updated: 2026-12-07T07:52:06.860Z
 source: https://wiki.bambulab.com/zh/r1/manual/contour-trace-extraction-guide
 ---
 
@@ -150,9 +150,3 @@ A：可以。确认后默认采用切割工艺，可直接点击“开始加工�
 Q：**提取的轮廓能带回设计页编辑吗？**
 
 A：可以。切换到设计页后，轮廓会出现在对象列表末尾，您可以进行节点编辑等高级操作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

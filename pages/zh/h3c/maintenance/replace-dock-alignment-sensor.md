@@ -1,10 +1,10 @@
 ---
 path: zh/h3c/maintenance/replace-dock-alignment-sensor
-title: "拓竹H3C/P3C 泊位标定传感器更换指南"
+title: "泊位标定传感器更换指南"
 description: ""
 tags: []
-created: 2026-11-03T13:07:02.846Z
-updated: 2026-12-05T08:03:42.727Z
+created: 2026-11-03T13:07:02.847Z
+updated: 2026-12-07T07:53:50.060Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-dock-alignment-sensor
 ---
 
@@ -135,9 +135,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-dock-alignment-sens
 
 启动打印机，执行一次挂架对位校准，能正常完成却可。  
 ![img_d660e36ef043.jpg](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-dock-alignment-sensor/zh/img_d660e36ef043.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

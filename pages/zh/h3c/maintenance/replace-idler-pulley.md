@@ -4,7 +4,7 @@ title: "拓竹H3C 惰轮组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:48:06.643Z
-updated: 2026-12-05T08:04:04.775Z
+updated: 2026-12-07T07:53:39.583Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-idler-pulley
 ---
 
@@ -153,9 +153,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-idler-pulley
 ## 功能验证
 
 更换惰轮后，请参考 WIKI：[同步带张紧](belt_tension.md)，执行一次 XY 皮带的张紧操作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

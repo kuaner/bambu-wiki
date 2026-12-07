@@ -4,7 +4,7 @@ title: "拓竹H3C 变距电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:47.089Z
-updated: 2026-12-05T04:41:35.777Z
+updated: 2026-12-07T07:53:38.394Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2012-flexfeed-motor
 ---
 
@@ -116,9 +116,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2012-flexfeed-motor
 
 1. 如果是更换配件，设置好打印机后，标定通过即可。
 2. 如果是拆装过配件，执行一次夹持工具，操作完成即可。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

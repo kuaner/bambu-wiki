@@ -4,7 +4,7 @@ title: "拓竹H3C 喷嘴偏移校准传感器更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:42:01.911Z
-updated: 2026-12-05T04:22:57.231Z
+updated: 2026-12-07T07:53:25.386Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-nozzle-offset-calibration-sensor
 ---
 
@@ -76,9 +76,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-nozzle-offset-calib
 
 启动打印机，放置打印板，执行一次喷嘴偏移校准操作，校准结果通过即可。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-nozzle-offset-calibration-sensor/zh/25_______________nozzle_offset_calibration_sensor_replacement_guide_98746780ac.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！
