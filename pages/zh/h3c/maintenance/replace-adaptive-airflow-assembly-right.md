@@ -4,7 +4,7 @@ title: "拓竹H3C 右自适应风道组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:42:32.968Z
-updated: 2026-12-07T07:53:26.664Z
+updated: 2026-12-07T07:53:27.573Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-adaptive-airflow-assembly-right
 ---
 

@@ -4,7 +4,7 @@ title: "A1 mini X轴组件拆装指引"
 description: "提供A1 mini X轴组件的拆解和组装的指引和注意事项。"
 tags: ["a1 mini", "x轴组件"]
 created: 2023-09-12T02:39:04.981Z
-updated: 2026-11-10T08:18:58.491Z
+updated: 2026-12-07T07:40:51.121Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/x-axis
 ---
 
@@ -235,11 +235,3 @@ source: https://wiki.bambulab.com/zh/a1-mini/maintenance/x-axis
 ## 功能检查
 
 确认 X 轴滑块移动顺畅，无异响，防止滑块脱落。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 我们希望能确保您安全有效地进行操作。如果您对本指南描述的过程有任何疑虑或问题，建议您在开始操作前联系我们友好的客户服务团队。
->
-> 我们随时准备为您解答疑问并提供帮助。[点击此处联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/cn/im)

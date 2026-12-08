@@ -4,7 +4,7 @@ title: "P3C 进料待确认状态介绍"
 description: ""
 tags: []
 created: 2026-11-24T14:01:59.438Z
-updated: 2026-11-24T14:02:00.369Z
+updated: 2026-12-07T07:56:06.461Z
 source: https://wiki.bambulab.com/zh/p3c/manual/unconfirmed-load-introduction
 ---
 
@@ -64,9 +64,3 @@ source: https://wiki.bambulab.com/zh/p3c/manual/unconfirmed-load-introduction
 - **AMS 3P 在线时，请勿将外挂耗材直接插入打印头**，以免打印机误识别为 AMS 3P 槽内耗材；此时请通过屏幕 \*\*“外挂进料”\*\*入口进料。
 
 ![p3c__________-image-1.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/unconfirmed-load-introduction/zh/p3c__________-image-1.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

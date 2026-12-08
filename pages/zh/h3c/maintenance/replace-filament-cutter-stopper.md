@@ -4,7 +4,7 @@ title: "拓竹H3C 切料顶杆更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:34.399Z
-updated: 2026-12-07T07:53:29.233Z
+updated: 2026-12-07T07:53:30.150Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-filament-cutter-stopper
 ---
 

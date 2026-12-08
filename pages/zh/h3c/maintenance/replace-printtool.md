@@ -4,7 +4,7 @@ title: "拓竹H3C打印头组件更换指南"
 description: "本文介绍了如何更换打印头组件。"
 tags: []
 created: 2026-11-03T12:36:56.980Z
-updated: 2026-11-25T08:51:10.452Z
+updated: 2026-12-07T07:53:16.076Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-printtool
 ---
 
@@ -29,6 +29,27 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-printtool
 > ![001.jpg](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-printtool/zh/001.jpg)
 
 > 在您对打印机进行维护或故障排查时，请先确认热端和热床的温度，避免在高温状态下操作。如果必须在高温状态下操作，请佩戴好隔热手套，以确保安全有效地执行维护工作。
+
+## 拆装提示
+
+1. 在您准备拧热端螺丝时， 请注意观察螺丝孔边上是否有很靠近的连接线并进行避让，避免损坏线缆导致热端加热异常。![ntc_cable.jpeg](https://wiki.bambulab.com/ams-3h/replacement/ntc_cable.jpeg)
+2. 请勿混装 1.75 mm 线径用热端和 2.85 mm 线径用热端，确保打印头基座和热端的适用线径完全对应，否则会造成如下后果：
+
+- **将 1.75 mm 线径用热端安装到 2.85 mm 线径用基座上**
+
+  - **若使用 2.85 mm 耗材（无法进料）：**  
+    耗材无法通过 1.75 mm 的热端入口，进料受阻并会导致机器报错。
+  - **若使用 1.75 mm 耗材（卡料与切料异常）：**  
+    2.85 mm 基座的内部通道过宽，无法为 1.75 mm 细耗材提供有效导向，容易导致耗材在通道内弯折，引发切刀切不断料、退料卡死或挤出打滑。
+- **将 2.85 mm 线径用热端安装到 1.75 mm 线径用基座上**
+
+  - **装配干涉与进料卡顿：**  
+    2.85 mm 热端自带一段 PTFE 导向管，用于降低 TPU 耗材进料时的摩擦阻力。若保留该管则存在结构干涉无法安装；若强行拆除，会导致挤出阻力过大，以及 TPU 进料卡滞。
+  - **熔融耗材回流导致堵头：**  
+    细耗材进入大内径热端后，四周缝隙过大。熔化的耗材容易顺着缝隙向上溢出，冷却凝固后会彻底堵塞热端。
+  - **出料不稳定与打印瑕疵：**  
+    由于热端内腔过大，挤出和回抽无法精准控制，容易出现打印起始阶段缺料、拉丝、漏料以及模型表面凸起等打印瑕疵。  
+    ![printtool-intro-1.png](https://wiki.bambulab.com/h3c/manual/faq/printtool-intro-1.png)
 
 ## 移除打印头组件
 
@@ -140,9 +161,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-printtool
 ## 功能验证
 
 抓取更换的打印头组件并执行进退料操作，耗材能正常挤出和完成退料动作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

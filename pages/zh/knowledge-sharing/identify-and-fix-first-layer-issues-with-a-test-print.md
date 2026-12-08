@@ -4,7 +4,7 @@ title: "首层测试打印：识别并修复首层问题"
 description: "学习如何识别和修复 3D 打印中的首层问题"
 tags: []
 created: 2025-08-15T04:10:23.640Z
-updated: 2026-08-28T08:40:23.162Z
+updated: 2026-12-07T07:45:18.857Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/identify-and-fix-first-layer-issues-with-a-test-print
 ---
 
@@ -112,9 +112,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/identify-and-fix-first-la
 然后将加热组件翻转，即可看到背面的四颗小螺丝。使用 H1.5 六角扳手按照下图所示的方法重新拧紧它们。  
 ![](https://wiki.bambulab.com/knowledge-sharing/first-layer/four-screws-on-nozzle.png)  
 如果这些螺丝松动，会影响热床探测的精度，从而导致 Z 轴高度测量不准，首层打印质量下降。详细步骤请参考此wiki - [A1系列打印首层打印质量问题及对应方案——首层偏低](../a1-mini/troubleshooting/print-issues-troubleshooting.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

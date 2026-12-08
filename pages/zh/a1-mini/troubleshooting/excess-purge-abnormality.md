@@ -4,7 +4,7 @@ title: "A1 系列吐料异常及解决方案"
 description: "简述 A1 系列打印机将废料吐到挡板上且不能正常弹落的对应方案"
 tags: ["吐料组件", "a1 mini"]
 created: 2023-10-20T07:13:32.714Z
-updated: 2026-11-10T08:19:14.973Z
+updated: 2026-12-07T07:41:05.682Z
 source: https://wiki.bambulab.com/zh/a1-mini/troubleshooting/excess-purge-abnormality
 ---
 
@@ -94,9 +94,3 @@ source: https://wiki.bambulab.com/zh/a1-mini/troubleshooting/excess-purge-abnorm
 如果吐料组件的卡扣断裂，您可以使用 502 胶水粘接卡扣。
 
 ![](https://wiki.bambulab.com/a1m/troubleshooting/excess-purge-abnormality/%E5%90%90%E6%96%99%E7%BB%84%E4%BB%B6%E5%8D%A1%E6%89%A3.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

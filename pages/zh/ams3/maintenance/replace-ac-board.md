@@ -4,7 +4,7 @@ title: "AMS 3H AC 板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:25:23.301Z
-updated: 2026-11-03T13:25:24.371Z
+updated: 2026-12-07T07:53:59.013Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ac-board
 ---
 
@@ -77,9 +77,3 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ac-board
 ## 功能验证
 
 连接打印机，通电并启动 AMS 耗材烘干功能，无相关联的报错。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

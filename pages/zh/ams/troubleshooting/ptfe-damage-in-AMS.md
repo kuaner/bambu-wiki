@@ -4,7 +4,7 @@ title: "AMS 中 PTFE 料管的磨损情况及维护建议"
 description: ""
 tags: ["ams", "ptfe管"]
 created: 2023-11-27T03:04:53.473Z
-updated: 2024-10-10T06:32:33.146Z
+updated: 2026-12-07T02:15:56.235Z
 source: https://wiki.bambulab.com/zh/ams/troubleshooting/ptfe-damage-in-AMS
 ---
 
@@ -14,7 +14,7 @@ PTFE 料管属于打印机的消耗型配件，由于在打印过程中反复进
 
 ### PTFE 料管维护更换周期
 
-在正常使用频率的情况下，应当**每两个月**对PTFE 料管进行更换，以确保在任何使用场景下耗材移动不受阻碍。当使用磨损性较强的耗材（如碳纤维和夜光系列耗材）进行打印时，应当**每个月**或者**料管出现明显磨损时**对PTFE 料管进行检查更换，定期进行维护可确保机器平稳运行，延长 AMS 的使用寿命。
+在正常使用频率的情况下，应当\*\**每两个月***对PTFE 料管进行更换，以确保在任何使用场景下耗材移动不受阻碍。当使用磨损性较强的耗材（如碳纤维和夜光系列耗材）进行打印时，应当***每个月***或者***料管出现明显磨损时*\*\*对PTFE 料管进行检查更换，定期进行维护可确保机器平稳运行，延长 AMS 的使用寿命。
 
 ### 所需的工具及材料
 
@@ -22,11 +22,12 @@ PTFE 料管推荐内径为 2.5 毫米，外径为 4 毫米；其他尺寸的PTFE
 
 对于更换送料器和 AMS 内部的 PTFE 料管，需要准备 2 根 1*95mm 长和两根* 230mm 长的全新 PTFE 料管，您可以从拓竹官方商店购买相关配件：[拓竹3D打印机配件铁氟龙进料管（AMS内部）](https://item.jd.com/10111941327465.html)
 
-![](https://wiki.bambulab.com/ams/ptfe-damage/内部.png)
+![](https://wiki.bambulab.com/ams/ptfe-damage/%E5%86%85%E9%83%A8.png)
 
-对于更换 AMS 出料口连接的 PTFE 料管，您可以访问 [拓竹3D打印机配件铁氟龙进料管（外部）](https://item.jd.com/10111941327460.html#crumb-wrap)页面购买相应配件。
+对于更换 AMS 出料口连接的 PTFE 料管，您可以访问 [拓竹3D打印机配件铁氟龙进料管（外部）](https://item.jd.com/10111941327460.html#crumb-wrap) 页面购买相应配件。
 
-![](https://wiki.bambulab.com/ams/ptfe-damage/外部.png)
+![](https://wiki.bambulab.com/ams/ptfe-damage/%E5%A4%96%E9%83%A8.png)
+
 > ***注意：请确保您购买的配件适用机型与所使用的打印机一致。***
 
 ### 安全提示

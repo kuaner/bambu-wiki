@@ -4,7 +4,7 @@ title: "AMS 3H PTFE 管更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:08:10.801Z
-updated: 2026-12-07T07:53:50.678Z
+updated: 2026-12-07T07:53:51.602Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-ptfe-tube
 ---
 

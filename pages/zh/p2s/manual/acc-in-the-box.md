@@ -4,7 +4,7 @@ title: "P2S 包装清单"
 description: "本文汇总 P2S 多色打印套装\单机版本的包装配件清单"
 tags: []
 created: 2025-10-14T13:15:10.600Z
-updated: 2026-12-03T00:45:54.536Z
+updated: 2026-12-07T07:47:22.856Z
 source: https://wiki.bambulab.com/zh/p2s/manual/acc-in-the-box
 ---
 
@@ -41,9 +41,3 @@ source: https://wiki.bambulab.com/zh/p2s/manual/acc-in-the-box
 | 16-spool-holder-assembly.jpeg | 料盘支架组件 | 组装后安装在打印机背板，用于外挂料盘进料。 |
 | 17-ptfe-tube.jpeg | 铁氟龙料管 | 传导运输耗材。 |
 | 18-dessicant.png | 干燥剂 | 放在 AMS 内，保持内部空气干燥，从而保护耗材免受湿气影响。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

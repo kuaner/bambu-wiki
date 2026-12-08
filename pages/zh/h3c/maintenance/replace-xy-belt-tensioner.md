@@ -4,7 +4,7 @@ title: "拓竹H3C XY 轴皮带张紧器更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:29.635Z
-updated: 2026-12-07T07:53:47.280Z
+updated: 2026-12-07T07:53:48.176Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-xy-belt-tensioner
 ---
 

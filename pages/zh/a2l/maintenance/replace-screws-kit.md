@@ -3,8 +3,8 @@ path: zh/a2l/maintenance/replace-screws-kit
 title: "A2L 螺丝包使用说明"
 description: ""
 tags: []
-created: 2026-06-01T13:18:24.441Z
-updated: 2026-12-07T07:51:26.066Z
+created: 2026-06-01T13:18:24.440Z
+updated: 2026-12-07T07:51:26.095Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-screws-kit
 ---
 

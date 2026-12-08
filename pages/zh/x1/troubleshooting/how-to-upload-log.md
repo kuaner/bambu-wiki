@@ -4,7 +4,7 @@ title: "如何创建工单及上传日志"
 description: "本指南将引导您通过 Bambu Handy 或在 Bambu Lab 官网创建工单及上传日志，以及上传日志常见问题。"
 tags: []
 created: 2024-10-08T04:14:08.421Z
-updated: 2026-11-10T08:47:33.100Z
+updated: 2026-12-07T07:42:39.997Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/how-to-upload-log
 ---
 
@@ -230,9 +230,3 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/how-to-upload-log
 后续您与技术支持人员进行沟通时，如果他们建议您录制视频或上传日志，您可以直接将信息提交至工单内。这些信息对于我们解决问题非常重要，有助于我们更好地诊断和解决您的问题。
 
 **我们理解有时候提供这些信息可能会带来一些不便，但相信通过您的配合，我们定能更高效地解决您的问题。如果您在提供信息的过程中遇到任何困难，也欢迎随时告知我们，我们会尽力提供帮助。**
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

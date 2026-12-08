@@ -4,7 +4,7 @@ title: "H2C 堵塞排查"
 description: "本文介绍如何进行 H2C 堵塞排查"
 tags: []
 created: 2025-11-18T13:15:41.343Z
-updated: 2026-09-08T07:27:12.874Z
+updated: 2026-12-07T07:48:10.515Z
 source: https://wiki.bambulab.com/zh/h2c/troubleshooting/clogging
 ---
 
@@ -207,9 +207,3 @@ source: https://wiki.bambulab.com/zh/h2c/troubleshooting/clogging
 这种情况非常罕见，若发生，建议使用H1.5的螺丝刀，尝试捅出耗材，若不能捅出，请参考 [H2C 从动杆卡料处理指南](dual-extruder-Idlers-clogging.md) 对从动杆出口进行清理。
 
 如果仍然难以完成清理，则可以参考此教程：[H2C 挤出机拆解与安装](../../h2/troubleshooting/extruder-assembly.md)，更换从动杆组件。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

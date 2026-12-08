@@ -4,7 +4,7 @@ title: "AMS 2 Pro 断裂耗材移除与五通组件传感器检查"
 description: "学习如何移除 AMS 2 Pro 中的断裂堵塞耗材并检查五通组件传感器。"
 tags: ["ams-2-pro"]
 created: 2025-07-25T06:19:53.087Z
-updated: 2026-08-26T02:45:40.754Z
+updated: 2026-12-07T07:45:08.904Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/remove-broken-stuck-material
 ---
 
@@ -112,7 +112,3 @@ source: https://wiki.bambulab.com/zh/ams-2-pro/remove-broken-stuck-material
 2. 使用受潮的耗材：耗材中的水分也会导致耗材断裂。务必确保耗材干燥。在干燥环境中存储料盘或启用 AMS 干燥功能。
 3. 错误进退料：手动进退料会导致耗材断裂。请仔细按照 AMS 2 Pro进退料流程操作，避免因错位或用力过猛导致耗材断裂。
 4. 铁氟龙料管磨损或损坏：长期使用会导致铁氟龙料管磨损，使耗材更容易内部断裂。一旦发现料管异常，请立即更换。您可从[京东](https://item.jd.com/10069072081747.html)、[天猫](https://detail.tmall.com/item.htm?abbucket=16&id=694059763089&pisk=gVtq7R2BZmn4D51Ao3saTPvkSlsADGlCIh11IdvGhsfmWqKN7pOoHApG1hSwwQbMci9Xa1R6KEOfcNiM4O6QnOqco7blL97M119bHUdBKotjkGZNDGIiOXiIAxpAXGcF2qgUMaXGpcZciZjAqg91xViIAKpzhtDBEDt6BBlfnPqMsZbuEO1uo5bMsgmlI_qcIojGZY5RZt4corqlq9WQnGXgoTvldtP0SsjgE0fRIGfMsGDPq_Big5_G8uWOoYxSjS9-SYbPtKfzjkyd3Z4D3PZab1WcuKdFaa_W4t7VtNcrXu-DNdxXDa34oGpW8C8MtbafieWeawTqToReMOvNIIoLL_x2Q37vPS4cLi5V-nAupv9FSU-PcncTJL9PiwSWP4hf5iR2J6QmybdwUsOM0aVqN1TBFnbytbZy6N8McgxmZDSPm5BloBt9u54NoTBPOYkP7bvQ-YY5-hzTWZNRU6MmnPUOoTBPOYkzWPQjyT5Inxf..&rn=929c91d567831d36c7081d406c033d10&spm=a1z10.3-b-s.w4011-25177047232.212.f2a13c0eAe9bfv)购买替换件。
-
-## 结束语
-
-> 我们希望本指南能帮助您解决问题。如果您对本文中描述的过程有任何疑虑或疑问，您可以联系我们的客户服务团队。我们随时准备为您提供帮助并回答您的任何问题。[点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)。我们将为您提供及时回复与所需支持。

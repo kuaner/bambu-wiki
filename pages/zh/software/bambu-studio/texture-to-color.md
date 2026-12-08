@@ -4,7 +4,7 @@ title: "纹理转涂色"
 description: "本文介绍如何在 Bambu Studio 中应用纹理转涂色功能，将带有纹理贴图的模型转换为多色模型。"
 tags: ["bambu studio"]
 created: 2026-08-31T07:05:15.055Z
-updated: 2026-11-03T12:53:00.888Z
+updated: 2026-12-07T07:51:54.616Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/texture-to-color
 ---
 
@@ -170,9 +170,3 @@ Bambu Studio 在导入带有纹理贴图的模型后，会自动弹出 **纹理�
 随后可根据模型的实际情况调整打印参数，完成后即可进行切片与打印。
 
 ![](https://wiki.bambulab.com/software/bambu-studio/texture%E2%80%91to%E2%80%91color/v2-9/slice-result.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "拓竹H3C LED灯条及导光板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:25.045Z
-updated: 2026-12-07T07:53:28.435Z
+updated: 2026-12-07T07:53:29.332Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-top-chamber-led-right
 ---
 

@@ -4,7 +4,7 @@ title: "快拆锁扣组件拆装指引（激光&刀切模板）"
 description: "本文介绍如何拆装40W激光模组的快拆锁扣组件"
 tags: ["h2d"]
 created: 2025-10-23T04:03:22.843Z
-updated: 2026-08-28T06:30:01.684Z
+updated: 2026-12-07T07:47:36.996Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-quick-release-lever-unit-for-40w-laser-module
 ---
 
@@ -67,9 +67,3 @@ H2.0 内六角扳手
 将激光模组沿槽向下滑入工具头，确保激光模组的"Click"标识对齐工具头的刻度线，然后向下锁紧快拆锁扣固定。  
 ![装2.png](https://wiki.bambulab.com/h2/maintenance/replace-quick-release-lever-unit-for-40w-laser-module/%E8%A3%852.png)  
 用手上推激光模组，若无明显移动，则安装成功；若有明显松动，则安装不到位，可能是未拧紧螺丝；若无法按压锁扣，则螺丝被过度拧紧。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

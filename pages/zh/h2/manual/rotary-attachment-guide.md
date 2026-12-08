@@ -4,7 +4,7 @@ title: "H2 系列激光旋转轴加工指南"
 description: "本文介绍了如何使用激光旋转轴加工功能"
 tags: []
 created: 2026-01-22T02:30:28.157Z
-updated: 2026-11-05T03:59:59.892Z
+updated: 2026-12-07T07:49:07.896Z
 source: https://wiki.bambulab.com/zh/h2/manual/rotary-attachment-guide
 ---
 
@@ -338,9 +338,3 @@ source: https://wiki.bambulab.com/zh/h2/manual/rotary-attachment-guide
 2. 如果加工件带有不可拆卸把手，检查把手在加工过程中是否与激光模组发生碰撞；
 3. 使用卡爪固定加工件时，检查卡爪是否将加工件顶紧，确认加工件转动时无摇晃、位移情况；
 4. 确认加工环境周边无明显震动的设备。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

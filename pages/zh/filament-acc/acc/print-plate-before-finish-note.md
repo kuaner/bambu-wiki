@@ -4,7 +4,7 @@ title: "打印板使用前后注意事项"
 description: ""
 tags: ["打印前", "打印板", "注意事项", "打印后"]
 created: 2023-09-15T09:58:55.648Z
-updated: 2026-08-28T08:25:54.126Z
+updated: 2026-12-07T07:40:54.056Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/print-plate-before-finish-note
 ---
 
@@ -46,9 +46,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/print-plate-before-finish-
 打印完成后，需等待打印板完全冷却后再取下模型，通常轻轻弯折打印板即可使模型自然脱落。  
 如果模型粘附较紧，可以用刮刀辅助取下；对于TPU材质的柔性模型，可在打印板表面滴加几滴酒精以帮助脱模。  
 取下模型后，清理打印板外圈残留的标定线，并将打印板放回原位，以便下次使用。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

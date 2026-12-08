@@ -4,7 +4,7 @@ title: "拓竹H3C 左辅助部件冷却风扇风道更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:42:21.766Z
-updated: 2026-12-07T07:53:25.835Z
+updated: 2026-12-07T07:53:26.731Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-auxiliary-part-cooling-fan-duct-left
 ---
 

@@ -4,7 +4,7 @@ title: "Bambu Studio 特殊切片模式"
 description: "本文介绍了 Bambu Studio 特殊模式中的切片模式"
 tags: []
 created: 2025-06-05T03:09:49.424Z
-updated: 2025-08-05T05:53:53.078Z
+updated: 2026-12-07T07:44:39.981Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/special-slicing-modes
 ---
 
@@ -59,11 +59,3 @@ Bambu Studio 中的特殊切片模式决定了切片器在生成 G 代码之前�
 
 ![](https://wiki.bambulab.com/software/bambu-studio/slicing-mode/侧面洞孔.png)
 > 使用此功能时需注意：自动修复可能导致模型某些结构被封闭，进而影响其设计功能特性。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！
->
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn)；点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)。

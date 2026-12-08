@@ -4,7 +4,7 @@ title: "A2L 打印后刀切"
 description: "本文介绍如何使用 A2L 刀切模组对打印后的纸张进行刀切加工。"
 tags: ["a2l"]
 created: 2026-08-18T00:30:05.656Z
-updated: 2026-10-26T02:47:48.752Z
+updated: 2026-12-07T07:51:52.648Z
 source: https://wiki.bambulab.com/zh/a2l/manual/post-printing-cutting
 ---
 
@@ -172,9 +172,3 @@ source: https://wiki.bambulab.com/zh/a2l/manual/post-printing-cutting
 
 - **调整刀切压力**：参考步骤 [3.3 调整刀切参数](#parameter)，适当增加刀切压力。
 - **检查刀尖磨损**：刀尖随着使用次数增加会逐渐磨损变钝，从而降低切割能力。若检查发现磨损明显，建议[更换精细尖刀](../../h2/maintenance/replace-fine-point-blade.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换 P1 热端组件及其相关组件"
 description: "本文将介绍如何更换热敏电阻、陶瓷加热器、热端风扇、硅胶套、喷嘴。"
 tags: ["热端组件", "p1"]
 created: 2022-12-01T14:58:41.461Z
-updated: 2026-08-28T08:23:50.296Z
+updated: 2026-12-07T07:39:58.945Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/complete-hot-end-assembly
 ---
 
@@ -131,9 +131,3 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/complete-hot-end-assembly
 如果通过，则说明操作成功。
 
 ![calibration_zh_r1.jpg](https://wiki.bambulab.com/p1/maintenance/hotend-assembly/calibration_zh_r1.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

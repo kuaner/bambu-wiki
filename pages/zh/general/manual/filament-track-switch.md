@@ -4,7 +4,7 @@ title: "X2D 耗材变轨器使用指南"
 description: "本指南涵盖耗材变轨器的详细介绍，以及 X2D 搭配耗材变轨器进行打印的具体操作步骤。"
 tags: []
 created: 2026-03-16T02:50:15.541Z
-updated: 2026-09-28T02:36:21.797Z
+updated: 2026-12-07T07:49:19.221Z
 source: https://wiki.bambulab.com/zh/general/manual/filament-track-switch
 ---
 
@@ -336,9 +336,3 @@ source: https://wiki.bambulab.com/zh/general/manual/filament-track-switch
 目前打印机安装耗材变轨器后，将**无法执行高精度喷嘴偏移校准操作**。如需执行该校准，必须先拆除变轨器，恢复设备未接入变轨器的状态。
 
 后续我们将通过功能更新优化解决该问题。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

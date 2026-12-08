@@ -4,7 +4,7 @@ title: "Bambu Studio 对象列表顺序对切片的影响"
 description: "本文将详细说明在 Bambu Studio 里，对象列表的排列顺序会对切片逻辑与打印结果带来哪些影响。"
 tags: []
 created: 2026-02-09T04:00:03.366Z
-updated: 2026-08-28T06:36:47.889Z
+updated: 2026-12-07T07:49:11.224Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/object-list-order-explanation
 ---
 
@@ -71,9 +71,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/object-list-order-exp
 随后打印圆柱，最后打印小船模型：
 
 ![](https://wiki.bambulab.com/software/bambu-studio/object-list-order-explanation/4.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

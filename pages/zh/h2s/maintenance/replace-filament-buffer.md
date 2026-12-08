@@ -4,7 +4,7 @@ title: "更换 H2S 缓冲器及连接线"
 description: "本文介绍了如何更换 H2S 缓冲器及连接线"
 tags: []
 created: 2025-08-26T06:45:04.455Z
-updated: 2026-08-28T08:41:22.806Z
+updated: 2026-12-08T11:46:47.510Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 ---
 
@@ -16,7 +16,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 
 1. 缓冲器 \* 1
 2. BT3x8 螺丝 \* 4  
-   ![dsc04123_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/dsc04123_compressed.jpg)
+   ![dsc04123_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/dsc04123_compressed.jpg)
 
 ## 何时更换
 
@@ -66,11 +66,11 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 
 - 按下打印机背面的气动接头，将 PTFE 管和缓冲器断开连接。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/pixpin_2025-08-14_13-24-00.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/pixpin_2025-08-14_13-24-00.png)
 
 - 将缓冲滑块推到最右侧，然后按住气动接头，依次将两根与工具头连接的 PTFE 管与缓冲器断开连接；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/pixpin_2025-08-14_12-31-29.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/pixpin_2025-08-14_12-31-29.png)
 
 > 注意：如果是激光版打印机，还需断开气管。按压内置气泵的气动接头，即可抽出气管。  
 > ![移除气管.png](https://wiki.bambulab.com/h2/maintenance/replace-filament-buffer/%E7%A7%BB%E9%99%A4%E6%B0%94%E7%AE%A1.png)
@@ -81,7 +81,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 
 > 当移除固定螺丝后，请用手拿住缓冲器，避免缓冲器掉下。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/dsc04104_compressed.jpg)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/dsc04104_compressed.jpg)
 
 ### 步骤 5：断开缓冲器线缆
 
@@ -106,7 +106,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 > 注意下图中标注的红色梯形磁铁的安装方向。另外建议可以用 H2.0 内六角扳手辅助安装，安装方式参考下图。  
 > ![安装磁铁.jpg](https://wiki.bambulab.com/h2/maintenance/replace-filament-buffer/%E5%AE%89%E8%A3%85%E7%A3%81%E9%93%81.jpg)  
 > 下图是正确安装后的示意图。  
-> ![安装磁铁_正确实例.jpg](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/d123.jpg)  
+> ![安装磁铁_正确实例.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/d123.jpg)  
 > 然后请重新把卸除的三颗螺丝重新安装上去。
 
 - 如果是激光版本，还需连接气管；
@@ -121,7 +121,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 
 使用 H2.0 内六角扳手拧紧背板的四颗固定螺丝（BT3×8）。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/dsc04104_compressed.jpg)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/dsc04104_compressed.jpg)
 
 ### 步骤 3：连接 PTFE 管
 
@@ -131,7 +131,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 
 - 将打印机背面的 PTFE 管与缓冲器连接。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/pixpin_2025-08-14_13-24-00.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/pixpin_2025-08-14_13-24-00.png)
 
 ### 步骤 4：装回 AP 板盖
 
@@ -198,7 +198,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 
 - 然后将缓冲器连接线的另外一端与 MC 板连接。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-filament-buffer/dsc03861003.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-filament-buffer/dsc03861003.png)
 
 ### 步骤 2：安装废料滑梯
 
@@ -247,9 +247,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 否则，请检查缓冲器的连接线与 PTFE 管是否连接正确，然后重试。
 
 如果问题仍然存在，请联系 Bambu Lab 技术支持寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

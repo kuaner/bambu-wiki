@@ -4,7 +4,7 @@ title: "拓竹工作站开箱安装指南"
 description: ""
 tags: []
 created: 2026-11-24T14:02:31.982Z
-updated: 2026-11-30T04:16:53.960Z
+updated: 2026-12-07T07:56:10.281Z
 source: https://wiki.bambulab.com/zh/p3c/manual/bambu-station-installation-guide
 ---
 
@@ -419,9 +419,3 @@ source: https://wiki.bambulab.com/zh/p3c/manual/bambu-station-installation-guide
 ## 打印废料滑梯模型
 
 请前往 [MakerWorld](https://makerworld.com.cn) 或 Bambu Handy，在 Bambu Lab 官方账号内搜索「拓竹工作站废料滑梯」，打印适配的模型并安装使用，详细的安装方法请前往“[拓竹工作站废料滑梯模型安装指南”](../../bambu-station/manual/p3c-purge-chute-guide.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

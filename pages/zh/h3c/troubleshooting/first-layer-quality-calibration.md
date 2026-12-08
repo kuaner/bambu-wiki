@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 首层打印质量改善"
 description: ""
 tags: []
 created: 2026-11-03T12:19:39.862Z
-updated: 2026-12-04T03:29:48.389Z
+updated: 2026-12-08T08:09:07.191Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-calibration
 ---
 
@@ -26,33 +26,13 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-cal
 
 ![imagepng](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/image_10.png)
 
-## 打印验证
+## 检查打印结果
 
-### 建立首层模型
+根据模型的首层打印结果，判断不良原因是热端与热床垂向距离过远或过近，或打印板表面存在脏污。
 
-在切片软件中添加方块。
+1. 热端与热床距离过近
 
-![PixPin20260714170511jpg](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/pixpin_2026-07-14_17-05-11.jpg)
-
-更改模型大小至 330 × 320 mm，P3C 请更改至 256 × 256 mm。
-
-![imagepng](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/image_2.png)
-
-缩小 Z 方向高度为 0.2mm 首层层高，发起打印。
-
-> **⚠️ 注意**：请仔细观察打印过程，若出现因热端与热床接触导致打印板划伤，应立即断电。
-
-|  |  |
-| --- | --- |
-| imagepng | imagepng |
-
-### 检查打印结果
-
-根据首层打印结果，判断不良原因是热端与热床垂向距离过远或过近，或打印板表面存在脏污。
-
-1. 热端与热床过近
-
-首层出现大面积的堆料、褶皱，需**检查零件安装，打印板下是否存在异物，排除异常情况后**进行一次**自动热床调平**。
+模型的首层出现大面积的堆料、褶皱，需**检查零件安装，打印板下是否存在异物，排除异常情况后**进行一次**自动热床调平**。
 
 ![imagepng](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/image_8.png)
 
@@ -60,7 +40,7 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-cal
 
 2. 热端与热床距离过远
 
-首层出现大面积的稀疏线条，严重情况下甚至出现缺料，需**清洗打印板并完成自动热床调平**。
+模型的首层出现大面积的稀疏线条，严重情况下甚至出现缺料，需**清洗打印板并完成自动热床调平**。
 
 |  |  |
 | --- | --- |
@@ -108,7 +88,7 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-cal
 
 ### 检查打印板
 
-确保打印板和热床磁贴之间没有异物或耗材碎屑，否则也可能导致局部过高。
+确保打印板和热床磁贴之间没有异物或耗材碎屑，否则也可能导致局部首层过低。
 
 ![imagepng](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/image_12.png)
 
@@ -130,8 +110,18 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-cal
 
 - 然后重新打印测试模型，直到首层质量符合预期。
 
-## 结束语
+### 建立首层模型
 
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！
+在切片软件中添加方块。
+
+![PixPin20260714170511jpg](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/pixpin_2026-07-14_17-05-11.jpg)
+
+更改模型大小至 330 × 320 mm，P3C 请更改至 256 × 256 mm。
+
+![imagepng](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/image_2.png)
+
+缩小 Z 方向高度为 0.2mm 首层层高，发起打印，进行测试。
+
+> **⚠️ 注意**：请仔细观察打印过程，若出现因热端与热床接触导致打印板划伤，应立即断电。
+
+![imagepng](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/first-layer-quality-calibration/zh/image_6.png)

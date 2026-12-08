@@ -4,7 +4,7 @@ title: "拓竹H3C USB 接口板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:39:06.852Z
-updated: 2026-12-07T07:53:17.743Z
+updated: 2026-12-07T07:53:18.651Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-usb-port-board
 ---
 

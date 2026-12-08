@@ -4,7 +4,7 @@ title: "拓竹H3C X轴组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:43.348Z
-updated: 2026-12-07T07:53:47.720Z
+updated: 2026-12-07T07:53:48.645Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-x-axis-assembly
 ---
 

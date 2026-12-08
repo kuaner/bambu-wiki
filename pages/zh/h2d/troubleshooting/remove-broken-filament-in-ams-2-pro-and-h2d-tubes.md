@@ -4,7 +4,7 @@ title: "AMS 2 Pro 与 H2D 料管中断裂耗材的移除 "
 description: "学习如何从 AMS 2 Pro 和 H2D 的料管中安全移除断裂耗材。"
 tags: ["ams 2 pro", "h2d"]
 created: 2025-07-31T10:26:17.256Z
-updated: 2026-10-08T10:20:18.479Z
+updated: 2026-12-07T07:45:11.232Z
 source: https://wiki.bambulab.com/zh/h2d/troubleshooting/remove-broken-filament-in-ams-2-pro-and-h2d-tubes
 ---
 
@@ -157,7 +157,3 @@ source: https://wiki.bambulab.com/zh/h2d/troubleshooting/remove-broken-filament-
 2. **耗材受潮**：潮湿的耗材更容易断裂。保持料盘干燥或启用 AMS 干燥功能。
 3. **手动进料/退料**：操作不当也会导致耗材断裂。请始终通过打印机屏幕进行进退料操作。
 4. **铁氟龙料管损坏**：磨损的料管会增加耗材断裂的风险。如果发现有磨损迹象，请及时更换。您可从[京东](https://item.jd.com/10069072081747.html)、[天猫](https://detail.tmall.com/item.htm?abbucket=16&id=694059763089&pisk=gVtq7R2BZmn4D51Ao3saTPvkSlsADGlCIh11IdvGhsfmWqKN7pOoHApG1hSwwQbMci9Xa1R6KEOfcNiM4O6QnOqco7blL97M119bHUdBKotjkGZNDGIiOXiIAxpAXGcF2qgUMaXGpcZciZjAqg91xViIAKpzhtDBEDt6BBlfnPqMsZbuEO1uo5bMsgmlI_qcIojGZY5RZt4corqlq9WQnGXgoTvldtP0SsjgE0fRIGfMsGDPq_Big5_G8uWOoYxSjS9-SYbPtKfzjkyd3Z4D3PZab1WcuKdFaa_W4t7VtNcrXu-DNdxXDa34oGpW8C8MtbafieWeawTqToReMOvNIIoLL_x2Q37vPS4cLi5V-nAupv9FSU-PcncTJL9PiwSWP4hf5iR2J6QmybdwUsOM0aVqN1TBFnbytbZy6N8McgxmZDSPm5BloBt9u54NoTBPOYkP7bvQ-YY5-hzTWZNRU6MmnPUOoTBPOYkzWPQjyT5Inxf..&rn=929c91d567831d36c7081d406c033d10&spm=a1z10.3-b-s.w4011-25177047232.212.f2a13c0eAe9bfv)购买替换件。
-
-## 结束语
-
-> 我们希望本指南能帮助您解决问题。如果您对本文中描述的过程有任何疑虑或疑问，您可以联系我们的客户服务团队。我们随时准备为您提供帮助并回答您的任何问题。[点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)。我们将为您提供及时回复与所需支持。

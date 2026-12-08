@@ -4,7 +4,7 @@ title: "更换 H2C TH 板"
 description: "本文介绍了如何更换 H2C TH 板"
 tags: []
 created: 2025-11-18T13:15:21.116Z
-updated: 2026-08-28T06:32:04.910Z
+updated: 2026-12-08T11:46:29.731Z
 source: https://wiki.bambulab.com/zh/h2c/maintenance/replace-th-board
 ---
 
@@ -166,7 +166,7 @@ TH 板和挤出接口板安装在工具头背面，TH 板和挤出接口板之�
 |  |  |
 
 解开拖链上的两个卡扣（分别安装在第 8 和第 18 节拖链上 —— 从工具头一侧开始数）；  
-![remove-buckle.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-usb-c-cable/remove-buckle.webp)
+![remove-buckle.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-usb-c-cable/remove-buckle.webp)
 
 |  |  |
 | --- | --- |
@@ -174,7 +174,7 @@ TH 板和挤出接口板安装在工具头背面，TH 板和挤出接口板之�
 
 将拖链与打印机上盖断开连接，将 MC-TH 线从拖链中取出；
 
-![remove-cable-chain-from-frame.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-usb-c-cable/remove-cable-chain-from-frame.webp)
+![remove-cable-chain-from-frame.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-usb-c-cable/remove-cable-chain-from-frame.webp)
 
 ![](https://wiki.bambulab.com/h2/maintenance/replace-h2d-th-board/img_v3_02ip_5131aea0-da53-4529-80ab-71c81d16ed8g.jpg)
 
@@ -206,7 +206,7 @@ TH 板和挤出接口板安装在工具头背面，TH 板和挤出接口板之�
 
 1. 将新的 TH 板与 MC-TH 转接线连接，并将线缆扣入拖链中，然后将拖链与上盖连接；
 
-![install-cable-chain.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-usb-c-cable/install-cable-chain.webp)
+![install-cable-chain.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-usb-c-cable/install-cable-chain.webp)
 
 > 📌 温馨提示：MC-TH 电源通讯转接线有两种版本，请根据您收到的实际版本参考下方示意图进行连接。
 
@@ -241,7 +241,7 @@ TH 板和挤出接口板安装在工具头背面，TH 板和挤出接口板之�
 | --- | --- |
 |  |  |
 
-![cable-chain-buckle.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-usb-c-cable/cable-chain-buckle.webp)
+![cable-chain-buckle.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-usb-c-cable/cable-chain-buckle.webp)
 
 - 将 TH 板对准工具头上的螺丝孔位，使用 H2.0 内六角扳手拧紧两颗固定螺丝（BT2.6x8）。
 
@@ -400,9 +400,3 @@ TH 板和挤出接口板安装在工具头背面，TH 板和挤出接口板之�
 **位置示意图：**
 
 ![](https://wiki.bambulab.com/h2/maintenance/replace-h2d-th-board/image-6.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

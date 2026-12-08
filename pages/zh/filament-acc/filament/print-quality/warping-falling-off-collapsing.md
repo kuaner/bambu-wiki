@@ -4,7 +4,7 @@ title: "模型翘边、脱落或倒塌"
 description: ""
 tags: ["打印质量", "翘边", "脱落", "倒塌"]
 created: 2023-12-10T05:42:42.482Z
-updated: 2026-11-24T09:47:22.043Z
+updated: 2026-12-07T07:41:16.726Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/warping-falling-off-collapsing
 ---
 
@@ -303,11 +303,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/warping
 - [纹理 PEI 板清洁指南](../../acc/pei-plate-clean-guide.md)
 - [如何使用 Bambu Lab 胶水](../../../general/how-to-use-bbl-liquid-glue.md)
 - [P2S / X2D 模型翘曲问题改善指南](../../../x2d/troubleshooting/preventing-warping-p2s-x2d.md)
-
-  
-
-## 结束语
-
-> 我们希望本指南能为您提供清晰实用的帮助。  
-> 如果问题仍未解决，请提交[支持工单](https://bambulab.com/en/my/support/tickets/create)，并附上您近期的打印机日志以及其他图片或详细信息。我们的技术团队将审核您的请求并提供详细的协助。  
-> 您也可以访问 [Bambu AI](https://support.bambulab.com/en?from=6&lang=en-us)，它可以即时回答常见问题并为您提供操作指导。

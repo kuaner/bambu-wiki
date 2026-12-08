@@ -4,7 +4,7 @@ title: "R1 滚轮送料加工指南"
 description: "本文介绍了如何进行 R1 滚轮送料加工"
 tags: []
 created: 2026-09-22T12:48:37.324Z
-updated: 2026-09-22T12:48:38.591Z
+updated: 2026-12-07T07:52:03.846Z
 source: https://wiki.bambulab.com/zh/r1/manual/auto-passthrough-guide
 ---
 
@@ -243,9 +243,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/auto-passthrough-guide
 
 - 将 Suite 和固件更新至最新版本；
 - 若问题仍未解决，请检查加工材料是否满足上述材料要求与范围限制。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

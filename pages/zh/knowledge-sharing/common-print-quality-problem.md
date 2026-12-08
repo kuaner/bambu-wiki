@@ -4,7 +4,7 @@ title: "常见打印质量问题和解决办法"
 description: ""
 tags: ["打印质量", "翘边", "拉丝", "漏料", "首层不粘"]
 created: 2023-03-26T06:01:12.450Z
-updated: 2026-10-14T03:01:26.196Z
+updated: 2026-12-07T07:40:14.372Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-problem
 ---
 
@@ -425,9 +425,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-prob
 \*\*3. 挤出问题：\*\*如果已有一段时间未进行挤出机维护，挤出机齿轮可能无法顺畅旋转，耗材残渣也可能会沉积在挤出机齿轮上，导致挤出机对耗材的抓力降低而出现挤出不足的问题。
 
 建议在进行任何校准前先清洁挤出机。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

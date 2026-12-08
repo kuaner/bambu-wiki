@@ -4,7 +4,7 @@ title: "AMS HT 开箱指南"
 description: ""
 tags: []
 created: 2025-03-26T07:32:49.491Z
-updated: 2026-11-03T02:47:15.485Z
+updated: 2026-12-07T07:43:42.677Z
 source: https://wiki.bambulab.com/zh/ams-ht/manual/unboxing-and-setup
 ---
 
@@ -84,9 +84,3 @@ source: https://wiki.bambulab.com/zh/ams-ht/manual/unboxing-and-setup
 
 开启打印机，可在“耗材”界面查看打印机与 AMS HT的连接。  
 ![中](https://wiki.bambulab.com/ams-ht/manual/image-27.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

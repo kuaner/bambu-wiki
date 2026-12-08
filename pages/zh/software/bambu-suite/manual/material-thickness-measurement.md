@@ -4,7 +4,7 @@ title: "材料厚度测量"
 description: ""
 tags: []
 created: 2025-03-25T11:09:54.194Z
-updated: 2026-08-28T08:33:59.519Z
+updated: 2026-12-07T07:43:32.725Z
 source: https://wiki.bambulab.com/zh/software/bambu-suite/manual/material-thickness-measurement
 ---
 
@@ -166,9 +166,3 @@ Bambu Suite 提供了两种自动测量材料厚度方式：自动测量和手�
 2. 然后再用游标卡尺测量无法通过打印机自动测厚的材料，把测量值+ΔT输入到软件的“厚度”一栏中，再开始制作加工。
 
 ![](https://wiki.bambulab.com/h2/manual/thickness-measurement/zh1/image-16.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

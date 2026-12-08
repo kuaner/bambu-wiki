@@ -4,7 +4,7 @@ title: "P2S 首次打印"
 description: "本文介绍了 P2S 套装版及单机版的首次打印方法。引导您使用 AMS 2 Pro 或外挂料盘装载耗材并完成进料，通过打印机屏幕、Bambu Handy 和 Bambu Studio 软件发起打印任务。"
 tags: ["p2s"]
 created: 2025-10-14T13:53:43.380Z
-updated: 2026-08-28T06:29:33.428Z
+updated: 2026-12-07T07:47:26.548Z
 source: https://wiki.bambulab.com/zh/p2s/manual/first-print
 ---
 
@@ -195,9 +195,3 @@ source: https://wiki.bambulab.com/zh/p2s/manual/first-print
 
 > 如使用 P2S Combo，可将外挂料盘耗材退到缓冲器以外，无需完全拉出，便于下次继续使用。  
 > ![29-unload-out-of-buffer-v2.jpg](https://public-cdn.bblmw.com/wiki/new/p2s/manual/first-print/29-unload-out-of-buffer-v2.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

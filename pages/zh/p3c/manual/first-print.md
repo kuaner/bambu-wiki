@@ -4,7 +4,7 @@ title: "P3C 首次打印"
 description: "本文介绍 P3C 首次打印流程，包括进料、发起打印、退料及常见进料问题。"
 tags: []
 created: 2026-11-24T14:02:07.932Z
-updated: 2026-11-27T07:17:33.356Z
+updated: 2026-12-07T07:56:07.757Z
 source: https://wiki.bambulab.com/zh/p3c/manual/first-print
 ---
 
@@ -199,9 +199,3 @@ source: https://wiki.bambulab.com/zh/p3c/manual/first-print
   - 系统为了确保进料万无一失，打印前可能会有提示确保正确进料，忽略对应提示即可。
 
 详细手动进料指引，请参见 [AMS 3P 进料](#ams-3p-%E8%BF%9B%E6%96%99)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

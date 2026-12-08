@@ -4,7 +4,7 @@ title: "AMS HT 指示灯状态解析"
 description: "本文介绍了不同指示灯对应的 AMS HT 工作状态"
 tags: ["ams ht"]
 created: 2026-02-11T07:31:25.361Z
-updated: 2026-02-12T07:59:27.395Z
+updated: 2026-12-07T07:49:11.416Z
 source: https://wiki.bambulab.com/zh/ams-ht/maintenance/led-status
 ---
 
@@ -28,9 +28,3 @@ source: https://wiki.bambulab.com/zh/ams-ht/maintenance/led-status
 | 3 | 白灯常亮 | 该槽位正在进行预上料、读取 RFID 或者正常打印过程中（包含进退料） |  |
 | 4 | 白灯熄灭 | 1. 息屏后 15 分钟内该槽无预上料、读取 RFID 或打印（进退料）动作，白灯熄灭；  2. 在预上料或者读取 RFID 时白灯会再次点亮，动作结束 10 秒后白灯熄灭；  3. AMS 上电初始化结束后，20 分钟内无预上料、读取 RFID 或打印（进退料）动作，白灯熄灭。 |  |
 | 5 | 白灯呼吸 | 正常烘干状态 |  |
-
-## 结束语
-
-> 我们希望本指南可以为您提供清晰实用的帮助。  
-> 如果问题仍未解决，请提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)并附上您近期的打印机日志，以及相关的照片或其他详细信息，我们的技术团队将随时为您答疑解惑并提供支持。  
-> 您也可以访问 [Bambu AI](https://support.bambulab.cn/cn)，它能够即时解答常见问题，并为您提供操作指导。

@@ -4,7 +4,7 @@ title: "AMS 3H 定期维护指南"
 description: ""
 tags: []
 created: 2026-11-03T12:49:32.274Z
-updated: 2026-11-18T02:27:59.999Z
+updated: 2026-12-07T07:53:43.048Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/ams_3h
 ---
 
@@ -94,9 +94,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/ams_3h
 
 随着时间推移，料管在耗材通过时可能会出现磨损，这会导致送料出现故障或耗材堵塞在料管中，需定期检查是否有磨损迹象,并根据需要更换,确保送料顺畅。请按照原装长度裁剪料管,过长或者过短都可能影响打印。  
 料管拆装可参考[Wiki](replace-ptfe-tube.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

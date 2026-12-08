@@ -4,7 +4,7 @@ title: "耗材管理"
 description: "本文介绍了如何使用 Bambu Studio 的耗材管理功能，包括如何添加、编辑、删除耗材信息，查询与更新耗材剩余重量，及云端同步至 Bambu Handy 耗材库等功能。"
 tags: []
 created: 2026-06-12T04:22:07.206Z
-updated: 2026-08-28T06:47:19.008Z
+updated: 2026-12-07T07:51:33.692Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/filament-manager
 ---
 
@@ -178,9 +178,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/filament-manager
 - [创建自定义耗材配置文件](../../bambu-studio/create-filament.md)
 
 ---
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

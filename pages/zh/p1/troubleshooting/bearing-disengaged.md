@@ -4,7 +4,7 @@ title: "X/P 系列 Z 轴直线轴承脱出处理指南"
 description: ""
 tags: []
 created: 2025-05-08T12:11:12.149Z
-updated: 2026-08-28T08:38:32.695Z
+updated: 2026-12-07T07:44:33.310Z
 source: https://wiki.bambulab.com/zh/p1/troubleshooting/bearing-disengaged
 ---
 
@@ -128,9 +128,3 @@ Z 轴直线轴承脱出可能是以下问题导致：
 轴承凸起通常是由于光轴底部的三个孔中存在异物，例如废料，导致轴承受到挤压而凸出。如果这些孔中有任何异物，请确保彻底清理干净，否则故障可能会再次发生。
 
 ![](https://wiki.bambulab.com/x1/troubleshooting/hmscode/mc-assets/500px-clean-the-chamber-botton-holes.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

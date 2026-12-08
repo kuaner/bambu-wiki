@@ -4,7 +4,7 @@ title: "显存不足的可能原因及解法"
 description: ""
 tags: []
 created: 2026-11-26T14:02:06.024Z
-updated: 2026-11-26T14:02:07.223Z
+updated: 2026-12-07T07:56:56.254Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/insufficient-video-memory
 ---
 
@@ -73,9 +73,3 @@ GPU 计算加速可提升点云融合等处理任务的速度，但也会占用�
 | RTX A2000 | 8 GB |
 
 此外，我们也测试了部分低于最低显卡配置要求的设备（如搭载GTX 1650 Ti 4GB、RTX 3050 4 GB显卡的电脑），在测试中仍获得了较为流畅的扫描体验。但实际表现可能因硬件配置、扫描场景及点云数据规模而有所差异，无法保证所有低于最低配置要求的设备均能获得相同体验。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

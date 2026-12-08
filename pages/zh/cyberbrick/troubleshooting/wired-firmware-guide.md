@@ -4,7 +4,7 @@ title: "CyberBrick USB 升级工具指南"
 description: "本文将详细讲述如何使用CyberBrick USB 升级工具。"
 tags: []
 created: 2025-07-17T12:49:41.230Z
-updated: 2026-09-23T04:30:16.815Z
+updated: 2026-12-07T07:45:07.253Z
 source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/wired-firmware-guide
 ---
 
@@ -43,9 +43,3 @@ source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/wired-firmware-g
 5. 选择新出现的 COM 端口，然后点击下方对应的固件刷新按钮（遥控套件选择“RC framework 升级”，延时摄影套件选择“延时摄影套件升级”，清除 PIN 码选择“恢复出厂设置”）。等待固件刷新完成。
 6. 如果接入Type-C数据线后，检索不到COM 端口，请检查并更换数据线。
 7. 如果刷入失败，请按上述步骤重试或联系客户服务团队。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

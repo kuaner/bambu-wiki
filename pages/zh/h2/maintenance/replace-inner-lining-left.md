@@ -4,7 +4,7 @@ title: "更换 H2 系列左内衬"
 description: "本文将详细为您介绍 H2 系列更换左内衬的详细步骤和注意事项。"
 tags: ["h2"]
 created: 2026-01-08T08:44:37.949Z
-updated: 2026-08-28T06:36:12.534Z
+updated: 2026-12-07T07:49:03.313Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-inner-lining-left
 ---
 
@@ -378,9 +378,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/replace-inner-lining-left
 若校准时，打印机报错：Z 轴回零失败，并观察到热床无法上升至最高点。请重新检查热床线线缆运动是否被其他线缆或组件阻碍。
 
 ![热床线缆.jpg](https://wiki.bambulab.com/h2/maintenance/built-in-air-pump/%E7%83%AD%E5%BA%8A%E7%BA%BF%E7%BC%86.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

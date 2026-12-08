@@ -4,7 +4,7 @@ title: "更换 H2 系列打印机的辅助部件冷却风扇"
 description: "本文介绍了如何更换 H2 系列打印机的辅助部件冷却风扇"
 tags: []
 created: 2025-03-25T02:00:55.904Z
-updated: 2026-08-28T08:32:01.651Z
+updated: 2026-12-07T07:43:04.906Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-auxiliary-part-cooling-fan
 ---
 
@@ -323,9 +323,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/replace-auxiliary-part-cooli
 连接电源线并开启电源，在屏幕上点击辅助部件冷却风扇图标，开启辅助冷却风扇。
 
 如果辅助部件冷却风扇按预期工作，那么更换完成。否则，请返回检查步骤和连接后重试。如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "P2S/X2D 同步带更换教程"
 description: "当同步带断裂导致无法牵引旧同步带进行更换时，可参考本文手动穿装完成更换。"
 tags: ["p2s", "x2d"]
 created: 2026-06-18T08:03:35.748Z
-updated: 2026-10-12T02:57:08.561Z
+updated: 2026-12-07T07:51:36.356Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/replace_the_xy_belts
 ---
 
@@ -209,9 +209,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/replace_the_xy_belts
 ## 校准
 
 最后参考[更换 P2S 背板](../p2s/maintenance/replace-rear-panel.md)安装背板，完成后还需根据[P2S 皮带张紧](../p2s/maintenance/belt-tension.md)重新张紧 XY 同步带并校准。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

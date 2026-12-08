@@ -4,7 +4,7 @@ title: "AMS lite 上下料组件拆装指引"
 description: "提供 AMS Lite 上下料组件拆解和组装的相关指引和注意事项。"
 tags: ["上下料组件", "入料口组件", "上盖", "上下料电机"]
 created: 2023-08-26T16:43:53.647Z
-updated: 2026-01-28T13:30:06.917Z
+updated: 2026-12-07T07:40:48.122Z
 source: https://wiki.bambulab.com/zh/ams/maintenance/ams-lite-feeder
 ---
 
@@ -166,11 +166,3 @@ source: https://wiki.bambulab.com/zh/ams/maintenance/ams-lite-feeder
 ## 设备校准
 
 无
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

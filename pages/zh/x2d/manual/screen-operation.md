@@ -4,7 +4,7 @@ title: "X2D 屏幕操作指南"
 description: "本指南介绍了 X2D 的屏幕操作及相关功能"
 tags: []
 created: 2026-04-14T14:11:48.118Z
-updated: 2026-08-28T06:41:39.246Z
+updated: 2026-12-07T08:39:48.363Z
 source: https://wiki.bambulab.com/zh/x2d/manual/screen-operation
 ---
 
@@ -260,7 +260,7 @@ source: https://wiki.bambulab.com/zh/x2d/manual/screen-operation
 
 ### 5. **校准**
 
-![](https://public-cdn.bblmw.com/wiki/new/x2d/manual/screen-operation/074.png)
+![screenshot_20261207_163616.png](https://wiki.bambulab.com/x2d/manual/screen-operation/screenshot_20261207_163616.png)
 
 1. **打印校准**
 
@@ -276,15 +276,11 @@ source: https://wiki.bambulab.com/zh/x2d/manual/screen-operation
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/manual/screen-operation/099.png)
 
-3. **实况摄像头校准：**通过识别热床上的特定标记，校准实况摄像头的位置和角度，减少因摄像头视角偏差和位置错误导致的检测误差，从而显著提升其检测精度，实现更高的图像捕捉质量。
-
-![](https://public-cdn.bblmw.com/wiki/new/x2d/manual/screen-operation/100.png)
-
-4. **运动精度校准：**专为对打印质量有高要求的用户设计，旨在解决 3D 打印过程中的绝对定位问题，从而提高打印精度，尤其是大尺寸打印的精度。通过这一过程，可以显著抑制运动迟滞和运动畸变，确保打印结果更加精准。
+3. **运动精度校准：**专为对打印质量有高要求的用户设计，旨在解决 3D 打印过程中的绝对定位问题，从而提高打印精度，尤其是大尺寸打印的精度。通过这一过程，可以显著抑制运动迟滞和运动畸变，确保打印结果更加精准。
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/manual/screen-operation/098.png)
 
-5. **首层质量校准：**支持微调首层打印时喷嘴与热床间的距离，从而提升首层附着力与表面平整度，有效解决首层偏高或偏低导致的打印质量问题。
+4. **首层质量校准：**支持微调首层打印时喷嘴与热床间的距离，从而提升首层附着力与表面平整度，有效解决首层偏高或偏低导致的打印质量问题。
 
 > 注意：该功能是为了满足用户不同场景差异化的调参需求，一般情况无需用到，建议按需使用。
 
@@ -422,9 +418,3 @@ source: https://wiki.bambulab.com/zh/x2d/manual/screen-operation
 |  |  |
 | --- | --- |
 |  |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

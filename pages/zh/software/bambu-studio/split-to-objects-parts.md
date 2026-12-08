@@ -4,7 +4,7 @@ title: "拆分为对象/零件"
 description: "了解 Bambu Studio 中「拆分为对象」与「拆分为零件」的区别与用法，掌握模型拆分技巧，轻松实现多色打印、大模型分件打印与零件参数设置。"
 tags: []
 created: 2023-08-23T12:19:43.816Z
-updated: 2026-08-28T06:20:02.793Z
+updated: 2026-12-07T07:40:47.259Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/split-to-objects-parts
 ---
 
@@ -81,11 +81,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/split-to-objects-part
    - 「**拆分为零件**」后，使用「**自动摆放**」不会重新摆放零件（盘上依然只有一个对象）。
 
 ![auto_rearrange.webp](https://wiki.bambulab.com/software/bambu-studio/split-to-objects-parts/auto_rearrange.webp)
-
-  
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "拓竹增稳低温打印板"
 description: "本文介绍了拓竹增稳低温打印板"
 tags: ["打印板"]
 created: 2024-11-21T03:43:01.361Z
-updated: 2026-11-09T14:40:55.737Z
+updated: 2026-12-07T07:42:46.809Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/bambu-cool-plate-supertack
 ---
 
@@ -95,9 +95,3 @@ SuperTack 增稳涂层赋予打印模型平滑的底面效果，同时避免过�
 请按照以下步骤操作：**控制 - 打印选项 - 启用打印平台位置检测（不选择）**。
 
 ![位置检测zh.jpg](https://wiki.bambulab.com/filament-acc/acc/cool-plate-supertack/%E4%BD%8D%E7%BD%AE%E6%A3%80%E6%B5%8Bzh.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A2L 裹头检测介绍"
 description: "本文介绍了 A2L 裹头检测功能"
 tags: []
 created: 2026-06-01T13:00:02.799Z
-updated: 2026-08-28T06:42:57.630Z
+updated: 2026-12-07T07:50:30.217Z
 source: https://wiki.bambulab.com/zh/a2l/manual/nozzle-clumping-detection
 ---
 
@@ -96,9 +96,3 @@ source: https://wiki.bambulab.com/zh/a2l/manual/nozzle-clumping-detection
 2. 如果您在**特殊模式**里选择了**逐件打印**，打印机会自动分析切片模型。只有在执行裹头检测不会导致工具头于已打印模型发生碰撞时，系统才会按上述策略进行检测。这是因为裹头检测需要工具头在当前高度沿 X 轴移动至检测位置。若当前打印件左侧存在已打印完成的模型（如下图），为避免发生碰撞，系统将跳过此次检测。
 
 ![](https://public-cdn.bblmw.com/wiki/new/a2l/manual/nozzle-warp-detection/004.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

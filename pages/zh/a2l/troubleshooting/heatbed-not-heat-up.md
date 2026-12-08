@@ -4,7 +4,7 @@ title: "A2L 热床不升温故障排查"
 description: "本文介绍了热床不升温的故障排查步骤"
 tags: []
 created: 2026-06-01T13:13:58.839Z
-updated: 2026-08-28T06:45:43.780Z
+updated: 2026-12-07T07:51:12.920Z
 source: https://wiki.bambulab.com/zh/a2l/troubleshooting/heatbed-not-heat-up
 ---
 
@@ -143,9 +143,3 @@ source: https://wiki.bambulab.com/zh/a2l/troubleshooting/heatbed-not-heat-up
    - ✅ **阻值正常** → 主板或 AC 板可能故障：
      - 优先参考[主板更换指南](../maintenance/replace-mainboard.md)更换主板；
      - 若更换后仍报错，再参考[AC 板更换指南](../maintenance/replace-ac-board.md)更换 AC 板。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

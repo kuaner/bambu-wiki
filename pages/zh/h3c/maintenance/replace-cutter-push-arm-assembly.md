@@ -4,7 +4,7 @@ title: "工具头切料组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:46:04.781Z
-updated: 2026-12-07T07:53:34.942Z
+updated: 2026-12-07T07:53:35.822Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-cutter-push-arm-assembly
 ---
 

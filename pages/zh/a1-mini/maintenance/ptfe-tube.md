@@ -4,7 +4,7 @@ title: "A1 系列产品料管更换指引"
 description: "介绍如何将 PTFE 管从五通接口和 AMS lite上下料上移除"
 tags: ["料管", "a1"]
 created: 2023-10-24T04:11:41.978Z
-updated: 2026-11-10T06:25:17.500Z
+updated: 2026-12-07T07:41:06.132Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/ptfe-tube
 ---
 
@@ -46,9 +46,3 @@ A1：AMS lite 至五通长度 730mm×2，830mm×2
 |  |  |
 | --- | --- |
 |  |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

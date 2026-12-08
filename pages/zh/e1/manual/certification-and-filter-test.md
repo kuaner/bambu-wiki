@@ -4,7 +4,7 @@ title: "E1 净化器认证与滤芯过滤测试说明"
 description: "本文介绍 E1  空气净化器相关的 UL GREENGUARD 认证信息、E1 空气净化器复合滤芯颗粒物初始过滤效率测试结果、以及 E1 空气净化器安全使用注意事项。"
 tags: []
 created: 2026-11-16T06:18:07.960Z
-updated: 2026-11-16T08:08:44.605Z
+updated: 2026-12-07T07:56:03.843Z
 source: https://wiki.bambulab.com/zh/e1/manual/certification-and-filter-test
 ---
 
@@ -113,9 +113,3 @@ EN ISO 29463 系列是用于高效空气过滤器及滤材颗粒物过滤性能�
 - 更换滤芯时，请使用官方滤芯，以确保最佳的过滤效果。更换滤芯的步骤请参考这篇 Wiki：[E1 滤芯更换指南](../maintenance/replace-purifier-air-filter.md)。
 - 请务必定期检查和维护设备，具体教程请参考：《[E1 净化器定期清洁维护建议](../maintenance/periodic-maintenance.md)》。
 - 不同打印材料的气味和排放特性不同。搭配净化器打印 ABS、ASA、PC、PA 等工程耗材时，仍可能闻到气味，推荐使用 E1 搭配增强滤芯，并加强室内通风，避免在密闭空间内长时间打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

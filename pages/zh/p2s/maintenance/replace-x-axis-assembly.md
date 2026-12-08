@@ -4,7 +4,7 @@ title: "更换 P2S X 轴组件"
 description: "更换 P2S 打印机 X 轴组件的操作流程"
 tags: []
 created: 2025-12-11T07:11:52.223Z
-updated: 2026-10-12T06:50:54.618Z
+updated: 2026-12-07T07:48:49.837Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-x-axis-assembly
 ---
 
@@ -148,9 +148,3 @@ X 轴组件是工具头载体，工具头安装在X轴上，通过电机的驱�
 ## 成功验证
 
 接通电源并启动打印机，运行整机校准流程，确认校准能够顺利完成。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A1 热床更换指引"
 description: "本文提供将 A1 热床拆装指引及注意事项。"
 tags: ["热床"]
 created: 2024-03-23T10:27:23.797Z
-updated: 2026-10-14T09:24:11.602Z
+updated: 2026-12-07T07:41:31.979Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 ---
 
@@ -229,9 +229,3 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 | 型号 | 位置 | 规格/图纸 | 型号 | 位置 | 规格/图纸 |
 | BT3-27 | 理线盒  (1PCS) |  | BT3-8 | 底板  （16PCS） |  |
 |  | 地线  (1PCS) |  | M3-6 | 热床  (4PCS) |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

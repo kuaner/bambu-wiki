@@ -4,7 +4,7 @@ title: "更换 H2S 切刀"
 description: "本文介绍了如何更换 H2S 切刀和切刀刀柄"
 tags: []
 created: 2025-08-26T04:20:16.791Z
-updated: 2026-08-28T06:24:12.780Z
+updated: 2026-12-07T07:45:35.019Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cutter
 ---
 
@@ -109,9 +109,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cutter
 ## 如何验证成功
 
 为确保切刀正常运作，请多次按压刀柄测试其运动是否顺畅，并能自动回弹至初始位置。这将确保切刀在使用过程中的顺畅操作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "P3C 配件清单"
 description: "本文汇总 P3C 多色打印套装的包装配件清单及配件用途。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:07.024Z
-updated: 2026-11-24T14:02:07.955Z
+updated: 2026-12-07T07:56:07.649Z
 source: https://wiki.bambulab.com/zh/p3c/manual/acc-in-the-box
 ---
 
@@ -41,9 +41,3 @@ source: https://wiki.bambulab.com/zh/p3c/manual/acc-in-the-box
 | Image | AMS 3P 安装螺丝 | 安装固定 AMS 3P。 |
 | Image | Z 轴张紧器滑块螺丝 | 用于固定 Z 轴张紧器。如需消除热床运动到最低位置时发出的异响，可锁紧该螺丝。 注：锁紧该螺丝后，打印机将不再自动补偿 Z 同步带的张力，建议每隔 2 个月检查一次同步带张紧情况，操作方法见 [P3C 同步带张紧](../maintenance/belt_tension.md)。 |
 | Image | 干燥剂 | 保持 AMS 3P 内部空气干燥。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

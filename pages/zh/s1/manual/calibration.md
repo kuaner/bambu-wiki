@@ -4,7 +4,7 @@ title: "S1 设备校准"
 description: ""
 tags: []
 created: 2026-11-26T14:00:36.618Z
-updated: 2026-11-26T14:00:38.290Z
+updated: 2026-12-07T08:15:17.200Z
 source: https://wiki.bambulab.com/zh/s1/manual/calibration
 ---
 
@@ -28,9 +28,13 @@ source: https://wiki.bambulab.com/zh/s1/manual/calibration
 
 ## 使用注意事项
 
-1. 请勿在扫描时将标定板作为背景扫描使用。
+1. **禁止在扫描时将标定板作为标记点平台使用，产生磨损可能导致校准失败**。
+
+![annotated_pixpin_2026-12-07_16-11-52.jpg](https://wiki.bambulab.com/s1/manual/marker/annotated_pixpin_2026-12-07_16-11-52.jpg)
+
 2. 请勿在标定板上粘贴标记点，否则会干扰正常标定动作。
 3. 请保持标点板标定面干净整洁。
+4. 若标定板上的原装标记点脱落，则需要更换新的标定板。
 
 ## 校准周期
 
@@ -116,9 +120,3 @@ source: https://wiki.bambulab.com/zh/s1/manual/calibration
 - **第一步或者后续校准无法通过**：通常为镜头模组没有对准校准版，请调整镜头（通常需要向前倾斜一定角度），保证镜头模组所在的平面对齐标定板，或者依据球形指示器调整姿态。
 
 ![017.gif](https://public-cdn.bblmw.com/wiki/new/s1/manual/calibration/zh/017.gif)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

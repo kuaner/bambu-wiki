@@ -4,7 +4,7 @@ title: "E1 / E1 Pro 净化器定期清洁维护建议"
 description: "本文将为您介绍 E1 / E1 Pro 净化器的日常维护和保养建议。"
 tags: []
 created: 2026-11-03T14:04:51.370Z
-updated: 2026-11-03T14:04:52.425Z
+updated: 2026-12-07T09:17:57.553Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/periodic-maintenance
 ---
 
@@ -19,6 +19,71 @@ source: https://wiki.bambulab.com/zh/e1/maintenance/periodic-maintenance
 > 1. 清洁滤网、擦拭内部组件或进行任何维护操作前，必须先关闭电源开关并**拔下电源插头**，待风道内风扇完全停转后方可操作。
 > 2. 滤网及内部组件上积累的灰尘含有大量微粒，取下滤网时请佩戴防尘口罩，并尽量在室外或通风良好的环境进行；建议用软毛刷轻扫或用湿布擦拭滤网；维护结束后请清洁双手。
 > 3. 风扇扇叶边缘锐利，操作不当可能造成割伤。清洁扇叶前请先确认风扇已完全停转，再使用软刷轻扫，不得使用尖锐物品刮擦。
+
+## E1 Pro
+
+### 滤芯
+
+#### **更换周期**
+
+E1 Pro 共有 3 层滤芯，在日常综合加工任务中（包含模型、小件、切割雕刻混合等场景），不同滤芯的更换周期建议如下：
+
+- 初效滤芯：60H（即 2 天 12 小时）
+- 中效滤芯：120H（即 5 天）
+- 高效滤芯：120H（即 5 天）
+
+所有滤芯均不支持水洗，仅能够表面清灰除尘。
+
+#### **如何更换**
+
+可参考 [E1 Pro 净化器滤芯更换指南](../../e1p/maintenance/replace-purifier-air-filter.md) 更换对应的滤芯。
+
+![](https://wiki.bambulab.com/e1-pro/maintenance/replace-purifier-air-filter/purifier-filters.png)
+
+更换完毕后，还需在屏幕上更新滤芯寿命。具体步骤如下：
+
+1. 长按风速按钮，切换至滤芯模式；
+2. 短按风速按钮，选择更换的滤芯，长按风速按钮以确认；
+3. 在弹出的提示页，短按风速按钮切换至 YES，长按风速按钮以确认。
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+
+### 风管
+
+#### 检查周期
+
+每周检查一次风管状态。
+
+#### 如何检查
+
+- 轻轻拉动风管，检查净化器进风口以及 R1 出风口处风管连接是否牢固，并检查连接处是否有明显缝隙。若风管松动或有缝隙，请用力按压风管转接头，直至连接处贴合紧密、无松动。
+- 检查风管弯折区域是否破损，若破损则需要更换新的风管。
+
+|  |  |
+| --- | --- |
+| 009.png | 010.png |
+
+### 进出风口
+
+#### 清洁周期
+
+E1 Pro 配合激光加工使用，建议每个月检查一次。
+
+#### 如何清洁
+
+从进风口取下风管。
+
+|  |  |
+| --- | --- |
+| 009.png | 010.png |
+
+使用毛刷清理表面灰尘，再将风管装回净化器。另一端所连接的 R1 排烟风扇，可参考 [R1 排烟风扇和滤网维护指南](../../r1/maintenance/smoke-ventilation-fan.md)进行维护。
+
+> 清理时请佩戴防尘口罩，并尽量在室外或通风良好的环境进行；维护结束后请清洁双手。
+
+![hose.png](https://wiki.bambulab.com/e1-pro/maintenance/periodic-maintenance/hose.png)
 
 ## E1
 
@@ -89,9 +154,3 @@ source: https://wiki.bambulab.com/zh/e1/maintenance/periodic-maintenance
 使用毛刷清理内部，避免灰尘堆积。
 
 ![image.png](https://public-cdn.bblmw.com/wiki/new/e1/maintenance/periodic-maintenance/zh/image.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

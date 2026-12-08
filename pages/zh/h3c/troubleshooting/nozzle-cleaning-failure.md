@@ -4,7 +4,7 @@ title: "03004035：拓竹H3C"
 description: ""
 tags: []
 created: 2026-11-03T12:08:39.445Z
-updated: 2026-11-10T08:47:25.949Z
+updated: 2026-12-07T07:52:35.339Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/nozzle-cleaning-failure
 ---
 
@@ -33,9 +33,3 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/nozzle-cleaning-failure
 
 每个打印头所连接的料管都应该是独立的，若相互接触或缠绕，则会影响热床调平过程，需分开。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/nozzle-cleaning-failure/zh/14_03004035_h3c-02.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

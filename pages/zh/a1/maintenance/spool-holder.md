@@ -4,7 +4,7 @@ title: "A1 料盘支架拆装指引"
 description: "本文提供 A1 料盘支架的拆装指引以及如何更换料管接头。"
 tags: ["料盘支架", "a1"]
 created: 2023-12-09T09:30:18.570Z
-updated: 2025-01-23T08:34:05.284Z
+updated: 2026-12-07T07:41:15.371Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/spool-holder
 ---
 
@@ -103,11 +103,3 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/spool-holder
 ## 功能确认
 
 检查卡扣，确认没有松动。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 我们希望能确保您安全有效地进行操作。如果您对本指南描述的过程有任何疑虑或问题，建议您在开始操作前联系我们友好的客户服务团队。
->
-> 我们随时准备为您解答疑问并提供帮助。[点击此处联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/cn/im)

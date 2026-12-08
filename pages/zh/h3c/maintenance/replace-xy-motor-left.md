@@ -4,7 +4,7 @@ title: "拓竹H3C XY电机-左 / XY电机-右 更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:47.493Z
-updated: 2026-12-07T07:53:29.253Z
+updated: 2026-12-07T07:53:30.166Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-xy-motor-left
 ---
 

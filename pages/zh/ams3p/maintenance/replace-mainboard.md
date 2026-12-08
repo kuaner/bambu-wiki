@@ -4,7 +4,7 @@ title: "P3C AMS 主板更换指南"
 description: "本文介绍了如何更换 P3C AMS 主板"
 tags: []
 created: 2026-11-24T14:09:00.419Z
-updated: 2026-12-03T08:29:10.702Z
+updated: 2026-12-07T07:56:29.839Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-mainboard
 ---
 
@@ -104,9 +104,3 @@ AMS 主板线缆说明如下：
 ## 所涉及到的螺丝（非必要）
 
 更多关于螺丝相关内容介绍可参考 [Bambu Lab 常见螺钉](../../knowledge-sharing/common-screws.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

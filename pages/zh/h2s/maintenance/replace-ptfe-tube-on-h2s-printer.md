@@ -4,7 +4,7 @@ title: "更换 H2S 铁氟龙料管"
 description: "本文介绍如何更换 H2S 的铁氟龙料管。"
 tags: []
 created: 2025-09-17T09:57:00.659Z
-updated: 2026-08-28T08:41:35.208Z
+updated: 2026-12-08T11:47:58.776Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-ptfe-tube-on-h2s-printer
 ---
 
@@ -51,7 +51,7 @@ H2S 打印机机箱内的 PTFE（铁氟龙）料管 **连接耗材缓冲器与�
 
 向外推出气动接头，随后按压缓冲器上气动接头的黑色外圈进行解锁，以解锁缓冲区的气动接头；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-usb-c-cable/remove-ptfe-tube.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-usb-c-cable/remove-ptfe-tube.webp)
 
 取下整根 PTFE 料管。
 
@@ -61,7 +61,7 @@ H2S 打印机机箱内的 PTFE（铁氟龙）料管 **连接耗材缓冲器与�
 
 将 PTFE 料管从拖链卡扣侧面孔位穿过，保持自然弯曲半径；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-usb-c-cable/image-15.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-usb-c-cable/image-15.png)
 
 先向外推开气动接头，再将 PTFE 管插入缓冲器侧接头，并检查连接是否稳固；
 
@@ -70,9 +70,3 @@ H2S 打印机机箱内的 PTFE（铁氟龙）料管 **连接耗材缓冲器与�
 插入工具头的气动接头中。
 
 ![](https://wiki.bambulab.com/h2s/maintenance/replace-ptfe-tube-on-h2s-printer/5_p.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

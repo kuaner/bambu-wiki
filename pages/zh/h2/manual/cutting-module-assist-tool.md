@@ -4,7 +4,7 @@ title: "刀切模组辅助工具（钩针、刮刀与滚筒）的使用介绍"
 description: ""
 tags: []
 created: 2025-03-27T09:02:46.223Z
-updated: 2026-08-28T06:21:33.057Z
+updated: 2026-12-07T07:43:43.452Z
 source: https://wiki.bambulab.com/zh/h2/manual/cutting-module-assist-tool
 ---
 
@@ -127,9 +127,3 @@ source: https://wiki.bambulab.com/zh/h2/manual/cutting-module-assist-tool
 - 访问 [拓竹学院 H2D 在线课程](https://bambulab.cn/zh-cn/support/academy) 以获得更详细的指导。
 - 查看 [刀切模组 FAQ](cutting-module.md) 了解更多进阶材料处理技巧。
 - 前往 [刀切模组安装指南](cutting-module-installation-guide.md) 获取完整的安装、校准与设置步骤。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

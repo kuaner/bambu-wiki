@@ -4,7 +4,7 @@ title: "A2L 五通组件拆解与清理"
 description: "当耗材断在五通组件中无法取出时，可参考本文进行处理。"
 tags: []
 created: 2026-06-01T13:08:07.144Z
-updated: 2026-06-01T13:08:13.145Z
+updated: 2026-12-07T07:50:52.153Z
 source: https://wiki.bambulab.com/zh/a2l/troubleshooting/filament-hub-clear
 ---
 
@@ -83,9 +83,3 @@ source: https://wiki.bambulab.com/zh/a2l/troubleshooting/filament-hub-clear
 ![gjtwt001.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-toolhead-filament-hub/gjtwt001.webp)
 
 连接料管，恢复正常使用。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！  
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn)，点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)

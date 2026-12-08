@@ -4,7 +4,7 @@ title: "R1 安全钥匙介绍"
 description: "本文介绍了 R1 安全钥匙的功能"
 tags: []
 created: 2026-09-22T12:49:02.439Z
-updated: 2026-09-22T12:49:03.632Z
+updated: 2026-12-07T07:52:06.623Z
 source: https://wiki.bambulab.com/zh/r1/manual/safety-key
 ---
 
@@ -37,9 +37,3 @@ R1 安全钥匙的核心作用是确保机器安全；只有插入钥匙，激�
 当安全钥匙处于未插入状态时，界面将弹出相应的错误提示。
 
 ![002.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/safety-key/zh/002.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

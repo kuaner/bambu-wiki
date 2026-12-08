@@ -4,7 +4,7 @@ title: "更换 A1 擦嘴套件"
 description: "本指南详细介绍了如何卸下和安装 A1 的擦嘴套件。"
 tags: ["擦嘴套件", "a1"]
 created: 2024-03-29T10:14:05.030Z
-updated: 2025-09-24T10:57:15.846Z
+updated: 2026-12-07T07:41:33.217Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/nozzle-wiper-replacement
 ---
 
@@ -56,11 +56,3 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/nozzle-wiper-replacement
 ## 安装完成后的校准工作
 
 无需校准
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 我们希望能确保您安全有效地进行操作。如果您对本指南描述的过程有任何疑虑或问题，建议您在开始操作前联系我们友好的客户服务团队。
->
-> 我们随时准备为您解答疑问并提供帮助。[点击此处联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/cn/im)

@@ -4,7 +4,7 @@ title: "延时摄影内置存储和素材管理"
 description: "本文介绍了如何将延时摄影文件保存至内置存储以及文件素材管理功能"
 tags: []
 created: 2026-04-02T11:55:40.144Z
-updated: 2026-08-28T06:37:45.396Z
+updated: 2026-12-07T07:49:25.907Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/timelapse-internal-storage-and-video-management
 ---
 
@@ -161,9 +161,3 @@ A：建议使用写入速度不低于 15MB/s 的存储设备。
 **Q：使用了外置存储，打印过程中如果拔掉了外置存储，会影响到这段延时摄影的素材吗？**
 
 A：拔掉设备后，延时摄影会中断录制，已录制的文件名称为 temp.mp4 且不可用。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

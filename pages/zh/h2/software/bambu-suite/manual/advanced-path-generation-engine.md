@@ -4,7 +4,7 @@ title: "Bambu Suite 先进的加工路径生成引擎"
 description: ""
 tags: []
 created: 2025-03-26T02:55:32.221Z
-updated: 2026-08-28T08:34:32.784Z
+updated: 2026-12-07T07:43:40.779Z
 source: https://wiki.bambulab.com/zh/h2/software/bambu-suite/manual/advanced-path-generation-engine
 ---
 
@@ -78,9 +78,3 @@ Bambu Suite 配合 H2D 打印机，全流程支持圆弧和贝塞尔曲线的路
   ![img_v3_02kd_235791f6-d42c-4bdd-943a-5102e77355eg.jpg](https://wiki.bambulab.com/software/bambu-suite/manual/advanced-path-generation-engine/img_v3_02kd_235791f6-d42c-4bdd-943a-5102e77355eg.jpg)
 
 关于更多加工参数的介绍，可以参考wiki：[Bambu Suite 加工参数介绍](processing-parameters-guide.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

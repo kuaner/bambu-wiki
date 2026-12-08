@@ -4,7 +4,7 @@ title: "H2C 喷嘴/热端堵塞清理指南"
 description: "本文介绍当 H2C 热端堵塞时如何清理"
 tags: []
 created: 2025-11-18T13:15:29.348Z
-updated: 2026-10-14T03:07:07.446Z
+updated: 2026-12-07T07:48:10.016Z
 source: https://wiki.bambulab.com/zh/h2c/troubleshooting/unclogging
 ---
 
@@ -194,9 +194,3 @@ source: https://wiki.bambulab.com/zh/h2c/troubleshooting/unclogging
 
 > **说明**： 0.2 mm 口径喷嘴的堵塞问题解决难度更高，建议根据实际情况**多次重复**上述疏通步骤。  
 > 另外，口径小于 0.4 mm 的喷嘴比大于 0.4 mm 的喷嘴更容易堵塞，因为大口径喷嘴允许更大尺寸的颗粒通过。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

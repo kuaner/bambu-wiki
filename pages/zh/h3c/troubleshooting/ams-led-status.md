@@ -4,7 +4,7 @@ title: "AMS 3H 指示灯状态解析"
 description: ""
 tags: []
 created: 2026-11-03T12:19:30.559Z
-updated: 2026-11-03T12:19:31.591Z
+updated: 2026-12-07T07:53:14.928Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/ams-led-status
 ---
 
@@ -28,9 +28,3 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/ams-led-status
 | 2 | 所有已插入耗材的槽位白灯常亮；未插入耗材的槽位保持熄灭。 | 设备处于空闲状态。 |
 | 3 | 正在进料或打印的槽位白灯呈呼吸效果；其余已插入耗材的槽位白灯常亮；未插入耗材的槽位保持熄灭。 | 设备正在执行进退料，或处于打印过程中。 |
 | 4 | 烘干仓内槽位（6、8）橙灯同频呼吸。 | 正常烘干中。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

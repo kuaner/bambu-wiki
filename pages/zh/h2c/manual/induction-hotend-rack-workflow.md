@@ -4,7 +4,7 @@ title: "感应热端挂架工作介绍"
 description: "本文介绍了感应热端挂架的工作流程，包括感应热端切换，以及感应热端挂架粗回中和精回中。"
 tags: []
 created: 2025-11-18T12:39:38.396Z
-updated: 2026-08-28T06:31:41.189Z
+updated: 2026-12-07T07:48:04.665Z
 source: https://wiki.bambulab.com/zh/h2c/manual/induction-hotend-rack-workflow
 ---
 
@@ -57,9 +57,3 @@ source: https://wiki.bambulab.com/zh/h2c/manual/induction-hotend-rack-workflow
 当需要在热端挂架上进行热端的取用或放置时，为精确定位挂架位置，系统会先执行一次精回中。精回中通过挂架撞击上下横梁限位，来确定上限位与下限位相对于零点的坐标位置。
 
 ![fine_homing.webp](https://public-cdn.bblmw.com/wiki/new/h2c/manual/induction-hotend-rack-workflow/fine_homing.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

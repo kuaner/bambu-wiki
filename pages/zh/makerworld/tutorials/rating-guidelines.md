@@ -4,7 +4,7 @@ title: "MakerWorld 评星准则"
 description: ""
 tags: []
 created: 2025-11-19T04:12:03.907Z
-updated: 2026-04-24T07:49:57.435Z
+updated: 2026-12-07T07:48:34.678Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/rating-guidelines
 ---
 
@@ -85,9 +85,3 @@ source: https://wiki.bambulab.com/zh/makerworld/tutorials/rating-guidelines
 - 如果对模型有特殊性能需求，比如柔性、耐热、抗压，提前确认所用材料是否符合这些特性。
 
 每一条清晰的评星，既能帮作者找到改进方向，也帮助自己获得更理想的打印体验并确保评分更具参考价值。感谢您为社区贡献客观、有价值的反馈，这对维护优质的社区交流环境至关重要。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请提交服务工单](https://makerworld.com.cn/zh/my/support/tickets/create?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

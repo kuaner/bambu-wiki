@@ -4,7 +4,7 @@ title: "X2D TPU 打印指南"
 description: "本文介绍了如何使用 X2D 打印 TPU 95A  HF、TPU 90A  和 TPU 85A "
 tags: []
 created: 2026-04-14T13:20:30.650Z
-updated: 2026-12-02T02:25:47.087Z
+updated: 2026-12-07T07:50:05.415Z
 source: https://wiki.bambulab.com/zh/x2d/manual/tpu-printing-guide
 ---
 
@@ -189,9 +189,3 @@ TPU 送料助力模块是专为柔性耗材打印设计的增强组件。该模�
 4. 模型打印时，建议模型将放置在打印板中间靠前位置（如下图）以减小耗材与铁氟龙管之间的摩擦力。
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/manual/tpu-printing-guide/place_model_cn.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

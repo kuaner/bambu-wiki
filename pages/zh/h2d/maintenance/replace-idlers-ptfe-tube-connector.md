@@ -4,7 +4,7 @@ title: "H2D & H2C 从动杆气动接头更换指南"
 description: "本文将详细给您解释 H2D & H2C 从动杆气动接头更换的步骤和注意事项。"
 tags: []
 created: 2025-12-26T06:07:04.132Z
-updated: 2026-08-28T06:35:58.739Z
+updated: 2026-12-07T07:49:00.622Z
 source: https://wiki.bambulab.com/zh/h2d/maintenance/replace-idlers-ptfe-tube-connector
 ---
 
@@ -159,9 +159,3 @@ H2C 机型请参考：[更换 H2C 挤出机前盖](../../h2c/maintenance/replace
 ## 功能验证
 
 检查从动杆气动接头无晃动，可以正常固定 PTFE 管即可。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

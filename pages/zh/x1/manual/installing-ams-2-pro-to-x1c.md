@@ -4,7 +4,7 @@ title: "如何在X1C上安装AMS 2 Pro"
 description: ""
 tags: []
 created: 2025-07-18T01:44:06.572Z
-updated: 2026-07-09T10:01:02.217Z
+updated: 2026-12-07T07:45:07.349Z
 source: https://wiki.bambulab.com/zh/x1/manual/installing-ams-2-pro-to-x1c
 ---
 
@@ -158,9 +158,3 @@ Bambu Lab 耗材会通过 RFID 读卡器自动识别耗材类型和颜色。第�
 - AMS 2 Pro 工作异常：若 AMS 2 Pro 出现功能异常，尤其是干燥功能，请确认 X1C 固件已更新至最新版本，并确保使用了 Bambu Lab 电源适配器。
 - 线缆布线错误：请避免将线缆绕过尖锐转角或靠近打印机活动部件。线缆受拉或反复弯折可能导致内部导线损坏，从而引发 AMS 故障。
 - AMS 2 Pro 无法干燥：若 AMS 在 X1C 上无法启用干燥功能，请确认已连接电源适配器。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！  
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn)，点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)。

@@ -4,7 +4,7 @@ title: "拓竹热端喷嘴介绍"
 description: "本篇指南详细介绍了拓竹各类喷嘴组件的特点、功能、尺寸、材质，以及喷嘴硅胶套的基本信息。"
 tags: []
 created: 2025-12-30T10:35:04.180Z
-updated: 2026-08-28T06:36:03.968Z
+updated: 2026-12-07T10:30:52.598Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/nozzles
 ---
 
@@ -24,6 +24,10 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/nozzles
 在拓竹所有打印机中，冷端和热端的组合通常都被统称为"热端"或"喷嘴"，作为一个整体使用。
 
 ![2._喷嘴组件由两个部分构成.jpg](https://wiki.bambulab.com/filament-acc/acc/nozzles/2._%E5%96%B7%E5%98%B4%E7%BB%84%E4%BB%B6%E7%94%B1%E4%B8%A4%E4%B8%AA%E9%83%A8%E5%88%86%E6%9E%84%E6%88%90.jpg)
+
+拓竹H3C 与 P3C 使用打印头结构，**热端**安装在打印头基座上，与基座共同组成打印头。拓竹H3C 与 P3C 的热端已内置**加热片**、**NTC 温度传感器**和**硅胶套**。不同于快拆热端，其热端通过**对插式插头**与打印头基座连接，并用螺丝固定。
+
+![024.png](https://public-cdn.bblmw.com/wiki/new/h3c/manual/main-components/zh/024.png)
 
 > 📌 如果您想了解更多**喷嘴与耗材的兼容性**信息，请参阅[耗材指南](../../general/filament-guide-material-table.md)，点击[跳转更换指南](#replacement) 。
 
@@ -61,5 +65,6 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/nozzles
 - Vortek 智能感应热端
 - 碳化钨喷嘴
 - H2 系列/P2S/X2D 喷嘴
+- 拓竹H3C / P3C 喷嘴
 - A 系列喷嘴
 - X1 / P1 系列喷嘴

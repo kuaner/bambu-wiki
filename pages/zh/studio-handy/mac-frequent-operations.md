@@ -4,7 +4,7 @@ title: "Bambu Studio MacOS 常用操作"
 description: "本页面介绍了Mac端Studio的常用操作。"
 tags: ["bambu studio"]
 created: 2024-08-21T07:16:03.284Z
-updated: 2024-08-30T09:41:02.423Z
+updated: 2026-12-07T07:42:28.554Z
 source: https://wiki.bambulab.com/zh/studio-handy/mac-frequent-operations
 ---
 
@@ -47,13 +47,3 @@ source: https://wiki.bambulab.com/zh/studio-handy/mac-frequent-operations
  单击左上角 **Bambu Studio**，选择**关于 Bambu Studio**，即可查看当前 Studio 版本。
 
 ![](https://wiki.bambulab.com/20240312121655-convert.gif)
-
-## 结束语
-
-> *我们希望这份指南为您提供了有效的信息，并真实地帮助了您。*
->
-> *如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。*
->
-> *我们随时准备为您提供帮助并回答您的任何问题。*
->
-> [*点击这里提交服务工单*](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

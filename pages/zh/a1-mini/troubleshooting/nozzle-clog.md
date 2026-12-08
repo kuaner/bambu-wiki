@@ -4,7 +4,7 @@ title: "A1 系列打印机热端堵塞清理"
 description: "本指南介绍 A1 系列打印机热端堵塞清理的 3 种方法。"
 tags: ["a1", "a1 mini", "热端堵塞"]
 created: 2023-11-07T08:08:56.580Z
-updated: 2026-11-10T08:19:33.212Z
+updated: 2026-12-07T07:41:07.288Z
 source: https://wiki.bambulab.com/zh/a1-mini/troubleshooting/nozzle-clog
 ---
 
@@ -149,9 +149,3 @@ source: https://wiki.bambulab.com/zh/a1-mini/troubleshooting/nozzle-clog
 ## 注意
 
 一般来说，喷嘴口径越大越不容易堵塞，因为较大的开口能让更大的颗粒顺利通过；口径越小则越容易堵塞，且一旦堵塞也更难疏通。例如 0.2 mm 的喷嘴在清除堵塞物时较为困难，可能需要多次重复上述步骤；而 0.4 mm 及以上的喷嘴相对更不容易发生堵塞。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

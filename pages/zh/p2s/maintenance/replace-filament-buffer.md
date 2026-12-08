@@ -4,7 +4,7 @@ title: "更换 P2S 缓冲器"
 description: "本文介绍了如何更换 P2S 缓冲器"
 tags: ["缓冲器"]
 created: 2025-10-14T12:50:21.570Z
-updated: 2026-08-28T08:41:58.973Z
+updated: 2026-12-07T07:47:00.606Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-filament-buffer
 ---
 
@@ -67,9 +67,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-filament-buffer
 
 启动打印机，使用 AMS 发起一次上料操作，如果可以正常完成上料流程，则更换成功。  
 否则，请检查缓冲器的连接线与铁氟龙管是否连接正确，然后重试。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

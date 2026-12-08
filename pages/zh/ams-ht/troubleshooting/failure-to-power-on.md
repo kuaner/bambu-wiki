@@ -4,7 +4,7 @@ title: "AMS HT 上电异常的故障排查指南"
 description: "本文将介绍 AMS HT 无法通电工作时的故障排查方法。"
 tags: ["ams ht"]
 created: 2026-06-01T09:36:26.343Z
-updated: 2026-08-28T06:42:54.363Z
+updated: 2026-12-07T07:50:28.933Z
 source: https://wiki.bambulab.com/zh/ams-ht/troubleshooting/failure-to-power-on
 ---
 
@@ -109,9 +109,3 @@ source: https://wiki.bambulab.com/zh/ams-ht/troubleshooting/failure-to-power-on
 
 - 若此处能够测量出24V，则 AMS HT 主板存在故障，需要[更换 AMS HT 主板](../maintenance/disassembly-and-assembly-of-the-motherboard.md)。
 - 若此处无法测量出24V，则 AMS HT 电源板存在故障，需要[更换 AMS HT 电源板](../maintenance/replace-power-board.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

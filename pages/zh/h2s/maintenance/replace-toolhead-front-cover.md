@@ -4,7 +4,7 @@ title: "更换 H2S 工具头前盖"
 description: ""
 tags: []
 created: 2025-08-26T10:09:23.128Z
-updated: 2026-08-28T06:24:32.771Z
+updated: 2026-12-07T07:45:45.888Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-front-cover
 ---
 
@@ -29,9 +29,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-front-cove
 将工具头前盖的顶部卡扣对齐，然后轻轻按压下方。确保安装到位后，将听到一声清脆的声音。
 
 ![](https://wiki.bambulab.com/h2s/maintenance/replace-toolhead-front-cover/3.png)![](https://wiki.bambulab.com/h2s/maintenance/replace-toolhead-front-cover/4.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

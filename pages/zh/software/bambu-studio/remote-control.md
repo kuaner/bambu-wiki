@@ -4,7 +4,7 @@ title: "远程控制和监控打印机"
 description: ""
 tags: []
 created: 2023-03-14T13:35:46.648Z
-updated: 2026-08-28T06:19:27.700Z
+updated: 2026-12-07T07:40:10.618Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/remote-control
 ---
 
@@ -140,9 +140,3 @@ Bambu Studio 支持两种网络模式：
 了解更多：[如何在Bambu Lab打印机上使用局域网模式](../../knowledge-sharing/enable-lan-mode.md)
 
 打印机默认处于自动模式，可在打印机“网络设置”中开启“仅局域网”选项。详细操作请参阅[如何在Bambu Lab打印机上使用局域网模式](../../knowledge-sharing/enable-lan-mode.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

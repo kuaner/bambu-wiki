@@ -4,7 +4,7 @@ title: "拓竹铁氟龙料管介绍"
 description: "本文介绍了拓竹铁氟龙料管（PTFE 管）的基本信息，裁剪方法，及其在各机型上的安装位置、连接方式及更换教程。"
 tags: []
 created: 2026-04-23T02:40:11.051Z
-updated: 2026-12-02T09:16:47.525Z
+updated: 2026-12-08T12:19:38.678Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/ptfe-tube
 ---
 
@@ -59,7 +59,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/ptfe-tube
 | AMS lite 接口 1 和 2 → 工具头五通组件 | **2** | **580** mm | 2.5 / 4.0 mm |
 | AMS lite 接口 3 和 4 → 工具头五通组件 | **2** | **700** mm | 2.5 / 4.0 mm |
 
-![](https://wiki.bambulab.com/n1/manual/unboxing-a1-mini-urey/assembly-ams14.png)
+![](https://public-cdn.bblmw.com/wiki/new/a1/a1mini-unboxing/assembly-ams14.png)
 
 连接外挂料盘支架：
 
@@ -107,7 +107,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/ptfe-tube
 | --- | --- | --- | --- |
 | AMS → 缓冲器 | **1** | **600** mm | 2.5 / 4.0 mm |
 | 外挂料盘支架 → 缓冲器 | **1** | **350** mm | 2.5 / 4.0 mm |
-| （打印机腔内） 缓冲器 → 工具头挤出机 （打印机腔内） | **1** | **555**  mm | 2.5 / 4.0 mm |
+| （打印机腔内） 机身进料口 → 工具头挤出机 | **1** | **555**  mm | 2.5 / 4.0 mm |
 | 缓冲器 → 机身进料口 | **1** | **370** mm | 2.5 / 4.0 mm |
 
 ▸ X2D

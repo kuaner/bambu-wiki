@@ -4,7 +4,7 @@ title: "Bambu Studio 质量高级设置"
 description: "介绍 Bambu Studio 中质量相关的高级参数的作用"
 tags: ["bambu studio", "打印质量"]
 created: 2024-08-22T13:07:43.829Z
-updated: 2026-08-28T08:29:37.975Z
+updated: 2026-12-07T07:42:28.814Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/quality-advance-settings
 ---
 
@@ -153,9 +153,3 @@ Bambu Studio 1.9.4版本引入了平滑速度的选项。悬垂和非悬垂区�
 - **外墙速度本身就稳定的模型**：如标准方块、统一截面的简单几何体，无明显速度突变。
 - **细小模型**：外墙面积小，肉眼几乎无法察觉差异，收益有限。
 - **打样调参 / 频繁切片迭代时**：启用该功能后切片耗时会增加，影响调试效率。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

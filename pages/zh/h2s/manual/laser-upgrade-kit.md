@@ -4,7 +4,7 @@ title: "H2S 激光升级指南"
 description: "本文介绍如何将标准版 H2S 升级为激光版本。"
 tags: []
 created: 2025-11-27T04:14:59.315Z
-updated: 2026-11-03T09:48:58.256Z
+updated: 2026-12-07T07:48:45.505Z
 source: https://wiki.bambulab.com/zh/h2s/manual/laser-upgrade-kit
 ---
 
@@ -377,9 +377,3 @@ source: https://wiki.bambulab.com/zh/h2s/manual/laser-upgrade-kit
 
 - H2S 激光升级相关 FAQ，请参考[激光升级套装 FAQ](../../h2/laser/manual/laser-upgrade-kit-FAQ.md)。
 - 激光模组安装指南，请参考[激光模组安装指南（以10W激光模组为例）](../../h2/manual/laser-module-lnstallation-guide.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

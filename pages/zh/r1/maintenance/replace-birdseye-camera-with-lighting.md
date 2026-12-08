@@ -4,7 +4,7 @@ title: "R1 俯视摄像头和补光灯组件更换指南"
 description: ""
 tags: []
 created: 2026-11-10T02:24:41.201Z
-updated: 2026-11-10T02:24:42.119Z
+updated: 2026-12-07T07:55:46.291Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-birdseye-camera-with-lighting
 ---
 
@@ -104,9 +104,3 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/replace-birdseye-camera-with
 启动设备，连接Bambu Suite，选择一键准备功能，观察拍照效果是否正常，拍照过程中补光灯是否正常亮起。
 
 ![017.jpg](https://public-cdn.bblmw.com/wiki/new/r1/maintenance/replace-birdseye-camera-with-lighting/zh/017.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

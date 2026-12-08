@@ -4,7 +4,7 @@ title: "P3C"
 description: ""
 tags: []
 created: 2026-11-24T14:11:32.521Z
-updated: 2026-12-03T03:56:01.988Z
+updated: 2026-12-08T07:21:16.847Z
 source: https://wiki.bambulab.com/zh/p3c
 ---
 
@@ -12,8 +12,8 @@ source: https://wiki.bambulab.com/zh/p3c
 
 ![](https://wiki.bambulab.com/general/widgets/firmware-widget-icon.jpg)
 
-固件更新
-敬请期待
+[固件更新](https://bambulab.cn/zh-cn/support/firmware-download/p3c)
+获取最新固件，查阅历史版本。
 
 ![](https://wiki.bambulab.com/general/widgets/replacement-parts-widget-icon_ready.jpg)
 
@@ -32,8 +32,8 @@ source: https://wiki.bambulab.com/zh/p3c
 
 ![](https://wiki.bambulab.com/general/widgets/academy-widget-icon_ready.jpg)
 
-拓竹学院
-敬请期待
+[拓竹学院](https://bambulab.cn/zh-cn/support/academy/46)
+从入门到进阶，掌握 H3C 的使用与打印技能。
 
 本页介绍 P3C 的相关内容。如需了解 AMS 3P，请点击[此链接](ams3p.md)。
 
@@ -136,7 +136,6 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C 工具头前盖更换指南](h3c/maintenance/replace-toolhead-front-cover.md)
 - [P3C 工具头后盖更换指南](h3c/maintenance/replace-toolhead-front-cover.md)
 - [P3C 部件冷却风扇更换指南](h3c/maintenance/replace-part-cooling-fan.md)
-- [P3C 挂架升降电机更换指南](h3c/maintenance/replace-rack-lift-motor.md)
 - [P3C 打印头基座更换指南](h3c/maintenance/replace-printtool.md)
 - [P3C 热端硅胶套更换指南](h3c/maintenance/replace-silicone-sock-for-hotend.md)
 - [P3C 打印头切料组件更换指南](h3c/maintenance/replace-filament-cutter-assembly.md)
@@ -158,7 +157,7 @@ source: https://wiki.bambulab.com/zh/p3c
 ### 闪切挂架
 
 - [P3C 闪切挂架更换指南](maintenance/replace-swaptek-rack.md)
-- [P3C 闪切挂架框架更换指南](maintenance/replace-swaptek-rack-frame.md)
+- [P3C 闪切挂架框架与挂架升降电机更换指南](maintenance/replace-swaptek-rack-frame.md)
 - [P3C 打印头更换指南](maintenance/replace-printtool.md)
 - [P3C 料管导向组件更换指南](maintenance/replace-ptfe-tube-guide-assembly.md)
 - [P3C 闪切挂架控制板更换指南](maintenance/replace-swaptek-rack-control-board.md)
@@ -176,18 +175,17 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C 打印机线材包更换指南](maintenance/replace-printer-cable-pack.md)
 - [P3C 打印头控制转接板更换指南](maintenance/replace-tool-control-bridge-board.md)
 - [P3C USB-C 线更换指南](maintenance/replace-usb-c-cable.md)
-- [P3C 6pin 接口板更换指南](maintenance/replace-6-pin-port-board.md)
+- [P3C 缓冲器/ 6pin 接口板更换指南](maintenance/replace-6-pin-port-board.md)
 - [P3C 打印头控制板更换指南](maintenance/replace-tool-control-board.md)
 - [P3C 闪切挂架控制板更换指南](maintenance/replace-swaptek-rack-control-board.md)
 - [P3C 框架霍尔组件包更换指南](maintenance/replace-chamber-hall-sensor-pack.md)
-- [P3C屏幕 FPC 排线更换指南](h3c/maintenance/replace-touchscreen.md)
 - [P3C USB 接口板更换指南](h3c/maintenance/replace-usb-port-board.md)
+- [P3C 屏幕 FPC 排线更换指南](maintenance/replace-touchscreen.md)
 
 ### XYZ 轴
 
 - [P3C XY 电机更换指南](maintenance/replace-xy-motor-left.md)
 - [P3C X 轴工具头组件更换指南](maintenance/replace-tool-head-with-x-axis-assembly.md)
-- [P3C XY 电机-右更换指南](h3c/maintenance/replace-xy-motor-left.md)
 - [P3C XY 轴皮带更换指南](maintenance/replace-xy-belt.md)
 - [P3C 惰轮更换指南](maintenance/replace-idler-pulley.md)
 - [P3C XY 轴皮带张紧器更换指南](h3c/maintenance/replace-xy-belt-tensioner.md)
@@ -199,7 +197,6 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C 腔温检测传感器更换指南](maintenance/replace-chamber-temperature-sensor.md)
 - [P3C 右辅助部件冷却风扇风道更换指南](maintenance/replace-auxiliary-part-cooling-fan-duct-right.md)
 - [P3C 辅助部件冷却风扇更换指南](maintenance/replace-auxiliary-part-cooling-fan.md)
-- [P3C 辅助部件冷却风扇更换指南](h3c/maintenance/replace-auxiliary-part-cooling-fan.md)
 - [P3C 空气滤芯/空气滤芯盖更换指南](maintenance/replace-air-filter.md)
 - [P3C 后自适应风道组件更换指南](maintenance/replace-adaptive-airflow-duct-back.md)
 - [P3C 后自适应风扇更换指南](maintenance/replace-adaptive-airflow-fan-back.md)
@@ -217,10 +214,8 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C 右 LED 灯条/左 LED 灯条更换指南](maintenance/replace-top-chamber-led-right.md)
 - [P3C PTFE 管更换指南](maintenance/replace-ptfe-tube.md)
 - [P3C 前门安装配件更换指南](h3c/maintenance/replace-front-door-mounting-kit.md)
-- [P3C 外接 AMS 缓冲器更换指南](h3c/maintenance/replace-filament-buffer.md)
 - [P3C 实况摄像头更换指南](h3c/maintenance/replace-liveview-camera.md)
 - [P3C 气动接头更换指南](h3c/maintenance/replace-ptfe-tube-connector.md)
-- [P3C 空气滤芯更换指南](h3c/maintenance/replace-air-filter.md)
 
 ### 拓竹工作站
 

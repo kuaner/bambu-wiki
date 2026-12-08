@@ -4,7 +4,7 @@ title: "更换 H2D/H2C 左右热端加热组件"
 description: "本文介绍如何更换 H2D/H2C 左右热端加热组件"
 tags: []
 created: 2025-03-25T08:46:41.904Z
-updated: 2026-10-23T04:02:17.101Z
+updated: 2026-12-07T07:43:28.532Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/hotend-heating-assembly
 ---
 
@@ -233,9 +233,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/hotend-heating-assembly
 
 连接电源并开启打印机，在屏幕上将热端温度设置为 220℃，检查热端是否正常加热。  
 若热端正常加热，则更换成功；若出现报错或无法升温，请检查 TH 板上加热组件接头是否连接正确。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

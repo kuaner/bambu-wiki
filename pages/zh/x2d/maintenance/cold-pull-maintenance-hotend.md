@@ -4,7 +4,7 @@ title: "X2D 喷嘴/热端堵塞清理指南"
 description: "本文将系统介绍 X2D 热端堵塞时的故障排除方法及详细操作步骤。"
 tags: []
 created: 2026-04-14T13:09:55.422Z
-updated: 2026-10-14T03:08:54.245Z
+updated: 2026-12-07T07:49:42.626Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/cold-pull-maintenance-hotend
 ---
 
@@ -149,9 +149,3 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/cold-pull-maintenance-hoten
 重新安装喷嘴，连接 PTFE 管，并重新装入耗材测试挤出效果，如果仍然堵塞或挤出不足，还需要反复多次尝试清理喷嘴。上述方法往往能清除 99% 的堵塞物，但在某些情况下，喷嘴可能完全堵塞或损坏，建议更换喷嘴组件。
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/cold-pull-maintenance-hotend/004.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

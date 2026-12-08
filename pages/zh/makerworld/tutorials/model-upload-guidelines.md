@@ -4,7 +4,7 @@ title: "模型上传准则"
 description: "该指南旨在明晰MakerWorld社区模型的内容合规要求"
 tags: ["makerworld"]
 created: 2026-04-07T03:52:02.215Z
-updated: 2026-11-25T03:39:51.566Z
+updated: 2026-12-07T07:49:26.001Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/model-upload-guidelines
 ---
 
@@ -62,9 +62,3 @@ source: https://wiki.bambulab.com/zh/makerworld/tutorials/model-upload-guideline
 
 - **违反**[**内容通用准则**](https://makerworld.com.cn/zh/community-guidelines)：禁止发布任何违反平台内容通用准则的模型，包括但不限于涉及敏感仇恨信息、违法违禁内容、色情低俗、恐怖暴力、广告营销等风险内容。
 - **违反独家计划要求**：模型内容不符合[独家模型指南](exclusive-model-guideline.md)及[独家计划协议](https://makerworld.com.cn/zh/exclusive-model-policy)相关要求的将被移出独家计划，具体规则以指南与协议内容为准。
-
-## 结束语
-
-> 我们希望本指南可以为您提供清晰实用的帮助。  
-> 如果问题仍未解决,请提交[MakerWorld服务工单](https://makerworld.com.cn/zh/my/support/tickets)并附上您的问题详情,以及相关的照片或其他详细信息,我们的技术团队将随时为您答疑解惑并提供支持。  
-> 您也可以访问[Bambu AI](https://support.bambulab.cn/liveChat/),它能够即时解答常见问题,并为您提供操作指导。

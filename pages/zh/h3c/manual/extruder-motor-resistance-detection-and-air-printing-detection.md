@@ -4,7 +4,7 @@ title: "拓竹H3C / P3C 挤出电机阻力检测与空打检测"
 description: ""
 tags: []
 created: 2026-11-03T12:13:04.888Z
-updated: 2026-11-25T02:23:54.951Z
+updated: 2026-12-07T07:53:13.502Z
 source: https://wiki.bambulab.com/zh/h3c/manual/extruder-motor-resistance-detection-and-air-printing-detection
 ---
 
@@ -63,9 +63,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/extruder-motor-resistance-detect
 请参考相关 HMS 报错 Wiki 进行处理：
 
 - [HMS\_0300-0900-0002-0004：挤出阻力异常，可能堵头或者有耗材卡在工具头内，或者外部挂载的耗材缠绕。](../../p2s/troubleshooting/hmscode/0300_0900_0002_0004.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

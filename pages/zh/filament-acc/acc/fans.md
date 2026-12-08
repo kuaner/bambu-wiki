@@ -4,7 +4,7 @@ title: "拓竹 3D 打印机风扇介绍"
 description: ""
 tags: []
 created: 2026-03-10T03:43:57.504Z
-updated: 2026-09-12T04:42:52.219Z
+updated: 2026-12-07T07:49:17.921Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/fans
 ---
 

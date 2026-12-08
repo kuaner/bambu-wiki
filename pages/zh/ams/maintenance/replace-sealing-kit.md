@@ -4,7 +4,7 @@ title: "更换 AMS 密封套件"
 description: "介绍更换 AMS 密封套件的详细步骤"
 tags: ["ams"]
 created: 2024-07-31T04:31:18.840Z
-updated: 2026-08-28T08:29:26.309Z
+updated: 2026-12-07T07:42:25.882Z
 source: https://wiki.bambulab.com/zh/ams/maintenance/replace-sealing-kit
 ---
 
@@ -97,9 +97,3 @@ source: https://wiki.bambulab.com/zh/ams/maintenance/replace-sealing-kit
 撕下新的五通硅胶的背胶，旋转至料管的出口方向朝上，装入原位置。多次按压背胶区域，确保粘黏牢固。
 
 ![](https://wiki.bambulab.com/ams/maintenance/replace-sealing-kit/replace-sealing-kit_10.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

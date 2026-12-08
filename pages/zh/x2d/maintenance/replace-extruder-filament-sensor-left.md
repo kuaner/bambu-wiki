@@ -4,7 +4,7 @@ title: "更换 X2D 的左霍尔检测板"
 description: "本文介绍了如何更换 X2D 的左霍尔检测板"
 tags: []
 created: 2026-04-14T13:09:16.966Z
-updated: 2026-08-28T06:38:45.428Z
+updated: 2026-12-07T07:49:39.014Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-extruder-filament-sensor-left
 ---
 
@@ -120,9 +120,3 @@ X2D
 打开打印机电源，手动上料(或通过 AMS 加载耗材)，然后操作一次退料操作，能正常完成说明更换完成。
 
 否则，请再次检查所有连接并重试。如果左霍尔开关板仍然不能正常工作，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

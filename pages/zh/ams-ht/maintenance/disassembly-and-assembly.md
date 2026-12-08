@@ -4,7 +4,7 @@ title: "AMS HT 拆装指南"
 description: ""
 tags: []
 created: 2025-04-24T15:17:33.463Z
-updated: 2026-08-28T08:38:14.262Z
+updated: 2026-12-07T07:44:29.620Z
 source: https://wiki.bambulab.com/zh/ams-ht/maintenance/disassembly-and-assembly
 ---
 
@@ -534,9 +534,3 @@ source: https://wiki.bambulab.com/zh/ams-ht/maintenance/disassembly-and-assembly
 接下来，对上料功能展开测试。确认整个上料流程正常且未出现任何错误提示。若上述测试均顺利通过，则表明 AMS HT 更换操作成功完成。
 
 否则，请检查所有内部线缆连接，然后重试。如果问题仍然存在，请联系 Bambu Lab 技术支持团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "Vortek 升级包（H2S 适配包）包装清单"
 description: ""
 tags: []
 created: 2025-10-27T02:36:26.470Z
-updated: 2026-08-28T06:30:03.348Z
+updated: 2026-12-07T07:47:37.178Z
 source: https://wiki.bambulab.com/zh/h2s/manual/h2s-to-h2c-acc-in-the-box
 ---
 
@@ -77,9 +77,3 @@ H2S 升级至 H2C 需要 5 个核心组件，分别为工具头线轨组件、�
 ### 感应热端挂架
 
 ![](https://wiki.bambulab.com/h2s/017_compressed.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

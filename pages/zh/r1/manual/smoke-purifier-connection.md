@@ -4,7 +4,7 @@ title: "R1 连接烟尘净化器组件教程"
 description: ""
 tags: []
 created: 2026-09-22T13:09:52.642Z
-updated: 2026-09-23T01:44:58.317Z
+updated: 2026-12-07T07:52:11.891Z
 source: https://wiki.bambulab.com/zh/r1/manual/smoke-purifier-connection
 ---
 
@@ -66,11 +66,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/smoke-purifier-connection
 烟尘净化器滤芯功能介绍及更换指南请通过下方链接查阅。
 
 [烟尘净化器滤芯介绍及更换指南](../../h2/maintenance/replace-smoke-purifier-air-filte.md)
-
-## 结束语
-
-> 我们希望本指南可以为您提供清晰实用的帮助。
->
-> 如果问题仍未解决，请提交 [服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5) 并附上您近期的设备日志，以及相关的照片或其他详细信息，我们的客户支持团队将随时为您答疑解惑并提供支持。
->
-> 您也可以访问 [Bambu AI](https://support.bambulab.cn/cn)，它能够即时解答常见问题，并为您提供操作指导。

@@ -4,7 +4,7 @@ title: "A2L更换工具头五通"
 description: "本文介绍如何更换 A2L 工具头五通组件"
 tags: []
 created: 2026-06-01T13:06:24.434Z
-updated: 2026-06-01T13:06:29.148Z
+updated: 2026-12-07T07:50:45.681Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-toolhead-filament-hub
 ---
 
@@ -79,9 +79,3 @@ source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-toolhead-filament-h
 ## 如何验证成功
 
 - 轻微向下按压并向上提拉五通组件，观察其是否能正常回弹且保持稳固，即表示安装成功。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！  
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn)，点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)

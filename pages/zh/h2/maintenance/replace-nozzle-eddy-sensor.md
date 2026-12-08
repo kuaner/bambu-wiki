@@ -4,7 +4,7 @@ title: "更换 H2D 左右涡流线圈"
 description: ""
 tags: []
 created: 2025-04-01T02:07:14.802Z
-updated: 2026-08-28T08:36:06.930Z
+updated: 2026-12-07T07:44:02.506Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-nozzle-eddy-sensor
 ---
 
@@ -263,9 +263,3 @@ H2D 挤出主板上的涡流线圈插头采用这种小型插头设计。**拔�
 ## 如何验证完成/成功
 
 打开打印机电源，能够完成打印即可。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

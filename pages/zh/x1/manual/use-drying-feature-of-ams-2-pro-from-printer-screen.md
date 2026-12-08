@@ -4,7 +4,7 @@ title: "如何在 X1C 打印机屏幕上使用 AMS 2 Pro 烘干功能 "
 description: "学习如何通过 X1C 打印机屏幕使用 AMS 2 Pro 的烘干功能。 "
 tags: []
 created: 2025-08-27T08:14:23.061Z
-updated: 2026-07-09T10:13:16.659Z
+updated: 2026-12-07T07:45:48.392Z
 source: https://wiki.bambulab.com/zh/x1/manual/use-drying-feature-of-ams-2-pro-from-printer-screen
 ---
 
@@ -121,9 +121,3 @@ AMS 2 Pro 会加热至设定温度并转动耗材卷以均匀烘干，同时利�
 - **耗材已进料导致无法烘干**：需先退料后再进行烘干。
 - **干燥后其他耗材变形**：烘干高温耗材时需要将低温耗材取出，如烘干 ABS 时，AMS 中不能放置 PLA 耗材。
 - **烘干效果不理想**：请确认耗材类型和设定参数。对于高温耗材，建议使用 [AMS HT](https://detail.tmall.com/item.htm?abbucket=11&id=902091701417&pisk=gCPqjXYQqsC2dmx5GuhwYQNz1ehxsfSCg5isSP4ilmmcBtFZQyZlkNUif5la2uDgGjab4EFzYCOfDtUM_fGGAM1COrQx6fjIQCvTRn3iSVfsomAoMV6Nuw3FOrUxXE-GR8fB7XcxwOvijlcoEq3msV0inalo52cMiAA0r0m-SfcimAYoZV3wmdvDna5oWViMoxA0rb0K7ncislclzVnoofcgjzbrWjoojDOr8xblMis0jBkr3D4m4Bz8aqXEY6nks7VooxPUu0z7P7uq3DDgKzC0iuagGSHR3KcTPJraIkjWhm2E8ukQ3MR4Yo3g7VqV9eougPPrH8tDn2lq0vV0qeQQ8A2zajNcXpU7zmDEN86RcAG40JnKnTI8bzobjSkk0gi_dzNmUkjWalHaISGuigfF4ettrPd06--MQx0-zD_Pz0uLrRh6Oe8yBdHYe4oCkZp9Bx0-zD_PzdptHb3rAZQA.&rn=745e1f2b710e094283c61e04ce917197&spm=a1z10.3-b-s.w4011-25177047232.23.31033c0eAiYPMx&skuId=5927102527211)，因为 AMS 2 Pro 最高仅支持 65°C。您也可以使用打印平台（热床）进行烘干，具体方法请参考 [耗材烘干操作指南](../../filament-acc/filament/dry-filament.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！  
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn)，点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)。

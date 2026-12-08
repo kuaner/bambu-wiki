@@ -4,7 +4,7 @@ title: "整体视图装配指南功能"
 description: "本文将介绍如何在整体视图下制作装配指南。"
 tags: []
 created: 2026-05-22T02:28:27.892Z
-updated: 2026-08-28T06:42:32.693Z
+updated: 2026-12-07T07:50:25.082Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/assembly-view/assemble-guide
 ---
 
@@ -94,9 +94,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/assembly-view/assembl
 步骤确认无误后，可以单击导出按钮，目前支持导出 Pdf、Markdown、MP4 等三种格式。
 
 ![下载.png](https://wiki.bambulab.com/software/bambu-studio/assemble-guide/%E4%B8%8B%E8%BD%BD.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

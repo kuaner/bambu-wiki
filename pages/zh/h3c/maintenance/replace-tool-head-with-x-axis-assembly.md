@@ -4,7 +4,7 @@ title: "拓竹H3C X 轴工具头组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:37.668Z
-updated: 2026-12-07T07:53:47.424Z
+updated: 2026-12-07T07:53:48.322Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-tool-head-with-x-axis-assembly
 ---
 

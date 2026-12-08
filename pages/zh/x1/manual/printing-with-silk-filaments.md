@@ -4,7 +4,7 @@ title: "PLA Silk/ Silk+ 丝绸耗材打印指南"
 description: "本指南介绍了如何通过设置切片参数让拓竹丝绸 PLA（Silk / Silk+）耗材打印的模型丝绸光泽最大化。"
 tags: []
 created: 2022-07-29T07:24:29.221Z
-updated: 2026-08-28T08:23:06.606Z
+updated: 2026-12-07T07:39:47.087Z
 source: https://wiki.bambulab.com/zh/x1/manual/printing-with-silk-filaments
 ---
 
@@ -118,9 +118,3 @@ PLA Silk / Silk+ 耗材若未做特殊防护而长期暴露于空气中，较易
 **具体步骤**：进入「**耗材丝设置 → 耗材丝 → 打印温度**」，推荐设置「**喷嘴**」首层与其它层为 235℃。
 
 ![set-nozzle-temperature.png](https://wiki.bambulab.com/x1/manual/printing-with-silk-filaments/set-nozzle-temperature.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

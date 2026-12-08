@@ -4,7 +4,7 @@ title: "混合喷嘴尺寸打印指南"
 description: ""
 tags: []
 created: 2026-11-03T12:10:48.721Z
-updated: 2026-11-25T02:45:44.030Z
+updated: 2026-12-07T07:52:52.548Z
 source: https://wiki.bambulab.com/zh/h3c/manual/mixed-nozzle-size-printing
 ---
 
@@ -253,9 +253,3 @@ Bambu Studio 页面支持切换打印机的多口径与单口径模式，您可�
 我们在研发拓竹H3C 的同时,也在为 H2D、H2C、X2D 开发多口径喷嘴打印功能，实现在同一个打印件上使用不同口径的喷嘴，兼顾细节和速度；
 
 其他机型的适配信息请以[官方公告](https://mp.weixin.qq.com/s/C1DNh4_YXBhanpIjvJhMXQ)为准。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

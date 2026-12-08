@@ -4,7 +4,7 @@ title: "更换钩针"
 description: "本页提供了有关如何更换钩针的说明。"
 tags: ["钩针"]
 created: 2025-10-11T02:41:23.682Z
-updated: 2026-06-15T02:13:34.662Z
+updated: 2026-12-07T07:46:16.709Z
 source: https://wiki.bambulab.com/zh/h2/manual/replace-weeding-tool
 ---
 
@@ -41,11 +41,3 @@ source: https://wiki.bambulab.com/zh/h2/manual/replace-weeding-tool
 安装新的钩针，确保工具上的凹槽与外壳上的凸片对齐。然后，按照步骤2和步骤1的相反顺序重新组装外壳，最后安装螺丝。
 
 ![](https://wiki.bambulab.com/h2/maintenance/weeding-tool/final_assembly.png)
-
-## 结束语
-
-> 我们希望所提供的详细指南对您有所帮助并提供信息。
->
-> 如果本指南不能解决您的问题，请提交[*技术工单*](https://bambulab.com/zh/my/support/tickets/create?from=5)我们将回答您的问题并提供帮助。
->
-> 如果您对本Wiki有任何建议或反馈，请在评论区留言。感谢您的支持与关注！

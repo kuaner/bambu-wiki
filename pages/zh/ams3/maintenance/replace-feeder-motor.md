@@ -4,7 +4,7 @@ title: "AMS 送料电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:25:43.992Z
-updated: 2026-11-06T02:30:00.983Z
+updated: 2026-12-07T07:54:01.417Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-feeder-motor
 ---
 
@@ -74,9 +74,3 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-feeder-motor
 ## 功能验证
 
 - 连接打印机并启动，执行一次上料的操作，确认耗材能正常输送。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

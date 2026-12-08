@@ -4,7 +4,7 @@ title: "清洁 AMS 2 Pro 上下料组件"
 description: "清除在 AMS 2 Pro上下料组件的断料，并清洁内部异物。"
 tags: []
 created: 2025-12-12T03:11:09.867Z
-updated: 2026-08-28T06:35:19.089Z
+updated: 2026-12-07T07:48:50.308Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/maintenance/disassembly-and-cleaning-of-ams-2-pro-feeder-unit
 ---
 
@@ -142,9 +142,3 @@ source: https://wiki.bambulab.com/zh/ams-2-pro/maintenance/disassembly-and-clean
 ![unload.png](https://wiki.bambulab.com/ams-2-pro/maintenance/clean-the-ams-2-pro-feeder-unit/unload.png)
 
 将进料/退料操作重复进行三次。若每次均正常，则说明操作已成功完成。若仍有异常，请检查线缆和 PTFE 管连接是否正确；如确认连接无误但问题依旧，请联系我们技术支持寻求进一步协助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

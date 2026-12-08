@@ -4,7 +4,7 @@ title: "H2 系列打印机上电异常排查指南-上篇"
 description: "本指南介绍了 H2 系列打印机开机后不上电的故障排除方法，指南的上篇旨在排查铁壳电源指示灯异常情况。"
 tags: ["h2d"]
 created: 2025-10-10T06:46:46.856Z
-updated: 2026-08-28T06:26:16.600Z
+updated: 2026-12-07T07:46:14.960Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/failure-to-power-on-part1
 ---
 
@@ -139,9 +139,3 @@ H2 系列打印机开机后不上电最有可能的原因之一，是铁壳电�
 
 - 若指示灯仍异常，则需更换铁壳电源模组。请参阅此 wiki ：[更换 H2D 电源](../maintenance/replace-internal-power-supply.md)。
 - 若指示灯恢复正常，请参照[《H2 系列打印机上电异常排查指南-下篇》](../../h2d/troubleshooting/h2/failure-to-power-on-part2.md)进行后续排查，H2S设备请参考[《H2S 打印机上电异常排查指南》](../../h2s/failure-to-power-on.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

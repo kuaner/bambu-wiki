@@ -4,7 +4,7 @@ title: "拓竹H3C 屏幕和屏幕 FPC 更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:38:57.504Z
-updated: 2026-12-07T07:53:17.620Z
+updated: 2026-12-07T07:53:18.541Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-touchscreen
 ---
 

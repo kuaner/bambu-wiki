@@ -4,7 +4,7 @@ title: "增高底座安装指南"
 description: "本文介绍了增高底座的开箱和组装流程。"
 tags: []
 created: 2026-09-22T13:10:05.633Z
-updated: 2026-09-24T01:53:16.270Z
+updated: 2026-12-08T06:55:36.606Z
 source: https://wiki.bambulab.com/zh/r1/manual/riser-base-unboxing
 ---
 
@@ -167,6 +167,9 @@ source: https://wiki.bambulab.com/zh/r1/manual/riser-base-unboxing
 
 ## 连接主机
 
+> **提示**  
+> 放置主机前，请务必将主机内的托盘取出，并根据指引将托盘放置在增高底座内上。**请勿在安装完成后将托盘强行装回主机。**
+
 ### 放置主机
 
 - 提前确认主机两侧的对位标记。**搬运时，对位标记应位于手掌中间，并避免手掌完全伸入主机底部。**
@@ -223,9 +226,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/riser-base-unboxing
 | 增高底座 | 托盘 2 | 165.66 mm | Image |
 | 增高底座 | 托盘 3 | 210.66 mm | Image |
 | 增高底座 | 底板（不放置托盘） | 248 mm | Image |
-
-## 结束语
-
-我们希望本指南可以为您提供清晰实用的帮助。  
-如果问题仍未解决，请提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)并附上相关照片或其他详细信息，我们的技术团队将随时为您答疑解惑并提供支持。  
-您也可以访问 [Bambu AI](https://support.bambulab.cn/cn)，它能够即时解答常见问题，并为您提供操作指导。

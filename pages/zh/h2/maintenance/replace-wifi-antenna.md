@@ -4,7 +4,7 @@ title: "更换 H2 系列 WiFi 天线"
 description: "本文介绍了如何更换 H2 系列 WiFi 天线"
 tags: []
 created: 2025-03-25T01:55:42.781Z
-updated: 2026-08-28T08:31:54.867Z
+updated: 2026-12-07T07:43:03.651Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-wifi-antenna
 ---
 
@@ -142,9 +142,3 @@ Wifi 天线安装在上框盖中，是用于增强无线网络信号电子配件
 ## 如何验证完成/成功
 
 打开打印机电源，将打印机连接到网络点击测速，确认功能是否正常。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

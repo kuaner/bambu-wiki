@@ -4,7 +4,7 @@ title: "打印机电路故障排查 - A1mini"
 description: "A1 mini 电路相关故障排查方法"
 tags: ["a1 mini"]
 created: 2025-09-05T04:29:07.757Z
-updated: 2026-08-28T06:25:04.322Z
+updated: 2026-12-07T07:45:53.535Z
 source: https://wiki.bambulab.com/zh/a1-mini/troubleshooting/circuit-fault
 ---
 
@@ -238,9 +238,3 @@ a）若指示灯恢复，说明 TH 板上存在部件短路。
 > 注意：插拔部件时，请注意保持断电状态，以免损坏主板。
 
 b）若指示灯未恢复，说明 TH 板损坏，请[更换 TH 板](../th-board-replacement-guide.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

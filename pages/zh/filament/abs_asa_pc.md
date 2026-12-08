@@ -4,7 +4,7 @@ title: "ABS / ASA / PC 使用指南"
 description: ""
 tags: ["耗材"]
 created: 2025-10-11T00:14:18.253Z
-updated: 2026-08-28T06:26:18.339Z
+updated: 2026-12-07T07:46:15.535Z
 source: https://wiki.bambulab.com/zh/filament/abs_asa_pc
 ---
 
@@ -286,9 +286,3 @@ ASA Aero 适用于航模打印，需结合**航空模型的轻量化需求**进�
 > 温馨提示：
 >
 > 如果以上的进阶调整无法满足您的需求，可以进入到“拓竹学院”——“[Bambu Studio](https://bambulab.cn/zh-cn/support/academy)”中进行学习，这是一个 3D 打印学习平台，致力于为用户提供从基础到进阶的全方位 3D 打印知识培训，助力用户在 3D 打印领域不断提升技能，实现创新与发展。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

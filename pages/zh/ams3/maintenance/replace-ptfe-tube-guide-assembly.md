@@ -4,7 +4,7 @@ title: "AMS 料管导向组件及料管连接件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:25:02.923Z
-updated: 2026-12-03T12:43:03.569Z
+updated: 2026-12-07T07:53:56.780Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ptfe-tube-guide-assembly
 ---
 
@@ -98,9 +98,3 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ptfe-tube-guide-as
 - 检查料管的连接顺序，主料管支架上的编号与左右料管支架上的编号要一一对应。
 - 所有 PTFE 料管插入气动接头到位，接头锁紧无松动
 - 进料支架卡扣卡入正确，料管走向无弯折
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

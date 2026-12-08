@@ -4,7 +4,7 @@ title: "拓竹H3C AC 板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:34.025Z
-updated: 2026-12-07T07:53:24.088Z
+updated: 2026-12-07T07:53:24.995Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-ac-board
 ---
 

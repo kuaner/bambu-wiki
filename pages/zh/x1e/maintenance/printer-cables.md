@@ -4,7 +4,7 @@ title: "更换 X1E 线材包"
 description: "本文将介绍如何更换 X1E 线材包中的线缆。"
 tags: ["x1e"]
 created: 2026-04-21T10:47:27.724Z
-updated: 2026-10-16T08:55:34.691Z
+updated: 2026-12-07T07:50:14.551Z
 source: https://wiki.bambulab.com/zh/x1e/maintenance/printer-cables
 ---
 
@@ -218,9 +218,3 @@ X1E 线材包主要包含如下 4 根线缆（从左到右）和一小段醋酸�
 ![cali1.png](https://wiki.bambulab.com/x1e/printer-cables/cali1.png)
 
 如果一切正常，并且在校准过程中没有出现错误或警告，则更换成功。否则，请检查连接并重试。如果问题仍然存在，请联系服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

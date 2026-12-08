@@ -4,7 +4,7 @@ title: "P3C 电路排查指南-设备无法开机工作"
 description: ""
 tags: []
 created: 2026-11-24T14:06:26.128Z
-updated: 2026-11-24T14:06:27.100Z
+updated: 2026-12-07T07:56:18.030Z
 source: https://wiki.bambulab.com/zh/p3c/troubleshooting/p3c-circuit-troubleshooting-guide
 ---
 
@@ -285,9 +285,3 @@ MC 模块需参考[背板更换教程](../maintenance/replace-back-panel.md)，[
 - 如果您的手机支持**多点触碰**，那么屏幕类型为“电容屏”。您就可以用手指捏住保险丝的一端，使用另一端触碰手机屏幕，观察屏幕是否能够被点击。如果可以的话，那么保险丝就是正常的。
 
 ![3.webp](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/3.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

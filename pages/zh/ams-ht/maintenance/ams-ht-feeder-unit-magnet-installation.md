@@ -4,7 +4,7 @@ title: "更换 AMS HT 进料检测传感器磁铁"
 description: "本文介绍了如何移除和安装位于 AMS HT 上下料组件的进料检测传感器的磁铁与弹簧。"
 tags: []
 created: 2026-06-30T06:30:24.602Z
-updated: 2026-08-28T06:47:44.898Z
+updated: 2026-12-07T07:51:38.915Z
 source: https://wiki.bambulab.com/zh/ams-ht/maintenance/ams-ht-feeder-unit-magnet-installation
 ---
 
@@ -160,9 +160,3 @@ AMS HT
 将 AMS HT 连接到打印机并打开电源。将耗材插入进料口中，然后单击屏幕上的“进料”。如果能够成功进退料，则安装正常。
 
 否则，请检查电缆和铁氟龙料管的连接后重试。如果未发现异常但仍出现故障，请联系 Bambu Lab 服务团队以获得进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

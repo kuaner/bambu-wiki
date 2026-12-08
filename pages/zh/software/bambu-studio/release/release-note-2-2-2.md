@@ -4,7 +4,7 @@ title: "Bambu Studio 2.2.2 版本说明"
 description: ""
 tags: []
 created: 2025-09-15T08:41:21.037Z
-updated: 2026-08-28T06:25:20.928Z
+updated: 2026-12-07T07:45:58.175Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-2-2
 ---
 
@@ -73,9 +73,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-
 3. 更新了部分土耳其语翻译，感谢[@fatih5228](https://github.com/fatih5228)的贡献。
 4. AppImage脚本新增多种图标大小的支持，感谢[@mean-ui-thread](https://github.com/mean-ui-thread)的贡献。
 5. 修复了延时摄影列表缩略图加载时可能出现的崩溃问题，感谢[@bytedream](https://github.com/bytedream)的贡献。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换 H2 系列空气滤芯盖/空气滤芯"
 description: "本文介绍了如何更换 H2 系列空气滤芯盖/空气滤芯"
 tags: []
 created: 2025-03-25T03:43:59.156Z
-updated: 2026-03-13T03:57:28.017Z
+updated: 2026-12-07T07:43:15.507Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-air-filter
 ---
 
@@ -102,9 +102,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/replace-air-filter
 ## 如何验证成功
 
 空气滤芯盖扣紧无松动即可。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 为了确保您安全有效地进行操作，如果对指南中的任何步骤有疑虑或问题，请在开始操作前联系我们的客户服务团队，我们随时乐意为您解答疑问并提供支持。  
-> 点击此处联系在线技术支持 （服务时间 9:00-21:00）

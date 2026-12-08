@@ -4,7 +4,7 @@ title: "包装清单补充说明"
 description: "本指南对 A1 单机和 A1 combo 内的物品进行说明。"
 tags: ["a1", "a1 combo"]
 created: 2023-12-15T10:52:26.341Z
-updated: 2026-11-10T06:13:21.277Z
+updated: 2026-12-07T07:41:20.056Z
 source: https://wiki.bambulab.com/zh/a1/manual/acc-in-the-box
 ---
 
@@ -46,9 +46,3 @@ source: https://wiki.bambulab.com/zh/a1/manual/acc-in-the-box
 | 16 |  | 润滑脂 | 用于润滑丝杆和挤出轮。  两种包装随机发货。  **请注意，严禁将润滑脂用于 X 轴线轨上。** |  |
 | 17 |  | 脚垫 | 稳定打印机的辅助工具。 |  |
 | 18 |  | 32 GB Micro SD 卡，已预装至打印机 （外观以实际收到为准） | 存储打印文件、缓存文件、打印过程录像等文件。 |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

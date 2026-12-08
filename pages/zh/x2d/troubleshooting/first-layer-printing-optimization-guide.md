@@ -4,7 +4,7 @@ title: "X2D 首层打印质量改善指南"
 description: "本文将详细阐述当 X2D 首层打印出现异常时应如何处理。"
 tags: []
 created: 2026-04-14T13:15:08.104Z
-updated: 2026-08-28T06:39:15.578Z
+updated: 2026-12-08T02:12:56.808Z
 source: https://wiki.bambulab.com/zh/x2d/troubleshooting/first-layer-printing-optimization-guide
 ---
 
@@ -147,7 +147,7 @@ source: https://wiki.bambulab.com/zh/x2d/troubleshooting/first-layer-printing-op
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/first-layer-printing-optimization-guide/021.png)
 
-2. 检查擦嘴组件
+2. **检查擦嘴组件**
 
 检查**擦嘴片**（硬钢片或软硅胶刷）是否清洁到位，并确认硬钢片是否有弯曲变形（若中间往下凹会导致擦嘴时喷嘴无法接触到钢片，需及时更换），位置如下图所示。
 
@@ -155,7 +155,7 @@ source: https://wiki.bambulab.com/zh/x2d/troubleshooting/first-layer-printing-op
 | --- | --- |
 |  |  |
 
-- **调整 Z 轴偏移**
+3. **调整 Z 轴偏移**
 
 点击进入**校准**页面，选择**首层质量校准**。
 
@@ -203,9 +203,3 @@ source: https://wiki.bambulab.com/zh/x2d/troubleshooting/first-layer-printing-op
 
    - 预热时间：30分钟
    - 作用： 由于设备打印首层时不会直接触发主动腔温控制功能，需依赖热床温度缓慢提升腔体温度至 50℃ 以上，保证机器充分预热，以获得更好的首层打印质量。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

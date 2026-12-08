@@ -4,7 +4,7 @@ title: "X2D 定期清洁维护建议"
 description: "关于 X2D 打印机的一些日常维护和保养建议。"
 tags: []
 created: 2026-04-14T13:10:22.116Z
-updated: 2026-11-30T07:04:53.010Z
+updated: 2026-12-07T07:49:44.271Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/periodic-maintenance
 ---
 
@@ -255,9 +255,3 @@ X2D 打印机标配**纹理 PEI 打印板**，该打印板由 PEI 材料喷涂�
 > 详细更检查换步骤请参考[切刀刀片更换指南](replace-filament-cutter.md)。
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/period-maintenance/009.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

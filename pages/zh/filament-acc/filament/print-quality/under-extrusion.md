@@ -4,7 +4,7 @@ title: "模型缺料"
 description: "了解如何识别并解决 3D 打印中的模型缺料问题。本指南介绍了整体缺料和局部缺料两种现象，并详细说明常见原因与解决方法。"
 tags: ["打印质量", "模型缺料"]
 created: 2023-12-10T05:51:53.569Z
-updated: 2026-08-28T06:20:26.396Z
+updated: 2026-12-07T07:41:17.414Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/under-extrusion
 ---
 
@@ -74,9 +74,3 @@ P1P 和 X1 系列打印机的流量标定方法如下图所示。
 动态流量校准的本质，是在工具头加速、减速的过程中，找到合适的挤出补偿值，从而保证挤出线条均匀。
 
 ![20_x1打印前校准.png](https://wiki.bambulab.com/software/bambu-studio/calibration/20_x1%E6%89%93%E5%8D%B0%E5%89%8D%E6%A0%A1%E5%87%86.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "拓竹H3C 实况摄像头更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:42:52.209Z
-updated: 2026-12-07T07:53:27.121Z
+updated: 2026-12-07T07:53:28.033Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-liveview-camera
 ---
 

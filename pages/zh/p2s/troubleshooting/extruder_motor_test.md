@@ -4,7 +4,7 @@ title: "P2S/X2D 挤出电机测试方法"
 description: "本文介绍了 P2S/X2D 挤出电机过载时，对挤出电机的测试方法。"
 tags: ["p2s", "x2d"]
 created: 2026-05-08T02:22:26.905Z
-updated: 2026-08-28T06:42:09.462Z
+updated: 2026-12-07T07:50:18.497Z
 source: https://wiki.bambulab.com/zh/p2s/troubleshooting/extruder_motor_test
 ---
 
@@ -56,9 +56,3 @@ P2S:
 - 若未出现报错，请参考[该Wiki](hmscode/0300_0900_0002_0001.md) 检查其他可能性。
 
 ### 步骤 5. 恢复通用固件
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

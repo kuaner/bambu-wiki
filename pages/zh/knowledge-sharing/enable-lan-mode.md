@@ -4,7 +4,7 @@ title: "如何在Bambu Lab打印机上使用局域网模式"
 description: "有关在 Bambu Lab 打印机上使用局域网模式的指南"
 tags: []
 created: 2023-08-30T06:27:06.873Z
-updated: 2026-11-05T06:01:41.723Z
+updated: 2026-12-07T07:40:48.586Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/enable-lan-mode
 ---
 
@@ -152,9 +152,3 @@ X1 系列打印机的处理器芯片支持炒面检测。该系统采用机器�
 ![连接.png](https://wiki.bambulab.com/knowledge-sharing/access-code/%E8%BF%9E%E6%8E%A5.png)
 
 > **注意：** 出于隐私保护需求，Bambu Studio 不会存储用户的打印机 IP 信息。因此，采用 IP + 访问码进行绑定时，**每次重启 Studio 后都需要重新输入这两项信息完成绑定**；若仅通过访问码连接打印机，则可避免该问题。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

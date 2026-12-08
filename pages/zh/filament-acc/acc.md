@@ -4,7 +4,7 @@ title: "配件"
 description: ""
 tags: []
 created: 2023-09-07T02:38:24.600Z
-updated: 2026-11-27T07:53:55.305Z
+updated: 2026-12-07T09:02:40.450Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc
 ---
 
@@ -158,6 +158,24 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc
   - [更换 E1 外排转接件](../e1/maintenance/replace-purifier-exhaust-hose-adapter.md)
   - [更换 E1 风管转接口](../e1/maintenance/replace-purifier-exhaust-hose-connector.md)
   - [更换 E1 风管](../e1/maintenance/replace-purifier-exhaust-hose.md)
+
+## 💨 E1 Pro 净化器
+
+- **快速入门**
+
+  - [E1 Pro 净化器安装使用指南](../r1/manual/air-purifier-unboxing.md)
+  - [E1 Pro 净化器常见问答](../e1p/manual/faq.md)
+  - [E1 Pro 滤芯颗粒物初始过滤测试说明](../e1p/manual/filter-test.md)
+- **维护建议**
+
+  - [E1 Pro 净化器定期清洁维护建议](../e1/maintenance/periodic-maintenance.md)
+- **零件更换**
+
+  - [E1 Pro 净化器滤芯更换指南](../e1p/maintenance/replace-purifier-air-filter.md)
+  - [E1 Pro 净化器风管与转接口更换指南](../e1p/maintenance/replace-purifier-exhaust-duct.md)
+  - [E1 Pro 净化器前面盖组件更换指南](../e1p/maintenance/replace-purifier-front-cover-assembly.md)
+  - [E1 Pro 净化器滤芯仓盖更换指南](../e1p/maintenance/replace-filter-compartment-cover.md)
+  - [E1 Pro 净化器初效滤棉更换指南](../e1p/maintenance/replace-primary-filter-media.md)
 
 ## 🔗 相关资源
 

@@ -4,7 +4,7 @@ title: "更换 H2D X 轴惰轮"
 description: "本文将介绍如何更换 H2D 的 X 轴惰轮"
 tags: []
 created: 2025-03-31T01:37:52.348Z
-updated: 2026-08-28T06:21:40.001Z
+updated: 2026-12-07T07:43:49.547Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-x-axis-idler-pulley
 ---
 
@@ -156,9 +156,3 @@ X 轴惰轮位于轴两侧，由 1 个轴承、2 个石墨垫片、1 个螺丝�
 通过屏幕进行振动补偿校准。
 
 ![cali.png](https://wiki.bambulab.com/h2/maintenance/replace-x-axis-idler-pulley/cali.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

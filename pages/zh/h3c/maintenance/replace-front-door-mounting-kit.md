@@ -4,7 +4,7 @@ title: "拓竹H3C 前门安装配件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:39:24.157Z
-updated: 2026-12-07T07:53:17.920Z
+updated: 2026-12-07T07:53:18.794Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-front-door-mounting-kit
 ---
 

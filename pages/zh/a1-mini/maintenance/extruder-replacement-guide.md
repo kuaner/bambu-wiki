@@ -4,7 +4,7 @@ title: "挤出机更换指南 - A1 系列"
 description: "本指南演示如何更换 A1 系列的挤出机。"
 tags: []
 created: 2024-05-11T02:12:34.642Z
-updated: 2026-11-02T02:03:05.538Z
+updated: 2026-12-07T07:41:37.998Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/extruder-replacement-guide
 ---
 
@@ -264,9 +264,3 @@ A1 mini 挤出机（购买链接：[京东](https://item.jd.com/10088164799110.h
 参照\_步骤4 安装挤出主板至工具头\_，检查 FPC 排线是否正确连接至[挤出主板](../th-board-replacement-guide.md)。
 
 如果 FPC 排线已损坏，您需要更换进料霍尔板。（购买链接：[京东](https://item.jd.com/10086620804757.html) [天猫](https://detail.tmall.com/item.htm?abbucket=19&id=742413890652&rn=a2c4a71cc1ebc454113082a1179bbdfd&spm=a1z10.3-b-s.w4011-25177047232.13.59d31c79bCV2UL&skuId=5118758836326)）
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

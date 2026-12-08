@@ -4,7 +4,7 @@ title: "R1 离线加工指南"
 description: "本文介绍了 R1 离线加工步骤"
 tags: []
 created: 2026-09-22T12:48:59.017Z
-updated: 2026-10-21T02:00:50.313Z
+updated: 2026-12-07T07:52:06.487Z
 source: https://wiki.bambulab.com/zh/r1/manual/offline-processing-guide
 ---
 
@@ -158,9 +158,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/offline-processing-guide
 若不想手动调整光标，也可直接**关闭"手动调整"功能**，使用文件原始坐标发起加工；此时走边框不再使用红十字投射，不会触发报错。
 
 ![035.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/offline-processing-guide/zh/035.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

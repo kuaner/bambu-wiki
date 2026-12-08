@@ -1,10 +1,10 @@
 ---
 path: zh/a2l/maintenance/replace-heatbed-unit
 title: "A2L 更换热床组件"
-description: ""
+description: "本文介绍了如何更换 A2L 热床组件"
 tags: []
-created: 2026-06-01T13:15:06.834Z
-updated: 2026-12-07T07:51:14.610Z
+created: 2026-06-01T13:15:06.763Z
+updated: 2026-12-07T07:51:15.469Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-heatbed-unit
 ---
 
@@ -71,7 +71,7 @@ A2L 热床
 使用 H2.0 螺丝刀拧出图示四颗螺丝，取下热床组件。  
 ![rc007.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc007.jpg)
 
-## **拆卸教程**
+## **安装教程**
 
 ### 1. 安装热床
 

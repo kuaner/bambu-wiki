@@ -4,7 +4,7 @@ title: "PETG HF 未完成烘干的打印方法"
 description: ""
 tags: []
 created: 2025-04-14T11:51:20.791Z
-updated: 2026-08-28T08:37:55.819Z
+updated: 2026-12-07T07:44:25.391Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/petg-hf-unfinished-drying
 ---
 
@@ -60,9 +60,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/petg-hf-unfinished-dr
 | Bambu PETG HF 参数湿态线材有拉丝漏料风险 | Bambu PETG HF 参数湿态线材有拉丝表面气孔风险 |
 
 材料潮湿后，若未烘干线材使用 Bambu PETG HF 打印参数，则会出现明显的拉丝漏料情况，严重时可能出现大量气孔，影响模型质量。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

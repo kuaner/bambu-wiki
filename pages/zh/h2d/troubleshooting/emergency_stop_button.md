@@ -4,7 +4,7 @@ title: "急停按键故障排查指南"
 description: "本指南介绍了 H2 系列打印机急停按键故障的排除方法"
 tags: ["h2"]
 created: 2025-12-09T04:15:57.918Z
-updated: 2026-08-28T06:35:10.737Z
+updated: 2026-12-07T07:48:48.550Z
 source: https://wiki.bambulab.com/zh/h2d/troubleshooting/emergency_stop_button
 ---
 
@@ -133,9 +133,3 @@ HMS 助手提示急停按键报错，如：
 #### 2. 若急停按键可以正常工作。
 
 请参考这篇 Wiki 继续完成排障：[H2 系列打印机上电异常排查指南-上篇](../../h2/troubleshooting/failure-to-power-on-part1.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

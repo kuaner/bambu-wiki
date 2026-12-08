@@ -4,7 +4,7 @@ title: "测量工具"
 description: "介绍测量工具和使用方法"
 tags: ["bambu studio"]
 created: 2024-06-19T02:18:06.785Z
-updated: 2026-08-28T08:28:53.569Z
+updated: 2026-12-07T07:42:18.313Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/measurement_tool
 ---
 
@@ -65,9 +65,3 @@ Bambu studio 1.9 版本引入了测量工具（感谢 [OrcaSlicer](https://githu
   ![measurement_1.png](https://wiki.bambulab.com/software/bambu-studio/measurement_tool/measurement_12.webp)
 - **圆和面**之间，如果是圆形面，则测量圆心到圆形面之间的 Z 距离；如果非圆形面，则测量圆与该面的边缘最近的点之间的距离。  
   ![measurement_1.png](https://wiki.bambulab.com/software/bambu-studio/measurement_tool/measurement_13.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

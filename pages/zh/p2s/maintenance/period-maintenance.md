@@ -4,7 +4,7 @@ title: "P2S 定期清洁维护建议"
 description: "关于 P2S 打印机的一些日常维护和保养建议。"
 tags: []
 created: 2025-10-14T13:14:40.579Z
-updated: 2026-08-28T06:29:16.810Z
+updated: 2026-12-07T07:47:20.030Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/period-maintenance
 ---
 
@@ -214,9 +214,3 @@ P2S 挤出机中使用的工具头切刀在换料过程切割耗材。 随着长
 P2S 标配了纹理 PEI 打印板，它由 PEI 材料喷涂在不锈钢板上而成，能够用于打印多种常用的材料，并无需使用任何的粘合剂。为保持最佳的粘附力，建议定期清洁打印板，同时应避免手指直接接触打印板表面的情况，以防止皮肤油脂附着到打印板表面，影响附着效果。PEI 打印板的清洁方式请查阅以下链接：
 
 [Bambu Textrued PEI Plate 清理指南](../../filament-acc/acc/pei-plate-clean-guide.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

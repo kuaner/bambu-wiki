@@ -4,7 +4,7 @@ title: "拓竹H3C 工具头摄像头更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:46:34.579Z
-updated: 2026-12-07T07:53:36.209Z
+updated: 2026-12-07T07:53:37.104Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-toolhead-camera
 ---
 

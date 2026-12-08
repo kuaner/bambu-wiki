@@ -4,7 +4,7 @@ title: "H2D 螺丝包"
 description: "本文旨在系统整理的 H2D 螺丝包规格及其应用位置，为维修、组装提供标准化参考。"
 tags: []
 created: 2025-04-21T01:46:13.275Z
-updated: 2026-10-13T09:19:40.939Z
+updated: 2026-12-07T07:44:28.008Z
 source: https://wiki.bambulab.com/zh/part-acc/screw-kit-h2d
 ---
 
@@ -252,9 +252,3 @@ source: https://wiki.bambulab.com/zh/part-acc/screw-kit-h2d
 ### 23. MC 板风扇
 
 ![mc风扇.jpg](https://wiki.bambulab.com/h2/maintenance/screw-kit-h2d/mc%E9%A3%8E%E6%89%87.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

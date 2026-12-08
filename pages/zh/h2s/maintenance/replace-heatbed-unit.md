@@ -4,7 +4,7 @@ title: "更换 H2S 热床组件"
 description: "本文介绍了如何更换 H2S 热床组件"
 tags: []
 created: 2025-08-26T06:44:37.159Z
-updated: 2026-08-28T08:41:17.416Z
+updated: 2026-12-08T11:47:18.173Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-heatbed-unit
 ---
 
@@ -12,7 +12,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-heatbed-unit
 
 打印机的热床是安装在打印机腔体内，能沿 Z 方向上下运动并能根据用户的设定温度进行加热的平台。设置合适的热床温度能有效提升模型与打印板的粘接力和防止模型翘边。
 
-![dsc04057_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-heatbed-unit/dsc04057_compressed.jpg)
+![dsc04057_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-heatbed-unit/dsc04057_compressed.jpg)
 
 **热床组件的备件包含以下：**
 
@@ -259,9 +259,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-heatbed-unit
 | STW3x5 |  | 用于固定地线 |  |  | 1 |
 | M3x6 |  | 用于固定热床 |  |  | 6 |
 | M3x35x8 |  | 用于固定 Z 滑块 |  |  | 4 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

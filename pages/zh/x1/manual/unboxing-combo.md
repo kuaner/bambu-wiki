@@ -4,7 +4,7 @@ title: "开箱 X1C Combo"
 description: "本指南提供开箱 X1C Combo 的详细步骤。"
 tags: ["x1cc"]
 created: 2022-07-29T07:13:00.698Z
-updated: 2026-08-28T04:25:20.657Z
+updated: 2026-12-07T07:39:45.709Z
 source: https://wiki.bambulab.com/zh/x1/manual/unboxing-combo
 ---
 
@@ -109,9 +109,3 @@ source: https://wiki.bambulab.com/zh/x1/manual/unboxing-combo
 ![purge_container_placement_p1s_example.png](https://wiki.bambulab.com/p1/manual/p1s-unboxing/purge_container_placement_p1s_example.png)
 
 接下来，请参考[首次使用](setup-for-first-print.md)进行首次打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

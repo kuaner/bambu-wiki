@@ -4,7 +4,7 @@ title: "模型翘边"
 description: ""
 tags: []
 created: 2024-06-07T08:37:48.870Z
-updated: 2026-08-28T08:28:50.300Z
+updated: 2026-12-07T07:42:17.493Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/printed-model-warping
 ---
 
@@ -57,9 +57,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/printed-model-warping
 
 **螺旋体填充**：  
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E8%9E%BA%E6%97%8B%E4%BD%93%E5%A1%AB%E5%85%85.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

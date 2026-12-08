@@ -4,7 +4,7 @@ title: "切割工具"
 description: ""
 tags: []
 created: 2023-08-06T04:57:25.413Z
-updated: 2026-09-15T01:46:41.481Z
+updated: 2026-12-07T07:40:43.334Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/cut-tool
 ---
 
@@ -101,9 +101,3 @@ Bambu Studio提供了一个平面切割工具。它允许用户将切割平面�
 ### **预览可打印性**
 
 在开始打印前，可使用预览模式确保每个零件都能正确打印，且尺寸适配打印平台。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "拓竹H3C Z 电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:59.171Z
-updated: 2026-12-07T07:53:29.719Z
+updated: 2026-12-07T07:53:30.627Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-z-motor
 ---
 

@@ -4,7 +4,7 @@ title: "更换 H2 系列框架惰轮"
 description: "本文提供 H2 系列打印机框架惰轮的更换步骤与关键安全注意事项。"
 tags: []
 created: 2025-09-25T06:06:47.403Z
-updated: 2026-11-03T11:11:26.754Z
+updated: 2026-12-08T11:45:25.182Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-regular-idler-pulley
 ---
 
@@ -280,7 +280,7 @@ H2D、H2S、H2C、H2D Pro
 
 2. 轻轻地前后来回移动工具头几次，最后将其移至打印机后端；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/belt-tension/3.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/belt-tension/3.webp)
 
 移动后，确保工具头和线轨位置如下图所示，即位于最后方，再进行下一步。
 
@@ -293,12 +293,6 @@ H2D、H2S、H2C、H2D Pro
 
 4. 完成皮带张紧后，请重新执行共振频率识别，以记录设备的最新共振特性。可在机器屏幕或 Bambu Studio 中进行该校准操作。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/belt-tension/belt-tension-7.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/belt-tension/belt-tension-7.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/belt-tension/belt-tension-9.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/belt-tension/belt-tension-9.png)

@@ -4,7 +4,7 @@ title: "标记点使用教程"
 description: "扫描前使用标记点，可提高扫描拼接精度以及流利度。本文将介绍如何使用标记点。"
 tags: []
 created: 2026-11-26T14:00:42.317Z
-updated: 2026-11-30T09:02:25.763Z
+updated: 2026-12-07T08:15:22.745Z
 source: https://wiki.bambulab.com/zh/s1/manual/marker
 ---
 
@@ -130,7 +130,8 @@ source: https://wiki.bambulab.com/zh/s1/manual/marker
 
 当模型较小，无法粘贴标记点时，可将标记点粘贴在平台上进行扫描。
 
-> *❗️：不可使用标定板作为扫描平面。标定板仅用于设备标定。*
+> *❗️：禁止使用标定板作为扫描平台，标定板仅用于设备标定。*  
+> ![annotated_pixpin_2026-12-07_16-11-52.jpg](https://wiki.bambulab.com/s1/manual/marker/annotated_pixpin_2026-12-07_16-11-52.jpg)
 
 1. 将标记点粘贴在硬质平台上，再将物体放在平台上。
 
@@ -195,9 +196,3 @@ source: https://wiki.bambulab.com/zh/s1/manual/marker
 标记点密度过小，可在缺失区域附近粘贴标记点。
 
 ![027.jpg](https://public-cdn.bblmw.com/wiki/new/s1/manual/marker/zh/027.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

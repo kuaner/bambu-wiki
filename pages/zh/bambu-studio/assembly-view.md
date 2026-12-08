@@ -4,7 +4,7 @@ title: "整体视图"
 description: "整体视图用于处理多零件对象，能以清晰结构化的方式总览零件和它们的相对位置。"
 tags: []
 created: 2025-07-17T08:35:57.355Z
-updated: 2026-08-28T06:22:55.005Z
+updated: 2026-12-07T07:45:06.393Z
 source: https://wiki.bambulab.com/zh/bambu-studio/assembly-view
 ---
 
@@ -117,9 +117,3 @@ source: https://wiki.bambulab.com/zh/bambu-studio/assembly-view
 用于计算零件之间点、边、面的距离或角度。在验证零件间隙、确认运动部件是否有足够活动空间时非常实用。使用前需选中待测量的对象或几何元素。
 
 ![测量工具zh1.webp](https://wiki.bambulab.com/bambu-studio/assembly-view/%E6%B5%8B%E9%87%8F%E5%B7%A5%E5%85%B7zh1.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

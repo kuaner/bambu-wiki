@@ -4,7 +4,7 @@ title: "R1 电源过滤与保护器更换指南"
 description: ""
 tags: []
 created: 2026-11-10T02:25:18.701Z
-updated: 2026-11-10T02:25:19.650Z
+updated: 2026-12-07T07:55:48.407Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-power-filter-protecter
 ---
 
@@ -87,9 +87,3 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/replace-power-filter-protect
 ### 步骤 3. 安装前后盖板组
 
 参照[R1 前后盖板组更换指南](replace-front-rear-panel-set.md)装回前后盖板组。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

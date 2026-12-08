@@ -4,7 +4,7 @@ title: "AMS 的配置和上料步骤"
 description: "本文提供 AMS 连接、上料和配置的详细步骤"
 tags: ["ams", "x1"]
 created: 2022-09-05T07:37:53.190Z
-updated: 2025-12-24T12:18:39.659Z
+updated: 2026-12-07T07:39:56.180Z
 source: https://wiki.bambulab.com/zh/x1/manual/ams-setup-and-filament-loading
 ---
 
@@ -87,9 +87,3 @@ AMS 与打印机连接后，就可以上料了。
 ![](https://wiki.bambulab.com/ams/ams-manual/16.ams_滚轮卡死.png)
 
 如果发生这种情况，只需将料盘向 AMS 的前面轻轻一推，然后再推回来，黄色齿轮会与滚筒上的黑色齿轮脱开。然后您就可以把剩余的耗材卷到料盘上。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以[点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)。我们随时准备为您提供帮助并回答您的任何问题。

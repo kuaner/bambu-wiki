@@ -4,7 +4,7 @@ title: "固件回退"
 description: "本指南介绍如何回退/降级固件"
 tags: ["bambu handy", "firmware"]
 created: 2025-11-26T12:04:08.133Z
-updated: 2026-08-28T06:34:53.746Z
+updated: 2026-12-07T07:48:44.633Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/firmware-downgrade
 ---
 
@@ -40,9 +40,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/firmware-downgrade
 ![finish11.jpg](https://wiki.bambulab.com/knowledge-sharing/firmware-downgrade/finish11.jpg)
 
 > 更新完成后，设备将自动重启。请务必执行一次校准操作，以确保最佳打印性能。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

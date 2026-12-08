@@ -4,7 +4,7 @@ title: "更换 H2S 热端硅胶套与热端"
 description: ""
 tags: []
 created: 2025-08-26T07:36:10.402Z
-updated: 2026-08-28T06:24:27.834Z
+updated: 2026-12-08T11:48:01.483Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-silicone-sock-and-hotend
 ---
 
@@ -69,7 +69,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-silicone-sock-and-h
 
 ![](https://public-cdn.bblmw.com/wiki/new/h2/h2s/maintenance/replace-silicone-sock-and-hotend/image-9_014.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/hmscode/0300_1800_0001_0001/jiare.webp)![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/hmscode/0300_1800_0001_0001/img_v3_02p5_f00881cd-2281-496b-8f98-9d67c750684g.jpg)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/hmscode/0300_1800_0001_0001/jiare.webp)![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/hmscode/0300_1800_0001_0001/img_v3_02p5_f00881cd-2281-496b-8f98-9d67c750684g.jpg)
 
 ### **第 2 步 - 安装硅胶套**
 
@@ -99,9 +99,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-silicone-sock-and-h
 ## 如何验证成功
 
 热端无松动，能够正常挤出即可。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

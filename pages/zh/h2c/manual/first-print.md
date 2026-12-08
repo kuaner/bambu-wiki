@@ -4,7 +4,7 @@ title: "H2C 首次打印"
 description: ""
 tags: ["h2c"]
 created: 2025-11-18T12:41:26.977Z
-updated: 2026-08-28T06:31:54.571Z
+updated: 2026-12-07T07:48:07.712Z
 source: https://wiki.bambulab.com/zh/h2c/manual/first-print
 ---
 
@@ -165,9 +165,3 @@ source: https://wiki.bambulab.com/zh/h2c/manual/first-print
 ### 步骤 3：将耗材收纳进料盘的圆孔中
 
 ![](https://public-cdn.bblmw.com/wiki/new/h2c/manual/first-use/41.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

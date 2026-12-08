@@ -4,7 +4,7 @@ title: "H2C Bambu Studio 操作指南"
 description: ""
 tags: []
 created: 2025-11-18T12:40:13.380Z
-updated: 2026-08-28T06:31:46.136Z
+updated: 2026-12-07T07:48:05.983Z
 source: https://wiki.bambulab.com/zh/h2c/manual/bambu-studio-h2c-operation
 ---
 
@@ -83,9 +83,3 @@ source: https://wiki.bambulab.com/zh/h2c/manual/bambu-studio-h2c-operation
 完成重新映射后，若新配置会导致耗材消耗量增加，软件将显示**预估的耗材消耗增量**，方便您评估调整后的影响。
 
 ![手动修改映射后，耗材消耗量增加会有相应的提醒](https://public-cdn.bblmw.com/wiki/new/h2c/manual/bambu-studio-operation/image-18.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

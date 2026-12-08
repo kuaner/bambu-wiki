@@ -4,7 +4,7 @@ title: "忘记设备连接 PIN 码，应该如何操作？"
 description: "本文将详细为您讲述忘记 PIN 连接 Cyberbrick 的详细步骤。"
 tags: []
 created: 2025-09-19T10:02:43.349Z
-updated: 2026-08-28T06:25:34.407Z
+updated: 2026-12-07T07:46:03.350Z
 source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/forget-the-pin-code
 ---
 
@@ -23,9 +23,3 @@ source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/forget-the-pin-c
 ![](https://wiki.bambulab.com/cyberbrick/troubleshooting/forget-the-pin-code/image.png)
 
 > **📌 如果无法获取设备 SN：**请执行[**恢复出厂设置**](wired-firmware-guide.md)，然后重新连接。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

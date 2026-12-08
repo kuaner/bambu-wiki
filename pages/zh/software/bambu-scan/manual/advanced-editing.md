@@ -4,11 +4,11 @@ title: "高级编辑功能"
 description: ""
 tags: []
 created: 2026-11-26T14:02:10.225Z
-updated: 2026-11-27T01:20:27.762Z
+updated: 2026-12-08T02:32:36.392Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 ---
 
-### 快速测量
+## 快速测量
 
 快速测量适用于在扫描数据上快速获取距离、角度、体积、面积的方法，适用于较为简单、单一的数据测量场景。
 
@@ -37,7 +37,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 ![005.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/005.png)
 
-### 坐标摆正
+## 坐标摆正
 
 通常扫描完毕的模型需要进行摆正操作，来辅助后续导出后的测量或逆向建模操作。目前分为快速摆正和特征对齐两种方式。
 
@@ -65,7 +65,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 ![010.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/010.png)
 
-### 雕刻功能
+## 雕刻功能
 
 雕刻功能可以针对标准网格进行自由的形变操作，这适合于对扫描细节不满意时，对局部进行精细调整。
 
@@ -82,13 +82,13 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 此外，我们还提供了网格重构功能，这适用于多次雕刻后，网格通常容易出现破面、重叠，适当使用网格重构功能可以获得更平滑的优质网格表面。
 
-### 添加参考模型
+## 添加参考模型
 
 添加的参考模型可用于进行数据比对，或作为热力图相关功能时使用的模型。可支持导入 STL、OBJ、PLY 以及 STP 文件作为参考模型的基准。
 
 > ⚠️注意：单个扫描项目中仅支持导入 1 个 STP 文件，如已导入一个 STP 文件，后续导入的参考模型仅支持obj、ply、stl。
 
-#### 数据比对
+### 数据比对
 
 将导入模型与扫描结果对齐，即可开始比对数据。默认使用自动对齐进行初步对齐，如果对自动对齐结果不满意，可使用手动对齐。和手动拼接相同，需要在左右不同位置至少选择 3 对点。
 
@@ -96,7 +96,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 ![015.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/015.png)
 
-### 特征拟合
+## 特征拟合
 
 特征拟合主要是对网格或CAD模型进行快速点选，或使用魔棒、套索、画笔工具对网格数据进行特征拟合。拟合的类型包含平面、圆、球、圆柱与圆台。所有创建的特征都会保存在左侧项目树中。
 
@@ -133,7 +133,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 ![022.gif](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/022.gif)
 
-### 创建特征
+## 创建特征
 
 除特征拟合外，还可以直接拉伸或**基于已有特征的**方式快速创建特征，包含点、线、平面、圆、球、圆柱、圆台。
 
@@ -147,7 +147,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 - 圆柱：可以指定底面圆上3点与圆柱高度创建，或基于圆并指定高度，或基于轴线并指定半径来创建特征。
 - 圆台（圆锥）：可以指定底面圆上3点与顶圆上1点创建，或者基于圆指定高度和锥角，或者基于圆柱和锥角来进行创建。
 
-### 特征测量
+## 特征测量
 
 当存在多个特征时，可对特征进行距离、角度测量。
 
@@ -167,7 +167,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 | --- | --- |
 | 027.png | 028.png |
 
-### 热力图
+## 热力图
 
 热力图是为了反映参考模型和扫描数据之间的局部误差大小，可以帮助用户了解整体零件在空间范围内误差的分布情况。
 
@@ -200,9 +200,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 - 快照视图：同特征测量，热力图也可点击快照视图按钮，在视图中对生成的快照进行属性设置及拍照导出。
 
 ![034.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/034.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

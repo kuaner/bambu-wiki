@@ -4,7 +4,7 @@ title: "拓竹H3C 电路排查指南-设备无法开机工作"
 description: ""
 tags: []
 created: 2026-11-03T12:08:46.904Z
-updated: 2026-12-01T03:26:06.834Z
+updated: 2026-12-08T08:05:35.654Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/h3c-circuit-troubleshooting-guide
 ---
 
@@ -50,8 +50,14 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/h3c-circuit-troubleshoo
 从打印机后方出风口观察电源模块的绿色指示灯是否亮起。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/h3c-circuit-troubleshooting-guide/zh/02_h3c_______-________-02.jpg)
 
-若指示灯常亮，则进行后续检查。  
-若指示灯熄灭，可能是电源模块出现故障，需[更换电源模块](../maintenance/replace-power-supply.md)。  
+若指示灯常亮，则进行后续检查。
+
+若指示灯不亮，而电源开关插座灯常亮，请参考 [拓竹H3C 电源开关插座更换指南](../maintenance/replace-power-socket.md)，裸露电源开关背部，检查下图所示两根供电线是否正常连接，若线缆松动，请将其重新连接紧固。
+
+![check_power_socket_cables.jpg](https://wiki.bambulab.com/h3c/troubleshooting/h3c-circuit-troubleshooting-guide/check_power_socket_cables.jpg)
+
+检查完毕后，若指示灯依旧不亮，可能是电源模块出现故障，需[更换电源模块](../maintenance/replace-power-supply.md)。
+
 若指示灯闪烁，则电源模块可能工作正常。请参考[更换电源模块](../maintenance/replace-power-supply.md)，拆卸电源模块的输出线缆（1、2）后，开机观察指示灯是否常亮。若指示灯恢复常亮，则进行后续检查。
 
 > 电源连接端子示意图如下，请根据电源上的标识和线缆颜色来连接。  
@@ -261,9 +267,3 @@ AP 模块需要先参考 WIKI: [视窗更换指南](../maintenance/replace-side-
 
 - 如果您的手机支持**多点触碰**，那么屏幕类型为“电容屏”。您就可以用手指捏住保险丝的一端，使用另一端触碰手机屏幕，观察屏幕是否能够被点击。如果可以的话那么保险丝就是正常的。  
   ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/h3c-circuit-troubleshooting-guide/zh/02_h3c_______-________-26.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

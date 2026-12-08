@@ -4,7 +4,7 @@ title: "Bambu Handy 打印教程"
 description: ""
 tags: []
 created: 2024-05-08T09:16:00.139Z
-updated: 2026-08-28T08:28:08.493Z
+updated: 2026-12-07T07:41:36.680Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/printing-tutorial-on-bambu-handy
 ---
 
@@ -112,9 +112,3 @@ source: https://wiki.bambulab.com/zh/makerworld/tutorials/printing-tutorial-on-b
 如果您想要个性化调整模型的颜色，或者缺少跟创作者相同的材料颜色，那么 3D 预览功能能帮助您在打印前预览配色效果，以保证您打印出的模型符合预期。此外，云切片会根据您的耗材颜色调整挤出物净化量，以防止颜色混合。
 
 ![](https://wiki.bambulab.com/makerworld/print-tutorial-of-bambu-handy/3d%E9%A2%84%E8%A7%88.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

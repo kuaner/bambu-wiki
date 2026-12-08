@@ -4,7 +4,7 @@ title: "P3C 风扇介绍"
 description: "本文介绍 P3C 的风扇与散热系统。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:00.434Z
-updated: 2026-11-24T14:02:01.427Z
+updated: 2026-12-07T07:56:07.480Z
 source: https://wiki.bambulab.com/zh/p3c/manual/cooling-fan-system
 ---
 
@@ -59,9 +59,3 @@ P3C 在**后侧**配备一组自适应风道切换组件，包含**风扇**和�
 ![006.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/cooling-fan-system/zh/006.png)
 
 > **注意**：当**工具头**抓取并固定了打印头进行打印时，**工具头上的热端风扇**会承担该热端散热鳍片的散热任务，确保实际打印过程中的热端温度始终得到稳定可靠的控制。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

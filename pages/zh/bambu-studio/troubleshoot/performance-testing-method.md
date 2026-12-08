@@ -4,7 +4,7 @@ title: "Bambu Studio 性能测试方法"
 description: "当您使用 Bambu Studio 时发现软件运行缓慢、准备窗口或调参时卡顿，可参考本文导出软件工作文件，提供给技术团队分析。"
 tags: []
 created: 2026-05-14T08:43:03.337Z
-updated: 2026-08-28T06:42:19.445Z
+updated: 2026-12-07T07:50:21.969Z
 source: https://wiki.bambulab.com/zh/bambu-studio/troubleshoot/performance-testing-method
 ---
 
@@ -63,9 +63,3 @@ source: https://wiki.bambulab.com/zh/bambu-studio/troubleshoot/performance-testi
 这条命令会一直等待直到 Studio 启动，如果已经启动会立即进行取样。取样完成后，通过[工单](../../x1/troubleshooting/how-to-upload-log.md)上传给我们用于分析。
 
 ![up1.jpg](https://wiki.bambulab.com/software/bambu-studio/performance-testing-method/up1.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

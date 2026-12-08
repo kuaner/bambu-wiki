@@ -4,7 +4,7 @@ title: "P2S / X2D 模型翘曲问题改善指南"
 description: "本指南针对 P2S/X2D 打印机模型翘曲问题提供了具体的改善方案。"
 tags: []
 created: 2026-07-30T04:25:51.898Z
-updated: 2026-08-11T02:25:54.373Z
+updated: 2026-12-07T07:51:48.142Z
 source: https://wiki.bambulab.com/zh/x2d/troubleshooting/preventing-warping-p2s-x2d
 ---
 
@@ -142,9 +142,3 @@ PETG 等吸水性较强的耗材受潮后，挤出稳定性变差，更容易出
 ![reduce_aux_fan_speed.png](https://wiki.bambulab.com/knowledge-sharing/print-quality/model-warping/reduce_aux_fan_speed_zh.png)
 
 > 了解更多针对性的参数调整建议，请阅读这篇 wiki：[**模型翘边、脱落或倒塌**](../../filament-acc/filament/print-quality/warping-falling-off-collapsing.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供清晰实用的帮助。  
-> 如果问题仍未解决，请提交[支持工单](https://bambulab.com/en/my/support/tickets/create)，并附上您近期的打印机日志以及其他图片或详细信息。我们的技术团队将审核您的请求并提供详细的协助。  
-> 您也可以访问 [Bambu AI](https://support.bambulab.com/en?from=6&lang=en-us)，它可以即时回答常见问题并为您提供操作指导。

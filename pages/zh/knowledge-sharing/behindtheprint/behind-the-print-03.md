@@ -1,10 +1,10 @@
 ---
 path: zh/knowledge-sharing/behindtheprint/behind-the-print-03
-title: "沙盘幕后故事 03：不完美之美"
+title: "模型幕后故事 03：不完美之美"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:21:43.840Z
-updated: 2026-12-04T09:41:10.621Z
+updated: 2026-12-08T02:00:11.346Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-03
 ---
 

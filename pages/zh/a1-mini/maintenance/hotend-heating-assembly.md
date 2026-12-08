@@ -4,7 +4,7 @@ title: "A1 mini 热端加热组件更换指南"
 description: "本指南演示如何更换 A1 mini 的热端加热组件。"
 tags: []
 created: 2024-05-11T02:15:09.588Z
-updated: 2026-08-28T08:28:16.912Z
+updated: 2026-12-07T07:41:38.539Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/hotend-heating-assembly
 ---
 
@@ -193,9 +193,3 @@ A1 mini 热端加热组件（购买链接：[京东](https://item.jd.com/1008662
 确保热端加热组件的螺丝已拧紧、打印前开启热床调平。
 
 [点击这里](../troubleshooting/print-issues-troubleshooting.md)查看解决方案。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

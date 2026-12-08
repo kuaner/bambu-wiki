@@ -4,7 +4,7 @@ title: "拓竹H3C 主要部件介绍"
 description: "本文介绍了拓竹H3C 的主要部件及相关功能"
 tags: []
 created: 2026-11-03T13:19:11.731Z
-updated: 2026-12-01T03:21:52.639Z
+updated: 2026-12-07T07:53:52.309Z
 source: https://wiki.bambulab.com/zh/h3c/manual/main-components
 ---
 
@@ -391,9 +391,3 @@ CPU 处理拓竹H3C 的智能功能（包括 AI 检测、流量校准和振动�
 拓竹H3C 的左右横梁各配备有一个 LED 灯条，以确保腔体内有足够的照明。
 
 ![046.png](https://public-cdn.bblmw.com/wiki/new/h3c/manual/main-components/zh/046.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A1 mini 热床手动调平"
 description: "介绍如何对A1 mini的热床进行手动调平"
 tags: ["调平", "手动调平", "热床调平"]
 created: 2023-10-10T01:03:52.174Z
-updated: 2026-11-10T08:18:46.403Z
+updated: 2026-12-07T07:41:00.987Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/manual-bed-tramming
 ---
 
@@ -79,9 +79,3 @@ Bambu Lab A1 mini 打印机的热床在出厂时是已调整好的，按照手�
 在打印机屏幕中点击 **设置 > 维护 > 校准**，开始进行校准。 如果一切正常，并且校准过程中没有出现错误或警告，则调平成功。如果仍有问题，请联系服务团队寻求进一步帮助。
 
 ![](https://wiki.bambulab.com/a1/maintenance/heatbed/20250115-171322.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

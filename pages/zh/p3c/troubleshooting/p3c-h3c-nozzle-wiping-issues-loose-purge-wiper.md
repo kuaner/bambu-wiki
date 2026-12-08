@@ -4,7 +4,7 @@ title: "拓竹H3C / P3C 吐料组件松动导致擦嘴异常的排查指南"
 description: "本指南介绍了拓竹H3C / P3C 打印机吐料组件位置偏移导致喷嘴擦拭过程异常的排查步骤。"
 tags: []
 created: 2026-11-26T11:48:27.026Z
-updated: 2026-11-27T01:33:06.676Z
+updated: 2026-12-07T07:56:45.353Z
 source: https://wiki.bambulab.com/zh/p3c/troubleshooting/p3c-h3c-nozzle-wiping-issues-loose-purge-wiper
 ---
 

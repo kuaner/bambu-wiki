@@ -4,7 +4,7 @@ title: "拓竹H3C Wifi 天线更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:39:51.728Z
-updated: 2026-12-07T07:53:19.182Z
+updated: 2026-12-07T07:53:20.144Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-wifi-antenna
 ---
 

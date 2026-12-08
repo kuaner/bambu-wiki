@@ -4,7 +4,7 @@ title: "更换 WIFI 天线"
 description: "本文介绍了如何更换 A1 系列的 Wi-Fi 天线"
 tags: ["a1"]
 created: 2024-11-15T06:37:41.748Z
-updated: 2026-08-28T08:30:43.014Z
+updated: 2026-12-07T07:42:45.510Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/wi-fi-antenna-replacement-guide
 ---
 
@@ -148,9 +148,3 @@ A1 系列
 ### 屏幕显示报错
 
 USB 电缆可能未完全插入。请松开固定线支架的螺丝，然后重新连接 USB 电缆，查看安装步骤 3. 安装线缆支架。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

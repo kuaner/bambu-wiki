@@ -4,7 +4,7 @@ title: "内存不足的可能原因及解法"
 description: "Bambu Scan在扫描、点云融合（完成）及生成网格等过程中需要占用一定的系统内存。随着点云数据规模和模型复杂度增加，所需内存也可能相应增加。如果遇到内存不足、处理失败等问题，可参考以下方法进行排查和优化。"
 tags: []
 created: 2026-11-26T14:01:59.623Z
-updated: 2026-11-26T14:02:00.679Z
+updated: 2026-12-07T07:56:50.853Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/insufficient-memory
 ---
 
@@ -75,9 +75,3 @@ Windows 通常会默认启用虚拟内存功能。当物理内存不足时，系
 |  |
 | --- |
 | 015.png |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

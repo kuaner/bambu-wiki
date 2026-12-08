@@ -4,7 +4,7 @@ title: "H2D双喷嘴可打印范围介绍"
 description: ""
 tags: []
 created: 2025-03-25T09:44:21.760Z
-updated: 2026-08-28T08:33:47.926Z
+updated: 2026-12-07T07:43:30.162Z
 source: https://wiki.bambulab.com/zh/h2/manual/printable-range-for-dual-nozzles
 ---
 
@@ -131,9 +131,3 @@ H2D是双喷嘴打印机，在分别使用打印机的两个喷嘴进行打印�
 切片后，如果该对象有生成支撑，需要检查支撑和支撑面所用的材料是否超出喷嘴的可打印范围。如下图所示，支撑面所使用的support材料的打印路径出现在了仅左喷嘴可打印的区域，导致出现错误提示。
 
 ![](https://wiki.bambulab.com/h2/manual/dual-nozzles-range/image-15.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

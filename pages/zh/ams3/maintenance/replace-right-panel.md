@@ -4,7 +4,7 @@ title: "AMS 3H 支架外壳更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:24:24.734Z
-updated: 2026-11-03T13:24:25.811Z
+updated: 2026-12-07T07:53:54.983Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-right-panel
 ---
 
@@ -161,9 +161,3 @@ AMS 外壳包含 AMS 右侧板、AMS 左侧板、AMS 前面板和 AMS 背板组�
 - 前面板无翘起
 - 背板贴合平整
 - 外壳各侧板缝隙均匀，无明显错位
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

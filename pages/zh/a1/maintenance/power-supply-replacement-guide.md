@@ -4,7 +4,7 @@ title: "A1 电源更换指南"
 description: "本指南介绍如何更换 A1 打印机电源模块"
 tags: []
 created: 2025-02-15T08:45:58.622Z
-updated: 2026-08-28T08:31:21.229Z
+updated: 2026-12-07T07:42:54.480Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/power-supply-replacement-guide
 ---
 
@@ -151,9 +151,3 @@ A1 电源模块由两颗螺丝和塑料卡扣固定。
 ### 屏幕出现TH板或者涡流线圈工作异常
 
 USB-C 线缆可能出现连接异常。松开固定线缆盒的螺丝，参考[步骤4](#step4) 重新插拔 USB-C 线。安装线缆和并连接其他线缆。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

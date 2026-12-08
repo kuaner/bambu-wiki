@@ -4,7 +4,7 @@ title: "H2S 主要部件介绍"
 description: "本文将详细为您介绍 H2S 打印机的部件功能原理。"
 tags: []
 created: 2025-08-26T06:22:53.898Z
-updated: 2026-08-28T06:24:22.782Z
+updated: 2026-12-08T11:48:22.435Z
 source: https://wiki.bambulab.com/zh/h2s/manual/h2s-intro
 ---
 
@@ -21,19 +21,19 @@ H2S系列3D打印机是一种使用塑料耗材来创建 3D 物体的机器。
 
 Bambu Lab H2S 基于Core-XY架构，该架构含两个步进电机与多组惰轮，每个步进电机都通过一条独立的同步带与工具头连接，通过电机-同步带协同传动来控制工具头的运动及位置。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-1.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-1.png)
 
 A电机与B电机在CoreXY系统中分别独立控制两组皮带的运动。如下动图所示，当左侧的B电机单独工作时，仅驱动下方这根皮带运动，此时工具头将沿45°斜对角方向移动。
 
-![b-motor.jpg](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/b-motor.jpg)
+![b-motor.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/b-motor.jpg)
 
-![ab-motor-v2.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/ab-motor-v2.webp)
+![ab-motor-v2.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/ab-motor-v2.webp)
 
 同理，当右侧的A电机单独工作时，驱动上方这根皮带运动，工具头将沿着相反的45°斜对角移动。
 
-![a-motor-v.jpg](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/a-motor-v.jpg)
+![a-motor-v.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/a-motor-v.jpg)
 
-![ab-motor-v1.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/ab-motor-v1.webp)
+![ab-motor-v1.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/ab-motor-v1.webp)
 
 与传统的笛卡尔打印机相比，使用 CoreXY 运动系统的 H2S 打印速度更快，因为这种运动系统的重量更轻，这对于快速打印非常重要。  
 想了解更多关于 CoreXY 运动系统的信息[请访问该链接](https://corexy.com/theory.html)。
@@ -60,7 +60,7 @@ H2S为前门和顶盖配备了开门检测功能。当检测到“门”被打�
 
 挤出电机和挤出机齿轮是挤出机的重要组成部分。挤出电机负责将线材从线轴中拉出并送入热端，加热熔化后通过喷嘴挤出，生成打印模型。挤出电机需要精确控制通过热端挤出的线材长度，是 3D 打印机核心部件之一。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-8.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-8.png)
 
 在挤出组件中，料线导向块可以被拆除，以便观察挤出轮卡料的情况，从而方便进行维修。
 
@@ -103,7 +103,7 @@ H2S的右侧有一个可折叠的切刀顶块，切刀通过刀柄顶在顶杆�
 
 热端组件是工具头模块的核心部件，由热端加热组件，热端（集成了喷嘴、热阻断器和散热片）和热端硅胶套组成，支持的最高加热温度为350℃。热端组件将耗材加热到指定温度，熔化后的耗材以薄层的形式沉积来生成模型。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-20.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-20.png)
 
 不同的材料往往需要不同的加热温度。 例如，PLA 材料在 210-220°C 左右的较低温度下打印，而 PPA 材料需要在 300~320°C 左右的较高温度下打印。Bambu Lab H2S 打印机与 A1 系列一样，将热端加热器和 NTC 测温传感器固定在加热底座上，无需拔插细小端子或使用螺丝刀。热端通过无需工具的快速锁紧卡扣固定，确保热传导和耗材融化。同时，基于A1热端的基础，在设计上，H2S 增加了加热功率和熔融区，以提高流量；在材质上，H2S 采用氧化锆陶瓷隔热底座和铜导热底座，提升连接刚度，降低热变形误差。
 
@@ -111,14 +111,14 @@ H2S的右侧有一个可折叠的切刀顶块，切刀通过刀柄顶在顶杆�
 
 H2S的吐料组件包括弹料部件和擦嘴部件（粗擦），其中弹料部件由擦嘴条与接料板（#1）构成，擦嘴部件由擦嘴硅胶块（#2）构成。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-21.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-21.png)
 
 - 弹料部件：用于高效处理喷嘴冲刷出来的大块废弃耗材。它的功能包括收集（擦嘴条）和运送废弃耗材（接料板），确保废弃废料得到正确的处置，以确保打印过程的连续顺畅进行。该装置在多个打印过程中发挥着重要的作用，包括打印机准备、暂停和继续打印、耗材的装载和卸载，以及多色打印时的耗材更换和冲刷过程。
 - 擦嘴部件：用于在开始打印任务前清洁喷嘴。每次启动打印任务后，清洁动作会自动执行，无需人工干预。如果硅胶擦嘴组件损坏，您可以在官方商城购买替换配件。
 
 打印前清洁喷嘴包括粗擦和精擦，粗擦主要用于去除喷嘴上的残余废料，而精擦则确保喷嘴表面的光洁。此处提到的擦嘴部件是用于粗擦动作，精擦则是指喷嘴在热床的擦嘴钢片向下蹭动 1~2毫米，以达到更好的清洁效果。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-22.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-22.webp)
 
 ## 热床
 
@@ -126,7 +126,7 @@ H2S的吐料组件包括弹料部件和擦嘴部件（粗擦），其中弹料�
 热床表面的最大打印面积为340\*320 mm。  
 H2S打印机的热床包括以下几个部分：
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-23.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-23.png)
 
 | 模块名称 | 作用 | 注意事项 |
 | --- | --- | --- |
@@ -141,7 +141,7 @@ H2S打印机的热床包括以下几个部分：
 
 H2S系列打印机随机赠送了一块纹理PEI打印板。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-24.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-24.png)
 
 请查看Wiki[打印板介绍](../../filament-acc/acc/plates.md)，获取更多我们打印板的相关信息。
 
@@ -151,19 +151,19 @@ H2S系列打印机随机赠送了一块纹理PEI打印板。
 
 快速打印需要对打印部件进行良好的冷却，H2S配备了一个定制的 5015 离心风扇与风道，风扇吹出来的冷却空气会由风道吹到热端的喷嘴附近，从而保证打印部件的快速冷却。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-25.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-25.png)
 
 ### 热端风扇与风道
 
 H2S配备了一个热端散热风扇，风扇吹出的冷却空气导向热端的散热片附近，以保持热端温度的稳定，防止过热，从而提高打印质量并减少堵塞问题。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-26.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-26.png)
 
 ### 辅助部件冷却风扇
 
 H2S在机箱内左侧配有一个额外的冷却风扇，对于某些耗材（如 PLA），良好的散热有助于提升打印效果，开启该风扇将在打印件上形成“气流层”，有助于尽快固化打印层。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-27.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-27.png)
 
 ### 腔体冷却系统
 
@@ -180,9 +180,9 @@ H2S在机箱内左侧配有一个额外的冷却风扇，对于某些耗材（�
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-30.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-30.webp)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-31.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-31.png)
 
 腔体外排风扇（背面视角，拆开排气格栅后）
 
@@ -195,9 +195,9 @@ H2S在机箱内左侧配有一个额外的冷却风扇，对于某些耗材（�
 
 在腔体加热时，打印机的循环系统会切换到腔温保持模式，此时自动排气格栅和顶部自动风门会关闭。为了在腔温升温阶段增加气体流动性以加快升温，过滤切换风门会打开；而在腔温保持阶段，过滤切换风门则会关闭，以确保过滤效果。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-32.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-32.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-33.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-33.png)
 
 腔温加热器：PTC加热片和腔体加热循环风扇（风扇位于加热片后面）
 
@@ -227,7 +227,7 @@ H2S在机箱内左侧配有一个额外的冷却风扇，对于某些耗材（�
 
 H2S在缓冲器处增加了有料检测功能，配合官方的料管扩展口，可实现单侧热端配合至多四个AMS的配合关系，省去了X1/P1的AMS集线器AMS Hub。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-39.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-39.png)
 
 有料检测部分有一个磁铁，无耗材时磁铁被弹簧压在远离霍尔的位置，有耗材时磁铁被耗材顶起靠近霍尔，实现有料检测的功能。
 
@@ -239,7 +239,7 @@ H2S在缓冲器处增加了有料检测功能，配合官方的料管扩展口�
 
 H2S 后部有可调节的皮带张紧器。 皮带张力监控器 (BTM) 将监控皮带的张力，将结果反馈给您，调整皮带张力以获取最佳性能。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-42.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-42.png)
 
 ## 电气元件
 
@@ -274,31 +274,31 @@ H2S拥有支持1600\*1200，30fps的工具头摄像头，可用于运动精度�
 
 H2S拥有支持1920\*1080，30fps的实况摄像头，可实现打印机腔体内部实况查看，延时摄影和必要的AI检测功能。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-43.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-43.png)
 
 ### 俯视摄像头（打印模块选配，激光必须安装）
 
 H2S可选配3264\*2448，最大15fps的俯视摄像头，以满足在激光&模切扩展场景下的智能检测和识别功能。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-44.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-44.png)
 
 ### LED照明
 
 H2S的左右横梁各配备有一个LED灯条，以确保腔体内有足够的照明。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-45.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-45.png)
 
 ### 启动/暂停按钮
 
 激光任务需要人工值守。因此，当在前处理软件中发送激光或刀切任务后，操作员需按下打印机右上方的启动按钮才能开始执行。该启动按钮还支持对激光任务和模切任务的暂停操作，但目前暂不支持 3D 打印的暂停（3D 打印任务的暂停可通过屏幕操作实现）。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-46.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-46.png)
 
 ### 安全钥匙
 
 为确保符合相关安全规范，H2S打印机配备了一个安全钥匙插孔，必须插入安全钥匙（打印和刀切功能）或带有安全钥匙的急停按键（激光功能）才能启用电源。如果在连接打印机电源并打开电源开关后，打印机未正常供电，请务必检查这一点。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/h2s-intro/h2s-intro-47.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/h2s-intro/h2s-intro-47.png)
 
 ### 急停按键（打印和刀切功能选配，激光功能必须安装）
 
@@ -308,9 +308,3 @@ H2S的左右横梁各配备有一个LED灯条，以确保腔体内有足够的�
 
 |  |  |
 | --- | --- |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

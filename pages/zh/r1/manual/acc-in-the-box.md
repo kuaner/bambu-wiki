@@ -4,7 +4,7 @@ title: "R1 包装清单"
 description: "本文介绍 R1 包装内配件及用途说明。"
 tags: []
 created: 2026-09-22T13:10:38.779Z
-updated: 2026-11-24T09:16:04.481Z
+updated: 2026-12-07T07:52:14.144Z
 source: https://wiki.bambulab.com/zh/r1/manual/acc-in-the-box
 ---
 
@@ -27,9 +27,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/acc-in-the-box
 | Image | **标定板** 请参考[《视觉精度校准》](visual-accuracy-calibration.md)了解配件功能和使用方式。 |
 | Image | **润滑油&润滑脂** 日常维护时，可用于润滑产品内部的金属运动部件（如光轴和线轨）。润滑油和润滑脂使用场景不同，务必按照[《定期维护建议》](../maintenance/periodic-maintenance.md)内的说明进行操作。 |
 | Image | **椴木胶合板&纯透明亚克力板** 随附加工材料，可用于首次切割/雕刻体验，请跟随[《首次使用》](first-setup-guide.md)使用椴木胶合板完成第一件作品。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

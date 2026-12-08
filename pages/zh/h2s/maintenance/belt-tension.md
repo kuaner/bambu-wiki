@@ -4,7 +4,7 @@ title: "H2S 皮带张紧"
 description: ""
 tags: []
 created: 2025-08-26T06:22:53.520Z
-updated: 2026-08-28T08:41:12.514Z
+updated: 2026-12-08T11:45:57.491Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/belt-tension
 ---
 
@@ -26,7 +26,7 @@ H2S 通过这个方程 f=√(k/m) 监控皮带张力。在校准过程中，电�
 
 2. 轻轻地前后来回移动工具头几次，最后将其移至打印机后端；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/belt-tension/3.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/belt-tension/3.webp)
 
 移动后，确保工具头和线轨位置如下图所示，即位于最后方，再进行下一步。
 
@@ -45,10 +45,4 @@ H2S 可通过机器屏幕或 Bambu Studio 进行校准操作。
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/belt-tension/belt-tension-9.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/belt-tension/belt-tension-9.png)

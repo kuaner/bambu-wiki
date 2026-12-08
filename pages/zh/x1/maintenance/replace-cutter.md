@@ -4,7 +4,7 @@ title: "更换 X1/P1 系列工具头切刀"
 description: "提供 X1/P1 系列更换切刀的操作步骤"
 tags: ["切刀", "切料"]
 created: 2022-07-31T03:13:50.471Z
-updated: 2026-08-28T04:25:32.455Z
+updated: 2026-12-07T07:39:49.598Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replace-cutter
 ---
 
@@ -58,9 +58,3 @@ source: https://wiki.bambulab.com/zh/x1/maintenance/replace-cutter
 ## 验证方法
 
 执行一次进料以及退料，观察退料时拉出的耗材端部是否被水平切断，若截面光滑，那么您可以放心使用设备！
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

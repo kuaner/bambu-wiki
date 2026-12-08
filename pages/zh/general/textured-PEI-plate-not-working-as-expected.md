@@ -4,7 +4,7 @@ title: "Bambu Lab纹理PEI打印板质量与预期不符"
 description: ""
 tags: []
 created: 2023-03-14T13:10:48.033Z
-updated: 2026-08-28T08:24:12.217Z
+updated: 2026-12-07T07:40:08.937Z
 source: https://wiki.bambulab.com/zh/general/textured-PEI-plate-not-working-as-expected
 ---
 
@@ -54,9 +54,3 @@ Bambu Lab 纹理PEI打印板是利用粉末喷涂工艺将PEI材料喷涂于钢�
 完成以上调整后，若打印板的一面依然无法有效粘附耗材，可尝试使用另一面。若另一面的打印情况良好，那么可正常使用该面板。
 
 > 注：若该打印板在质保期中，可联系客户支持团队为您处理。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换 H2S 工具头摄像头"
 description: ""
 tags: ["h2s"]
 created: 2025-08-26T02:41:07.662Z
-updated: 2026-11-03T09:48:52.545Z
+updated: 2026-12-08T11:47:59.980Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 ---
 
@@ -35,7 +35,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 - 螺丝B：工具头摄像头螺丝，共2颗：BT2\*8
 - 螺丝 C: 部件冷却风扇左右两侧螺丝，共 2 颗： BT2x5
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-11.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-11.png)
 
 ## 安全提示
 
@@ -55,11 +55,11 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-12.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-12.png)
 
 - 松开螺丝后，风扇会自然下垂。请勿拉扯风扇，以免损坏连接器！
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-13.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-13.png)
 
 ### 步骤2：松开工具头后盖
 
@@ -77,7 +77,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 - 断开热端加热组件插头；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-2.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-2.png)
 
 - 撕开部件冷却风扇插头上的醋酸胶布；
 
@@ -88,11 +88,11 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 - 捏住接头根部，从垂直 PBC 板的方向施力，断开部件冷却风扇插头。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-6.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-6.png)
 
 - 断开工具头摄像头插头
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/1.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/1.webp)
 
 ### 步骤4：移除热端
 
@@ -114,7 +114,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 - 从工具头框架上取下排线，其中卡扣处的排线部分批次有背胶，需要左右晃动松开。
 
-![remove-toolhead-camera.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/remove-toolhead-camera.webp)
+![remove-toolhead-camera.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/remove-toolhead-camera.webp)
 
 ## **安装工具头摄像头**
 
@@ -122,35 +122,35 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 - 撕开工具头摄像头背胶保护层，如动图的方式，将靠近工具头摄像头内部电路板这端最近的排线弯折90度，粘于外壳上。。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/5.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/5.webp)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-21.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-21.png)
 
 - 预对准螺丝孔，将排线穿过走线槽，并将排线其余的背胶贴到中框对应的位置。
 
-![install-toolhead-camera.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/install-toolhead-camera.webp)
+![install-toolhead-camera.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/install-toolhead-camera.webp)
 
 - 对准螺丝孔，装回工具头摄像头，拧紧2颗固定螺丝；拧入螺丝时，先预锁螺丝1数圈，再完全拧紧螺丝2，再继续拧紧螺丝1。
 
-![screw-toolhead-camera.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/screw-toolhead-camera.webp)
+![screw-toolhead-camera.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/screw-toolhead-camera.webp)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-25.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-25.png)
 
 - 扣回工具头摄像头盖子
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/8.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/8.webp)
 
 - 将新的热端加热组件线缆卡入理线槽中，卡入线缆线缆后，如视频所示，压一下箭头处。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-22.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-22.png)
 
 ![insert-heat-cable-v1.webp](https://public-cdn.bblmw.com/wiki/new/h2/h2s/maintenance/replace-hotend-heating-assembly/insert-heat-cable-v1.webp)
 
 - 将部件冷却风扇的线缆卡入线扣中；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-23.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-23.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/kt.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/kt.webp)
 
 ### 步骤2：安装热端
 
@@ -160,22 +160,22 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 - 连接工具头摄像头插头
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/10.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/10.webp)
 
 - 连接风扇线缆，将插头的插孔面朝 TH 板上的插座（插头金属焊点面朝机箱背面），对齐后下压插头；
 
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/jt.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/jt.webp)
 
 - 贴回醋酸胶布；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-19.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-19.png)
 
 - 预对准风扇的螺丝孔位，将风扇线缆排在 TH 上，并向上拉动，将多余的线缆折叠，避免被风扇外壳或工具头后盖压破导致风扇异常。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/1111.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/1111.webp)
 
 |  |  |
 | --- | --- |
@@ -187,13 +187,13 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 > 插入热端加热组件时，确保对准孔位，不要错排。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-32.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-32.png)
 
 ### 步骤4：安装工具头后盖
 
 - 安装工具头后盖；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-34.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-34.png)
 
 - 安装后，注意检查部件冷却风扇线缆是否位于专用的缺口处，避免被后盖边框挤压；
 
@@ -202,7 +202,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 - 锁入 2 颗后盖固定螺丝。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-27.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-27.png)
 
 ### 步骤5：安装部件冷却风扇
 
@@ -210,23 +210,17 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 
 > 如果线缆过长，需退回至安装指南的步骤一，先折叠多余的线缆。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-35.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-35.png)
 
 - 锁入3颗螺丝，固定部件冷却风扇。
 
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-toolhead-camera/image-28.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-toolhead-camera/image-28.png)
 
 ## 如何验证成功
 
 连接电源，启动打印机，没有摄像头关联的报错信息即可。
 
 如果您遇到任何问题，请先回溯您的步骤并检查所有连接以重试。 如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

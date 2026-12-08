@@ -4,7 +4,7 @@ title: "Bambu Studio 2.3.0 版本说明"
 description: ""
 tags: []
 created: 2025-10-14T11:22:49.276Z
-updated: 2026-08-28T06:26:28.938Z
+updated: 2026-12-07T07:46:20.276Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-3-0
 ---
 
@@ -161,9 +161,3 @@ V2.3.0新增支持[Bambu Lab P2S](https://bambulab.com/zh/p2s)，并包含若干
 12. 修复首层流量比例未能应用于所有零件的问题。([#8249](https://github.com/bambulab/BambuStudio/issues/8249))
 13. 修复“仅在打印板上生成”时，个别模型内孔错误生成支撑的问题。([#7826](https://github.com/bambulab/BambuStudio/issues/7826))
 14. 加载网络库时校验其数字签名，防止库被篡改并降低安全风险。([#7405](https://github.com/bambulab/BambuStudio/issues/7405))
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

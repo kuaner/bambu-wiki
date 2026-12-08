@@ -4,7 +4,7 @@ title: "A1 mini 热床异响修复指南"
 description: "本指南将展示如何修复 A1 mini 热床异响。"
 tags: ["a1 mini"]
 created: 2024-09-30T03:57:06.893Z
-updated: 2026-08-28T08:30:11.327Z
+updated: 2026-12-07T07:42:39.072Z
 source: https://wiki.bambulab.com/zh/a1-mini/troubleshooting/heatbed-repair-guide
 ---
 
@@ -103,9 +103,3 @@ A1 mini
 前后拉动热床，检验效果。
 
 ![测试效果.png](https://wiki.bambulab.com/a1m/troubleshooting/heatbed-repair/%E6%B5%8B%E8%AF%95%E6%95%88%E6%9E%9C.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

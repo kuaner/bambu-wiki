@@ -4,7 +4,7 @@ title: "如何修改 DNS 服务器地址"
 description: "该指南介绍了从路由器端及电脑端修改 DNS 服务器地址的方法。"
 tags: []
 created: 2026-10-09T08:15:01.098Z
-updated: 2026-10-09T10:15:15.485Z
+updated: 2026-12-07T07:52:22.374Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/how-to-change-dns
 ---
 
@@ -41,9 +41,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/how-to-change-dns
 - **首选 DNS**：223.5.5.5
 - **备用 DNS**：114.114.114.114  
   ![internet_dns.png](https://wiki.bambulab.com/bambu-studio/how-to-change-dns/internet_dnsg.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

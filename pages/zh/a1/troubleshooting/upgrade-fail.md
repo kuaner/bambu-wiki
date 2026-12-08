@@ -4,7 +4,7 @@ title: "A 系列升级失败"
 description: "本指南介绍 A1 系列打印机固件升级失败的表现、原因和排障措施。"
 tags: ["a1", "a1 mini"]
 created: 2024-11-18T07:24:35.583Z
-updated: 2026-08-28T08:30:44.615Z
+updated: 2026-12-07T07:42:45.575Z
 source: https://wiki.bambulab.com/zh/a1/troubleshooting/upgrade-fail
 ---
 
@@ -42,9 +42,3 @@ source: https://wiki.bambulab.com/zh/a1/troubleshooting/upgrade-fail
 
 4. 检查 MicroSD 卡存储空间，若空间不足，MicroSD 卡格式化后重试
 5. 若以上步骤未能解决，可能是电路板或连接线硬件故障，请提交工单并上传日志。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

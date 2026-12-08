@@ -4,7 +4,7 @@ title: "H2C 感应热端架手动位置标定"
 description: "本文详细阐述了感应热端架手动位置标定的适用场景及具体操作流程。"
 tags: []
 created: 2025-11-18T13:15:57.807Z
-updated: 2026-08-28T06:32:15.005Z
+updated: 2026-12-07T07:48:11.823Z
 source: https://wiki.bambulab.com/zh/h2c/maintenance/hotend-rack-manual-position-calibration
 ---
 
@@ -73,9 +73,3 @@ source: https://wiki.bambulab.com/zh/h2c/maintenance/hotend-rack-manual-position
 2. 点击“开始”按钮，感应热端架将自动执行预设初始化流程。
 
 ![](https://public-cdn.bblmw.com/wiki/new/h2c/maintenance/replace-induction-hotend-rack-belt-assembly/021.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

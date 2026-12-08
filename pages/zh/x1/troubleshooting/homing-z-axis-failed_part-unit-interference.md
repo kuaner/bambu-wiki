@@ -4,7 +4,7 @@ title: "Z轴回中失败—组件干涉"
 description: ""
 tags: []
 created: 2022-08-05T00:45:25.963Z
-updated: 2024-06-19T09:25:34.250Z
+updated: 2026-12-07T07:39:53.450Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/homing-z-axis-failed_part-unit-interference
 ---
 
@@ -63,11 +63,3 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/homing-z-axis-failed_par
 打开打印机电源并启动校准程序。
 
 ![](https://wiki.bambulab.com/x1/troubleshooting/homing-z-failed-2/calibration.jpg)
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

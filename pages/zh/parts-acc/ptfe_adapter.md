@@ -4,7 +4,7 @@ title: "料管拓展口"
 description: "关于四进一料管拓展口与 H2C 专用料管拓展口的用途说明"
 tags: ["料管扩展口"]
 created: 2024-01-12T13:56:39.225Z
-updated: 2026-08-28T08:27:34.788Z
+updated: 2026-12-07T07:41:23.831Z
 source: https://wiki.bambulab.com/zh/parts-acc/ptfe_adapter
 ---
 
@@ -78,9 +78,3 @@ source: https://wiki.bambulab.com/zh/parts-acc/ptfe_adapter
 使用料管拓展口连接 AMS 时，请确保铁氟龙料管路径通畅无弯折，避免因料管扭曲而增加进料阻力。
 
 有关各机型使用料管拓展口连接多个 AMS 的详细方法与示例，[请参考该wiki](../ams/manual/multi-model-AMS-compatibility-guide.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

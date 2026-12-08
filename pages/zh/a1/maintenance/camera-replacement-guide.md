@@ -4,7 +4,7 @@ title: "A1 摄像头更换指南"
 description: "更换 A1 摄像头的操作步骤"
 tags: ["a1"]
 created: 2024-09-26T07:49:13.019Z
-updated: 2026-12-01T07:36:01.548Z
+updated: 2026-12-07T07:42:38.641Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/camera-replacement-guide
 ---
 
@@ -93,9 +93,3 @@ A1 摄像头有三种功能：录像、远程直播和延时摄影。
 ## 设备校准
 
 请打开 Bambu Handy 或 Bambu Studio，检查摄像头组件工作是否正常。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

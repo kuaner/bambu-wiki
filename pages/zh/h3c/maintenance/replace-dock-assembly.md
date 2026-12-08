@@ -4,7 +4,7 @@ title: "拓竹H3C 泊位组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:45:00.741Z
-updated: 2026-12-07T07:53:32.339Z
+updated: 2026-12-07T07:53:33.231Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-dock-assembly
 ---
 

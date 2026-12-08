@@ -4,7 +4,7 @@ title: "冷拔的概念及其操作"
 description: "学习冷拔喷嘴的原因和操作步骤，清除喷嘴堵塞，保持其畅通。"
 tags: ["p1s"]
 created: 2025-08-05T08:58:28.810Z
-updated: 2026-08-28T06:23:14.751Z
+updated: 2026-12-07T07:45:13.716Z
 source: https://wiki.bambulab.com/zh/p1/manual/p1s-cold-pull
 ---
 
@@ -59,9 +59,3 @@ source: https://wiki.bambulab.com/zh/p1/manual/p1s-cold-pull
 ## 视频指南
 
 以下视频演示冷拔流程（视频是针对 X1C 机型的，但与 P1S 操作仅在屏幕交互上有所不同，过程其实是相同的）：
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

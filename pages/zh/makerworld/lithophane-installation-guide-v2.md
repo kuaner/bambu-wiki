@@ -4,7 +4,7 @@ title: "浮雕灯板相框 V2 安装说明"
 description: "本文介绍了浮雕灯板相框 V2 的安装说明"
 tags: []
 created: 2025-03-20T06:56:22.314Z
-updated: 2026-08-28T08:31:42.950Z
+updated: 2026-12-07T07:43:00.910Z
 source: https://wiki.bambulab.com/zh/makerworld/lithophane-installation-guide-v2
 ---
 
@@ -82,9 +82,3 @@ source: https://wiki.bambulab.com/zh/makerworld/lithophane-installation-guide-v2
 
 如需取下灯板，可按下⼀侧卡扣，并使⽤螺丝⼑从缝隙将灯板撬出。  
 ![img_v3_02jc_a1826dab-010c-488f-b97f-00c949fed2fg_(2).jpg](https://wiki.bambulab.com/makerworld/lithophane-installation-guide-v2/img_v3_02jc_a1826dab-010c-488f-b97f-00c949fed2fg_(2).jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

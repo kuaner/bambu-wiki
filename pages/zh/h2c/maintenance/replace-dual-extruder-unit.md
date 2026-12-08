@@ -4,7 +4,7 @@ title: "更换 H2C 挤出机组件"
 description: "本文将详细为您介绍更换 H2C 挤出机组件的详细步骤和注意事项。"
 tags: []
 created: 2025-11-18T13:16:53.334Z
-updated: 2026-11-03T09:26:02.240Z
+updated: 2026-12-07T07:48:16.116Z
 source: https://wiki.bambulab.com/zh/h2c/maintenance/replace-dual-extruder-unit
 ---
 
@@ -196,9 +196,3 @@ source: https://wiki.bambulab.com/zh/h2c/maintenance/replace-dual-extruder-unit
 | M2.5x8 | 用于固定挤出机 |  | 4 |
 
 关于螺丝型号的详细信息，请参考 [Bambu Lab 常见螺钉](../../knowledge-sharing/common-screws.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

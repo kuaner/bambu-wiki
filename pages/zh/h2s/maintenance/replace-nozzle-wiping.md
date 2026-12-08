@@ -4,7 +4,7 @@ title: "更换 H2S 擦嘴组件"
 description: "本文将介绍如何更换H2S擦嘴组件。"
 tags: []
 created: 2026-02-04T03:43:25.680Z
-updated: 2026-08-28T06:36:44.396Z
+updated: 2026-12-07T07:49:10.211Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-nozzle-wiping
 ---
 
@@ -85,9 +85,3 @@ H2S 擦嘴组件包含 3 个擦嘴条、3 个 BT3-8 螺丝、1 个擦嘴硅胶�
 使用 BT3-8 螺丝，将新的擦嘴条固定在吐料组件上。
 
 ![image3.png](https://wiki.bambulab.com/h2s/maintenance/replace-nozzle-wiping/image3.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

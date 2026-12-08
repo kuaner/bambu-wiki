@@ -4,7 +4,7 @@ title: "X2D 冷却系统介绍"
 description: "本文将介绍 X2D 打印机的冷却系统组成。"
 tags: ["x2d"]
 created: 2026-04-20T02:47:01.893Z
-updated: 2026-09-14T03:30:58.183Z
+updated: 2026-12-07T07:50:13.268Z
 source: https://wiki.bambulab.com/zh/x2d/manual/cooling-fan-system
 ---
 
@@ -61,9 +61,3 @@ X2D 配备了左右两个热端散热风扇，风扇吹出的冷空气通过风�
 |  |  |
 | --- | --- |
 |  |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

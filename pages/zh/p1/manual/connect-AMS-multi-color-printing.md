@@ -4,7 +4,7 @@ title: "P1系列打印机本地多色打印指南"
 description: "本指南介绍如何在 P1 系列打印机上本地打印多色文件。"
 tags: ["p1", "本地多色打印"]
 created: 2025-04-28T01:28:45.179Z
-updated: 2026-08-28T08:38:20.859Z
+updated: 2026-12-07T07:44:30.902Z
 source: https://wiki.bambulab.com/zh/p1/manual/connect-AMS-multi-color-printing
 ---
 
@@ -61,9 +61,3 @@ AMS HT 的槽位会被分配为 A B C D；
 4. 使用“从 AMS 同步材料列表”功能，将AMS的耗材信息同步至项目材料列表中。
 
 ![](https://wiki.bambulab.com/p1/manual/connect-ams-multi-color-printing//image-1.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

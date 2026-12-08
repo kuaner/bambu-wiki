@@ -4,7 +4,7 @@ title: "感应热端升级失败（热端取放故障）排查指南"
 description: ""
 tags: []
 created: 2025-11-17T07:17:11.310Z
-updated: 2026-08-28T06:31:34.631Z
+updated: 2026-12-07T07:48:03.408Z
 source: https://wiki.bambulab.com/zh/h2c/troubleshooting/hotend-upgrade-failure
 ---
 
@@ -57,9 +57,3 @@ source: https://wiki.bambulab.com/zh/h2c/troubleshooting/hotend-upgrade-failure
 1. 确认无任何异常告警后，重新发起固件升级流程；
 2. 若存在个别热端故障导致升级受阻，可先移除故障热端，优先完成其他正常热端的升级操作；
 3. 若固件升级仍持续异常，建议提交 Bambu Lab 技术工单，并附带打印机运行日志，以便技术团队快速定位问题。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

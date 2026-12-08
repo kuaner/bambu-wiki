@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  光面惰轮"
 description: "本文介绍了如何更换 P2S/X2D  光面惰轮"
 tags: []
 created: 2025-10-14T12:55:14.598Z
-updated: 2026-08-28T06:28:38.631Z
+updated: 2026-12-07T07:47:03.282Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-idler-pulley
 ---
 
@@ -209,9 +209,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-idler-pulley
 连接电源，打开打印机，运行打印机自检流程，如果没有报错或异响，则完成光面惰轮更换。
 
 如果您遇到任何问题，请先检查光面惰轮是否安装到位。如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

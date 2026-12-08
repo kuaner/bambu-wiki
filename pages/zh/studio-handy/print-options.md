@@ -4,7 +4,7 @@ title: "打印选项"
 description: ""
 tags: []
 created: 2024-05-24T03:32:03.992Z
-updated: 2026-08-28T08:28:31.761Z
+updated: 2026-12-08T12:32:22.612Z
 source: https://wiki.bambulab.com/zh/studio-handy/print-options
 ---
 
@@ -42,7 +42,7 @@ source: https://wiki.bambulab.com/zh/studio-handy/print-options
 
 打印机空打示意：
 
-![](https://wiki.bambulab.com/n1/manual/air-printing-detection/%E7%A9%BA%E6%89%93%E7%A4%BA%E6%84%8F.gif)
+![](https://public-cdn.bblmw.com/wiki/new/a1/refresh_assets/%E7%A9%BA%E6%89%93%E7%A4%BA%E6%84%8F.gif)
 
 ## 启用打印过程的 AI 监控
 
@@ -60,9 +60,3 @@ source: https://wiki.bambulab.com/zh/studio-handy/print-options
 打印完首层后，自动检测首层的打印质量，如有异常会发出警告。
 
 ![first_layer_inspection_cn.png](https://wiki.bambulab.com/software/common/first_layer_inspection_cn.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

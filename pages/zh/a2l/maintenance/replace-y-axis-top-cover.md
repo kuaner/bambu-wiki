@@ -4,7 +4,7 @@ title: "A2L 更换 Y 轴上盖"
 description: "本文介绍了如何更换 A2L Y 轴上盖"
 tags: []
 created: 2026-06-01T13:14:26.649Z
-updated: 2026-08-28T08:45:08.680Z
+updated: 2026-12-07T07:51:14.395Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-y-axis-top-cover
 ---
 
@@ -42,9 +42,3 @@ A2L Y 轴上盖
 
 将热床向后移动一小段距离，插入 Y 轴上盖，对齐上盖前方并推动到位，然后下压上盖后方安装到位。  
 ![yzgb002.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-bottom-cover/yzgb002.webp)![yzgb003.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-bottom-cover/yzgb003.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "耗材挤出失败时的故障排除步骤"
 description: "本指南介绍耗材停止挤出时，建议采用的故障排除流程。"
 tags: ["故障排查", "挤出", "挤出失败"]
 created: 2024-04-15T12:24:47.349Z
-updated: 2026-08-28T08:28:03.485Z
+updated: 2026-12-07T07:41:34.104Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/filament-not-extruding
 ---
 
@@ -130,9 +130,3 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/filament-not-extruding
 建议您在更换挤出机后进行一次热床调平，以确保打印机顺畅运行。
 
 此外，强烈建议在进行打印之前[清洗纹理PEI打印板](../../general/textured-PEI-plate-not-working-as-expected.md)，因为在更换挤出机的过程中，构建板可能会受到污染。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

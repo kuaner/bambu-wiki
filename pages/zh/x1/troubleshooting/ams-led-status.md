@@ -4,7 +4,7 @@ title: "AMS指示灯状态解析"
 description: "本文介绍了不同指示灯对应的AMS工作状态"
 tags: []
 created: 2022-12-18T13:49:05.771Z
-updated: 2026-08-28T06:19:15.904Z
+updated: 2026-12-07T07:40:02.809Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/ams-led-status
 ---
 
@@ -26,9 +26,3 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/ams-led-status
 | 红灯常亮 | 错误状态，第一阶段进料器检测没料，但是五通检测到有料，可能是料线断在五通内部 | 可参考 [拆解和清洁AMS五通组件](clean-the-filaments-hub.md) 清理堵塞物 |
 | 4个槽都闪红灯 | 错误状态，AMS 通信异常 | 可参考 [AMS无法被打印机识别](AMS_is_not_detected_by_the_printer.md) 进行处理 |
 | LED灯不亮 | 1.当某个槽插入料线后，其余没有料线的空槽的LED灯都不亮，这是正常的  2.当4个槽都是空的时候，如果某个槽的[LED始终不亮](ams-power-failure.md)，说明是进料器上电异常，需要检查线缆是否脱落 | 可根据[更换AMS上下料组件](../maintenance/replace-first-stage-feeder.md)重新安装线缆或进行对调测试 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

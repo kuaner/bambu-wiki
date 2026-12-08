@@ -4,7 +4,7 @@ title: "气动接头更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:27:38.102Z
-updated: 2026-12-07T07:54:02.050Z
+updated: 2026-12-07T07:54:02.990Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ptfe-tube-connector
 ---
 

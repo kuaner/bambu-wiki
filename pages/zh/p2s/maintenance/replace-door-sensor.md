@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  开门检测开关"
 description: "本文介绍了如何更换 P2S/X2D  开门检测开关"
 tags: []
 created: 2025-10-14T12:50:23.214Z
-updated: 2026-08-28T08:42:00.645Z
+updated: 2026-12-07T07:47:01.666Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-door-sensor
 ---
 
@@ -84,9 +84,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-door-sensor
 在打印机打印过程中，打开并关闭玻璃前门，确认开门提示在打开门时有弹出，并在关上前门后消失。
 
 如果您遇到任何问题，请先回溯您操作的步骤确认开门检测开关的连接线是否连接正常，并确认缆线是否有破损，没问题后重试。如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

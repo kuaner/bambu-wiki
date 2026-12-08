@@ -4,7 +4,7 @@ title: "Studio 修改器操作指南"
 description: "本指南介绍了如何通过 Studio 中的修改器优化高模型的打印速度、调整填充密度以增强模型强度，并在模型表面添加平面文本。"
 tags: ["bambu studio"]
 created: 2024-09-05T04:18:29.988Z
-updated: 2024-11-12T06:32:46.744Z
+updated: 2026-12-07T07:42:33.162Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/modifier
 ---
 
@@ -121,11 +121,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/modifier
 单击屏幕右上角**切片单盘**。切片完成后，可看到文本已附着在模型表面。
 
 ![动画_qianru.gif](https://wiki.bambulab.com/modifier/%E5%8A%A8%E7%94%BB_qianru.gif)
-
-## 结束语
-
-> *我们希望本指南能为您提供有用的信息，帮助您解决问题。*
->
-> *如果您对本指南描述的过程有任何疑虑或问题，建议您在开始操作前联系我们友好的客户服务团队。*  
-> *我们随时准备为您解答疑问并提供帮助。[点击此处联系在线技术支持 （服务时间 9:00-21:00）](https://support.bambulab.cn/cn/im)*  
-> *我们将尽最大努力及时回复，并为您提供所需的帮助。*

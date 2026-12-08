@@ -4,7 +4,7 @@ title: "绒毛表面"
 description: "本文介绍如何在 Bambu Studio 中为模型增加绒毛表面"
 tags: ["bambu studio"]
 created: 2023-11-20T10:46:48.063Z
-updated: 2026-08-28T08:26:36.740Z
+updated: 2026-12-07T07:41:08.747Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/fuzzy-skin
 ---
 
@@ -116,9 +116,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/fuzzy-skin
   ![](https://wiki.bambulab.com/software/bambu-studio/fuzzy-skin/%E5%88%87%E7%89%87%E5%AE%8C%E7%BB%92%E6%AF%9B%E8%A1%A8%E9%9D%A2%E6%95%88%E6%9E%9C.png)
 - 局部绒毛表面打印后的**实际效果**  
   ![](https://wiki.bambulab.com/software/bambu-studio/fuzzy-skin/%E5%AE%9E%E9%99%85%E6%89%93%E5%8D%B0%E6%95%88%E6%9E%9C.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

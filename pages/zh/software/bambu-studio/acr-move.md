@@ -4,7 +4,7 @@ title: "圆弧运动"
 description: ""
 tags: ["bambu studio"]
 created: 2023-07-26T13:23:08.666Z
-updated: 2026-08-28T08:25:30.169Z
+updated: 2026-12-07T07:40:41.367Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/acr-move
 ---
 
@@ -59,9 +59,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/acr-move
 ![](https://wiki.bambulab.com/software/bambu-studio/arc-move/1mm%E5%88%86%E8%BE%A8%E7%8E%87%E6%8B%9F%E5%90%88.png)
 
 **分辨率1mm**
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

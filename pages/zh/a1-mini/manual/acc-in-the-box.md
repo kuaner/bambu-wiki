@@ -4,7 +4,7 @@ title: "包装清单补充说明"
 description: ""
 tags: []
 created: 2023-09-18T03:04:23.685Z
-updated: 2026-11-10T08:19:04.642Z
+updated: 2026-12-07T07:40:58.446Z
 source: https://wiki.bambulab.com/zh/a1-mini/manual/acc-in-the-box
 ---
 
@@ -37,11 +37,3 @@ combo 版本：A1 mini 打印机、32 GB Micro SD 卡（已预装至打印机）
 | 16 |  | 快速指南 |  |
 | 17 |  | 免责声明和安全指引 |  |
 | 18 |  | 32 GB Micro SD 卡，已预装至打印机 （外观以实际收到为准） | 存储打印文件、缓存文件、打印过程录像等文件。 |
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

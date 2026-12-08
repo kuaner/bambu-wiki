@@ -4,7 +4,7 @@ title: "P2S 缓冲器清洁指南"
 description: "本指南指导如何清洁 P2S 缓冲器内部的碎屑。"
 tags: ["p2s", "buffer"]
 created: 2025-12-23T03:53:22.474Z
-updated: 2026-08-28T06:35:34.165Z
+updated: 2026-12-07T07:48:54.114Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/p2s-buffer-cleaning
 ---
 
@@ -189,9 +189,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/p2s-buffer-cleaning
 若进退料过程表现正常，说明缓冲器已清洁完成，可以正常使用。
 
 否则，请检查电缆连接后重试。如果未发现异常但仍出现故障，请联系 Bambu Lab 服务团队以获得进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

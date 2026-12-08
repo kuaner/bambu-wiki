@@ -4,7 +4,7 @@ title: "AMS 2 Pro 拆装指南"
 description: "本文介绍了如何对 AMS 2 Pro 进行拆装"
 tags: []
 created: 2025-04-03T07:15:08.884Z
-updated: 2026-08-28T08:36:39.401Z
+updated: 2026-12-07T07:44:09.043Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/maintenance/disassembly-and-assembly
 ---
 
@@ -314,9 +314,3 @@ AMS 中框安装到位后，锁入 2 颗螺丝 A(BT3x8) 固定。安装中框时
 连接电源线，将AMS连接到打印机，打开电源，通过机器显示屏的操作，开始使用AMS上料，如果能完成上料动作并且整个上料过程没有出现错误提示，则更换成功。
 
 否则，请检查所有连接，然后重试。如果问题仍然存在，请联系Bambu Lab服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

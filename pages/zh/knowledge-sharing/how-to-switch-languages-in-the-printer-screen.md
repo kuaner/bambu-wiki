@@ -4,7 +4,7 @@ title: "如何切换打印机语言"
 description: "本文将介绍如何更换打印机的显示语言。"
 tags: []
 created: 2026-07-01T07:05:47.720Z
-updated: 2026-07-01T07:17:17.592Z
+updated: 2026-12-07T07:51:40.198Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/how-to-switch-languages-in-the-printer-screen
 ---
 
@@ -45,10 +45,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/how-to-switch-languages-i
 然后，点击“语言”并设置。
 
 ![a11.jpg](https://wiki.bambulab.com/knowledge-sharing/switch-languages/a12.png)
-
-## 结束语
-
-> 我们希望所提供的详细指南对您有帮助且信息丰富。
->
-> 如果本指南未能解决您的问题，*请提交一份[技术支持工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)*，我们将回答您的问题并提供帮助。  
-> 如果您对本 Wiki 有任何建议或反馈，请留言。

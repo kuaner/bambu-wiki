@@ -4,7 +4,7 @@ title: "工具头线轨组件更换指南"
 description: ""
 tags: []
 created: 2025-08-24T12:05:15.886Z
-updated: 2026-08-28T06:23:52.995Z
+updated: 2026-12-07T07:45:22.722Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-with-x-axis-assembly
 ---
 
@@ -287,9 +287,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-with-x-axi
 ## 如何验证完成/成功
 
 重新启动打印机并进行校准，检查是否出现错误警告。如果打印机提示皮带需要张紧，则张紧皮带。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

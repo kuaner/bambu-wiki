@@ -4,7 +4,7 @@ title: "强度高级设置"
 description: ""
 tags: []
 created: 2024-03-04T11:29:51.406Z
-updated: 2026-09-14T06:05:57.285Z
+updated: 2026-12-07T07:41:29.334Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/strength-advance-settings
 ---
 
@@ -162,9 +162,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/strength-ad
 **步骤 3. 数值修改** ：在“强度” → “高级 → “单调线空驶延伸” 修改数值，单位为占线宽的百分比（%）。下图展示了空驶路径（蓝线）随数值变化的情况。
 
 ![different_monotonic_line_travel_extend_values.png](https://wiki.bambulab.com/bambu-studio/parameter/strength-advance-settings/different_monotonic_line_travel_extend_values.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

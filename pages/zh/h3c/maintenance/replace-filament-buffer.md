@@ -4,7 +4,7 @@ title: "拓竹H3C 缓冲器/ AMS 3H 6pin 接口板更换指南"
 description: ">"
 tags: []
 created: 2026-11-03T12:40:21.574Z
-updated: 2026-12-07T07:53:20.291Z
+updated: 2026-12-07T07:53:21.202Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-filament-buffer
 ---
 

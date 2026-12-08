@@ -4,7 +4,7 @@ title: "如何上传模型和打印配置"
 description: "这篇文章介绍了如何在 MakerWorld 上传并发布模型和打印配置作品。"
 tags: []
 created: 2025-02-10T11:50:13.677Z
-updated: 2026-08-28T06:21:03.396Z
+updated: 2026-12-07T07:42:53.388Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/how-to-upload-models
 ---
 
@@ -279,9 +279,3 @@ source: https://wiki.bambulab.com/zh/makerworld/tutorials/how-to-upload-models
   ![](https://wiki.bambulab.com/makerworld/troubleshooting-loading-issues/image-13.png)
 - 若使用 VPN 软件，建议关闭后重试；
 - 尝试开启浏览器无痕/隐身模式，测试能否正常加载。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "Bambu Studio 连接打印机失败"
 description: "简要说明如何解决设备连接问题。"
 tags: []
 created: 2023-03-14T13:31:01.089Z
-updated: 2026-08-28T08:24:17.184Z
+updated: 2026-12-07T07:40:10.597Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/failed-to-connect-printer
 ---
 
@@ -95,9 +95,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/failed-to-connect-pri
 ![](https://wiki.bambulab.com/bambu-studio/failed-to-connect-printer/12_-_1%E6%97%A0%E6%B3%95%E8%BF%9E%E6%8E%A5%E5%88%B0%E6%9C%8D%E5%8A%A1%E5%99%A8.jpg)
 
 这意味着 Bambu Studio 无法连接到云服务器，请检查计算机的网络连接和防火墙设置。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

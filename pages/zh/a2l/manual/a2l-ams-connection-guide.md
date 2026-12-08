@@ -4,7 +4,7 @@ title: "A2L AMS 连接指南"
 description: "本文介绍了如何将 A2L 连接一台或多台 AMS 设备"
 tags: []
 created: 2026-06-01T13:02:57.208Z
-updated: 2026-08-28T06:43:14.885Z
+updated: 2026-12-07T07:50:34.037Z
 source: https://wiki.bambulab.com/zh/a2l/manual/a2l-ams-connection-guide
 ---
 
@@ -372,9 +372,3 @@ A2L 打印机连接 AMS 2 Pro/AMS HT 使用时，需搭配设备随附的 6-pin 
 可以，但具备烘干功能的 AMS 无法直接从打印机取电烘干，AMS 2 Pro 需要连接电源适配器，AMS HT 需要连接电源线。
 
 > **注意**：AMS 2 Pro 官方电源适配器规格为 24V 4A。为确保设备安全与正常使用，**请务必使用官方配件。使用第三方适配器可能会导致设备损坏，并影响保修权益**。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

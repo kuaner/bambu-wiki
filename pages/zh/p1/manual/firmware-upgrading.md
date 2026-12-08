@@ -4,7 +4,7 @@ title: "P1 系列打印机如何更新固件"
 description: "本指南指导您进行 P1 系列打印机的固件升级"
 tags: ["p1"]
 created: 2022-12-13T09:30:01.202Z
-updated: 2026-03-30T06:21:49.409Z
+updated: 2026-12-07T07:40:01.494Z
 source: https://wiki.bambulab.com/zh/p1/manual/firmware-upgrading
 ---
 
@@ -57,7 +57,3 @@ source: https://wiki.bambulab.com/zh/p1/manual/firmware-upgrading
 **P1 系列不支持热插拔 SD 卡**，这意味着如果在打印机运行过程中移除 SD 卡，可能会导致其损坏。另外，在长期使用过程中，SD 卡也可能出现损坏或失效。
 
 如果您在固件更新时遇到问题，或者打印任务在使用 SD 卡时随机中断，您可以更换 SD 卡。
-
-## 结束语
-
-> 我们希望本指南能帮助您解决问题。如果您对本文中描述的过程有任何疑虑或疑问，您可以联系我们的客户服务团队。我们随时准备为您提供帮助并回答您的任何问题。[点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)。我们将为您提供及时回复与所需支持。

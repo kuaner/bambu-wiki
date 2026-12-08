@@ -4,7 +4,7 @@ title: "Bambu Studio 快速上手教程"
 description: "这篇文章简要介绍了Bambu Studio，并提供了一份指南，帮助您快速安装、设置、切片，并立即开始打印。"
 tags: ["bambu studio"]
 created: 2023-03-23T09:00:57.080Z
-updated: 2026-10-15T09:46:33.183Z
+updated: 2026-12-07T07:40:14.107Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/studio-quick-start
 ---
 
@@ -187,9 +187,3 @@ Bambu Network 插件提供网络功能，例如通过 WAN/LAN 打印、远程控
 
 > ***注意：您需要安装 Bambu 网络插件才能通过此过程访问机器***  
 > ![远程控制.jpeg](https://wiki.bambulab.com/software/bambu-studio/quick-start/%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6.jpeg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

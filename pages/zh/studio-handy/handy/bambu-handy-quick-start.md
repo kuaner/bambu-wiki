@@ -4,7 +4,7 @@ title: "Bambu Handy 快速入门指南"
 description: "这篇文章简要介绍了Bambu Handy，并提供了一份指南，帮助您快速安装、设置、并立即开始打印。"
 tags: ["bambu handy"]
 created: 2023-11-27T01:58:25.872Z
-updated: 2026-08-28T08:26:45.481Z
+updated: 2026-12-07T07:41:10.786Z
 source: https://wiki.bambulab.com/zh/studio-handy/handy/bambu-handy-quick-start
 ---
 
@@ -273,9 +273,3 @@ Bambu Handy 支持使用手机号或第三方账号登录。
 | manually_addition-portrait.png | **3. 手动添加** ✅ 输入耗材类型、颜色和名称、满卷净重、当前净重和卷数。您还可以展开高级选项进行更详细的配置。 |
 
 添加完成后，耗材会保存到您的耗材库中，便于通过应用跟踪和管理耗材库存。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

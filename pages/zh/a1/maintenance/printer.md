@@ -4,7 +4,7 @@ title: "A1 整机拆装指引"
 description: "本文提供 A1 整机拆解成各主要组件及将重新组装成整机的指引，各组件更具体的拆装，请查阅对应的指引页进行了解。"
 tags: ["a1"]
 created: 2023-11-27T15:09:58.759Z
-updated: 2026-08-28T08:26:48.742Z
+updated: 2026-12-07T07:41:11.455Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/printer
 ---
 
@@ -173,9 +173,3 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/printer
 在开始打印前，完整的执行一次校准流程。
 
 ![](https://wiki.bambulab.com/a1/maintenance/printer/calibration_cn.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

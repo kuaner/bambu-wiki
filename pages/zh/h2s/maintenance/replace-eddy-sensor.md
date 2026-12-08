@@ -4,7 +4,7 @@ title: "更换 H2S 涡流线圈"
 description: ""
 tags: []
 created: 2025-08-26T06:15:59.569Z
-updated: 2026-08-28T08:41:03.773Z
+updated: 2026-12-08T11:46:55.990Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-eddy-sensor
 ---
 
@@ -12,7 +12,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-eddy-sensor
 
 H2S挤出主板上的涡流线圈插头采用这种小型插头设计。**拔出插头时，请用手握住插头根部，垂直于PCB面方向用力抬起以解锁插头。** 切勿在水平方向用力，以免损坏插头。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-1.jpeg)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-1.jpeg)
 
 ## 涡流线圈
 
@@ -37,7 +37,7 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 ## 螺丝清单
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-2.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-2.png)
 
 - 螺丝 A: 部件冷却风扇背面（和后盖共锁）以及工具头后盖螺丝，共 3 颗; 涡流线圈螺丝，共2颗：BT2x6.5；
 - 螺丝B: 热端风扇螺丝，共 2 颗：BT2x4
@@ -58,11 +58,11 @@ H2S 涡流线圈（购买链接：京东；天猫）
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-5.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-5.png)
 
 - 松开螺丝后，风扇会自然下垂。请勿拉扯风扇，以免损坏连接器！
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-6.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-6.png)
 
 ### 步骤2：松开工具头后盖
 
@@ -82,13 +82,13 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 > 注意：安装时需要贴回此醋酸胶布，请妥善保管！
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-11.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-11.png)
 
 - 捏住插头根部，从垂直 PBC 板的方向施力，断开涡流线圈插头。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-12.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-12.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-13.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-13.webp)
 
 ### 步骤4：移除热端
 
@@ -109,7 +109,7 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 - 依次从理线槽中取出热端风扇和涡流线圈线缆，取下旧的涡流线圈
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-18.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-18.webp)
 
 ## 安装涡流线圈
 
@@ -117,7 +117,7 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 - 将涡流线圈线缆和热端风扇线缆依次卡入理线槽中
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-19.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-19.webp)
 
 请注意，从前往后看，线缆需要从箭头处理线柱的左边穿过（从前往后看）
 
@@ -129,25 +129,25 @@ H2S 涡流线圈（购买链接：京东；天猫）
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-24.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-24.webp)
 
 - 校准涡流线圈安装位置（重要）：装回热端，将一张合适尺寸的A4纸对折，插入到热端和涡流线圈之间的间隙，来回抽拉时，能感受到一定的摩擦阻力，但是纸张仍然可以自由移动，这样的话，热端和涡流线圈大致间隙为0.2-0.3mm。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-25.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-25.webp)
 
 - 将风扇带标签的一面朝向热端，对准螺丝孔位（参考下图红色和黄色圆圈）；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-26.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-26.png)
 
 - 将风扇线缆折在图示凹槽内，安装风扇。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-27.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-27.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-28.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-28.webp)
 
 - 锁紧固定风扇的两颗螺丝。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-29.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-29.png)
 
 ### 步骤2：安装热端
 
@@ -157,17 +157,17 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 - 连接风扇线缆，将插头的插孔面朝 TH 板上的插座（插头金属焊点面朝机箱背面），对齐后下压插头，将多余线长压入TH板下方；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-30.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-30.png)
 
 - 贴回醋酸胶布；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-31.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-31.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-32.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-32.webp)
 
 - 预对准风扇的螺丝孔位，将风扇线缆排在 TH 上，并向上拉动，将多余的线缆折叠，避免被风扇外壳或工具头后盖压破导致风扇异常。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-33.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-33.webp)
 
 |  |  |
 | --- | --- |
@@ -179,13 +179,13 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 > 插入热端加热组件时，确保对准孔位，不要错排。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-38.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-38.png)
 
 ### 步骤4：安装工具头后盖
 
 - 安装工具头后盖；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-39.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-39.png)
 
 - 安装后，注意检查部件冷却风扇线缆是否位于专用的缺口处，避免被后盖边框挤压；
 
@@ -194,7 +194,7 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 - 锁入 2 颗后盖固定螺丝。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-42.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-42.png)
 
 ### 步骤5：安装部件冷却风扇
 
@@ -202,7 +202,7 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 > 如果线缆过长，需退回至安装指南的步骤一，先折叠多余的线缆。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-eddy-sensor/replace-eddy-sensor-43.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-eddy-sensor/replace-eddy-sensor-43.png)
 
 - 锁入3颗螺丝，固定部件冷却风扇。
 
@@ -220,9 +220,3 @@ H2S 涡流线圈（购买链接：京东；天猫）
 
 建议您在更换完热端风扇后进行一次全面校准，以确保打印机顺畅运行。  
 此外，强烈建议在进行打印之前[清洗纹理PEI打印板](../../general/textured-PEI-plate-not-working-as-expected.md)，因为在更换热端风扇的过程中，构建板可能会受到污染。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

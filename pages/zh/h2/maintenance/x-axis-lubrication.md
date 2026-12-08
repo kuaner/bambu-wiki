@@ -4,7 +4,7 @@ title: "H2 系列 XYZ 轴和挤出机升降导轨维护指南"
 description: "本章将详细为您讲述 H2 系列打印机的 X 轴线性导轨和 Y 轴光轴润滑保养教程。"
 tags: ["h2d", "x轴", "挤出机"]
 created: 2025-07-15T01:56:54.575Z
-updated: 2026-08-28T06:22:51.765Z
+updated: 2026-12-07T07:45:05.982Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/x-axis-lubrication
 ---
 
@@ -297,9 +297,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/x-axis-lubrication
 强烈建议在此阶段[清洁打印板。](../../filament-acc/acc/pei-plate-clean-guide.md)  
 维护过程中，少量油或油脂可能会滴落到打印板上。  
 清洁打印板有助于保持稳定的附着力和打印质量。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

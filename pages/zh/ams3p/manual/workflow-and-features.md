@@ -4,7 +4,7 @@ title: "AMS 3P 工作流程和功能介绍"
 description: "本文将介绍 AMS 3P 的主要功能和工作流程。"
 tags: []
 created: 2026-11-24T14:03:58.411Z
-updated: 2026-11-24T14:03:59.336Z
+updated: 2026-12-07T07:56:11.417Z
 source: https://wiki.bambulab.com/zh/ams3p/manual/workflow-and-features
 ---
 
@@ -217,9 +217,3 @@ AMS 3P 的烘干槽通过**外接 24V 直流电源适配器供电**，使用烘�
 - **连接电源：**页面左下角电源标识变绿，可在此页面选择耗材类型，开启烘干。
 
 ![ams_3p__________-image-24.png](https://public-cdn.bblmw.com/wiki/new/ams3p/manual/workflow-and-features/zh/ams_3p__________-image-24.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

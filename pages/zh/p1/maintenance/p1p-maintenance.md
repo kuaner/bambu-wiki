@@ -4,7 +4,7 @@ title: "P1 系列打印机定期维护建议"
 description: "关于 P1 系列打印机的一些日常维护和保养建议"
 tags: ["p1"]
 created: 2022-12-01T15:47:20.031Z
-updated: 2026-06-11T02:48:29.451Z
+updated: 2026-12-07T07:39:58.934Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/p1p-maintenance
 ---
 
@@ -246,9 +246,3 @@ P1 系列打印机使用 PTFE 料管将耗材从 AMS 或外挂料盘送进挤出
 > [**X and P Series Bambu Lab Recommended Maintenance Video**](https://forum.bambulab.com/t/x-and-p-series-bambu-lab-recommended-maintenance-video/79404/1) (By [3D\_Print\_Stuff](https://forum.bambulab.com/u/3D_Print_Stuff/summary))
 >
 > 该文章作者分享了一些 X1 和 P1 系列打印机的维护方法和工具。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以[点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)。我们随时准备为您提供帮助并回答您的任何问题。

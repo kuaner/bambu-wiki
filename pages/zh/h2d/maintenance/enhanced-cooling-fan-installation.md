@@ -4,7 +4,7 @@ title: "H2D 安装工具头散热增强风扇"
 description: "本文将详细为您介绍 H2D 工具头散热增强风扇相关安装步骤以及注意事项。"
 tags: []
 created: 2025-08-11T09:05:53.994Z
-updated: 2026-08-28T06:23:33.067Z
+updated: 2026-12-07T07:45:17.933Z
 source: https://wiki.bambulab.com/zh/h2d/maintenance/enhanced-cooling-fan-installation
 ---
 
@@ -86,9 +86,3 @@ source: https://wiki.bambulab.com/zh/h2d/maintenance/enhanced-cooling-fan-instal
 > ![起始 G-code 所在位置](https://wiki.bambulab.com/h2/maintenance/enhanced-cooling-fan-installation/20250912-221425.jpg)
 >
 > 一般**不建议自行修改 G-code**。如需调整，请先**备份原配置**。软件更新或切换配置后，请**复核阈值**是否仍按预期生效。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "润滑脂和润滑油"
 description: "本指南将介绍润滑油和润滑脂的区别及不同机型适用条件"
 tags: ["润滑脂", "润滑油"]
 created: 2024-04-03T10:48:15.645Z
-updated: 2026-08-28T08:28:01.810Z
+updated: 2026-12-07T07:41:33.730Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/lubricant-grease-oil
 ---
 
@@ -54,9 +54,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/lubricant-grease-oil
 | super_lube_92003_.jpg | wd-40.jpg |
 
 - 润滑脂： 可选用通用机械润滑脂或锂基润滑脂，可以参考以下即可品牌 宝星 BX-300/F 润滑脂（多种牌号均可）、Super Lube 92003、Lucas Oil 10533 White Lithium Grease 润滑脂。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "X2D 外排风扇套件安装指南"
 description: "本指南将为您详细介绍为 X2D 打印机安装外排风扇套件的步骤和注意事项。"
 tags: ["x2d"]
 created: 2026-08-12T01:36:21.481Z
-updated: 2026-10-22T07:14:13.941Z
+updated: 2026-12-07T07:51:51.272Z
 source: https://wiki.bambulab.com/zh/x2d/manual/external-exhaust-fan-bundle
 ---
 
@@ -80,9 +80,3 @@ source: https://wiki.bambulab.com/zh/x2d/manual/external-exhaust-fan-bundle
 最后将排气管和卡箍装在连接件上，安装完成后如下图所示，排气管另一头可连接至室外。
 
 ![pixpin_2026-07-07_17-49-30.jpg](https://wiki.bambulab.com/x2d/filament-acc/install-external-exhaust-pipe/pixpin_2026-07-07_17-49-30.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

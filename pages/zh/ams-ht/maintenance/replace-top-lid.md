@@ -4,7 +4,7 @@ title: "更换 AMS HT 上盖"
 description: "本文介绍了如何更换 AMS HT 上盖"
 tags: []
 created: 2025-10-27T09:53:45.454Z
-updated: 2026-08-28T06:30:06.761Z
+updated: 2026-12-07T07:47:38.257Z
 source: https://wiki.bambulab.com/zh/ams-ht/maintenance/replace-top-lid
 ---
 
@@ -68,9 +68,3 @@ AMS HT
 最后将料管从 AMS HT 尾部推入。装完后，拉动料管，确认料管已固定。
 
 ![](https://wiki.bambulab.com/ams-ht/disassembly-and-assembly/65%E6%8F%92%E6%96%99%E7%AE%A1.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

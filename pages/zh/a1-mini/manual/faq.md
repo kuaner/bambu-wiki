@@ -4,7 +4,7 @@ title: "A1 mini 常见问答（FAQ）"
 description: ""
 tags: ["a1 mini"]
 created: 2023-09-15T12:31:10.193Z
-updated: 2026-11-10T08:19:07.577Z
+updated: 2026-12-07T07:40:54.497Z
 source: https://wiki.bambulab.com/zh/a1-mini/manual/faq
 ---
 
@@ -217,9 +217,3 @@ A1 mini 在空闲模式下的功耗为6瓦特，打印时平均功耗为 57 瓦�
 工具头上方的五通组件只是一个机械结构，不包含电子元件。它无法知道当前耗材来自哪个插槽。打印机为了确定工具头的耗材来自哪个插槽，打印机会在每次加载或卸载耗材时首先检查耗材的位置，请参阅 AMS lite 的介绍获取更多相关知识。 （内容待补充）
 
 ![](https://public-cdn.bblmw.com/wiki/new/a1/refresh_assets/repeat_f0ec0931.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

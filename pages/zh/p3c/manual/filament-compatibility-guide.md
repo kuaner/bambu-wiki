@@ -4,7 +4,7 @@ title: "P3C 3D 打印耗材兼容性指南"
 description: "本文介绍了 P3C 打印机的耗材兼容性。"
 tags: []
 created: 2026-11-24T14:01:56.940Z
-updated: 2026-11-24T14:01:57.913Z
+updated: 2026-12-07T07:56:06.320Z
 source: https://wiki.bambulab.com/zh/p3c/manual/filament-compatibility-guide
 ---
 
@@ -139,9 +139,3 @@ AMS 进料方式的耗材兼容性共分为以下三种等级：
 > 1. **PVA** 打印前需要充分烘干；
 > 2. **纤维增强耗材**和 **PLA glow** 等表面粗糙的耗材，从 AMS 进料口进料的进料阻力较大，且部分纤维增强耗材易脆断，打印风险较高，**建议从外挂料盘进料**，具体请参考：[外挂进料指南](print-with-external-spool.md)；或通过 **AMS 耗材直通口进料**，并在打印头处插上一截短料管，具体请参考：[TPU 打印指南](tpu-printing-guide.md)；
 > 3. **不推荐非 TPU 耗材通过直通口进行多色打印**，多色打印时有极大概率脱出热端，打印失败风险高；TPU 95A HF、90A、85A、75A 推荐从直通口进料，进料方式参考：[TPU 打印指南](tpu-printing-guide.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

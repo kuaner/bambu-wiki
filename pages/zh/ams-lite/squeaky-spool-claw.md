@@ -4,7 +4,7 @@ title: "AMS lite 回转轴卡爪异响修复指南"
 description: "本指南将展示如何修复 AMS lite 回转轴卡爪异响。"
 tags: ["ams lite"]
 created: 2024-10-24T08:31:33.577Z
-updated: 2026-08-28T08:30:28.099Z
+updated: 2026-12-07T07:42:42.095Z
 source: https://wiki.bambulab.com/zh/ams-lite/squeaky-spool-claw
 ---
 
@@ -114,9 +114,3 @@ source: https://wiki.bambulab.com/zh/ams-lite/squeaky-spool-claw
 5. 装上回转轴的 3 个卡爪。
 
 ![装回爪子.png](https://wiki.bambulab.com/ams/squeaky-spool-claw/%E8%A3%85%E5%9B%9E%E7%88%AA%E5%AD%90.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

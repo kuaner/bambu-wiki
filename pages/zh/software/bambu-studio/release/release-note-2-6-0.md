@@ -4,7 +4,7 @@ title: "Bambu Studio 2.6.0 版本说明（Hotfix）"
 description: ""
 tags: []
 created: 2026-04-17T12:36:08.287Z
-updated: 2026-08-28T06:41:51.110Z
+updated: 2026-12-07T07:50:13.243Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-6-0
 ---
 
@@ -31,9 +31,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-
 2. 修复了部分场景下A1切片文件无法发起打印的问题。
 3. 移除了部分不必要的提示文案。
 4. 修复了省料模式下H2C切片固定分配至左喷嘴的问题。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

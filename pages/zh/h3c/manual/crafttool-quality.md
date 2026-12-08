@@ -4,7 +4,7 @@ title: "拓竹H3C 平面加工质量排查"
 description: "本文汇总平面加工（刀切 / 画笔）过程中常见的质量问题及排查方法。"
 tags: []
 created: 2026-11-03T12:12:40.671Z
-updated: 2026-11-10T08:47:08.936Z
+updated: 2026-12-07T07:53:09.318Z
 source: https://wiki.bambulab.com/zh/h3c/manual/crafttool-quality
 ---
 
@@ -127,9 +127,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/crafttool-quality
 建议先手动在废纸上画一些线条，然后再正常安装，进行绘画。
 
 ![019.png](https://public-cdn.bblmw.com/wiki/new/h3c/manual/crafttool-quality/zh/019.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

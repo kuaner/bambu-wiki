@@ -4,7 +4,7 @@ title: "常见激光加工质量问题和故障排查"
 description: ""
 tags: []
 created: 2025-12-11T02:13:15.467Z
-updated: 2026-08-28T06:35:14.070Z
+updated: 2026-12-07T07:48:49.413Z
 source: https://wiki.bambulab.com/zh/software/bambu-suite/troubleshooting/laser-processing-quality-issues
 ---
 
@@ -135,9 +135,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-suite/troubleshooting/laser-
 设置切割路径偏移量，通常为光斑大小的一半，效果与光斑补偿类似。
 
 ![](https://wiki.bambulab.com/software/bambu-suite/troubleshooting/laser-processing-quality-issues/19.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

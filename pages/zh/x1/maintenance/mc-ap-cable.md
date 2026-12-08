@@ -4,7 +4,7 @@ title: "更换MC-AP连接线"
 description: "拆装X系列打印机主控板到AP主板的连接线"
 tags: []
 created: 2023-07-27T08:22:35.407Z
-updated: 2026-01-28T12:57:54.476Z
+updated: 2026-12-07T07:40:41.848Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/mc-ap-cable
 ---
 
@@ -118,11 +118,3 @@ H2.0/H1.5 内六角扳手
 ![](https://wiki.bambulab.com/x1/maintenance/replace-high-resolution-screen/615px-screen.png)
 
 否则，请再次检查所有连接并重试。如果仍然不行，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

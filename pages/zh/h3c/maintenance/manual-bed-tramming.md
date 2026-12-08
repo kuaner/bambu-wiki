@@ -4,7 +4,7 @@ title: "拓竹H3C 热床手动调平"
 description: "Bambu Lab 打印机的热床在出厂时已调整好，按照手册的指引操作完成后，即可直接打印。 但如果由于运输原因导致热床出现了异常，或因产品维修的需要，拆装或更换过热床，导致了热床自动调平失败，这时我们可能需要通过手动调平的方式来确保打印机的热床是平整的。"
 tags: []
 created: 2026-11-03T12:48:48.758Z
-updated: 2026-11-17T02:39:05.937Z
+updated: 2026-12-07T07:53:41.750Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/manual-bed-tramming
 ---
 
@@ -84,9 +84,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/manual-bed-tramming
 
 在打印机屏幕中点击 **设置 > 校准 > 打印校准 > 自动热床调平**，开始进行校准。 如果一切正常，并且校准过程中没有出现错误或警告，则调平成功。如果仍有问题，请联系服务团队寻求进一步帮助。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/manual-bed-tramming/zh/02_h3c________48516670d5.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

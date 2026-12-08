@@ -4,7 +4,7 @@ title: "A2L 更换 A3508 挤出电机、挤出机后盖"
 description: "本文介绍了如何更换 A2L A3508 挤出电机、挤出机后盖"
 tags: []
 created: 2026-06-01T13:11:36.339Z
-updated: 2026-11-13T08:52:35.112Z
+updated: 2026-12-07T07:51:06.274Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-a3508-extruder-motor
 ---
 
@@ -129,9 +129,3 @@ A2L A3508 挤出电机/挤出机后盖
 
 重新接通电源并开机，执行进料与退料操作：若过程顺畅且无报错信息，即表示更换完成。  
 ![pm01.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/pingmu/pm01.jpg)![pm02.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/pingmu/pm02.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

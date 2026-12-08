@@ -4,7 +4,7 @@ title: "AMS 五通轴承支撑座更换指南"
 description: "本文将详细为您介绍 AMS 更换五通轴承支撑的详细步骤和注意事项。"
 tags: ["ams"]
 created: 2025-12-16T06:46:13.112Z
-updated: 2026-08-28T06:35:24.178Z
+updated: 2026-12-07T07:48:51.229Z
 source: https://wiki.bambulab.com/zh/ams/maintenance/ams-bearing-support-for-internal-hub-unit
 ---
 
@@ -145,9 +145,3 @@ AMS
 
 如果所有进退料过程都表现正常，则更换完成。  
 否则，检查所有电缆和 PTFE 管的连接后重试。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

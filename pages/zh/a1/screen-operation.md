@@ -4,7 +4,7 @@ title: "A1 系列屏幕操作指南"
 description: "本指南介绍了 A1 系列的屏幕操作"
 tags: ["a1", "a1 mini"]
 created: 2024-09-14T03:53:36.749Z
-updated: 2026-11-10T07:51:49.495Z
+updated: 2026-12-07T07:42:35.342Z
 source: https://wiki.bambulab.com/zh/a1/screen-operation
 ---
 
@@ -262,9 +262,3 @@ source: https://wiki.bambulab.com/zh/a1/screen-operation
 ![a1-助手.jpg](https://wiki.bambulab.com/a1-screen-operation/a1-%E5%8A%A9%E6%89%8B.jpg)
 
 如打印机出现故障，可在此查看相关故障和解决方案。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

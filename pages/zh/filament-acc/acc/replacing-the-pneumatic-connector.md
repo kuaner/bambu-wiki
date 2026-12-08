@@ -4,7 +4,7 @@ title: "更换气动接头"
 description: "这篇Wiki介绍了如何更换打印机和AMS上的气动接头"
 tags: []
 created: 2023-12-11T03:30:29.108Z
-updated: 2026-09-17T03:28:21.657Z
+updated: 2026-12-07T07:41:18.701Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/replacing-the-pneumatic-connector
 ---
 
@@ -499,9 +499,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/replacing-the-pneumatic-co
 ![](https://wiki.bambulab.com/ams-ht/disassembly-and-assembly/%E4%BB%8E%E5%8A%A8%E8%BD%B4%E3%80%81.jpg)
 
 > 注意：安装完成后可以手动转动**主动支撑轴和从动支撑轴**，需要确保旋转顺滑。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

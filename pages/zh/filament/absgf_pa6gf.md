@@ -4,7 +4,7 @@ title: "ABS GF / PA6 GF 玻纤耗材使用指南"
 description: ""
 tags: ["耗材"]
 created: 2025-10-11T02:02:17.434Z
-updated: 2026-09-11T04:13:16.278Z
+updated: 2026-12-07T07:46:16.222Z
 source: https://wiki.bambulab.com/zh/filament/absgf_pa6gf
 ---
 
@@ -245,9 +245,3 @@ PA6-GF、ABS-GF 与 ABS 力学性能对比如下：
 若您即将打印的模型包含较长的桥接区域，建议为其生成支撑结构。支撑能为悬空的熔融丝材提供必要的承托力，有效避免垂落问题，保障打印质量。您可以通过这份测试文件，精准测得手中的高温耗材在当前打印环境下的桥接极限长度，为后续模型打印参数的调整提供参考。
 
 - [欧特克 fdm 测试\_b.3mf](https://wiki.bambulab.com/filament-acc/absgf-pa6gf/%E6%AC%A7%E7%89%B9%E5%85%8Bfdm%E6%B5%8B%E8%AF%95_b.3mf)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换 XY 张紧器惰轮"
 description: "更换 X1 系列打印机 XY 张紧轮处惰轮的操作指引"
 tags: ["x1"]
 created: 2022-10-20T06:45:01.984Z
-updated: 2026-08-28T06:19:06.150Z
+updated: 2026-12-07T07:39:57.539Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replaec-the-idler-pulley
 ---
 
@@ -146,9 +146,3 @@ XY 张紧器惰轮是安装在 XY 皮带张紧器上的惰轮，左右（XY）�
 ![selftest.png](https://wiki.bambulab.com/screen-operation/selftest.png)
 
 如果报错了，请排查组装是否有问题，重新张紧皮带后，再次运行设备自检。如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步的帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

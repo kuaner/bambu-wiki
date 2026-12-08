@@ -4,7 +4,7 @@ title: "H2 系列校准贴纸更换指南"
 description: "本文将介绍如何更换 H2 打印机校准贴纸包。"
 tags: []
 created: 2026-05-12T03:15:09.472Z
-updated: 2026-05-14T09:03:16.222Z
+updated: 2026-12-07T07:50:20.680Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-calibration-stickers
 ---
 
@@ -110,9 +110,3 @@ H2系列打印机的工具头摄像头使用校准贴纸来校准打印、切割
 ## 功能验证
 
 将热床安装回打印机（如有必要，也请测试激光垫板），开始打印或其他任务，查看启动校准是否成功完成。如果任务在校准时失败（出现相关错误），请仔细检查校准贴纸的对齐和位置，并确保贴纸和工具头摄像头均未被遮挡。
-
-## 结束语
-
-> 我们希望本指南提供了清晰实用的支持。  
-> 如果问题仍未解决，请提交 [支持工单](https://bambulab.com/zh/my/support/tickets/create)，并附上您最近的打印机日志以及额外的图片或其他详细信息。我们的技术团队将审核您的请求并提供详细协助。  
-> 您也可以访问 [Bambu AI](https://support.bambulab.com/liveChat/?from=6&lang=zh)，它可以即时回答常见问题并为您提供操作指导。

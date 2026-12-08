@@ -4,7 +4,7 @@ title: "如何纠正舵机转向，解决小车跑偏？"
 description: "本文将详细讲解舵机转向的纠正方法，帮助解决小车跑偏问题。"
 tags: []
 created: 2025-09-19T11:52:28.379Z
-updated: 2026-08-28T06:25:36.008Z
+updated: 2026-12-07T07:46:03.831Z
 source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/fix-the-drifting
 ---
 
@@ -41,9 +41,3 @@ source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/fix-the-drifting
 因此，**调节 bias 就是人为移动舵机的中点位置**，从而纠正小车跑偏问题。
 
 ![](https://wiki.bambulab.com/cyberbrick/troubleshooting/forget-the-pin-code/diagram.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

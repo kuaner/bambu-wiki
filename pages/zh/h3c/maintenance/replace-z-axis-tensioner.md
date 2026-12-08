@@ -4,7 +4,7 @@ title: "拓竹H3C Z轴张紧器 及 Z 皮带更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:44:19.490Z
-updated: 2026-12-07T07:53:30.590Z
+updated: 2026-12-07T07:53:31.529Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-z-axis-tensioner
 ---
 

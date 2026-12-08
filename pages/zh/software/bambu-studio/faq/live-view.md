@@ -4,7 +4,7 @@ title: "加载视频流失败排查"
 description: ""
 tags: []
 created: 2023-03-14T13:56:22.942Z
-updated: 2026-05-08T12:05:26.859Z
+updated: 2026-12-07T07:40:11.840Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/faq/live-view
 ---
 
@@ -186,11 +186,3 @@ D3d9在一些双显卡系统上存在问题。
 | 1 | 使用远程访问的studio/handy设备超限 | 关闭一些并重试 |
 | 2 | Windows Media Player 出现问题 | 重新安装 Windows Media Player 并重试 |
 | 3 | 连接失败 | 请检查网络并重试 |
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

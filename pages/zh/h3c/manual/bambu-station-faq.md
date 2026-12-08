@@ -4,7 +4,7 @@ title: "拓竹工作站 L 常见问答"
 description: ""
 tags: []
 created: 2026-11-05T01:39:44.567Z
-updated: 2026-11-20T10:02:02.162Z
+updated: 2026-12-07T03:50:54.663Z
 source: https://wiki.bambulab.com/zh/h3c/manual/bambu-station-faq
 ---
 
@@ -17,9 +17,9 @@ source: https://wiki.bambulab.com/zh/h3c/manual/bambu-station-faq
 | 项目 | 参数 |
 | --- | --- |
 | 产品尺寸 | 494 × 600 × 570 mm |
-| 包装尺寸 | 690 × 578 × 285 mm |
+| 包装尺寸 | 690 × 580 × 315 mm |
 | 净重 | 12.5 kg |
-| 毛重 | 15.8 kg |
+| 毛重 | 17.2 kg |
 
 封箱版
 

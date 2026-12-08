@@ -4,7 +4,7 @@ title: "打印机电路故障排查 - P2S"
 description: "P2S 打印机开机后设备无法通电的故障排查方法"
 tags: ["p2s"]
 created: 2026-02-25T08:13:36.437Z
-updated: 2026-08-28T06:36:57.910Z
+updated: 2026-12-07T07:49:13.087Z
 source: https://wiki.bambulab.com/zh/p2s/p2s-circuit-fault-template
 ---
 
@@ -182,9 +182,3 @@ class B,D,G decision;
 
 - MC 板恢复正常：说明故障原因在 TH 板或其他拔下的某个插头中。**先重新连接 6 号线缆**并开机，若此时灯语异常，则 TH 主板存在故障，需要 [更换 TH 主板](maintenance/replace-th-boards-and-fpc-cable.md)。若此时开机后灯语依然正常，则 TH 主板正常，再关机逐个安装其他组件的插头，并开机**观察灯语是否再次异常**，找到具体故障组件后更换该组件。
 - MC 板依旧异常：说明工具头线缆存在故障，需要 [更换工具头线缆](maintenance/replace-toolhead-cable.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

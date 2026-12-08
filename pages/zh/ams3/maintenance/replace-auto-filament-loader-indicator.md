@@ -4,7 +4,7 @@ title: "AMS 3H 进料组件指示灯更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:25:55.218Z
-updated: 2026-12-07T07:54:01.868Z
+updated: 2026-12-07T07:54:02.769Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-auto-filament-loader-indicator
 ---
 

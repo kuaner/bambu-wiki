@@ -4,7 +4,7 @@ title: "拓竹H3C 锁紧组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:05.828Z
-updated: 2026-12-07T07:53:37.120Z
+updated: 2026-12-07T07:53:38.020Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-toollock-assembly
 ---
 

@@ -4,7 +4,7 @@ title: "CyberBrick 无法通过手机或电脑连接多功能主控板"
 description: "本页面提供 CyberBrick 无法通过手机或电脑连接多功能主控板的故障排查指南，涵盖检查蓝牙名称、避免多设备同时连接及确保稳定供电的步骤。"
 tags: []
 created: 2025-06-26T13:26:16.117Z
-updated: 2026-08-28T06:22:38.375Z
+updated: 2026-12-07T07:45:01.254Z
 source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/unable-connect-control-board
 ---
 
@@ -59,9 +59,3 @@ source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/unable-connect-c
 3. 若仍无法连接，可使用 CyberBrick USB 升级工具将核心板恢复至出厂固件后再尝试。
 
 请参考[CyberBrick USB 升级工具指南](wired-firmware-guide.md) 了解如何使用 USB 升级工具。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

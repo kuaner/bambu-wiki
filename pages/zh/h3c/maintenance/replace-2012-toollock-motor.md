@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 锁紧电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:06:53.807Z
-updated: 2026-12-07T07:53:48.719Z
+updated: 2026-12-07T07:53:49.652Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2012-toollock-motor
 ---
 

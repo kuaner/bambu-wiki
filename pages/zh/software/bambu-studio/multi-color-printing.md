@@ -4,7 +4,7 @@ title: "多色打印指南"
 description: ""
 tags: []
 created: 2023-03-14T13:44:33.396Z
-updated: 2026-08-28T08:24:18.858Z
+updated: 2026-12-07T07:40:10.737Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/multi-color-printing
 ---
 
@@ -189,9 +189,3 @@ Bambu Studio 会自动获取匹配相同类型和相似颜色的耗材丝。 通
 ![bambu_studio_多色打印指南_覆盖.png](https://wiki.bambulab.com/software/bambu-studio/multi-color-printing/bambu_studio_%E5%A4%9A%E8%89%B2%E6%89%93%E5%8D%B0%E6%8C%87%E5%8D%97_%E8%A6%86%E7%9B%96.png)
 
 > **说明**：该方式通常在模型涂色前使用最为实用，可将所有可用的 AMS 及打印机耗材同步至项目中，以便用于涂色操作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

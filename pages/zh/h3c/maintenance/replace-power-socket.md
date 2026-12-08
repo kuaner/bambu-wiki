@@ -4,7 +4,7 @@ title: "拓竹H3C 电源开关插座更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:05.941Z
-updated: 2026-12-07T07:53:22.813Z
+updated: 2026-12-07T07:53:23.712Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-power-socket
 ---
 

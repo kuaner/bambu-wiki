@@ -4,7 +4,7 @@ title: "清洁湿巾"
 description: "本文介绍了拓竹清洁湿巾的基本信息与使用方法。"
 tags: []
 created: 2026-06-03T02:21:44.699Z
-updated: 2026-08-28T08:46:21.808Z
+updated: 2026-12-07T07:51:29.613Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/cleaning-wipes
 ---
 
@@ -83,9 +83,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/cleaning-wipes
 - [A1 产品维护与保养](../../a1/maintenance/basic-maintenance.md)
 - [A1 mini 产品维护与保养](../../a1-mini/maintenance/period-maintenance.md)
 - [A2L 定期维护建议](../../../en/a2l/maintenance/period-maintenance.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

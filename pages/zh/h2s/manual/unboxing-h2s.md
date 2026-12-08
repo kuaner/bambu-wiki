@@ -4,7 +4,7 @@ title: "H2S 单机版开箱指南"
 description: ""
 tags: ["h2s"]
 created: 2025-09-28T08:20:07.656Z
-updated: 2026-08-28T06:26:07.554Z
+updated: 2026-12-08T11:48:51.853Z
 source: https://wiki.bambulab.com/zh/h2s/manual/unboxing-h2s
 ---
 
@@ -25,8 +25,8 @@ H2S单机、配件盒、电源线、快速入门指南手册
 
 ### 移除底部左右两侧 4 个卡扣
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/2_compressed.png)  
-![3.webp](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/3.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/2_compressed.png)  
+![3.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/3.webp)
 
 ### 上提移除外箱
 
@@ -54,7 +54,7 @@ H2S单机、配件盒、电源线、快速入门指南手册
 
 ### 移除气垫
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/9_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/9_compressed.png)
 
 ### 撕开防潮袋
 
@@ -62,11 +62,11 @@ H2S单机、配件盒、电源线、快速入门指南手册
 
 ### 将防潮袋往下拉，套入底部纸箱的四角
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/11_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/11_compressed.png)
 
 ### 两人合力抬出打印机，放至稳定平面
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/12_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/12_compressed.png)
 
 ### 移除打印机周围的包装材料
 
@@ -106,7 +106,7 @@ H2S单机、配件盒、电源线、快速入门指南手册
 
 ### 移除 4 颗热床固定螺丝,取出热床固定件
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/27_compressed.png)  
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/27_compressed.png)  
 ![block_2.png](https://wiki.bambulab.com/h2s/manual/unboxing-guide/block_2.png)
 
 ### 提起打印板，取出保护泡沫，复位打印版
@@ -129,32 +129,32 @@ H2S单机、配件盒、电源线、快速入门指南手册
 
 > 注意需要从上向下撕。
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/37_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/37_compressed.png)
 
 ### 取下并安装安全钥匙连接电源，打开打印机电源开关
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/38_compressed.png)  
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/39_compressed.png)  
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/41_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/38_compressed.png)  
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/39_compressed.png)  
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/41_compressed.png)
 
 ### 根据屏幕指引进行设置，并对打印机执行校准
 
 ![set.png](https://wiki.bambulab.com/h2s/manual/unboxing-guide/set.png)  
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/43_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/43_compressed.png)
 
 > 此时热床会缓慢上升。
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/44_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/44_compressed.png)
 
 ### 校准完成后，移除机舱底部泡沫
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/45_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/45_compressed.png)
 
 ### 外挂料盘安装步骤
 
 #### 对齐槽位，向下滑入料盘支架
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/57_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/57_compressed.png)
 
 #### 将铁氟龙料管一端插入打印机进料口，向前推送直至无法前进，在缓冲器下观察窗口看到料管即插入到位;另一端插入料盘支架
 
@@ -166,7 +166,7 @@ H2S单机、配件盒、电源线、快速入门指南手册
 
 #### 将一卷耗材放至料盘支架，插入耗材至铁氟龙料管，往前推送耗材直至无法前进
 
-![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/aether/h2s/unboxing-ams-combo-and-laser-full-combo/59_compressed.png)
+![1_compressed.png =800x](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/59_compressed.png)
 
 ### 放置废料盒
 
@@ -179,9 +179,3 @@ H2S单机、配件盒、电源线、快速入门指南手册
 ![purge_container_placement_p1s_example.png](https://wiki.bambulab.com/p1/manual/p1s-unboxing/purge_container_placement_p1s_example.png)
 
 接下来，请参考[首次使用](h2s-first-print.md)进行首次打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

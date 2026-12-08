@@ -4,7 +4,7 @@ title: "A2L 更换进料霍尔板"
 description: "本文介绍了如何更换 A2L 进料霍尔板"
 tags: []
 created: 2026-06-01T13:08:23.446Z
-updated: 2026-11-13T07:56:19.435Z
+updated: 2026-12-07T07:50:53.438Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-filament-sensor-unit
 ---
 
@@ -128,9 +128,3 @@ A2L 热端风扇
 ## 功能验证
 
 开启打印机电源，操作打印机进料和退料，如果整个过程顺畅且无报错信息，即表示更换成功。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

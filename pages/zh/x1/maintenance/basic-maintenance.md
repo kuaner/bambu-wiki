@@ -4,7 +4,7 @@ title: "X1系列打印机定期维护建议"
 description: "关于打印机的一些日常维护和保养建议"
 tags: ["保养，维护"]
 created: 2022-08-20T13:18:53.874Z
-updated: 2026-08-28T08:23:33.599Z
+updated: 2026-12-07T07:39:54.827Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/basic-maintenance
 ---
 
@@ -243,9 +243,3 @@ X1 挤出机中使用的工具头切刀在换料过程切割耗材。 在打印�
 > [**X and P Series Bambu Lab Recommended Maintenance Video**](https://forum.bambulab.com/t/x-and-p-series-bambu-lab-recommended-maintenance-video/79404/1)(By [3D\_Print\_Stuff](https://forum.bambulab.com/u/3D_Print_Stuff/summary))
 >
 > 该文章作者分享了 一些X1和 P1系列打印机的维护方法和工具。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

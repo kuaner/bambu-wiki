@@ -4,7 +4,7 @@ title: "AMS 舱体拆除与安装指南"
 description: "本文介绍了如何拆除和安装 AMS 舱体。"
 tags: []
 created: 2026-11-03T12:37:14.332Z
-updated: 2026-11-03T12:37:15.333Z
+updated: 2026-12-07T07:53:17.233Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-chamber
 ---
 
@@ -91,11 +91,3 @@ AMS 支架的四周及 AMS 舱体的四周均设置有一一对应的安装槽�
 先对齐侧板下方的安装槽，将侧板贴向 AMS 框架，按压侧板确认无浮起。
 
 ![014.jpg](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-chamber/zh/014.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！
->
-> 点击此处进入 Bambu AI，点击此处提交服务工单

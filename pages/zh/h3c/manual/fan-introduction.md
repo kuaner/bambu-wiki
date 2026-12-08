@@ -4,7 +4,7 @@ title: "拓竹H3C 风扇介绍"
 description: ""
 tags: []
 created: 2026-11-03T12:12:46.927Z
-updated: 2026-11-10T08:47:10.262Z
+updated: 2026-12-07T07:53:10.792Z
 source: https://wiki.bambulab.com/zh/h3c/manual/fan-introduction
 ---
 
@@ -74,9 +74,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/fan-introduction
 该风扇根据腔体实际温度及电源平均功率输出决定转速。一般情况下，腔温在 45℃ 以上时才会打开此风扇，并会随功率和腔温的升高提高转速。
 
 ![008.png](https://public-cdn.bblmw.com/wiki/new/h3c/manual/fan-introduction/zh/008.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

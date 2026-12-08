@@ -4,7 +4,7 @@ title: "如何使用万用表检测电路是否正常"
 description: "本指南面向初学者，介绍如何使用万用表进行电路检测。通过简单的步骤，您可以判断电路是否导通、元件是否损坏，从而快速定位故障，避免不必要的更换和维修。"
 tags: []
 created: 2025-09-03T08:46:50.949Z
-updated: 2026-08-28T08:41:30.125Z
+updated: 2026-12-07T07:45:52.495Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/multimeter
 ---
 
@@ -90,9 +90,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/multimeter
 如果测得的电阻值在 100 kΩ 左右（该数值受环境温度影响较大，存在一定偏差属正常现象，示例值为 105.6 kΩ），则说明热床 NTC 及其测温线缆工作正常。
 
 ![](https://wiki.bambulab.com/knowledge-sharing/multimeter/case_2.png)>
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

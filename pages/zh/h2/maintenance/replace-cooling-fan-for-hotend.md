@@ -4,7 +4,7 @@ title: "更换 H2D & H2C 热端风扇及其支架"
 description: "本文介绍了如何更换 H2D & H2C 热端风扇及其支架"
 tags: []
 created: 2025-03-25T03:05:45.238Z
-updated: 2026-09-16T07:39:20.026Z
+updated: 2026-12-07T07:43:11.711Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-cooling-fan-for-hotend
 ---
 

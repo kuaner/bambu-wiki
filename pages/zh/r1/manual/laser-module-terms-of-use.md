@@ -4,7 +4,7 @@ title: "R1 免责声明和安全指引"
 description: ""
 tags: []
 created: 2026-09-22T12:47:12.741Z
-updated: 2026-09-22T13:55:34.956Z
+updated: 2026-12-07T07:51:58.835Z
 source: https://wiki.bambulab.com/zh/r1/manual/laser-module-terms-of-use
 ---
 
@@ -148,9 +148,3 @@ Bambu Lab 不承担您未按本指引、《快速入门指南》、其它文档�
 | 工作频率 | 2412 - 2472 MHz, 5150 - 5850 MHz (FCC/CE) 2400 - 2483.5 MHz, 5150 - 5850 MHZ (SRRC) |
 | Wi-Fi 发射功率（EIRP） | 2.4 GHz: <23 dBm (FCC); <20 dBm (CE/SRRC/MIC) 5 GHz Band1/2: <23 dBm (FCC/CE/SRRC/MIC) 5 GHz Band3: <30 dBm (CE); <24 dBm (FCC) 5 GHz Band4: <23 dBm (FCC/SRRC); <14 dBm (CE) |
 | Wi-Fi 协议 | IEEE 802.11 a/b/g/n |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

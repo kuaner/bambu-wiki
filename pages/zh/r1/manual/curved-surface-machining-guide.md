@@ -4,7 +4,7 @@ title: "R1 曲面加工指南"
 description: "本文介绍了如何进行 R1 曲面加工"
 tags: []
 created: 2026-09-22T12:47:58.103Z
-updated: 2026-09-22T12:47:59.371Z
+updated: 2026-12-07T07:52:01.136Z
 source: https://wiki.bambulab.com/zh/r1/manual/curved-surface-machining-guide
 ---
 
@@ -156,9 +156,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/curved-surface-machining-guide
 - 若官方参数未能满足加工需求，可使用边角料进行多组参数测试。在同一物体上测试不同功率/速度组合，记录最佳参数，并在“选择材料”框的右上角点击 **“新建材料”**，将其保存方便后续使用。具体请参考：[Bambu Suite 材料参数标定、录入和加工优化指导](../../h2/software/bambu-suite/manual/material-parameter-calibration-and-machining-optimization.md)。
 
 ![023.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/curved-surface-machining-guide/zh/023.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

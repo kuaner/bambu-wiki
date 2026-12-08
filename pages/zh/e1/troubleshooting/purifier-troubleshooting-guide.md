@@ -4,7 +4,7 @@ title: "E1 净化器故障排查指南"
 description: "本文为您介绍 E1 净化器典型故障的排查措施。"
 tags: []
 created: 2026-11-03T13:33:01.194Z
-updated: 2026-11-12T09:54:04.844Z
+updated: 2026-12-07T07:54:05.600Z
 source: https://wiki.bambulab.com/zh/e1/troubleshooting/purifier-troubleshooting-guide
 ---
 
@@ -111,9 +111,3 @@ source: https://wiki.bambulab.com/zh/e1/troubleshooting/purifier-troubleshooting
 - 更换滤芯
 
 若滤芯已经安装在设备上，则可能是滤芯实际寿命到期，请及时更换滤芯，可参考[E1 滤芯更换指南](../maintenance/replace-purifier-air-filter.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

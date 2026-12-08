@@ -4,7 +4,7 @@ title: "耗材变轨器进料失败排查指南 "
 description: "本文介绍了如何解决 耗材变轨器进料失败的问题"
 tags: []
 created: 2026-05-08T03:40:45.655Z
-updated: 2026-08-28T06:42:11.054Z
+updated: 2026-12-07T07:50:18.666Z
 source: https://wiki.bambulab.com/zh/x2d/troubleshooting/filament-track-switch-loading-failure
 ---
 
@@ -75,9 +75,3 @@ source: https://wiki.bambulab.com/zh/x2d/troubleshooting/filament-track-switch-l
 - 是否在某个接口、管路或入口处出现明显阻塞。
 
 这些现象有助于后续定位问题点。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

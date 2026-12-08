@@ -4,7 +4,7 @@ title: "P2S 挤出机堵塞清理指南"
 description: "本文将为您介绍 P2S 挤出机清洁的详细步骤。"
 tags: []
 created: 2025-10-14T13:22:23.473Z
-updated: 2026-08-28T06:29:31.765Z
+updated: 2026-12-07T07:47:25.500Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/extruder-cleaning-guide
 ---
 
@@ -205,9 +205,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/extruder-cleaning-guide
 ## 如何验证
 
 启动打印机，完成一次上料和退料的操作，如果喷嘴能够正常挤出耗材并且没有异响，则说明挤出机已经正确的疏通了。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

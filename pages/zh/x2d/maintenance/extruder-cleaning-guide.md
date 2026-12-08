@@ -4,7 +4,7 @@ title: "X2D 主挤出机堵塞清洁维护"
 description: "本文将为您介绍 X2D 主挤出机清洁的详细步骤。"
 tags: []
 created: 2026-04-14T13:10:43.028Z
-updated: 2026-08-28T08:43:46.550Z
+updated: 2026-12-07T07:49:45.553Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/extruder-cleaning-guide
 ---
 
@@ -290,9 +290,3 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/extruder-cleaning-guide
 启动打印机，执行一次完整的上料和退料操作。若喷嘴可正常挤出耗材且无异响，耗材能顺畅进出，即说明挤出机堵塞已成功疏通；若确认耗材可正常穿过挤出机，但喷嘴仍无法正常出料，可参考[X2D热端堵塞清理指南](../../p2s/maintenance/cold-pull-maintenance-hotend.md)对喷嘴进行进行疏通清理。
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/toolheadhousing/extruder-cleaning-guide/003.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

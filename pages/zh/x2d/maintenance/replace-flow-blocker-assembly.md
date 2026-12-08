@@ -4,7 +4,7 @@ title: "更换 X2D 堵嘴组件"
 description: "本文介绍了如何更换 X2D 堵嘴组件。"
 tags: ["x2d"]
 created: 2026-04-14T13:07:51.685Z
-updated: 2026-08-28T06:38:16.571Z
+updated: 2026-12-07T07:49:33.430Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-flow-blocker-assembly
 ---
 
@@ -95,9 +95,3 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-flow-blocker-assemb
 左右拨动堵嘴组件拨杆，堵嘴片能正常切换，右辅助热端能正常升降到位。
 
 如果您遇到任何问题，请先回溯您的步骤并检查所有连接以重试。 如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "打印机无法检测到AMS"
 description: ""
 tags: []
 created: 2022-10-11T08:46:07.618Z
-updated: 2026-06-12T06:57:15.394Z
+updated: 2026-12-07T08:47:53.338Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/AMS_is_not_detected_by_the_printer
 ---
 
@@ -59,7 +59,9 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/AMS_is_not_detected_by_t
 
 #### 测量打印机 4Pin 接口和 4Pin 线两端的电阻
 
-1. 4Pin 接口：
+接下来是各部分电阻测量的接线和测量方法以及对应的正确电阻值。
+
+**4-pin 接口**
 
 从打印机上断开 4Pin 线缆，测量打印机 4Pin 接口和 4Pin 线端子的电阻。
 
@@ -108,9 +110,7 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/AMS_is_not_detected_by_t
 | GND-sigB | 4~5kΩ | 2~2.5kΩ |
 | sigA-sigB | 8~10kΩ | 4~5kΩ |
 
-#### 测量 AMS 6Pin 接口和 6Pin 线两端的电阻
-
-1. 6Pin 接口：
+**6-pin 接口**
 
 把 4Pin 线缆接回缓冲器，从 AMS 上拔掉 6Pin 线缆，测量 AMS 6Pin 接口的电阻（两个接口都一样）和 6Pin 线缆的电阻。
 
@@ -159,7 +159,7 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/AMS_is_not_detected_by_t
 | GND-sigB | 4~6kΩ | 4~5kΩ |
 | sigA-sigB | 8~10kΩ | 8~10kΩ |
 
-#### 测量 AMS 主板和 MC 板的电阻
+**测量 AMS 主板和 MC 板的电阻**
 
 若在以上的步骤中测出异常的电阻值，则可以判断 AMS/打印机/4&6pin 线/缓冲器中是哪里出的故障导致 AMS 无法识别。
 

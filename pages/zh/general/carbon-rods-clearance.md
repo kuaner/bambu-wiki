@@ -4,7 +4,7 @@ title: "打印机碳杆的清洁指南"
 description: "本篇提供 X1/P1 系列打印机碳杆清洁的详细指南。"
 tags: []
 created: 2023-01-06T12:02:04.708Z
-updated: 2026-08-28T06:19:19.270Z
+updated: 2026-12-07T07:40:04.124Z
 source: https://wiki.bambulab.com/zh/general/carbon-rods-clearance
 ---
 
@@ -66,9 +66,3 @@ source: https://wiki.bambulab.com/zh/general/carbon-rods-clearance
 重复上述操作三次或更多，直到确认手动移动工具头时，相较处理前有明显改善。
 
 当白色无尘布上不再出现黑色污渍时，即可视为已彻底清洁干净。如果您经常打印 ABS、ASA 等耗材，清洁时建议适当加大擦拭力度。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

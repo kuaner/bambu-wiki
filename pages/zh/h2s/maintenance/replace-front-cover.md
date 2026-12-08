@@ -4,7 +4,7 @@ title: "更换 H2S 前面盖"
 description: "本文介绍了如何更换 H2S 前面盖"
 tags: []
 created: 2025-08-26T06:44:43.745Z
-updated: 2026-01-19T04:20:07.011Z
+updated: 2026-12-08T11:47:37.195Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-front-cover
 ---
 
@@ -12,7 +12,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-front-cover
 
 前面盖安装在打印机前门玻璃的上方。
 
-![001.png](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-front-cover/001.png)
+![001.png](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-front-cover/001.png)
 
 **前面盖的备件包含如下：**
 
@@ -145,11 +145,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-front-cover
 > 由于涉及到拆装屏幕，因此我们建议在安装后测试屏幕功能是否正常。
 
 否则，请再次检查连接线后重试。如果仍然不行，请联系 Bambu Lab 技术支持寻求进一步帮助。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击此处联系在线技术支持 （服务时间 9:00-21:00）](https://support.bambulab.cn/cn/im)

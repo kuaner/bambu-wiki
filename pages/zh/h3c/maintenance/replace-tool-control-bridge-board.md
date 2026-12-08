@@ -4,7 +4,7 @@ title: "拓竹H3C 打印头控制转接板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:45:41.169Z
-updated: 2026-12-07T07:53:34.384Z
+updated: 2026-12-07T07:53:35.318Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-tool-control-bridge-board
 ---
 

@@ -4,7 +4,7 @@ title: "Fleet Hub 产品介绍"
 description: "本文介绍 Fleet Hub 的基本定位、硬件参数、使用协议、开发资源及集成接入方式。"
 tags: []
 created: 2026-05-13T11:03:48.092Z
-updated: 2026-06-24T01:42:53.360Z
+updated: 2026-12-07T07:50:21.249Z
 source: https://wiki.bambulab.com/zh/acc/manual/fleet-hub
 ---
 
@@ -65,15 +65,3 @@ FleetHub 的技术资料统一通过开发者页面提供。你可以根据不�
 - **[FleetHub 官网产品页面入口](https://bambulab.cn/zh-cn/fleet-hub/developer)**：用于查看产品介绍及采购相关信息。设备可根据项目计划安排采购，也可先完成开发者授权后再进行采购。
 
 完成开发者授权后，可参考快速入门文档配置 Key 与证书，并结合 API 文档与示例代码开展接口开发与系统集成。
-
-## 结束语
-
-> 感谢您关注并使用 Fleet Hub，如在开发、集成、部署或使用过程中遇到问题，欢迎联系 Bambu Lab 开发者团队；客户支持邮箱：**[devpartner@bambulab.com](mailto:devpartner@bambulab.com)**  
-> 联系支持时，建议提供以下信息，以便我们更快定位和处理问题：
->
-> - 企业名称或项目名称
-> - 设备序列号
-> - 固件版本
-> - 问题描述
-> - 错误信息或相关日志
-> - 网络环境说明

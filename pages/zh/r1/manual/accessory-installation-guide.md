@@ -4,7 +4,7 @@ title: "R1 配件安装指南"
 description: "本文将介绍刀条和托盘的安装方法、适用场景及注意事项。"
 tags: []
 created: 2026-09-22T12:58:56.289Z
-updated: 2026-10-09T12:01:38.794Z
+updated: 2026-12-07T07:52:09.218Z
 source: https://wiki.bambulab.com/zh/r1/manual/accessory-installation-guide
 ---
 
@@ -86,9 +86,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/accessory-installation-guide
 - 请确保刀条卡入到位、无翘起，未安装到位可能导致加工异常；
 - 避免在未放置工件的情况下空加工，激光长期直接打在刀条/托盘上会导致金属镀层脱落，极端情况下配件会产生热变形而无法正常使用；
 - 长期使用后请及时清理配件表面的积灰与加工碎屑。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "H2C 包装清单"
 description: ""
 tags: []
 created: 2025-11-18T12:39:57.583Z
-updated: 2026-09-03T13:43:14.273Z
+updated: 2026-12-07T07:48:04.767Z
 source: https://wiki.bambulab.com/zh/h2c/acc-in-the-box
 ---
 
@@ -78,9 +78,3 @@ source: https://wiki.bambulab.com/zh/h2c/acc-in-the-box
 |  | 气泵进气管  [安装气泵进气管](https://wiki.bambulab.com/zh/h2/manual/laser-module-lnstallation-guide#h-7-%E5%AE%89%E8%A3%85%E6%BF%80%E5%85%89%E6%A8%A1%E7%BB%84%E5%88%B0%E6%89%93%E5%8D%B0%E6%9C%BA%E4%B8%8A%E5%B9%B6%E8%BF%9E%E6%8E%A5%E7%94%B5%E7%BC%86%E5%92%8C%E6%B0%94%E7%AE%A1) |
 |  | 铁氟龙料管 |
 |  | 干燥剂，放在 AMS 0内，保持内部空气干燥，从而保护耗材免受湿气影响 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

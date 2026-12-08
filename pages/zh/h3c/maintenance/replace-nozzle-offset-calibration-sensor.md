@@ -4,7 +4,7 @@ title: "拓竹H3C 喷嘴偏移校准传感器更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:42:01.911Z
-updated: 2026-12-07T07:53:25.386Z
+updated: 2026-12-07T07:53:26.291Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-nozzle-offset-calibration-sensor
 ---
 

@@ -4,7 +4,7 @@ title: "Bambu Studio 耗材包更新"
 description: "介绍如何在 Bambu Studio 中更新耗材包"
 tags: ["x1", "bambu studio"]
 created: 2024-08-07T11:41:23.034Z
-updated: 2026-08-28T06:20:54.863Z
+updated: 2026-12-07T07:42:26.217Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/filament-package-update
 ---
 
@@ -33,9 +33,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/filament-package-upda
 ### 步骤 5：更新完成，可在**耗材丝**选择框中选择新耗材。
 
 ![screenshot-20240827-170703.png](https://wiki.bambulab.com/screenshot-20240827-170703.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

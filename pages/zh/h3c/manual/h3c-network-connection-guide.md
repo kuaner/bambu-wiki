@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 打印机网络连接指南"
 description: ""
 tags: []
 created: 2026-11-30T02:47:19.753Z
-updated: 2026-11-30T11:10:39.491Z
+updated: 2026-12-07T07:57:00.078Z
 source: https://wiki.bambulab.com/zh/h3c/manual/h3c-network-connection-guide
 ---
 
@@ -68,9 +68,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/h3c-network-connection-guide
 原因及解决方法：
 
 打印机无法正确同步时间，导致屏幕二维码无法刷新。请[阅读此文章](../../x1/troubleshooting/hmscode/0500_0200_0002_0008.md)进行检查。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

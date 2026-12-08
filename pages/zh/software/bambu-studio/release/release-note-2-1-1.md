@@ -4,7 +4,7 @@ title: "Bambu Studio 2.1.1 版本说明"
 description: ""
 tags: ["bambu studio"]
 created: 2025-06-16T09:22:51.436Z
-updated: 2026-08-28T08:39:45.135Z
+updated: 2026-12-07T07:44:55.719Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-1-1
 ---
 
@@ -24,9 +24,3 @@ V2.1.1 是基于 V2.1.0 的一个版本，主要修复了在 V2.1.0 中发现的
 5. 修复了单个多色零件在逐件打印模式下的切片错误问题。（[#7121](https://github.com/bambulab/BambuStudio/issues/7121), [#7092](https://github.com/bambulab/BambuStudio/issues/7092), [#7146](https://github.com/bambulab/BambuStudio/issues/7146), [#7183](https://github.com/bambulab/BambuStudio/issues/7183), [#7229](https://github.com/bambulab/BambuStudio/issues/7229), [#7247](https://github.com/bambulab/BambuStudio/issues/7247)）
 6. 修复了第三方预设同步后可能导致崩溃的问题，并修复了部分参数的解析与显示错误，暂时关闭了相应的冲刷温度参数选项。
 7. 修复了若干文案和拼写错误，感谢 [@eried](https://github.com/eried) 和 [@maximeconnolly](https://github.com/maximeconnolly) 的贡献。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

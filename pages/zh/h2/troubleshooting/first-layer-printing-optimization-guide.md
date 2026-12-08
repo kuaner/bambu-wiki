@@ -4,7 +4,7 @@ title: "H2D 首层打印质量改善指南"
 description: "本文介绍了如何改善 H2D 的首层打印质量"
 tags: []
 created: 2025-04-18T01:58:33.178Z
-updated: 2026-08-28T08:37:59.124Z
+updated: 2026-12-07T07:44:26.039Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/first-layer-printing-optimization-guide
 ---
 
@@ -166,9 +166,3 @@ source: https://wiki.bambulab.com/zh/h2/troubleshooting/first-layer-printing-opt
    - **首层偏低** → **增大偏移值**（如：从`-0.02`改为`-0.01`）。
 
 > 建议先将起始 G-code（打印机起始 G-code）完整复制到文本编辑器中修改，修改完成后再粘贴回原设置界面，避免误改其他 G-code 指令导致打印异常。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

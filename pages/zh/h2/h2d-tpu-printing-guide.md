@@ -4,7 +4,7 @@ title: "H2 系列的 TPU 打印准备工作"
 description: ""
 tags: []
 created: 2025-03-25T02:38:44.805Z
-updated: 2026-11-27T03:49:38.651Z
+updated: 2026-12-07T07:43:10.088Z
 source: https://wiki.bambulab.com/zh/h2/h2d-tpu-printing-guide
 ---
 
@@ -175,9 +175,3 @@ TPU 送料助力模块是一款专为柔性耗材打印设计的增强组件。�
 建议将 TPU 耗材存放在湿度低于 20% RH 的环境中，可使用密封收纳盒进行存放，并且在收纳盒内放置足够量的干燥剂。注意湿度较低依然无法避免耗材受潮，这仅能够减缓受潮速度。
 
 ![img_v3_02ju_86ecc06d-55a3-4cb8-b0bf-0fd113f6de2g.jpg](https://wiki.bambulab.com/h2/manual/h2d-tpu-printing-guide/img_v3_02ju_86ecc06d-55a3-4cb8-b0bf-0fd113f6de2g.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！  
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn)，点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)。

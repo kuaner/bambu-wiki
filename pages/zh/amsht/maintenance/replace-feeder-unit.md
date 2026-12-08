@@ -4,7 +4,7 @@ title: "AMS HT 上下料组件更换指南"
 description: "本文将详细为您讲述 AMS HT 上下料组件更换的步骤。"
 tags: []
 created: 2025-03-28T02:14:26.119Z
-updated: 2026-08-28T06:21:36.520Z
+updated: 2026-12-07T07:43:46.091Z
 source: https://wiki.bambulab.com/zh/amsht/maintenance/replace-feeder-unit
 ---
 
@@ -203,9 +203,3 @@ source: https://wiki.bambulab.com/zh/amsht/maintenance/replace-feeder-unit
 更换完成后，请将 AMS HT 连接到打印机。安装耗材，并点击进料和退料功能进行测试。如果进料和退料均无异常，则表明更换成功。
 
 ![enload.jpg](https://wiki.bambulab.com/h2/manual/enload.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换拖链组件（P1 系列）"
 description: "本文将介绍如何更换 P1S 的拖链以及为 P1P 加装拖链。"
 tags: ["p1", "拖链组件"]
 created: 2023-05-08T08:22:10.556Z
-updated: 2026-08-28T08:25:18.194Z
+updated: 2026-12-07T07:40:36.250Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/cable-chain
 ---
 
@@ -131,9 +131,3 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/cable-chain
 ## 设备校准
 
 启动打印机，执行一次设备校准。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

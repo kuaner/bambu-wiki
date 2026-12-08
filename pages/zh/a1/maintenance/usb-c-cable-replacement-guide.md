@@ -4,7 +4,7 @@ title: "A1 USB-C 数据线更换指南"
 description: "更换 A1 USB-C 数据线的操作步骤"
 tags: ["a1", "usb-c 数据线"]
 created: 2024-08-27T03:21:12.601Z
-updated: 2026-08-28T08:29:41.344Z
+updated: 2026-12-07T07:42:30.500Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/usb-c-cable-replacement-guide
 ---
 
@@ -191,9 +191,3 @@ A1 系列
 > 1. 请不要过度拧紧螺丝，可能会导致螺纹损坏。
 > 2. 请注意 USB-C 数据线的方向和背面的小凹槽对齐。
 > 3. USB-C 数据线只能用一种方式安装，正确的方向是数据线接头的凸起对准后方的凹槽。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

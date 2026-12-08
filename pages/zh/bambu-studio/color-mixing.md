@@ -4,7 +4,7 @@ title: "混色打印"
 description: "本文介绍混色打印（也称叠色打印）的具体步骤与注意事项，帮助您学习如何使用 Bambu Studio 的颜色混合功能，在单次打印中通过双色或三色混合，实现自定义色调与渐变效果。"
 tags: []
 created: 2026-07-02T09:02:15.300Z
-updated: 2026-11-17T09:09:12.635Z
+updated: 2026-12-07T07:51:44.046Z
 source: https://wiki.bambulab.com/zh/bambu-studio/color-mixing
 ---
 
@@ -338,9 +338,3 @@ Bambu Studio 在导入带有纹理贴图的模型后，会自动弹出 **纹理�
 由于 PLA 等耗材本身略带半透明性，Bambu Studio 会将目标颜色拆分为一系列极薄且交替排列的层。当以精细的层高打印时，我们的眼睛会自然地将这些微层融合在一起，从而感知到一种全新的中间色调。
 
 颜色预测方法基于 [@ratdoux](https://github.com/ratdoux) 在 OrcaSlicer-FullSpectrum 中提出的方案，由 Bambu Studio 团队在 v2.6.1 中进行了更新和集成。其他所有部分——用户界面与打印路径（toolpath）编排——均由 Bambu Studio 团队独立开发。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

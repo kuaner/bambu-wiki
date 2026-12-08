@@ -4,7 +4,7 @@ title: "激光模块气嘴及窗口镜更换指南"
 description: "本文将给您介绍 H2DL 激光模组窗口镜和气嘴的更换步骤。"
 tags: []
 created: 2025-05-23T07:56:50.615Z
-updated: 2026-08-28T08:38:45.975Z
+updated: 2026-12-07T07:44:36.458Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-laser-lens
 ---
 
@@ -88,9 +88,3 @@ H2.0 内六角螺丝刀
 同样，您可以使用套筒或钳子顺时针旋转，将气嘴锁紧。
 
 ![使用配件拧松.png](https://wiki.bambulab.com/h2/maintenance/replace-laser-lens/%E4%BD%BF%E7%94%A8%E9%85%8D%E4%BB%B6%E6%8B%A7%E6%9D%BE.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

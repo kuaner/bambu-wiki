@@ -4,7 +4,7 @@ title: "P3C 手动调平"
 description: ""
 tags: []
 created: 2026-11-24T14:06:30.435Z
-updated: 2026-11-24T14:06:31.390Z
+updated: 2026-12-07T07:56:19.466Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/manual-bed-tramming
 ---
 
@@ -78,9 +78,3 @@ Bambu Lab 打印机的热床在出厂时已调整好，按照手册的指引操�
 在打印机屏幕中点击 **设置 > 校准 > 打印校准 > 自动热床调平**，开始进行校准。 如果一切正常，并且校准过程中没有出现错误或警告，则调平成功。如果仍有问题，请联系服务团队寻求进一步帮助。
 
 ![012.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/manual-bed-tramming/zh/012.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

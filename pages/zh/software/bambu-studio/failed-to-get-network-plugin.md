@@ -4,7 +4,7 @@ title: "无法获取网络插件"
 description: "本文介绍 Bambu Studio 提示「无法获取网络插件」的常见原因与解决方法。"
 tags: ["bambu studio", "studio"]
 created: 2023-08-03T06:42:59.101Z
-updated: 2026-08-28T06:19:44.767Z
+updated: 2026-12-07T07:40:43.206Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/failed-to-get-network-plugin
 ---
 
@@ -135,9 +135,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/failed-to-get-network
 
   
 > **⚠️ 注意：** **获取或使用网络插件即视为您同意并接受 Studio 的[**用户条款**](https://bambulab.cn/zh-cn/policies/terms)。如不同意，请勿下载或使用本插件及任何相关功能。**
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  屏幕后盖"
 description: "本文介绍了如何更换 P2S/X2D  屏幕后盖"
 tags: []
 created: 2025-10-14T12:55:19.631Z
-updated: 2026-08-28T06:28:40.323Z
+updated: 2026-12-07T07:47:04.263Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-screen-rear-housing-with-hinge
 ---
 
@@ -90,9 +90,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-screen-rear-housing
 
 - 检查屏幕能正常固定在打印机上；
 - 启动打印机，确认打印机屏幕能正常显示且触摸屏功能正常；
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

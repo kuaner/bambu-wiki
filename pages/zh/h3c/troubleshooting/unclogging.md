@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 热端堵塞清理指南"
 description: "本文介绍当 H3C 及 P3C 热端堵塞时如何清理"
 tags: []
 created: 2026-11-03T12:06:23.604Z
-updated: 2026-12-03T01:17:24.151Z
+updated: 2026-12-07T07:52:27.697Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/unclogging
 ---
 
@@ -151,9 +151,3 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/unclogging
 ## 验证功能
 
 重新连接料管，装载耗材并发起打印。若仍然无法挤出或挤出不足，建议重复多次热端疏通操作；若多次疏通后依然无法正常挤出，请更换新的热端。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

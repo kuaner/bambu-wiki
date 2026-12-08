@@ -4,7 +4,7 @@ title: "X2D 打印机裹头处理指引 "
 description: "本文介绍 X2D 打印机热端裹头的修复方法"
 tags: []
 created: 2026-08-13T08:20:57.105Z
-updated: 2026-08-28T08:46:34.685Z
+updated: 2026-12-07T07:51:52.034Z
 source: https://wiki.bambulab.com/zh/x2d/troubleshooting/hotend_blob
 ---
 
@@ -186,9 +186,3 @@ source: https://wiki.bambulab.com/zh/x2d/troubleshooting/hotend_blob
 重新安装喷嘴后，喷嘴偏移可能会发生变化。为获得高质量打印效果，请执行喷嘴偏移校准。
 
 ![偏移校准-en.jpg](https://wiki.bambulab.com/h2/maintenance/hotend_blob/%E5%96%B7%E5%98%B4%E5%81%8F%E7%A7%BB%E6%A0%A1%E5%87%86.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

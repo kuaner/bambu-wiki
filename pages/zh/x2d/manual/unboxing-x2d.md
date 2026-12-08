@@ -4,7 +4,7 @@ title: "X2D 单机开箱指南"
 description: "本文介绍 X2D 单机的开箱步骤及注意事项"
 tags: []
 created: 2026-04-14T13:19:34.458Z
-updated: 2026-11-04T03:08:32.614Z
+updated: 2026-12-07T07:50:02.849Z
 source: https://wiki.bambulab.com/zh/x2d/manual/unboxing-x2d
 ---
 
@@ -170,7 +170,7 @@ source: https://wiki.bambulab.com/zh/x2d/manual/unboxing-x2d
 
 ![x2d-unboxing-image-33.png](https://public-cdn.bblmw.com/wiki/new/x2d/manual/x2d-unboxing/x2d-unboxing-image-33.png)
 
-> 铁氟龙料管新增到位标识。安装时，请确保灰色贴纸进入螺母。  
+> 铁氟龙料管新增到位标识。安装时，请确保灰色贴纸右侧完全进入螺母。  
 > ![insert-tube-into-aux-extruder.png](https://wiki.bambulab.com/x2d/manual/unboxing/insert-tube-into-aux-extruder.png)
 
 - 将辅助挤出机插入打印机背部孔位，下压锁紧。
@@ -260,9 +260,3 @@ source: https://wiki.bambulab.com/zh/x2d/manual/unboxing-x2d
 |  |  |
 
 一切准备就绪，现在即可开启您的创作之旅。请参见 [X2D 首次打印](first-print.md)，完成您的首次打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换打印机线材包（ 4 合一）"
 description: "拆装 X&P 系列打印机内部相关线缆的操作指引。"
 tags: ["打印机线材", "p1", "x1"]
 created: 2023-08-02T17:45:17.241Z
-updated: 2026-10-16T11:05:54.165Z
+updated: 2026-12-07T07:40:42.673Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/printer-cables
 ---
 
@@ -178,9 +178,3 @@ source: https://wiki.bambulab.com/zh/x1/maintenance/printer-cables
 ![](https://wiki.bambulab.com/x1/manual/calibration.png)
 
 如果一切正常，并且在校准过程中没有出现错误或警告，则更换成功。否则，请检查连接并重试。如果问题仍然存在，请联系服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "烟尘净化器蜂鸣器提示音说明"
 description: ""
 tags: []
 created: 2025-10-14T13:14:23.073Z
-updated: 2026-08-28T06:29:11.987Z
+updated: 2026-12-07T07:47:18.573Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/air-filte-function
 ---
 
@@ -30,9 +30,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/air-filte-function
 设备运行时，底部风扇产生的气流可能经过电源开关附近。因开关由热熔胶固定存在微小间隙，部分气流由此溢出，产生轻微声响，这属于正常工作现象。目前该款设备的设计暂不支持此部位的绝对密封。
 
 ![air_flow_sound_on_the_smoke_purifier.png](https://wiki.bambulab.com/h2/maintenance/replace-smoke-purifier-air-filte/air_flow_sound_on_the_smoke_purifier.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "如何有效防止喷嘴堵塞"
 description: "本指南介绍了预防3D打印喷嘴堵塞的实用方法，包括耗材选择、存储、维护和故障排除，帮助确保打印顺畅、效果可靠。"
 tags: []
 created: 2025-09-15T04:01:07.252Z
-updated: 2026-10-10T03:34:55.428Z
+updated: 2026-12-07T07:45:57.498Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/how_to_avoid_nozzle_clogs
 ---
 
@@ -134,9 +134,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/how_to_avoid_nozzle_clogs
 | [X2D 喷嘴堵塞清理指南](../x2d/maintenance/cold-pull-maintenance-hotend.md) | 详细介绍 X2D 打印机喷嘴堵塞的清理方法。 |
 | [A1 系列打印机热端堵塞清理](../a1-mini/troubleshooting/nozzle-clog.md) | 介绍当 A1 系列打印机热端堵塞时如何清理。 |
 | [A2L 系列打印机热端堵塞清理](../a2l/maintenance/cold-pull-maintenance-hotend.md) | 介绍当 A2L 系列打印机热端堵塞时如何清理。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A1 龙门架拆装指引"
 description: "提供A1龙门架及其相关联配件的拆解和组装的指引和注意事项，不包含将龙门架从打印机上拆下及装回去的内容。"
 tags: ["龙门架", "打印框架", "z上盖", "z张紧器", "z电机", "z轴", "z同步带", "z皮带"]
 created: 2023-11-28T07:50:36.015Z
-updated: 2026-12-02T08:27:21.356Z
+updated: 2026-12-07T07:41:12.791Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/z-axis
 ---
 
@@ -184,9 +184,3 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/z-axis
 ## 设备校准
 
 无
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "导出打印机预设、材料预设和工艺预设"
 description: "本文介绍如何在 Bambu Studio 中导出和导入打印机预设、材料预设与工艺预设。"
 tags: ["bambu studio"]
 created: 2026-08-10T00:36:20.849Z
-updated: 2026-08-28T06:48:32.351Z
+updated: 2026-12-07T07:51:50.663Z
 source: https://wiki.bambulab.com/zh/bambu-studio/export-filament
 ---
 
@@ -110,9 +110,3 @@ Bambu Studio 会在所选位置创建一个 Process Presets.zip 文件。该 .zi
 - .zip – 导入已导出的打印机、材料或工艺预设压缩包。
 
 ![import_feature.webp](https://wiki.bambulab.com/bambu-studio/export-filament/import_feature.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

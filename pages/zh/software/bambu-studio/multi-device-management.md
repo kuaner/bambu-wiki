@@ -4,7 +4,7 @@ title: "多设备管理"
 description: ""
 tags: []
 created: 2024-04-23T08:19:25.057Z
-updated: 2026-12-01T10:16:33.410Z
+updated: 2026-12-07T07:41:35.354Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/multi-device-management
 ---
 
@@ -59,9 +59,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/multi-device-manageme
 你可以在“已经发送的任务”查看任务历史。
 
 ![](https://wiki.bambulab.com/bambu-studio/manual/multi-devices/tasks_have_been_sent.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

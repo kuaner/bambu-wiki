@@ -4,7 +4,7 @@ title: "AMS 3H 移除 与安装指南"
 description: ">"
 tags: []
 created: 2026-11-03T12:48:22.848Z
-updated: 2026-11-03T12:48:23.919Z
+updated: 2026-12-07T07:53:40.691Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-ams3
 ---
 
@@ -121,9 +121,3 @@ AMS 3H 是独立包装的商品，由于在日常的产品维护或维修中，�
 
 对齐左/右框架下方的安装槽，将左/右侧板贴向 AMS 支架，按压左/右侧板将其安装到位，确认无浮起。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-ams3/zh/04_____________filament_cutter_assembly_replacement_guide_f822c69a32.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "拓竹H3C 工具头电路板（TH 板/挤出接口板) 更换指南"
 description: "工具头上安装有两块主要的电路板，分板为 TH 板和挤出接口板。"
 tags: []
 created: 2026-11-03T12:46:16.049Z
-updated: 2026-12-07T07:53:35.696Z
+updated: 2026-12-07T07:53:36.584Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-extruder-connection-board
 ---
 

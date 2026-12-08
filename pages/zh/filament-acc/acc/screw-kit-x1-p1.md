@@ -4,7 +4,7 @@ title: "螺丝包-X1&P1系列&AMS"
 description: "对螺丝包内螺丝的使用位置进行说明"
 tags: ["螺丝包", "p1", "p1p", "p1s", "x1"]
 created: 2024-05-21T04:10:53.718Z
-updated: 2026-08-28T08:28:18.616Z
+updated: 2026-12-07T07:41:39.544Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/screw-kit-x1-p1
 ---
 
@@ -151,9 +151,3 @@ XY框、立柱、横梁的固定，也主要应用了这一款螺丝。
 |  |  |
 
 ![](https://wiki.bambulab.com/accessory/x1_screw_kit/spring_and_plate_2.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

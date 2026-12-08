@@ -4,7 +4,7 @@ title: "A2L FAQs"
 description: "本文列举了 A2L 的常见问答"
 tags: []
 created: 2026-06-01T13:03:05.334Z
-updated: 2026-08-28T06:43:18.324Z
+updated: 2026-12-07T07:50:35.113Z
 source: https://wiki.bambulab.com/zh/a2l/manual/a2l-faq
 ---
 
@@ -324,9 +324,3 @@ A2L 搭配刀切模组使用无需搭配急停开关。
 ### Q：对于画笔功能，我使用哪些种类的笔？
 
 建议使用官方配的画笔，如果要使用第三方的笔，请确保笔杆的规格符合要求：[画笔使用建议](../../h2/blade-cutter/manual/drawing-pen-suggestions.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

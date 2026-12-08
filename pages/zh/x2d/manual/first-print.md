@@ -4,7 +4,7 @@ title: "X2D 首次打印"
 description: "本文介绍了 X2D AMS 套装及单机的首次打印方法。引导您使用 AMS 2 Pro 或外挂料盘装载耗材并完成进料，通过打印机屏幕、Bambu Handy 和 Bambu Studio 软件发起打印任务。"
 tags: []
 created: 2026-04-14T13:38:29.997Z
-updated: 2026-08-28T06:41:32.616Z
+updated: 2026-12-07T07:50:08.012Z
 source: https://wiki.bambulab.com/zh/x2d/manual/first-print
 ---
 
@@ -197,9 +197,3 @@ source: https://wiki.bambulab.com/zh/x2d/manual/first-print
 
 3. 完成后，在屏幕点击**已完成，继续**。  
    ![x2d-first-print-image-16.png](https://public-cdn.bblmw.com/wiki/new/x2d/manual/first-print/x2d-first-print-image-16.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

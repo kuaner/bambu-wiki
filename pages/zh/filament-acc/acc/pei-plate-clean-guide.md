@@ -4,7 +4,7 @@ title: "纹理 PEI 板清洁指南"
 description: "本指南介绍了清洁纹理 PEI 板的方法"
 tags: []
 created: 2023-09-26T07:45:32.329Z
-updated: 2026-08-28T06:20:19.642Z
+updated: 2026-12-07T07:40:59.751Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/pei-plate-clean-guide
 ---
 
@@ -101,9 +101,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/pei-plate-clean-guide
 ### 调整 Bambu Studio 中的首层设置
 
 可通过调整首层切片设置来增强粘合力。Bambu Studio 中的切片配置已预先设置了测试中表现最佳的参数。不过，如果出现问题，我们建议您可以尝试用 0.5 毫米的线宽和 0.25 毫米的层高开始打印，以获得更好的效果。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

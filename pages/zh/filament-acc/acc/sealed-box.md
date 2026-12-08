@@ -4,7 +4,7 @@ title: "密封盒"
 description: "本文介绍了耗材密封盒（料桶）的基本信息，包括其功能作用、使用方法、耗材储存的湿度要求等。"
 tags: []
 created: 2023-09-05T09:51:23.300Z
-updated: 2026-08-28T06:20:06.124Z
+updated: 2026-12-07T07:40:48.838Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/sealed-box
 ---
 
@@ -50,9 +50,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/sealed-box
 
 - [耗材烘干操作指南](../filament/dry-filament.md)
 - [打印完成后的耗材保存](https://wiki.bambulab.com/zh/filament/beginner#%E6%89%93%E5%8D%B0%E5%AE%8C%E6%88%90%E5%90%8E%E7%9A%84%E8%80%97%E6%9D%90%E4%BF%9D%E5%AD%98)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

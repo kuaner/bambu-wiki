@@ -4,7 +4,7 @@ title: "X2D 主要部件介绍"
 description: "本文介绍了 X2D 的主要部件及功能"
 tags: []
 created: 2026-04-14T13:34:11.047Z
-updated: 2026-08-28T06:41:30.849Z
+updated: 2026-12-07T07:50:07.108Z
 source: https://wiki.bambulab.com/zh/x2d/manual/x2d-intro
 ---
 
@@ -313,9 +313,3 @@ X2D 配备了一块 5 英寸 1280\*720 的触控屏幕，结合更为流畅的�
 实况摄像头的分辨率为 1920\*1080，帧率为 30 fps，可实现打印机腔体内部实况查看，延时摄影和必要的 AI 检测功能。
 
 ![live-view-camera.jpg](https://public-cdn.bblmw.com/wiki/new/x2d/manual/x2d-intro/live-view-camera.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "拓竹H3C 挂架升降电机/框架更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:45:29.814Z
-updated: 2026-12-07T07:53:33.638Z
+updated: 2026-12-07T07:53:34.534Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-rack-lift-motor
 ---
 

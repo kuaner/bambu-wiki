@@ -4,7 +4,7 @@ title: "X1/P1 打印机回零 & 调平失败故障排查"
 description: "本文将详细为您介绍可能会导致 X1/P1 设备回零 & 调平失败的原因以及解决方案。"
 tags: ["p1p", "p1s", "x1c"]
 created: 2026-02-03T04:28:34.849Z
-updated: 2026-08-28T06:36:42.687Z
+updated: 2026-12-07T07:49:10.207Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/homing-and-leveling-failure
 ---
 
@@ -143,9 +143,3 @@ Z轴准备回零的过程中，设备出现“Z轴回零失败”并取消打印
 点击屏幕上或软件上的回零按钮，设备能够顺利完成回零动作并且没有报错。
 
 ![image18.png](https://wiki.bambulab.com/x1/troubleshooting/homing-leveling-failure/image18.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

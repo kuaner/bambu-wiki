@@ -4,7 +4,7 @@ title: "更换 H2S 挤出机组件"
 description: ""
 tags: []
 created: 2025-08-26T06:10:34.480Z
-updated: 2026-08-28T08:40:58.709Z
+updated: 2026-12-08T11:47:25.144Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-extruder-unit
 ---
 
@@ -48,7 +48,7 @@ H2S 挤出机组件（购买链接：京东；天猫）
 - 螺丝 E:TH 板螺丝，共 3 颗：BT2x5
 - 螺丝 F: 热端风扇螺丝，共 2 颗：BT2x4
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/scre-extruder.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/scre-extruder.png)
 
 > 重要提醒！  
 > **在进行任何维护工作之前，务必关闭打印机的电源**，包括对打印机的电子元件和工具头电线进行维护。在打印机通电时进行此类操作可能会导致短路，从而损坏电子设备和造成安全隐患。  
@@ -64,11 +64,11 @@ H2S 挤出机组件（购买链接：京东；天猫）
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-4.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-4.png)
 
 - 松开螺丝后，风扇会自然下垂。请勿拉扯风扇，以免损坏连接器！
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-5.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-5.png)
 
 ### 步骤2：松开工具头后盖
 
@@ -86,17 +86,17 @@ H2S 挤出机组件（购买链接：京东；天猫）
 
 - 依次断开TH板上的挤出电机插头，热端加热组件线缆和工具头摄像头插头
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-10.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-10.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-11.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-11.webp)
 
 - 拧下 TH 板上的 3 颗螺丝；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-13.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-13.png)
 
 - 小心移动 TH 板（手指抵着散热片，防止散热片脱落），创造出断开进料霍尔板插头的操作空间后，断开插头。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-14.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-14.webp)
 
 ### 步骤4：移除热端
 
@@ -119,17 +119,17 @@ H2S 挤出机组件（购买链接：京东；天猫）
 
 > 由于挤出机组组件的FPC排线有胶带背面及90度弯曲，尤其是对于较细的进料霍尔组件排线，移除挤出机组件时必须格外小心，以避免撕裂排线。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/tape1.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/tape1.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/tape2.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/tape2.png)
 
 沿着中框的相反方向拨开排线背胶与中框的粘连。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/detach_fpc_cable.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/detach_fpc_cable.webp)
 
 移除图示的4颗挤出机螺丝
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-19.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-19.png)
 
 如果后面的挤出机进料霍尔传感器电缆粘在塑料中框上，可以先移动电缆以将其与中框分离。如果顶部电机电缆干扰，可以使用塑料工具将其按下。
 
@@ -137,9 +137,9 @@ H2S 挤出机组件（购买链接：京东；天猫）
 
 > 如果传感器的排线或电机电缆与中框有干涉，请用手指或塑料工具轻轻按下；不要用力拉扯。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-21.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-21.webp)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/remove-extruder.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/remove-extruder.webp)
 
 ## 安装挤出机组件
 
@@ -147,25 +147,25 @@ H2S 挤出机组件（购买链接：京东；天猫）
 
 - 如动图所示，折叠新的挤出机组件排线（也可以参考拆下来旧的挤出机组件折纹），撕开背胶保护膜
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-22.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-22.webp)
 
 - 进料霍尔排线在上，挤出电机排线在下，将挤出机组件穿入工具头中框中。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-23.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-23.png)
 
 - 此处如有排线翘起来，需要用塑料工具将排线压平再继续往前推入，防止损坏排线。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-24.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-24.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/install-extruder.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/install-extruder.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-25.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-25.webp)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/install-extruder-v2.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/install-extruder-v2.webp)
 
 - 锁入挤出机组件的4颗螺丝
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-26.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-26.png)
 
 ### 步骤2：安装涡流线圈和热端风扇
 
@@ -174,25 +174,25 @@ H2S 挤出机组件（购买链接：京东；天猫）
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-29.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-29.webp)
 
 - 校准涡流线圈安装位置（重要）：装回热端，将一张合适尺寸的A4纸对折，插入到热端和涡流线圈之间的间隙，来回抽拉时，能感受到一定的摩擦阻力，但是纸张仍然可以自由移动，这样的话，热端和涡流线圈大致间隙为0.2-0.3mm。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-30.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-30.webp)
 
 - 将风扇带标签的一面朝向热端，对准螺丝孔位（参考下图红色和黄色圆圈）；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-31.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-31.png)
 
 - 将风扇线缆折在图示凹槽内，安装风扇。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-32.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-32.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-33.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-33.webp)
 
 - 锁紧固定风扇的两颗螺丝。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-34.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-34.png)
 
 #### 步骤3：安装热端
 
@@ -202,23 +202,23 @@ H2S 挤出机组件（购买链接：京东；天猫）
 
 - 连接挤出电机插头
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-35.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-35.webp)
 
 - 连接进料霍尔组件插头，往塑料中框按压排线，使其粘在中框上。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-36.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-36.webp)
 
 - 对准TH板与工具头中框的螺丝孔，拧回TH板3颗螺丝。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-37.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-37.png)
 
 - 插入工具头摄像头插头
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-38.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-38.webp)
 
 - 预对准风扇的螺丝孔位，将风扇线缆排在 TH 上，并向上拉动，将多余的线缆折叠，避免被风扇外壳或工具头后盖压破导致风扇异常。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-40.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-40.webp)
 
 |  |  |
 | --- | --- |
@@ -230,13 +230,13 @@ H2S 挤出机组件（购买链接：京东；天猫）
 
 - 插入热端加热组件时，确保对准孔位，不要错排。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-45.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-45.png)
 
 ### 步骤4：安装工具头后盖
 
 - 安装工具头后盖；
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-46.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-46.png)
 
 - 安装后，注意检查部件冷却风扇线缆是否位于专用的缺口处，避免被后盖边框挤压；
 
@@ -245,20 +245,20 @@ H2S 挤出机组件（购买链接：京东；天猫）
 
 - 锁入 2 颗后盖固定螺丝。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-49.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-49.png)
 
 ### 步骤5：安装部件冷却风扇
 
 - 对准螺丝孔，安装部件冷却风扇；卡入风扇时，注意不要压住风扇线缆。如果线缆过长，需退回至安装指南的步骤一，先折叠多余的线缆。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-50.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-50.png)
 
 - 锁入3颗螺丝，固定部件冷却风扇。
 
 |  |  |
 | --- | --- |
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-extruder-unit/replace-extruder-unit-53.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-extruder-unit/replace-extruder-unit-53.png)
 
 ## 功能验证
 
@@ -269,9 +269,3 @@ H2S 挤出机组件（购买链接：京东；天猫）
 建议您在更换完挤出机组件后进行一次全面校准，以确保打印机顺畅运行。
 
 此外，强烈建议在进行打印之前[清洗纹理PEI打印板](../../general/textured-PEI-plate-not-working-as-expected.md)，因为在更换挤出机组件的过程中，构建板可能会受到污染。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

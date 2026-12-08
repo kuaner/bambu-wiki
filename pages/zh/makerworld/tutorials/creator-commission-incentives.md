@@ -4,7 +4,7 @@ title: "MakerWorld 创作者佣金激励规则"
 description: ""
 tags: []
 created: 2026-03-23T02:39:52.552Z
-updated: 2026-08-28T06:37:23.075Z
+updated: 2026-12-07T07:49:20.615Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/creator-commission-incentives
 ---
 
@@ -167,9 +167,3 @@ MakerWorld始终相信：优秀的设计能够带动产品销售。对于由你�
 对于进入评估范围的模型，平台通常会先进行打印与装配测试，确保基础安装体验可靠；同时也会结合模型热度、用户反馈、BOM 订单表现等数据进行筛选。通过测试验证后，我们的运营会联系创作者，协助对模型页面做必要优化，并完成专属套件的信息配置，并且会手动给该模型开启金色的“创客宝库”徽章。
 
 如果您有任何问题或建议，请随时通过creators@makerworld.com与我们联系。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

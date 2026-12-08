@@ -4,7 +4,7 @@ title: "开箱 X1E combo"
 description: "本指南介绍开箱 X1E combo 的详细步骤"
 tags: ["x1e combo"]
 created: 2024-03-15T08:56:55.129Z
-updated: 2026-08-28T06:20:38.019Z
+updated: 2026-12-07T07:41:31.472Z
 source: https://wiki.bambulab.com/zh/x1/manual/unboxing-X1E-combo
 ---
 
@@ -170,9 +170,3 @@ X1E 配件清单中包含：屏幕、料盘架、耗材、备用喷嘴组件、2
 ![purge_container_placement_p1s_example.png](https://wiki.bambulab.com/p1/manual/p1s-unboxing/purge_container_placement_p1s_example.png)
 
 接下来，请参考[首次使用](setup-for-first-print.md)进行首次打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "H2C + 多台 AMS 连接指南"
 description: "本文介绍了如何将 H2C 与多台 AMS 进行连接"
 tags: []
 created: 2025-11-18T12:40:45.348Z
-updated: 2026-08-28T06:31:51.109Z
+updated: 2026-12-07T07:48:07.275Z
 source: https://wiki.bambulab.com/zh/h2c/how-to-connect-ams
 ---
 
@@ -121,9 +121,3 @@ H2C 最多可安装 6 个右热端交替使用，满足多耗材打印的切换�
 可在打印机屏幕的耗材页面查看 AMS 连接。
 
 ![](https://public-cdn.bblmw.com/wiki/new/h2c/manual/how-to-connect-ams/z30_7884.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

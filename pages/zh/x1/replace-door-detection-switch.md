@@ -4,7 +4,7 @@ title: "更换开门检测开关"
 description: "本文章介绍了开门检测开关的主要功能和更换开门检测开关的操作步骤"
 tags: ["x1", "x1c", "x1e", "开门检测开关"]
 created: 2023-11-28T07:57:43.746Z
-updated: 2025-06-19T14:03:56.617Z
+updated: 2026-12-07T07:41:13.304Z
 source: https://wiki.bambulab.com/zh/x1/replace-door-detection-switch
 ---
 
@@ -83,11 +83,3 @@ source: https://wiki.bambulab.com/zh/x1/replace-door-detection-switch
 向上连接图片中红框中的开门检测开关电缆接头。**注意接头突出侧应朝向打印机内部且接头应连接到最靠近开关板排线的接口上，不要反插或连错。**
 
 ![](https://wiki.bambulab.com/x1/maintenance/replace-door-detector/connect-door-detector.jpg)
-
-## 结束语
-
-> *我们希望这份指南能为您提供有效信息和有效帮助。*
->
-> *如果您对本文中描述的操作有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们将随时准备为您提供帮助并回答您的任何问题。*
->
-> [*点击这里提交服务工单*](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

@@ -4,7 +4,7 @@ title: "耗材散开（炸盘）修复指南"
 description: "固定散开的耗材的操作步骤"
 tags: []
 created: 2024-10-14T08:37:16.073Z
-updated: 2026-08-28T08:30:19.428Z
+updated: 2026-12-07T07:42:40.452Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/fix-loose-filament
 ---
 
@@ -70,9 +70,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/fix-loose-filament
 2. 将耗材放置在支架上，确保耗材可以顺畅转动。
 
 ![耗材放置在支架上.jpg](https://wiki.bambulab.com/filament-acc/filament/fix-loose-filament/%E8%80%97%E6%9D%90%E6%94%BE%E7%BD%AE%E5%9C%A8%E6%94%AF%E6%9E%B6%E4%B8%8A.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

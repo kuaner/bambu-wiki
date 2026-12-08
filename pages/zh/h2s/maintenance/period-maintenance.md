@@ -4,7 +4,7 @@ title: "H2S 定期维护清洁建议"
 description: ""
 tags: []
 created: 2025-08-24T11:21:50.399Z
-updated: 2026-08-28T06:23:51.261Z
+updated: 2026-12-07T07:45:22.182Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/period-maintenance
 ---
 
@@ -383,9 +383,3 @@ H2S可以基于任务类型和任务时长评估打印机的污染程度，并�
 清理完喷嘴后请检查屏幕上加热组件的温度是否仍维持在250℃，再清理加热组件表面
 
 ![h2s加热组件.webp](https://wiki.bambulab.com/h2/maintenance/period-maintenance/h2s%E5%8A%A0%E7%83%AD%E7%BB%84%E4%BB%B6.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

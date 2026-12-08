@@ -4,7 +4,7 @@ title: "拓竹H3C 螺丝包"
 description: ""
 tags: []
 created: 2026-11-03T13:07:11.333Z
-updated: 2026-11-10T06:18:13.154Z
+updated: 2026-12-07T07:53:50.992Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-screws-kit
 ---
 
@@ -35,9 +35,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-screws-kit
 | 16 | M2-4 | img_734a7d9e4833.jpg | 5 PCS | 锁挤出电机 锁变距电机 锁涡流弹片 | img_f1f75fcb34e5.jpg | img_f5ac90336d85.jpg |
 | 17 | T2\_3-7 | img_19bd7adbbce1.jpg | 5 PCS | 锁背板（右图黄色圈） | img_aa857027b325.jpg | 空白 |
 | 18 | ST3-3\_5 | img_887d029161a9.jpg | 5 PCS | 热床底部螺丝（通常情况下不需要拆除和使用） | img_45b361b20608.jpg | 空白 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A2L 包装清单"
 description: "本文汇总 A2L AMS 套装和单机的包装配件清单"
 tags: []
 created: 2026-06-01T13:01:54.760Z
-updated: 2026-08-28T06:43:06.340Z
+updated: 2026-12-07T07:50:32.627Z
 source: https://wiki.bambulab.com/zh/a2l/manual/acc-in-the-box
 ---
 
@@ -56,9 +56,3 @@ source: https://wiki.bambulab.com/zh/a2l/manual/acc-in-the-box
 | a2l-packing-list-035-scraper-screws-bt2-6-8.png | 刮刀螺丝（BT2.6-8） | 用于组装刮刀。 |
 | a2l-packing-list-036-top-frame-latch-pivot-screws-bt3-23.png | 顶架扣手转轴螺丝（BT3-23） | 固定置顶支架的转轴。 |
 | a2l-packing-list-037-ams-top-mount-screws-bt3-12.png | AMS 置顶方案螺丝（BT3-12） | 用于固定置顶方案部件。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -3,8 +3,8 @@ path: zh/ams3/maintenance/replace-feeder-gear-set
 title: "AMS 3H 送料齿轮组更换指南"
 description: ""
 tags: []
-created: 2026-11-03T13:25:49.209Z
-updated: 2026-12-07T07:54:00.682Z
+created: 2026-11-03T13:25:49.208Z
+updated: 2026-12-07T07:54:01.635Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-feeder-gear-set
 ---
 

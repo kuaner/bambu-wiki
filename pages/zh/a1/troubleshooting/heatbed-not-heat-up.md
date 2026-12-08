@@ -4,7 +4,7 @@ title: "A1 热床不升温故障排查"
 description: "本文简要介绍了 A1 热床不升温相关故障的排查步骤"
 tags: ["热床", "a1"]
 created: 2024-01-04T08:56:35.793Z
-updated: 2026-08-28T08:27:31.505Z
+updated: 2026-12-07T07:41:22.907Z
 source: https://wiki.bambulab.com/zh/a1/troubleshooting/heatbed-not-heat-up
 ---
 
@@ -73,9 +73,3 @@ source: https://wiki.bambulab.com/zh/a1/troubleshooting/heatbed-not-heat-up
 如果此处测量到的电阻值为 45Ω~50Ω （图中测量值为 46.8 Ω），则证明热床组件正常，建议更换 AC 板。
 
 如果热床电阻偏离正常值，说明热床组件存在异常，需要更换热床。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

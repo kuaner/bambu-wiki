@@ -4,7 +4,7 @@ title: "AMS 2 Pro 定期清洁维护建议"
 description: "本文档介绍 AMS 2 Pro 的维护周期和保养方法。"
 tags: ["ams 2 pro"]
 created: 2025-11-26T07:46:53.919Z
-updated: 2026-12-04T07:14:15.598Z
+updated: 2026-12-07T07:48:44.406Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/maintenance/basic-maintenance
 ---
 
@@ -183,11 +183,3 @@ AMS 2 Pro 通过 LED 指示灯来显示设备内部的运行状态。常亮白�
 这些指示灯帮助您快速判断设备是否存在异常。如果看到红灯闪烁或常亮，第一步应始终检查耗材路径以及 AMS 2 Pro 连接线。
 
 您可以参考 [AMS 2 Pro 指示灯状态解析](../troubleshooting/led-status.md)了解其工作状态。
-
-## 结束语
-
-> 我们希望本指南能够对您有所帮助。
->
-> 为确保操作安全且有效，如您对本文所述流程有任何疑问或顾虑，建议您就相关问题提交工单。点击此处访问 [Bambu AI](https://support.bambulab.cn/cn)，点击此处[提交工单](https://bambulab.cn/zh-cn/my/support/tickets/create)。
->
-> **请在工单中附上能够说明问题的图片或视频，并提供与您的咨询相关的其他补充信息，以便我们更高效地为您提供支持。**

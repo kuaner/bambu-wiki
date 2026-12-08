@@ -4,7 +4,7 @@ title: "P1P 前面盖"
 description: "拆装 P1P 前面盖的操作步骤"
 tags: ["p1p"]
 created: 2022-12-05T01:13:19.448Z
-updated: 2026-08-28T06:19:11.025Z
+updated: 2026-12-07T07:40:00.211Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/front-cover
 ---
 
@@ -85,9 +85,3 @@ P1P
 启动打印机，确认屏幕能够正常显示，且按键可以正常响应，即表示安装完成。
 
 ![](https://wiki.bambulab.com/p1/maintenance/screen/screen_ok.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

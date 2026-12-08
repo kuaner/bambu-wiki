@@ -4,7 +4,7 @@ title: "耗材变轨器使用指南 - H2 系列"
 description: "本指南涵盖耗材变轨器的详细介绍，以及 H2 系列打印机搭配耗材变轨器进行打印的具体操作步骤。"
 tags: []
 created: 2026-05-12T04:18:47.643Z
-updated: 2026-08-28T06:42:17.841Z
+updated: 2026-12-07T07:50:20.871Z
 source: https://wiki.bambulab.com/zh/general/manual/filament-track-switch-h2
 ---
 
@@ -280,9 +280,3 @@ source: https://wiki.bambulab.com/zh/general/manual/filament-track-switch-h2
 **Q：使用耗材变轨器时，打印机能否进行校准？**
 
 目前 H2C 安装耗材变轨器后，将无法执行高精度喷嘴偏移校准操作；如需执行该校准，必须先拆除变轨器，恢复设备未接入变轨器的状态，后续将通过功能更新优化解决该问题。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

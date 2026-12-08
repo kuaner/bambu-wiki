@@ -4,7 +4,7 @@ title: "R1 滚轮送料校准"
 description: "本文介绍了 R1 滚轮送料校准"
 tags: []
 created: 2026-09-22T12:48:41.438Z
-updated: 2026-09-22T12:48:42.684Z
+updated: 2026-12-07T07:52:04.337Z
 source: https://wiki.bambulab.com/zh/r1/manual/conveyor-calibration
 ---
 
@@ -74,9 +74,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/conveyor-calibration
 | 机器下方（前门加工物边缘探测器上方）遮光胶垫脱落 Image | 安装黑色遮光胶垫后重新进行校准 |
 
 > 注意：如果校准未完整完成，设备不会保存校准数据，请排除问题后重新执行完整校准流程。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

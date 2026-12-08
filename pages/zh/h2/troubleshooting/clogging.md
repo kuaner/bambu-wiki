@@ -4,7 +4,7 @@ title: "H2D 堵塞排查"
 description: "本文介绍如何进行 H2D 堵塞排查"
 tags: []
 created: 2025-03-25T04:49:29.633Z
-updated: 2026-09-08T07:20:20.046Z
+updated: 2026-12-07T07:43:19.332Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/clogging
 ---
 
@@ -197,9 +197,3 @@ source: https://wiki.bambulab.com/zh/h2/troubleshooting/clogging
 装回工具头前面盖的时候，可以先扣入挤出机下方的位置，再往后推，将前面盖安装到位。
 
 ![](https://wiki.bambulab.com/h2/troubleshooting/image-57.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

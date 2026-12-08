@@ -4,7 +4,7 @@ title: "0300-4009: X1 系列/H2 系列/P2S"
 description: ""
 tags: []
 created: 2025-12-23T08:18:02.472Z
-updated: 2026-08-28T06:35:47.328Z
+updated: 2026-12-07T07:48:57.563Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/xy-axis-homing-failure
 ---
 
@@ -54,9 +54,3 @@ source: https://wiki.bambulab.com/zh/h2/troubleshooting/xy-axis-homing-failure
 ### 步骤2. 重新校准
 
 完成以上排查后，请在打印机屏幕上重新发起校准。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

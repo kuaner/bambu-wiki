@@ -4,7 +4,7 @@ title: "刀切模组安装指南"
 description: "本文将详细为您介绍刀切模组以及画笔模组安装步骤和注意事项。"
 tags: []
 created: 2025-08-26T06:20:49.263Z
-updated: 2026-08-28T08:41:07.021Z
+updated: 2026-12-07T07:45:38.932Z
 source: https://wiki.bambulab.com/zh/h2s/manual/cutting-module-installation-guide
 ---
 
@@ -127,9 +127,3 @@ source: https://wiki.bambulab.com/zh/h2s/manual/cutting-module-installation-guid
 ![](https://wiki.bambulab.com/h2/manual/cutting-module-installation-guide/image-46.png)
 
 ![](https://wiki.bambulab.com/h2/manual/cutting-module-installation-guide/image-47.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

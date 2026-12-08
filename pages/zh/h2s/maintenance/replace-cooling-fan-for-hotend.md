@@ -4,7 +4,7 @@ title: "更换 H2S 热端风扇"
 description: ""
 tags: []
 created: 2025-08-26T12:57:07.526Z
-updated: 2026-08-28T06:24:39.265Z
+updated: 2026-12-08T11:46:19.461Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cooling-fan-for-hotend
 ---
 
@@ -59,11 +59,11 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cooling-fan-for-hot
 
 - 拧下部件冷却风扇的 3 颗螺丝，其中背面的 1 颗螺丝与工具头后盖共锁。
 
-![image_98.png](https://public-cdn.bblmw.com/wiki/new/aether/image_98.png)
+![image_98.png](https://public-cdn.bblmw.com/wiki/new/h2sc/image_98.png)
 
-![image_97.png](https://public-cdn.bblmw.com/wiki/new/aether/image_99.png)
+![image_97.png](https://public-cdn.bblmw.com/wiki/new/h2sc/image_99.png)
 
-![image_100.png](https://public-cdn.bblmw.com/wiki/new/aether/image_100.png)
+![image_100.png](https://public-cdn.bblmw.com/wiki/new/h2sc/image_100.png)
 
 - 松开螺丝后，风扇会自然下垂。请勿拉扯风扇，以免损坏连接器！
 
@@ -97,7 +97,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cooling-fan-for-hot
 - 捏住插头根部，从垂直 PBC 板的方向施力，断开热端风扇插头。
 
 ![](https://public-cdn.bblmw.com/wiki/new/h2/h2s/maintenance/replace-cooling-fan-for-hotend/image-4.png)  
-![4.webp](https://public-cdn.bblmw.com/wiki/new/aether/4.webp)
+![4.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/4.webp)
 
 ### 步骤 4：移除热端
 
@@ -117,7 +117,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cooling-fan-for-hot
 
 ![](https://public-cdn.bblmw.com/wiki/new/h2/h2s/maintenance/replace-cooling-fan-for-hotend/image-8.png)
 
-![1.webp](https://public-cdn.bblmw.com/wiki/new/aether/1.webp)
+![1.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/1.webp)
 
 ## **安装热端风扇**
 
@@ -151,7 +151,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cooling-fan-for-hot
 
 ![](https://public-cdn.bblmw.com/wiki/new/h2/h2s/maintenance/replace-cooling-fan-for-hotend/image-13.png)
 
-![1.webp](https://public-cdn.bblmw.com/wiki/new/aether/3.webp)
+![1.webp](https://public-cdn.bblmw.com/wiki/new/h2sc/3.webp)
 
 - 贴回醋酸胶布；
 
@@ -243,9 +243,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cooling-fan-for-hot
 > 安装完成后请在次确认 **风扇朝向是否正确**。
 >
 > ![](https://wiki.bambulab.com/h2s/maintenance/replace-cooling-fan-for-hotend/0.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

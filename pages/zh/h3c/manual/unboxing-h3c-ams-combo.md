@@ -4,7 +4,7 @@ title: "拓竹H3C AMS 套装开箱指南"
 description: "本文介绍拓竹H3C 和 AMS 3H 的开箱及安装步骤。"
 tags: []
 created: 2026-11-03T12:11:10.268Z
-updated: 2026-12-02T10:38:29.905Z
+updated: 2026-12-07T07:52:54.991Z
 source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 ---
 
@@ -36,6 +36,12 @@ source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
    ![intall-printtool-comparison.png](https://wiki.bambulab.com/h3c/manual/unboxing-guide/intall-printtool-comparison.png)  
    ![correct-printtool.webp](https://wiki.bambulab.com/h3c/manual/unboxing-guide/correct-printtool.webp)
 4. 在开箱解锁热床螺丝时，该磁铁可能被机箱内的 3 根光轴或 3 根丝杆（任意位置）吸附，导致 Z 轴电机无法正常旋转。**请检查上述部位是否有磁铁残留，取下即可恢复。**
+
+|  |  |
+| --- | --- |
+| 027.png | 028.png |
+
+5. 请取出机箱内所有的泡棉，防止后续干涉工具头的运动。
 
 |  |  |
 | --- | --- |
@@ -376,9 +382,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 ![087.png](https://public-cdn.bblmw.com/wiki/new/h3c/manual/unboxing-h3c-ams-combo/zh/087.png)
 
 一切准备就绪，现在即可开启您的创作之旅。请参见 [拓竹H3C 首次打印](first-print.md)，完成您的首次打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

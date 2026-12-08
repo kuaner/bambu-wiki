@@ -4,7 +4,7 @@ title: "E1 Pro 净化器安装使用指南"
 description: "本文介绍了 E1 Pro 净化器的开箱步骤和使用方式，包含与 R1 激光切割机的连接指南、按钮介绍和显示屏图标等。"
 tags: []
 created: 2026-09-22T13:10:20.311Z
-updated: 2026-09-24T10:02:52.273Z
+updated: 2026-12-07T07:52:13.266Z
 source: https://wiki.bambulab.com/zh/r1/manual/air-purifier-unboxing
 ---
 
@@ -149,9 +149,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/air-purifier-unboxing
 2. **滤芯类型**。
 3. **实时 PM 2.5**。展示经过滤芯后的外排空气质量。
 4. **风扇状态**。默认为自动模式 (auto）。短按风速按键，可以在自动、一档、二档、三档和停止之间循环切换。
-
-## 结束语
-
-我们希望本指南可以为您提供清晰实用的帮助。  
-如果问题仍未解决，请提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)并附上相关照片或其他详细信息，我们的技术团队将随时为您答疑解惑并提供支持。  
-您也可以访问 [Bambu AI](https://support.bambulab.cn/cn)，它能够即时解答常见问题，并为您提供操作指导。

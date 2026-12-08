@@ -4,7 +4,7 @@ title: "支撑耗材与支撑功能的介绍"
 description: ""
 tags: []
 created: 2023-03-14T14:00:57.625Z
-updated: 2026-08-28T08:24:22.232Z
+updated: 2026-12-07T07:40:12.009Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/support
 ---
 
@@ -357,9 +357,3 @@ Bambu Studio 拥有完整的支撑结构设置页面，如下图所示。
 我们还提供了一个选项，仅支持**关键悬垂区域**。
 
 ![关键位置.png](https://wiki.bambulab.com/software/bambu-studio/%E5%85%B3%E9%94%AE%E4%BD%8D%E7%BD%AE.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

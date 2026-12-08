@@ -4,7 +4,7 @@ title: "H2S 喷嘴/热端堵塞清理指南"
 description: "本文介绍当 H2S 热端堵塞时如何清理"
 tags: ["h2s", "热端堵塞"]
 created: 2025-08-26T02:19:58.844Z
-updated: 2026-10-14T03:06:36.521Z
+updated: 2026-12-08T11:50:57.990Z
 source: https://wiki.bambulab.com/zh/h2s/troubleshooting/nozzle-clog
 ---
 
@@ -42,7 +42,7 @@ source: https://wiki.bambulab.com/zh/h2s/troubleshooting/nozzle-clog
 
 将热端温度提高到略高于耗材要求的温度（以PLA为例，设置热端温度为250℃）
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/nozzle-clog/image-1.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/nozzle-clog/image-1.png)
 
 ### 步骤 2. 手动挤出
 
@@ -78,19 +78,19 @@ source: https://wiki.bambulab.com/zh/h2s/troubleshooting/nozzle-clog
 
 ![屏幕_冷拔.png](https://wiki.bambulab.com/h2s/%E5%B1%8F%E5%B9%95_%E5%86%B7%E6%8B%94.png)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/nozzle-clog/image-5.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/nozzle-clog/image-5.png)
 
 ### 步骤 2. 修改冷拔参数
 
 根据喷嘴尺寸、喷嘴中残留的耗材类型来选择冷拔参数。本例中喷嘴尺寸为0.4mm，冷拔耗材PLA，喷嘴中残留的耗材为PLA。确定冷拔参数后，点击开始。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/nozzle-clog/image-6.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/nozzle-clog/image-6.png)
 
 ### 步骤 3. 开始冷拔
 
 接下来打印机会自动执行冷拔流程，请按照打印机的提醒操作。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/nozzle-clog/image-7.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/nozzle-clog/image-7.png)
 
 根据提示，按下黑色气动接口，拔下PTFE管。然后点击“已完成，继续”
 
@@ -142,9 +142,3 @@ source: https://wiki.bambulab.com/zh/h2s/troubleshooting/nozzle-clog
 
 > **说明**： 0.2 mm 口径喷嘴的堵塞问题解决难度更高，建议根据实际情况**多次重复**上述疏通步骤。  
 > 另外，口径小于 0.4 mm 的喷嘴比大于 0.4 mm 的喷嘴更容易堵塞，因为大口径喷嘴允许更大尺寸的颗粒通过。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

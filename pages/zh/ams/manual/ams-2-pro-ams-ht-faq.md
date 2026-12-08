@@ -4,7 +4,7 @@ title: "AMS 2 Pro 和 AMS HT 常见问答"
 description: ""
 tags: []
 created: 2025-03-25T13:39:21.917Z
-updated: 2026-08-28T08:34:21.192Z
+updated: 2026-12-07T07:43:37.972Z
 source: https://wiki.bambulab.com/zh/ams/manual/ams-2-pro-ams-ht-faq
 ---
 
@@ -146,9 +146,3 @@ P2S 最多支持同时连接 4 台 AMS HT。此外，还支持同时连接 4 台
 AMS HT 无法做到与打印机断开通信的情况下离线烘干。使用 AMS HT 进行烘干功能时，AMS HT 必须通过 6-pin 线和打印机相连，确保打印机是开机并且设置为耗材烘干状态。
 
 > 注意：请务必使用 AMS 2 Pro 和 AMS HT 标配的新版本 6-pin 连接线，若使用上一代 AMS 的 6-pin 连接线可能导致 AMS 与打印机的通信不稳定，而上一代 AMS 可以兼容新版本的 6-pin连接线。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

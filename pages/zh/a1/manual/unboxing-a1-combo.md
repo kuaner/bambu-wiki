@@ -4,7 +4,7 @@ title: "A1 combo 开箱指南（旧）"
 description: "本指南提供旧版 A1 combo 的开箱操作。"
 tags: ["a1 combo"]
 created: 2023-12-12T14:29:25.833Z
-updated: 2026-11-10T07:51:48.191Z
+updated: 2026-12-07T07:41:18.785Z
 source: https://wiki.bambulab.com/zh/a1/manual/unboxing-a1-combo
 ---
 
@@ -427,9 +427,3 @@ A1 上市以来，不少用户反馈热床保护贴膜过粘不易撕取，另�
 ![a1_purge_container_example.png](https://wiki.bambulab.com/a1/manual/unboxing-combo/a1_purge_container_example.png)
 
 由于篇幅有限，首次打印的教程请移步 [A1 初次打印指南（使用AMS lite）](first-print-with-ams-lite.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

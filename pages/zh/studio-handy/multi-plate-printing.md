@@ -4,7 +4,7 @@ title: "Bambu Studio 多盘打印指南"
 description: "介绍 Bambu Studio 中的多盘打印"
 tags: ["bambu studio"]
 created: 2024-09-05T09:09:59.655Z
-updated: 2026-08-28T08:29:47.962Z
+updated: 2026-12-07T07:42:33.860Z
 source: https://wiki.bambulab.com/zh/studio-handy/multi-plate-printing
 ---
 
@@ -72,9 +72,3 @@ source: https://wiki.bambulab.com/zh/studio-handy/multi-plate-printing
 - **调整打印顺序：** 在 Bambu Studio 中，系统默认按照“后添加的盘优先打印”的逻辑执行。若需自定义顺序，可以采用逆序添加的方式进行规划；或者右键点击目标盘，选择**移动盘**，通过手动输入数字来调整其排序。  
   ![移动顺序.gif](https://wiki.bambulab.com/software/bambu-studio/multi-plate/%E7%A7%BB%E5%8A%A8%E9%A1%BA%E5%BA%8F.gif)
 - **按颜色进行分组：** 对于多色打印任务，建议将相同颜色的零件组织在同一个打印盘上。这样可以有效减少打印过程中的换色冲刷次数，缩短整体打印时间。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

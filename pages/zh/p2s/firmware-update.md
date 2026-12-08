@@ -4,7 +4,7 @@ title: "P2S 打印机如何更新固件"
 description: "本页面解释了如何更新 P2S 打印机的固件。"
 tags: ["p2s"]
 created: 2026-02-26T10:06:37.866Z
-updated: 2026-08-28T06:37:04.399Z
+updated: 2026-12-07T07:49:14.374Z
 source: https://wiki.bambulab.com/zh/p2s/firmware-update
 ---
 
@@ -39,9 +39,3 @@ source: https://wiki.bambulab.com/zh/p2s/firmware-update
 ## 固件更新失败
 
 按照屏幕上的提示重启打印机并重新升级固件。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

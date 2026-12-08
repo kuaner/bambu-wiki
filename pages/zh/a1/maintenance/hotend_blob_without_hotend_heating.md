@@ -4,7 +4,7 @@ title: "打印机热端裹头处理指引——热端无法加热"
 description: "介绍如何处理打印机热端被打印材料完全附着，同时热端无法加热的处理方法。"
 tags: []
 created: 2025-09-22T11:05:10.270Z
-updated: 2026-08-28T06:25:54.150Z
+updated: 2026-12-07T07:46:08.425Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/hotend_blob_without_hotend_heating
 ---
 
@@ -210,9 +210,3 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/hotend_blob_without_hotend_h
 1. [**清洗打印板**](../../filament-acc/acc/pei-plate-clean-guide.md)。在打印前清洗打印板或视情况涂胶，增加打印件与打印板间的附着力；
 2. [**开启裹头检测**](../../a1-mini/manual/nozzle-warp-detection.md)。在打印前可以开启打印机的裹头检测功能，需注意，**喷嘴裹头检测仅能减少裹头发生概率**，无法完全杜绝；
 3. **远程检查打印件**。建议使用 Bambu Handy 设备页面中的回传监控画面检查打印件，若发现裹头情况发生，请终止打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

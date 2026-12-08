@@ -4,7 +4,7 @@ title: "Cyberbrick 摇杆和硬件异常的排查方法"
 description: "本章将为您介绍当 Cyberbrick 摇杆和硬件出现异常的时候应该如何进行故障排查。"
 tags: []
 created: 2025-07-07T02:20:48.458Z
-updated: 2026-08-28T06:22:48.409Z
+updated: 2026-12-07T07:45:03.831Z
 source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/joystick-and-hardware-anomalies
 ---
 
@@ -80,9 +80,3 @@ source: https://wiki.bambulab.com/zh/cyberbrick/troubleshooting/joystick-and-har
 ## 问题 3：某个硬件没有反应（交叉验证）
 
 如果您的某个硬件没有反应（如电机无法正常转动），您可以参考“问题 1”中“步骤 4：交叉验证”的方法进行排查。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

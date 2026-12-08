@@ -4,7 +4,7 @@ title: "更换 H2 系列状态灯"
 description: "本文介绍了如何更换 H2 系列状态灯"
 tags: []
 created: 2025-03-28T06:15:12.294Z
-updated: 2026-12-07T07:43:45.942Z
+updated: 2026-12-07T07:43:46.832Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-h2-status-indicator
 ---
 

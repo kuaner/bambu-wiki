@@ -4,7 +4,7 @@ title: "更换 H2S 上盖组件"
 description: "本文介绍了如何更换 H2S 上盖组件"
 tags: []
 created: 2025-08-26T06:44:56.846Z
-updated: 2026-08-28T08:41:21.142Z
+updated: 2026-12-08T11:46:59.932Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-enclosure-top-frame
 ---
 
@@ -179,7 +179,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-enclosure-top-frame
 
 无需断开，可以将其与 AP 板一起移除，请小心屏幕排线上的磁环，避免掉落。
 
-![ap001_compressed.png](https://public-cdn.bblmw.com/wiki/new/aether/h2s/ap-board/ap001_compressed.png)
+![ap001_compressed.png](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/ap-board/ap001_compressed.png)
 
 2. **左右 LED 灯连接线（蓝色：右 LED 灯；红色：左 LED 灯）：**
 
@@ -436,7 +436,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-enclosure-top-frame
 
 ![](https://wiki.bambulab.com/h2/maintenance/replace-enclosure-top-fame/image-121.png)
 
-![ap001_compressed.png](https://public-cdn.bblmw.com/wiki/new/aether/h2s/ap-board/ap001_compressed.png)
+![ap001_compressed.png](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/ap-board/ap001_compressed.png)
 
 ### 步骤 6：连接 USB-C 线/MC-TH 线/拖链尾部
 
@@ -514,7 +514,7 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-enclosure-top-frame
 
 ![](https://wiki.bambulab.com/h2/maintenance/replace-enclosure-top-fame/image-156.png)
 
-![001.png](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-front-cover/001.png)
+![001.png](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-front-cover/001.png)
 
 3. 最后使用 H1.5 内六角扳手拧紧一颗固定螺丝（BT2x12）
 
@@ -553,9 +553,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-enclosure-top-frame
 | | | 用于固定启动/暂停按钮 | ![](https://wiki.bambulab.com/h2/maintenance/replace-enclosure-top-fame/image-23.png) | | 2 |  
 | M3x10 | | 用于固定上盖组件 | ![](https://wiki.bambulab.com/h2/maintenance/replace-enclosure-top-fame/image-25.png) | ![](https://wiki.bambulab.com/h2/maintenance/replace-enclosure-top-fame/image-22.png) | 8 |  
 | | | | ![](https://wiki.bambulab.com/h2/maintenance/replace-enclosure-top-fame/image-20.png) | ![](https://wiki.bambulab.com/h2/maintenance/replace-enclosure-top-fame/image-19.png) | |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

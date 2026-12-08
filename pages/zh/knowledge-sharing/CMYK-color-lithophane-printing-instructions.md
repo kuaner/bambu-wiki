@@ -4,7 +4,7 @@ title: "CMYK 透光浮雕打印指引"
 description: "介绍如何使进行 CMYK 彩色打印"
 tags: []
 created: 2023-05-06T10:52:18.790Z
-updated: 2026-08-28T08:25:16.553Z
+updated: 2026-12-07T07:40:35.987Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/CMYK-color-lithophane-printing-instructions
 ---
 
@@ -177,11 +177,3 @@ STL 文件 - [点击下载](https://wiki.bambulab.com/knowledge-sharing/cmyk-col
 ## 安装
 
 视频安装指南。
-
-  
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

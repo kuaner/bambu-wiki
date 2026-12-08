@@ -4,7 +4,7 @@ title: "拓竹H3C 闪切挂架控制板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:40:10.755Z
-updated: 2026-12-07T07:53:20.282Z
+updated: 2026-12-07T07:53:21.187Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-swaptek-rack-control-board
 ---
 

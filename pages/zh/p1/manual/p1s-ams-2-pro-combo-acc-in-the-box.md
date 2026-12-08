@@ -4,7 +4,7 @@ title: "P1S 多色套装（升级烘干版） 包装清单"
 description: "本文汇总 P1S 多色套装（升级烘干版）的包装配件清单。"
 tags: ["p1s ams 2 pro combo"]
 created: 2026-04-01T04:01:47.353Z
-updated: 2026-08-28T06:37:40.563Z
+updated: 2026-12-07T07:49:24.594Z
 source: https://wiki.bambulab.com/zh/p1/manual/p1s-ams-2-pro-combo-acc-in-the-box
 ---
 
@@ -45,9 +45,3 @@ source: https://wiki.bambulab.com/zh/p1/manual/p1s-ams-2-pro-combo-acc-in-the-bo
 |  | 32 GB Micro SD 卡（已预装至打印机） | 存储打印文件、缓存文件、打印过程录像等文件，外观以实际收到为准。 |
 |  | 进料管接头 | 安装在打印机背面，连接缓冲器和工具头间的铁氟龙料管。 |
 |  | 干燥剂 | 保持 AMS 2 Pro 内部空气干燥。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

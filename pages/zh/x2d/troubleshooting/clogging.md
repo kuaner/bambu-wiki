@@ -4,7 +4,7 @@ title: "X2D 堵塞排查"
 description: "若 X2D 热端出现出料异常堵塞的情况，可参考本文进行故障排查。"
 tags: []
 created: 2026-04-14T13:14:59.484Z
-updated: 2026-08-28T08:43:48.157Z
+updated: 2026-12-07T07:49:47.785Z
 source: https://wiki.bambulab.com/zh/x2d/troubleshooting/clogging
 ---
 
@@ -90,9 +90,3 @@ source: https://wiki.bambulab.com/zh/x2d/troubleshooting/clogging
 ## 特殊情况
 
 在极少数情况下，**挤出机和热端可能同时发生堵塞**。 如果按照上述步骤排查后问题仍未解决，建议分别对挤出机与热端再次进行检查清理。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

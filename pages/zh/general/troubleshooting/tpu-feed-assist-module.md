@@ -4,7 +4,7 @@ title: "TPU 送料助力模块常见故障排查"
 description: "本文将详细介绍 TPU 助力模块在使用过程中可能遇到的各类故障现象及对应的解决方案。"
 tags: []
 created: 2026-03-11T02:33:41.236Z
-updated: 2026-08-28T08:43:26.228Z
+updated: 2026-12-07T07:49:19.156Z
 source: https://wiki.bambulab.com/zh/general/troubleshooting/tpu-feed-assist-module
 ---
 
@@ -164,9 +164,3 @@ TPU 耗材在助力模块挤出机出口及弹片处发生变形、堆积，导�
 1. 先点击进料键，关闭进料模式，再点击退料键，开启退料模式，将模块内变形、堵塞的耗材完整退出；
 2. 更换新的 TPU 耗材段，按照[“助力模块校准”](https://wiki.bambulab.com/zh/general/manual/tpu-feed-assist-module#h-53-%E5%8A%A9%E5%8A%9B%E6%A8%A1%E5%9D%97%E6%A0%A1%E5%87%86)步骤，重新对模块进行校准；
 3. 校准完成后，参考[“按键说明”](https://wiki.bambulab.com/zh/general/manual/tpu-feed-assist-module#h-51-%E6%8C%89%E9%94%AE%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)，降低进料模式下的助力档位，避免助力过大导致耗材再次变形。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

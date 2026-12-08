@@ -4,13 +4,13 @@ title: "无法拆下热端—热端背面残料造成的低温黏连"
 description: "本文将介绍如何拆卸因特殊原因无法分离的快拆式热端和加热组件。"
 tags: ["热端", "a1", "h2", "p2s", "x2d"]
 created: 2023-11-07T08:58:27.873Z
-updated: 2026-08-28T06:20:21.326Z
+updated: 2026-12-08T02:13:14.880Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/clean-hotend-assembly
 ---
 
 ## 热端和加热组件
 
-快拆式热端与加热组件之间可能因为存在少量耗材，导致低温状态下将无法取下喷嘴。本文以 A1 举例，快拆式热端的操作步骤一致。
+快拆式热端与加热组件之间可能因为存在少量耗材，导致低温状态下将无法取下喷嘴。本文以 A1mini 举例，快拆式热端的操作步骤一致。
 
 ## 所需工具
 
@@ -69,9 +69,3 @@ source: https://wiki.bambulab.com/zh/a1-mini/maintenance/clean-hotend-assembly
 安装硅胶套。
 
 ![安装硅胶套1.jpg](https://wiki.bambulab.com/knowledge-sharing/troubleshooting-hotend-removal-lssues/%E5%AE%89%E8%A3%85%E7%A1%85%E8%83%B6%E5%A5%971.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

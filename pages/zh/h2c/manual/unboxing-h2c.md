@@ -4,7 +4,7 @@ title: "H2C AMS 套装 和 H2C 多色激光套装开箱指南"
 description: ""
 tags: ["h2c"]
 created: 2025-11-18T12:41:12.906Z
-updated: 2026-08-28T06:31:52.845Z
+updated: 2026-12-07T07:48:07.340Z
 source: https://wiki.bambulab.com/zh/h2c/manual/unboxing-h2c
 ---
 
@@ -247,9 +247,3 @@ AMS 套装：
 ![purge_container_placement_p1s_example.png](https://wiki.bambulab.com/p1/manual/p1s-unboxing/purge_container_placement_p1s_example.png)
 
 接下来，请参考[首次使用](first-print.md)进行首次打印。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

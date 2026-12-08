@@ -4,7 +4,7 @@ title: "3D 打印炒面问题排查与解决方案"
 description: "本文介绍了首层炒面与打印过程中炒面的常见原因与针对性的排查方法。"
 tags: []
 created: 2026-05-29T06:49:55.699Z
-updated: 2026-08-28T06:42:49.453Z
+updated: 2026-12-07T07:50:28.504Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/spaghetti
 ---
 
@@ -201,9 +201,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/spaghet
 - 详细教程请参考 [支撑绘制](../../../software/bambu-studio/support-painting.md)。
 
 ![](https://wiki.bambulab.com/software/bambu-studio/support-painting/screenshot-20250213-114524.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

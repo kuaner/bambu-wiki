@@ -4,7 +4,7 @@ title: "P2S 固件发布记录"
 description: "本指南提供 P2S 所有固件发布记录。"
 tags: []
 created: 2025-10-14T13:12:41.186Z
-updated: 2026-09-24T02:00:46.349Z
+updated: 2026-12-07T07:47:13.388Z
 source: https://wiki.bambulab.com/zh/p2s/manual/p2s-firmware-release-history
 ---
 
@@ -186,9 +186,3 @@ source: https://wiki.bambulab.com/zh/p2s/manual/p2s-firmware-release-history
 ### 已知问题
 
 1. 触碰裹头检测暂不支持高温耗材，会在后续版本支持。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

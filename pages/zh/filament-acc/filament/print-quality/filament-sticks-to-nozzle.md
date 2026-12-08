@@ -4,7 +4,7 @@ title: "耗材粘嘴"
 description: ""
 tags: ["打印质量", "耗材粘嘴"]
 created: 2023-12-10T05:48:18.368Z
-updated: 2026-08-18T08:20:16.277Z
+updated: 2026-12-07T07:41:17.321Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/filament-sticks-to-nozzle
 ---
 
@@ -112,9 +112,3 @@ PETG 类耗材在潮湿空气中暴露一定时间后会吸湿受潮。打印受
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E5%9B%9E%E6%8A%BD%E8%AE%BE%E7%BD%AE.png)
 
 **调大回抽长度、回抽速度：`1.2 ~ 1.6 mm`、`40 ~ 60 mm/s`**
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

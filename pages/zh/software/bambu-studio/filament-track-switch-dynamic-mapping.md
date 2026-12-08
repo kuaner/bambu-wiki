@@ -4,7 +4,7 @@ title: "耗材变轨器动态映射切片功能介绍"
 description: "本文介绍了耗材变轨器加装后 Bambu Studio 的动态映射功能"
 tags: []
 created: 2026-03-25T03:17:20.231Z
-updated: 2026-08-28T06:37:31.555Z
+updated: 2026-12-07T07:49:22.242Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/filament-track-switch-dynamic-mapping
 ---
 
@@ -111,9 +111,3 @@ Bambu Studio 会分析整个打印任务中的所有换料事件，统计出哪�
 - 每层用到的颜色组合从头到尾完全一致的模型
 - 只有 2-3 种颜色的简单双色模型
 - 以功能性支撑为主、颜色单一的打印
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

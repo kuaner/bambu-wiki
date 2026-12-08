@@ -4,7 +4,7 @@ title: "Bambu Studio 触碰裹头检测功能"
 description: "本文介绍了 Bambu Studio 中的触碰裹头检测功能"
 tags: []
 created: 2025-08-04T03:16:04.272Z
-updated: 2026-08-28T06:23:06.478Z
+updated: 2026-12-07T07:45:11.666Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/nozzle-clumping-detection-by-probing
 ---
 
@@ -139,9 +139,3 @@ P2S 打印机触碰裹头检测位置为擦嘴片螺丝孔位置，检测动作�
 - 建议插入 U 盘并开启录像功能（[开启录像功能和导出录像视频](../../x1/troubleshooting/enable-the-video-recording-function.md)），以便后续分析裹头成因（如首层粘附不良）。
 - 定期清洁打印板（[Bambu Lab纹理PEI打印板质量与预期不符](../../general/textured-PEI-plate-not-working-as-expected.md)）可提升粘附性，减少裹头风险。
 - 若未开启裹头检测或其他原因发生裹头，请参考 wiki 中裹头处理指引进行清理。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

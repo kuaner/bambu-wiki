@@ -4,7 +4,7 @@ title: "AMS lite  指示灯状态解析"
 description: "本文将详细介绍 AMS Lite 指示灯与其对应的工作状态。"
 tags: []
 created: 2025-06-10T02:28:24.117Z
-updated: 2026-08-28T08:39:01.159Z
+updated: 2026-12-07T07:44:42.775Z
 source: https://wiki.bambulab.com/zh/ams-lite/manual/led-status
 ---
 
@@ -22,9 +22,3 @@ source: https://wiki.bambulab.com/zh/ams-lite/manual/led-status
 | 红灯呼吸 | 错误状态，打印开始后对应槽没放入耗材，**插入耗材后恢复正常**。 |  |
 | 4个槽都闪红灯 | 错误状态，AMS通信异常，此时[AMS lite 无法被打印机识别](ams-lite-cannot-be-detected.md) |  |
 | LED灯不亮 | 1.当某个槽插入料线后，其余没有料线的空槽的LED灯都不亮，这是正常的  2.当 4 个槽都是空的时候，如果某个槽的 LED 始终不亮，说明是上下料组件供电异常。 | 可参考[AMS lite 上下料组件拆装指引](../../ams/maintenance/ams-lite-feeder.md)重新安装上下料组件线缆，或对调测试 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

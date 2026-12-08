@@ -4,7 +4,7 @@ title: "通过 U 盘离线升级固件 —— H2 系列、拓竹H3C、P3C"
 description: ""
 tags: []
 created: 2025-05-29T11:17:00.093Z
-updated: 2026-12-02T03:28:53.193Z
+updated: 2026-12-07T07:44:39.474Z
 source: https://wiki.bambulab.com/zh/h2d/manual/offline-firmware-update
 ---
 
@@ -72,9 +72,3 @@ source: https://wiki.bambulab.com/zh/h2d/manual/offline-firmware-update
 > 固件升级时请勿断电，请耐心等待升级完成。
 
 - 升级完成后，打印机将自动重启。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 如果本指南未解决您的问题，[*请联系在线技术支持**（工作日 9:00-21:00；节假日 9:00-18:00）*](https://support.bambulab.cn/cn/im?from=5)，我们随时准备为您解答疑问并提供帮助。

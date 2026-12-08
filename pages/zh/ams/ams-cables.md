@@ -4,7 +4,7 @@ title: "AMS线材包"
 description: "更换AMS内部线材的指引"
 tags: []
 created: 2023-07-07T18:10:05.253Z
-updated: 2026-09-03T06:35:39.554Z
+updated: 2026-12-07T07:40:39.404Z
 source: https://wiki.bambulab.com/zh/ams/ams-cables
 ---
 
@@ -278,9 +278,3 @@ RFID 连接线
 ![](https://wiki.bambulab.com/ams/ams-cables/loading.jpg)
 
 如果确认结果有异常，请返回检查步骤和连接后重试。如果问题仍然存在，请联系Bambu Lab服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

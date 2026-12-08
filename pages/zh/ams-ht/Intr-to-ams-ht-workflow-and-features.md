@@ -4,7 +4,7 @@ title: "AMS HT工作流程和功能介绍"
 description: ""
 tags: []
 created: 2025-03-28T12:12:34.658Z
-updated: 2026-03-31T01:38:49.363Z
+updated: 2026-12-07T07:43:48.721Z
 source: https://wiki.bambulab.com/zh/ams-ht/Intr-to-ams-ht-workflow-and-features
 ---
 
@@ -267,9 +267,3 @@ AMS HT 灯语和 AMS 2 Pro 的类似，可将 AMS HT 看做 AMS 2 Pro 的其中�
 | 2 | 白灯常亮 | 1. AMS 上电初始化结束后，或者唤醒屏幕时槽里有料（唤醒屏幕会点亮有插入耗材的槽位）  2. 进行预上料、读取 RFID 或者正常打印过程中（包含进退料） |
 | 3 | 白灯熄灭 | 1. 息屏后 15 分钟内该槽无预上料、读取 RFID 或打印（进退料）动作，白灯熄灭  2. 在预上料或者读取 RFID 时白灯会再次点亮,动作结束 10 秒后白灯熄灭  3. AMS 上电初始化结束后，20 分钟内无预上料、读取 RFID 或打印（进退料）动作，白灯熄灭 |
 | 4 | 白灯呼吸 | 正常烘干状态 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑问并提供帮助！  
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn)，点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)。

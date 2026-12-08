@@ -4,7 +4,7 @@ title: "如何打印模型悬垂部分"
 description: "本文将为您介绍什么是悬垂以及如何提升悬垂部分的打印质量。"
 tags: ["打印质量", "悬垂"]
 created: 2023-12-10T05:35:36.604Z
-updated: 2026-08-28T08:27:07.870Z
+updated: 2026-12-07T07:41:16.389Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/overhang
 ---
 
@@ -90,9 +90,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/overhan
 下面是参数调整前与调整后的悬垂模型对比图。
 
 ![](https://wiki.bambulab.com/filament-acc/filament/print-quality/%E6%89%93%E5%8D%B0%E5%89%8D%E5%90%8E%E5%AF%B9%E6%AF%94.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

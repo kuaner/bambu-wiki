@@ -4,7 +4,7 @@ title: "拓竹H3C 配件清单"
 description: "本文汇总拓竹H3C 与 AMS 3H 的包装配件清单。"
 tags: []
 created: 2026-11-03T12:11:28.253Z
-updated: 2026-11-10T08:47:07.585Z
+updated: 2026-12-07T07:52:57.292Z
 source: https://wiki.bambulab.com/zh/h3c/manual/acc-in-the-box
 ---
 
@@ -42,9 +42,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/acc-in-the-box
 | Image | FEP 料管\*3 | 传导运输耗材，用于连接料管架组件和打印头。 |
 | Image | AMS 3H 安装螺丝 | 安装固定 AMS 3H。 |
 | Image | 干燥剂 | 保持 AMS 3H 内部空气干燥。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

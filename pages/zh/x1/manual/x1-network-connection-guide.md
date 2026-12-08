@@ -4,7 +4,7 @@ title: "X1/X1C 网络连接指南"
 description: "介绍 X1/X1C 如何接入网络，以及可能遇到的问题和解决方法"
 tags: ["x1", "x1c", "x1e", "网络"]
 created: 2024-08-08T10:16:06.840Z
-updated: 2024-08-09T08:31:53.390Z
+updated: 2026-12-07T07:42:27.114Z
 source: https://wiki.bambulab.com/zh/x1/manual/x1-network-connection-guide
 ---
 
@@ -68,13 +68,3 @@ X1 和 X1C。
 原因及解决方法：
 
 打印机无法正确同步时间，导致屏幕二维码无法刷新。请[阅读此文章](../troubleshooting/hmscode/0500_0200_0002_0008.md)进行检查。
-
-## 结束语
-
-> *我们希望这份指南为您提供了有效的信息，并真实地帮助了您。*
->
-> *如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。*
->
-> *我们随时准备为您提供帮助并回答您的任何问题。*
->
-> [*点击这里提交服务工单*](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

@@ -4,7 +4,7 @@ title: "05FF-4094：H2S"
 description: ""
 tags: []
 created: 2025-12-23T08:38:32.750Z
-updated: 2026-08-28T06:35:55.500Z
+updated: 2026-12-08T11:50:54.820Z
 source: https://wiki.bambulab.com/zh/h2s/troubleshooting/hotend-not-installed
 ---
 
@@ -34,9 +34,9 @@ source: https://wiki.bambulab.com/zh/h2s/troubleshooting/hotend-not-installed
 ![p2s_hotend.png](https://wiki.bambulab.com/h2/troubleshooting/calibrate-failed/p2s_hotend.png)  
 2. 检查热端卡扣是否如图正确扣紧（先合上左侧金属板，再压紧右侧压环）。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/hmscode/0300_1800_0001_0001/jiare.webp)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/hmscode/0300_1800_0001_0001/jiare.webp)
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/troubleshooting/hmscode/0300_1800_0001_0001/img_v3_02p5_f00881cd-2281-496b-8f98-9d67c750684g.jpg)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/troubleshooting/hmscode/0300_1800_0001_0001/img_v3_02p5_f00881cd-2281-496b-8f98-9d67c750684g.jpg)
 
 3. 用手摇晃热端是否松动，若不松动则正确安装。
 
@@ -53,9 +53,3 @@ source: https://wiki.bambulab.com/zh/h2s/troubleshooting/hotend-not-installed
 ### 第6步 重新校准
 
 完成以上排查步骤后，请在打印机屏幕上点击**重新校准**。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

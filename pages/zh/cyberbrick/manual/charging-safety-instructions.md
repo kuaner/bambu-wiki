@@ -4,7 +4,7 @@ title: "Cyberbrick 充电安全须知"
 description: "本文将为您介绍电池充电时的关键注意事项。"
 tags: []
 created: 2025-06-24T09:05:32.997Z
-updated: 2026-08-28T08:39:58.254Z
+updated: 2026-12-07T07:45:00.752Z
 source: https://wiki.bambulab.com/zh/cyberbrick/manual/charging-safety-instructions
 ---
 
@@ -32,9 +32,3 @@ source: https://wiki.bambulab.com/zh/cyberbrick/manual/charging-safety-instructi
 
 **Q：对产品中的锂电池充电时，可以用9V/12V第三方快充头或手机快充头充电吗？**  
 A：不可以！本产品的锂电池仅支持使用产品内含的USB充电器进行充电。建议将USB充电器插入电脑USB接口。如需使用充电头，仅支持5V 1-2A标准电压/电流输入。使用高压快充头或不符合要求的充电设备，可能导致设备损坏、过热甚至起火，存在极大安全风险。请务必使用官方推荐的充电器。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

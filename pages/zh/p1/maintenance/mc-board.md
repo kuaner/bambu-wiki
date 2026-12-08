@@ -4,7 +4,7 @@ title: "更换 P 系列主控板（MC 板）"
 description: "拆装 P 系列打印机主控板的操作步骤"
 tags: ["mc板", "主控板"]
 created: 2023-07-11T17:04:01.553Z
-updated: 2026-08-28T08:25:25.088Z
+updated: 2026-12-07T07:40:40.090Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/mc-board
 ---
 
@@ -140,9 +140,3 @@ H2.0/H1.5 内六角扳手
 如果MC板的指示灯不是5s闪烁一次（比如30s闪烁一次），请检查FPC线连接是否正确：
 
 ![connectors_on_interface_board_cn.jpg](https://wiki.bambulab.com/p1/maintenance/boards-on-toolhead/connectors_on_interface_board_cn.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换 AMS HT 主动支撑轴组件"
 description: "本文介绍了如何更换 AMS HT 主动支撑轴组件"
 tags: []
 created: 2025-10-28T03:11:38.071Z
-updated: 2026-08-28T06:30:23.750Z
+updated: 2026-12-07T07:47:42.327Z
 source: https://wiki.bambulab.com/zh/ams-ht/maintenance/replace-active-support-shaft-assembly
 ---
 
@@ -45,9 +45,3 @@ AMS HT 的主动支撑轴是一个用于支撑料盘并主动驱动料盘滚动�
 ![安装主动轴.webp](https://wiki.bambulab.com/ams-ht/maintenance/replace-active-support-shaft-assembly/%E5%AE%89%E8%A3%85%E4%B8%BB%E5%8A%A8%E8%BD%B4.webp)
 
 > 注意：安装完成后可以手动转动主动支撑轴，需要确保旋转顺滑。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

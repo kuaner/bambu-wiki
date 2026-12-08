@@ -4,7 +4,7 @@ title: "P1 系列屏幕操作指南"
 description: "本指南介绍了 P1 系列的屏幕操作"
 tags: ["p1", "p1p", "p1s"]
 created: 2024-09-23T02:17:38.677Z
-updated: 2025-12-22T02:46:23.624Z
+updated: 2026-12-07T07:42:37.294Z
 source: https://wiki.bambulab.com/zh/p1/manual/screen-operation
 ---
 
@@ -204,11 +204,3 @@ source: https://wiki.bambulab.com/zh/p1/manual/screen-operation
 F 图标代表文件夹，G 图标代表 .gcode。
 
 ![36.文件夹.jpg](https://wiki.bambulab.com/p1/screen-operation/%E5%B1%8F%E5%B9%95%E6%93%8D%E4%BD%9C/36.%E6%96%87%E4%BB%B6%E5%A4%B9.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 如果您对本文有任何疑问，请联系客户服务团队，我们随时为您解答疑并提供帮助！
->
-> 点击此处进入 [Bambu AI](https://support.bambulab.cn/cn) ; 点击此处提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)。

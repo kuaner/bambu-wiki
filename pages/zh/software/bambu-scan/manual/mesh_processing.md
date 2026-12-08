@@ -4,7 +4,7 @@ title: "网格编辑"
 description: ""
 tags: []
 created: 2026-11-26T14:02:01.521Z
-updated: 2026-11-30T08:42:11.712Z
+updated: 2026-12-07T07:56:51.933Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/mesh_processing
 ---
 
@@ -106,9 +106,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/mesh_processing
 可使用“AI 彩色图像增强”功能提高锐利度，以及调整人像美化效果以及高光抑制程度。
 
 ![015.jpg](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/mesh_processing/zh/015.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

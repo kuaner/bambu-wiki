@@ -4,7 +4,7 @@ title: "P3C 主要部件介绍"
 description: "本文介绍了 P3C 的主要部件。"
 tags: []
 created: 2026-11-24T14:02:11.832Z
-updated: 2026-11-24T14:04:09.945Z
+updated: 2026-12-07T07:56:08.879Z
 source: https://wiki.bambulab.com/zh/p3c/manual/main-components
 ---
 
@@ -374,9 +374,3 @@ P3C 配备了一块 5 英寸 480\*854 的触控屏幕，结合更为流畅的用
 P3C 的左右横梁各配备一个 LED 灯条，以确保腔体内有足够的照明。
 
 ![p3c_______-image-41.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/main-components/zh/p3c_______-image-41.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

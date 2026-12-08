@@ -4,7 +4,7 @@ title: "A2L 涡流线圈调整教程"
 description: "当设备回中或调平出现异常时，可能需要调整涡流线圈位置，本文介绍如何操作。"
 tags: []
 created: 2026-06-01T13:17:06.438Z
-updated: 2026-08-28T06:46:11.795Z
+updated: 2026-12-07T07:51:21.996Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/adjust-the-eddy-sensor
 ---
 
@@ -89,9 +89,3 @@ source: https://wiki.bambulab.com/zh/a2l/maintenance/adjust-the-eddy-sensor
 再将前盖安回挤出机上。
 
 ![gjt002.webp](https://public-cdn.bblmw.com/wiki/new/a2l/gjt002.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

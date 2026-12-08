@@ -4,7 +4,7 @@ title: "X1 系列屏幕操作指南"
 description: "本指南介绍了 X1 系列的屏幕操作"
 tags: ["x1", "x1c", "x1e"]
 created: 2024-09-11T07:25:06.007Z
-updated: 2026-08-28T08:29:51.269Z
+updated: 2026-12-07T07:42:34.398Z
 source: https://wiki.bambulab.com/zh/x1/manual/screen-operation
 ---
 
@@ -285,9 +285,3 @@ source: https://wiki.bambulab.com/zh/x1/manual/screen-operation
 ![](https://wiki.bambulab.com/h2/manual/screen-operation/hmscnpage.png)
 
 如需查看更多 HMS 相关信息，请参考 [HMS 主页面](../../hms/home.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

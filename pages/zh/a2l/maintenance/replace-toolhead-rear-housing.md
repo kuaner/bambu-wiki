@@ -4,7 +4,7 @@ title: "A2L 更换工具头后盖"
 description: "本文介绍了如何更换 A2L 工具头后盖"
 tags: []
 created: 2026-06-01T13:07:05.644Z
-updated: 2026-08-28T08:44:26.655Z
+updated: 2026-12-07T07:50:48.382Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-toolhead-rear-housing
 ---
 
@@ -56,9 +56,3 @@ source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-toolhead-rear-housi
 对齐工具头后盖上方卡扣后合上后盖，按压后盖下方左右边缘，检查边缘是否扣紧到位。
 
 ![rdfs008.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-cooling-fan-for-hotend/rdfs008.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

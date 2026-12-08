@@ -4,7 +4,7 @@ title: "X2D 包装清单"
 description: "本文汇总 X2D AMS 套装和单机的包装配件清单"
 tags: []
 created: 2026-04-14T13:19:46.415Z
-updated: 2026-10-30T08:37:55.626Z
+updated: 2026-12-07T07:50:04.090Z
 source: https://wiki.bambulab.com/zh/x2d/manual/acc-in-the-box
 ---
 
@@ -47,9 +47,3 @@ source: https://wiki.bambulab.com/zh/x2d/manual/acc-in-the-box
 | spool-holder.png | 料盘支架 | 组装后安装在打印机背板，用于外挂料盘进料。 |
 | ptfe-tube.png | 铁氟龙料管 | 传导运输耗材。 |
 | dessicant.png | 干燥剂 | 保持 AMS 2 Pro 内部空气干燥。 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

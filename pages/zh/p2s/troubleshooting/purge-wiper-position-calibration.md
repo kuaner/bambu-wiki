@@ -4,7 +4,7 @@ title: "P2S/X2D 喷嘴吐料位置标定"
 description: "本文将为您介绍当喷嘴吐料时偏离吐料组件应该如何重新进行位置标定。"
 tags: []
 created: 2025-10-20T17:07:34.488Z
-updated: 2026-09-04T02:27:10.944Z
+updated: 2026-12-07T07:47:33.300Z
 source: https://wiki.bambulab.com/zh/p2s/troubleshooting/purge-wiper-position-calibration
 ---
 
@@ -198,9 +198,3 @@ X2D 校准文件：[x2d\_trash\_cali.zip](https://wiki.bambulab.com/p2s/troubles
 ## 功能验证
 
 再次执行打印测试，确认没有出现吐料偏移或堆料的情况。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "排烟风扇安装座更换指南"
 description: ""
 tags: []
 created: 2026-09-22T13:30:18.372Z
-updated: 2026-10-12T03:28:45.615Z
+updated: 2026-12-07T07:52:21.874Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-ventilation-fan-mounting-base
 ---
 
@@ -83,11 +83,3 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/replace-ventilation-fan-moun
 ## 功能验证
 
 开机，运行激光切割任务，排烟风扇出风口正常出风则表示上述安装正确。
-
-## 结束语
-
-> 我们希望本指南可以为您提供清晰实用的帮助。
->
-> 如果问题仍未解决，请提交 [服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5) 并附上您近期的设备日志，以及相关的照片或其他详细信息，我们的客户支持团队将随时为您答疑解惑并提供支持。
->
-> 您也可以访问 [Bambu AI](https://support.bambulab.cn/cn)，它能够即时解答常见问题，并为您提供操作指导。

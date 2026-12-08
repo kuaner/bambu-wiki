@@ -4,7 +4,7 @@ title: "A2L 冲刷模式介绍"
 description: "本文介绍了 A2L 的两种冲刷模式：标准模式和快速模式"
 tags: []
 created: 2026-06-10T02:05:35.651Z
-updated: 2026-08-28T06:47:10.964Z
+updated: 2026-12-07T07:51:32.140Z
 source: https://wiki.bambulab.com/zh/a2l/manual/purge-mode
 ---
 
@@ -57,9 +57,3 @@ source: https://wiki.bambulab.com/zh/a2l/manual/purge-mode
 
 - **标准模式**：多色打印冲刷时间更长，但相对更省料；追求耗材节约或对打印质量要求较高时，推荐此模式；
 - **快速模式**：多色打印冲刷速度更快，但耗材消耗相对较多；追求打印效率、可接受少量额外耗材时，推荐此模式。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

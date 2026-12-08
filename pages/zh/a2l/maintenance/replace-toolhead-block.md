@@ -4,7 +4,7 @@ title: "A2L 更换工具头滑车"
 description: "本文介绍了如何更换 A2L 工具头滑车"
 tags: []
 created: 2026-06-01T13:09:04.947Z
-updated: 2026-12-07T07:50:55.180Z
+updated: 2026-12-07T07:50:56.040Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-toolhead-block
 ---
 

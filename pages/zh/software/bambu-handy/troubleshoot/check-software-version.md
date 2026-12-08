@@ -4,7 +4,7 @@ title: "检查 bambu handy 软件版本"
 description: ""
 tags: ["bambu handy"]
 created: 2025-07-04T03:09:37.237Z
-updated: 2026-08-28T06:22:45.107Z
+updated: 2026-12-07T07:45:03.432Z
 source: https://wiki.bambulab.com/zh/software/bambu-handy/troubleshoot/check-software-version
 ---
 
@@ -78,9 +78,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-handy/troubleshoot/check-sof
 **3. 清除应用缓存与数据：** 有时缓存会引发问题。在 Android 设备中，前往 **设置 > 应用 > Bambu Handy > 存储 > 清除缓存**。若问题仍在，点击 **清除数据**（注意：操作后需重新登录）。iOS 不提供清除缓存选项，建议选择卸载应用（**设置 > 通用 > iPhone 存储空间 > Bambu Handy > 卸载应用**），然后重新安装。
 
 **4. 重新安装应用：** 长按应用图标选择“删除应用”（iOS）或“卸载”（Android），之后重新下载并安装最新版。请注意需要重新登录账户。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "更换 XY 电机"
 description: "关于如何更换 XY 电机的操作指引"
 tags: ["x1"]
 created: 2022-10-26T06:22:43.435Z
-updated: 2026-08-28T08:23:45.163Z
+updated: 2026-12-07T07:39:57.572Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replace-the-xy-motor
 ---
 
@@ -258,9 +258,3 @@ B 电机同样由 4 颗螺丝固定，两颗明显可见，两颗需要用较长
 ![](https://wiki.bambulab.com/x1/maintenance/replace-th-board-assembly/self_test.png)
 
 如果报错了，请排查组装是否有问题，并重新张紧皮带后，再次运行设备自检。如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步的帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

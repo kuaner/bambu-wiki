@@ -4,7 +4,7 @@ title: "堵头"
 description: ""
 tags: ["堵头", "打印质量"]
 created: 2023-12-10T05:32:58.252Z
-updated: 2026-10-14T03:00:39.198Z
+updated: 2026-12-07T07:41:16.112Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/clog
 ---
 
@@ -103,9 +103,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/clog
 ## **相关阅读**
 
 - [如何有效防止喷嘴堵塞](../../../knowledge-sharing/how_to_avoid_nozzle_clogs.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

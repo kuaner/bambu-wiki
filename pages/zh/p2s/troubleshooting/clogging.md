@@ -4,7 +4,7 @@ title: "P2S 堵塞排查"
 description: "本文介绍如何进行 P2S 堵塞排查"
 tags: []
 created: 2025-10-14T13:14:59.368Z
-updated: 2026-08-28T06:29:20.116Z
+updated: 2026-12-07T07:47:21.291Z
 source: https://wiki.bambulab.com/zh/p2s/troubleshooting/clogging
 ---
 
@@ -65,9 +65,3 @@ source: https://wiki.bambulab.com/zh/p2s/troubleshooting/clogging
 
 - 若能正常连续出料且无异响/空打，说明挤出通道已恢复正常。
 - 若仍无法正常出料或伴随异响/空打，**可能是挤出机和喷嘴组件同时存在堵塞**，请参考 [P2S 喷嘴堵塞清理指南](../maintenance/cold-pull-maintenance-hotend.md) 进行喷嘴清理后再验证。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

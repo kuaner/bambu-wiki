@@ -1,20 +1,21 @@
 ---
 path: zh/h2/manual/h2d-network-connection-guide
-title: "H2 系列/ X 系列/ P2S 打印机网络连接指南"
+title: "H系列/ X 系列/ P3C/ P2S 打印机网络连接指南"
 description: ""
 tags: []
 created: 2025-06-18T07:56:09.512Z
-updated: 2026-08-28T08:39:50.071Z
+updated: 2026-12-08T09:27:11.665Z
 source: https://wiki.bambulab.com/zh/h2/manual/h2d-network-connection-guide
 ---
 
 ## 何时使用
 
-当您首次使用 H2 系列打印机或 P2S、X 系列打印机时，可参考本文为设备连接无线网络。
+当您首次使用 H 系列打印机、X 系列打印机、P3C 或 P2S 时，可参考本文为设备连接无线网络。
 
 ## 适用型号
 
-- H2 系列打印机
+- H 系列打印机
+- P3C 打印机
 - P2S 打印机
 - X 系列打印机
 
@@ -80,9 +81,3 @@ source: https://wiki.bambulab.com/zh/h2/manual/h2d-network-connection-guide
 原因及解决方法：
 
 打印机无法正确同步时间，导致屏幕二维码无法刷新。请[阅读此文章](../../x1/troubleshooting/hmscode/0500_0200_0002_0008.md)进行检查。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A1 系列 X 轴线轨滚珠意外脱出处理指引"
 description: "本文介绍了如何处理 A1 系列 X 轴线轨滚珠意外脱落的情况"
 tags: ["a1"]
 created: 2025-01-21T07:31:14.958Z
-updated: 2026-11-10T07:51:44.403Z
+updated: 2026-12-08T12:31:12.158Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/steel-bearing-balls-fall
 ---
 
@@ -193,9 +193,3 @@ X 轴线轨滚珠通常可能在以下场景中脱出：
 |  |  |
 | --- | --- |
 |  |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

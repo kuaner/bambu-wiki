@@ -4,7 +4,7 @@ title: "PET-CF / PPA-CF / PPS-CF / PA6-CF 使用指南"
 description: ""
 tags: ["耗材"]
 created: 2025-10-11T03:55:22.257Z
-updated: 2026-09-20T09:10:21.015Z
+updated: 2026-12-07T07:46:17.583Z
 source: https://wiki.bambulab.com/zh/filament/petcf_ppacf
 ---
 

@@ -4,7 +4,7 @@ title: "拓竹H3C 打印机定期维护"
 description: ""
 tags: []
 created: 2026-11-03T12:48:37.584Z
-updated: 2026-11-17T08:01:02.687Z
+updated: 2026-12-07T07:53:41.112Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/periodic-maintenance
 ---
 
@@ -188,9 +188,3 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/periodic-maintenance
 
 若料管变形严重，无法捋直，则需要更换新的 415 mm 料管。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/periodic-maintenance/zh/01_h3c________c89c049ba9.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A1 mini 擦嘴套件更换指南"
 description: ""
 tags: []
 created: 2024-06-05T07:54:19.495Z
-updated: 2024-06-06T02:41:24.655Z
+updated: 2026-12-07T07:42:13.305Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/nozle-wiper-replacement
 ---
 
@@ -75,11 +75,3 @@ A1 mini 擦嘴套件（购买链接：[京东](https://item.jd.com/1008523569417
 建议进行一次热床调平，以确保打印机顺畅运行。
 
 此外，强烈建议在进行打印之前[清洗纹理PEI打印板](../../general/textured-PEI-plate-not-working-as-expected.md)，因为在更换过程中，打印板可能会受到污染。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

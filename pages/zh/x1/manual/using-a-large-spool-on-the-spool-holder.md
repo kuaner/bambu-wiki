@@ -4,7 +4,7 @@ title: "如何在料盘支架上使用更大的料盘"
 description: "打印时，在背面的料盘支架上使用更大更宽的料盘"
 tags: ["料盘"]
 created: 2023-03-22T06:58:18.801Z
-updated: 2025-07-24T09:34:52.578Z
+updated: 2026-12-07T07:40:13.026Z
 source: https://wiki.bambulab.com/zh/x1/manual/using-a-large-spool-on-the-spool-holder
 ---
 
@@ -109,11 +109,3 @@ MakerWorld 上有很多优秀的模型组件可以参考，比如适配 A1 的�
 可以在 Bambu Studio 中导入想要打印的模型，修改打印参数后点击切片单盘，再点击打印单盘即可将打印任务发送给打印机。
 
 又或者在打印机中自带的模型库中选取一个进行打印测试。发起打印的具体操作可以参考如下链接：[从 Bambu Studio 开始打印](print-from-bambu-studio.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。
->
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/cn/im?from=5)，我们随时准备为您解答疑问并提供帮助。
->
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "Vortek 感应热端系统工作流程介绍"
 description: "本文介绍了 Vortek 感应热端系统的工作流程"
 tags: []
 created: 2025-11-18T12:40:08.846Z
-updated: 2026-08-28T06:31:44.485Z
+updated: 2026-12-07T07:48:06.368Z
 source: https://wiki.bambulab.com/zh/h2c/manual/induction-hotend-system-workflow
 ---
 
@@ -57,9 +57,3 @@ source: https://wiki.bambulab.com/zh/h2c/manual/induction-hotend-system-workflow
 - **非接触性集成：**无需物理线缆和连接器，消除了因反复插拔导致的线缆磨损、接触不良等故障点，可靠性更高。
 - **高效节能：**热量直接在被加热金属内部产生，热效率远高于传统的加热片，升温更快。
 - **安全可靠：**热端在位检测确保了只有正常的热端才能被激活工作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

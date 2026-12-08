@@ -4,7 +4,7 @@ title: "A1 mini Y 电机更换"
 description: "本文提供A1 mini Y 电机拆解和组装的相关指引和注意事项，在这个拆解过程中涉及的可更换配件的拆装也可参考本文进行处理。"
 tags: ["a1 mini"]
 created: 2025-06-24T08:05:33.356Z
-updated: 2026-08-28T08:39:56.686Z
+updated: 2026-12-07T07:45:00.797Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/y-motor-replacement-guide
 ---
 
@@ -200,9 +200,3 @@ Y 电机是安装在打印机 Y 轴上，用于驱动热床在 Y 轴方向上移
 请执行此步骤以确保打印机正常工作。
 
 ![a1_mini_y电机拆装32-15.png](https://wiki.bambulab.com/a1-mini/a1mini-y-motor-replacement/a1_mini_y%E7%94%B5%E6%9C%BA%E6%8B%86%E8%A3%8532-15.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

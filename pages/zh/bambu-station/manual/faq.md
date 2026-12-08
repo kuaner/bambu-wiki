@@ -4,7 +4,7 @@ title: "拓竹工作站 FAQ"
 description: ""
 tags: []
 created: 2026-11-24T14:14:00.235Z
-updated: 2026-11-24T14:14:01.179Z
+updated: 2026-12-07T07:56:42.853Z
 source: https://wiki.bambulab.com/zh/bambu-station/manual/faq
 ---
 
@@ -84,9 +84,3 @@ source: https://wiki.bambulab.com/zh/bambu-station/manual/faq
 如果配件不容易卡入洞洞板，建议检查配件的设计尺寸。
 
 在 3D 打印相关配件时，不建议按 5 mm 厚度进行设计。建议预留一定装配间隙，将卡接位置厚度设计为约 4.8 mm，这样更容易安装到洞洞板上。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

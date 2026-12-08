@@ -4,7 +4,7 @@ title: "AMS 3P 舱体拆除与安装指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:39.920Z
-updated: 2026-11-24T14:06:40.839Z
+updated: 2026-12-07T07:56:24.334Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-chamber
 ---
 
@@ -93,9 +93,3 @@ AMS 支架的四周及 AMS 舱体的四周均设置有一一对应的安装槽�
 ## 所涉及到的螺丝（非必要）
 
 更多关于螺丝相关内容介绍可参考 [Bambu Lab 打印机常见螺钉](../../knowledge-sharing/common-screws.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

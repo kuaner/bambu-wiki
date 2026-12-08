@@ -4,7 +4,7 @@ title: "A1 系列五通组件拆解与清理"
 description: "本文介绍了如何清理 AMS lite 五通组件内的异物和废料，以及如何拆解与检查进料霍尔板底座。"
 tags: ["五通组件", "a1", "ams lite"]
 created: 2023-12-21T14:57:47.738Z
-updated: 2026-11-10T06:13:18.258Z
+updated: 2026-12-07T07:41:21.884Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/filament_hub_cleaning
 ---
 
@@ -175,9 +175,3 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/filament_hub_cleaning
 |  |  |
 | --- | --- |
 |  |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

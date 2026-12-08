@@ -4,7 +4,7 @@ title: "Bambu 账号安全认证功能"
 description: "本文介绍了如何进行 Bambu Handy 安全认证"
 tags: ["bambu handy"]
 created: 2024-11-07T08:52:46.912Z
-updated: 2026-08-28T08:30:37.824Z
+updated: 2026-12-07T07:42:44.180Z
 source: https://wiki.bambulab.com/zh/studio-handy/account-multifactor-authentication
 ---
 
@@ -41,9 +41,3 @@ Bambu Lab 非常注重用户数据的安全保护，在特定条件下引入了�
 
 ![登录验证1-cn.jpg](https://wiki.bambulab.com/bambu-handy/mfa/cn-mfa/%E7%99%BB%E5%BD%95%E9%AA%8C%E8%AF%811-cn.jpg)  
 ![登录验证2-cn.jpg](https://wiki.bambulab.com/bambu-handy/mfa/cn-mfa/%E7%99%BB%E5%BD%95%E9%AA%8C%E8%AF%812-cn.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

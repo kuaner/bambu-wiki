@@ -4,7 +4,7 @@ title: "填充图案介绍"
 description: "本文介绍了稀疏填充图案、顶面填充和底面填充图案"
 tags: []
 created: 2025-01-15T07:07:44.055Z
-updated: 2026-09-14T06:06:28.883Z
+updated: 2026-12-07T07:42:50.817Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/fill-patterns
 ---
 
@@ -264,9 +264,3 @@ Locked Zag 是专门为“将填充作为外表面”场景设计的纹理，是
 作为顶面填充，八角螺旋同样能突出视觉效果，观赏性较强；但作为底面填充时，整体强度有限，易受力变形，且对打印精度和参数设置要求高，易出现线条不均的现象。
 
 ![](https://wiki.bambulab.com/software/bambu-studio/fill-patterns/image-14.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

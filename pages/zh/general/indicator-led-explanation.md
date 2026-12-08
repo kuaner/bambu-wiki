@@ -4,7 +4,7 @@ title: "拓竹打印机 LED 指示灯灯语解释"
 description: ""
 tags: []
 created: 2024-06-12T03:28:02.473Z
-updated: 2026-11-19T03:40:59.690Z
+updated: 2026-12-07T09:06:18.213Z
 source: https://wiki.bambulab.com/zh/general/indicator-led-explanation
 ---
 
@@ -22,9 +22,6 @@ source: https://wiki.bambulab.com/zh/general/indicator-led-explanation
 
 关机后参考 WIKI: [视窗更换指南](../h3c/maintenance/replace-side-glass-left.md)，移除左侧视窗。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/h3c-circuit-troubleshooting-guide/zh/02_h3c_______-________-07.jpg)
-
-用 H1.5 内六角扳手移除 2 颗螺丝，并取下导光板。注意需将导光板向上提，离开卡扣位置后再取下。  
-![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/h3c-circuit-troubleshooting-guide/zh/02_h3c_______-________-08.jpg)
 
 开机即可观察指示灯状态。3 个常亮，1 个高亮度闪烁，1 个低亮度闪烁  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/h3c-circuit-troubleshooting-guide/zh/02_h3c_______-________-11.gif)

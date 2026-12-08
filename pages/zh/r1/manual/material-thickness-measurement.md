@@ -4,7 +4,7 @@ title: "R1 材料距离测量"
 description: "本文介绍了 R1 材料距离测量功能"
 tags: []
 created: 2026-09-22T12:48:05.982Z
-updated: 2026-09-22T12:48:07.277Z
+updated: 2026-12-07T07:52:01.426Z
 source: https://wiki.bambulab.com/zh/r1/manual/material-thickness-measurement
 ---
 
@@ -142,9 +142,3 @@ R1 采用光学镜组进行材料距离测量，准确的测距可以用来在�
 如果材料为高透明、高反光，或者测量点不在物体表面，那么“手拖工具头测量”的非接触测量方式可能会失败，请手动选择 **“触碰测量”**，进行测距操作。
 
 ![023.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/material-thickness-measurement/zh/023.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "X1/P1 首层打印质量改善指南"
 description: "本文介绍了如何改善 X1/P1 打印机的首层打印质量"
 tags: []
 created: 2026-08-25T07:02:15.579Z
-updated: 2026-12-01T04:16:13.223Z
+updated: 2026-12-07T07:51:53.667Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/first-layer-printing-optimization-guide
 ---
 
@@ -100,9 +100,3 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/first-layer-printing-opt
 
    - **首层偏高** → **减小偏移值**（如：从`-0.04`改为`-0.05`）。
    - **首层偏低** → **增大偏移值**（如：从`-0.04`改为`-0.03`）。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

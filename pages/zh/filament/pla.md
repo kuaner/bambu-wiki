@@ -4,7 +4,7 @@ title: "PLA 使用指南"
 description: ""
 tags: ["耗材"]
 created: 2025-09-30T07:37:50.780Z
-updated: 2026-10-23T03:47:39.548Z
+updated: 2026-12-07T07:46:13.629Z
 source: https://wiki.bambulab.com/zh/filament/pla
 ---
 
@@ -388,9 +388,3 @@ PLA Aero 属于发泡材料，由于其独特的性能，是打印 RC Plane（�
 纯净 PLA 专为 FDM 3D 打印排放安全和接触安全设计，使用纯净 PLA 默认参数打印，即可获得优秀打印质量和接触安全特性。若对成品打印件的接触安全等级要求更高，请参考 [纯净 PLA 安全打印建议](https://wiki.bambulab.com/zh/filament/pla-pure#%E8%BF%9B%E9%98%B6%E5%AE%89%E5%85%A8%E6%89%93%E5%8D%B0%E5%BB%BA%E8%AE%AE) 对模型进行更深度地调整与处理。
 
 ![](https://wiki.bambulab.com/filament-acc/filament/pla-pure/2.5.2_cross_dry-coat_method_1.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

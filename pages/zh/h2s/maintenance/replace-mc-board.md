@@ -4,13 +4,13 @@ title: "更换 H2S MC 板"
 description: "本文介绍了如何更换 H2S MC 板"
 tags: []
 created: 2025-08-26T06:23:04.420Z
-updated: 2026-08-28T08:41:14.169Z
+updated: 2026-12-08T11:47:30.303Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-mc-board
 ---
 
 ## MC 板
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-mc-board/dlb048.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-mc-board/dlb048.png)
 
 MC 板的备件包含如下：
 
@@ -52,7 +52,7 @@ MC 板的备件包含如下：
 
 1. 从理线卡扣中取出这一捆线缆，以便为后续拔插头提供操作空间。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-mc-board/mc1.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-mc-board/mc1.png)
 
 2. 断开MC板上正面的所有连接线。请注意，有些插头采用卡扣结构，需先按压插座上方的卡扣解锁插头才能拔出。具体需要解锁卡扣的插头，参考下图。
 
@@ -62,7 +62,7 @@ MC 板的备件包含如下：
 
 另外，为了防止运输过程中插头松动，散热片下方的三个步进电机插头使用电子硅胶进行了加固。你需要先使用尖锐的工具，如镊子，在插头周围的胶水上划一道口子，然后再拔出插头。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-mc-board/image-2.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-mc-board/image-2.png)
 
 3. 使用 H1.5 内六角扳手移除 6 颗固定螺丝，将 MC 板从内衬中取出。请注意，MC板的背面还有一个为拔掉的MC板电源输入插头，请勿用力拉扯.
 4. 拔掉MC背面的电源插头.
@@ -118,11 +118,11 @@ MC 板的备件包含如下：
 
 非激光版本（无内置气泵）H2D 有9个插座空闲，激光版本（有内置气泵）有8个插座空闲。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-mc-board/mc4.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-mc-board/mc4.png)
 
 Z电机安装在底座上，而AB电机则位于XY平面。如果你不确定AB和Z三个电机的插头，可以稍微拉动一下电缆，观察哪个电机的电缆会有晃动。例如，拉动某个插头时，如果连接A电机的电缆有晃动，就说明该电机是A电机，B电机和Z电机的判断方法也是类似的。
 
-![](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-mc-board/image-13.png)
+![](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-mc-board/image-13.png)
 
 > **温馨提示：** 请确保插头连接的准确性和稳定性。
 
@@ -142,9 +142,3 @@ Z电机安装在底座上，而AB电机则位于XY平面。如果你不确定AB�
 
 接上打印机电源，开启打印机，在屏幕上操作，运行设备自检流程，如自检通过，说明操作成功。  
 否则，请再次检查所有连接并重试。如果仍然不行，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

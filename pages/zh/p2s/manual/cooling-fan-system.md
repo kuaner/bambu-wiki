@@ -4,7 +4,7 @@ title: "P2S 空调系统"
 description: "本篇指南介绍了 P2S 自适应空气循环系统的主要构成部件与工作模式。"
 tags: []
 created: 2025-10-16T09:28:18.932Z
-updated: 2026-08-28T08:42:46.258Z
+updated: 2026-12-07T07:47:31.833Z
 source: https://wiki.bambulab.com/zh/p2s/manual/cooling-fan-system
 ---
 
@@ -87,9 +87,3 @@ P2S 无主动腔温控制系统，但可通过内循环实现腔体内的空气�
 该模式的 UI 界面如下：
 
 ![air-condition-cn-1.png](https://public-cdn.bblmw.com/wiki/new/p2s/manual/screen-operation/air-condition-cn-2.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

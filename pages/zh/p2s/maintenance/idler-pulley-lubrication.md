@@ -4,7 +4,7 @@ title: "P2S XY 轴惰轮润滑保养"
 description: "本文将详细为您介绍 P2S XY轴惰轮润滑方法。"
 tags: []
 created: 2025-10-14T15:02:43.099Z
-updated: 2026-08-28T06:29:41.847Z
+updated: 2026-12-07T07:47:29.390Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/idler-pulley-lubrication
 ---
 
@@ -179,9 +179,3 @@ XY 轴惰轮作为打印机传动系统的关键部件，其顺畅运行直接�
 待全面校准流程自动完成后，您可以发起打印任务进行测试。
 
 ![](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/idle-pulley-lubrication/009.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

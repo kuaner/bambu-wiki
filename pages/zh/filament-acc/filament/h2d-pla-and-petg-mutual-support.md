@@ -4,7 +4,7 @@ title: "PLA Basic 与 PETG HF、PETG Basic 互相支撑打印指南"
 description: "本文介绍了如何使用拓竹耗材 PLA Basic 与 PETG HF / PETG Basic 互相支撑打印，并提供了在 Bambu Studio 中设置参数的教程及预设参数文件的下载链接。"
 tags: ["petg hf"]
 created: 2024-08-02T02:11:38.792Z
-updated: 2026-10-13T07:40:00.785Z
+updated: 2026-12-07T07:42:26.029Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/h2d-pla-and-petg-mutual-support
 ---
 
@@ -175,9 +175,3 @@ PLA Basic 与 PETG HF / PETG Basic 互相支撑的打印参数设置，主要涉
 将**支撑/筏层主体**和**支撑/筏层界面**都设置为 PETG HF / PETG Basic。
 
 ![petg_hf_petg_basic_supporting_pla_basic_support_settings_2.webp](https://wiki.bambulab.com/filament-acc/filament/pla-basic-petg-hf-support-each-other/petg_hf_petg_basic_supporting_pla_basic_support_settings_2.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

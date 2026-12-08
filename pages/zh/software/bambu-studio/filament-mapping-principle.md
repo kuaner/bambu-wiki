@@ -4,7 +4,7 @@ title: "Bambu Studio 发起打印时耗材映射原则"
 description: "本文将详细介绍 Bambu Studio 在发起打印任务时，系统如何将切片预设与 AMS 实际耗材进行关联，帮助您理解自动映射机制，避免因错误分组导致的打印质量问题。"
 tags: []
 created: 2026-01-16T06:08:22.326Z
-updated: 2026-08-28T06:36:27.599Z
+updated: 2026-12-07T07:49:06.625Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/filament-mapping-principle
 ---
 
@@ -36,9 +36,3 @@ AMS 槽内同时有黄色的 PETG HF 和红色 PETG CF 两种材料。
 当使用黄色 PETG CF 发起模型打印时，Studio 会优先匹配耗材参数预设选择使用红色 PETG CF。
 
 ![zh.png](https://wiki.bambulab.com/bambu-studio/zh.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

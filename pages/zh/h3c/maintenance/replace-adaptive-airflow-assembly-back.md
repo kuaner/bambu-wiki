@@ -4,7 +4,7 @@ title: "拓竹H3C 后自适应风道组件及后腔温组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:43:02.322Z
-updated: 2026-12-07T07:53:27.934Z
+updated: 2026-12-07T07:53:28.837Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-adaptive-airflow-assembly-back
 ---
 

@@ -4,7 +4,7 @@ title: "AMS 3H 电源插座组件及6PIN 接口板更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:25:26.259Z
-updated: 2026-11-03T13:25:27.353Z
+updated: 2026-12-07T07:53:59.034Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-power-socket
 ---
 
@@ -98,9 +98,3 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-power-socket
 
 - 连接打印机并启动，AMS 3H 能正常启动，指示灯状态正常。
 - 启动AMS 耗材烘干功能，无关联的报错。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -54,5 +54,7 @@
   "zh/cyberbrick/quick-start/start-here/staging": "HTTP 403",
   "zh/cyberbrick/components/output-modules/staging": "HTTP 403",
   "zh/cyberbrick/components/input-modules/staging": "HTTP 403",
-  "zh/p3c/maintenance/ams_3h": "HTTP 404"
+  "zh/p3c/maintenance/ams_3h": "HTTP 404",
+  "zh/e1p/maintenance/replace-air-filter": "HTTP 404",
+  "zh/r1/maintenance/replace-y-axis-motor](../../maintenance/replace-x-axis-motor.md": "HTTP 404"
 }

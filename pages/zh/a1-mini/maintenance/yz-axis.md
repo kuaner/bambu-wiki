@@ -4,7 +4,7 @@ title: "A1 mini Y轴&Z轴拆装指引"
 description: ""提供A1 mini Z轴&Y轴相关联配件的拆解和组装的指引和注意事项。""
 tags: ["y张紧器", "z轴", "z电机", "y皮带", "联轴器", "z上盖", "y电机"]
 created: 2023-09-13T05:11:55.292Z
-updated: 2026-11-11T07:52:34.426Z
+updated: 2026-12-07T07:40:51.966Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/yz-axis
 ---
 
@@ -197,11 +197,3 @@ Y轴& Z轴组件
 
 - 确认Y皮带动作顺畅；
 - 确认Y电机、Z电机的电缆朝向正确。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

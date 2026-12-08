@@ -4,7 +4,7 @@ title: "Bambu Studio 2.4.0 版本说明"
 description: ""
 tags: []
 created: 2025-11-18T11:41:20.120Z
-updated: 2026-08-28T06:31:39.621Z
+updated: 2026-12-07T07:48:04.704Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-4-0
 ---
 
@@ -141,9 +141,3 @@ Bambu Lab H2C其右侧挤出机支持6喷嘴。其切片与使用流程整体与
 11. 修复了部分场景下AMS显示不全的问题。([#8441](https://github.com/bambulab/BambuStudio/issues/8441) , [#8411](https://github.com/bambulab/BambuStudio/issues/8411) , [#8468](https://github.com/bambulab/BambuStudio/issues/8468) , [#8522](https://github.com/bambulab/BambuStudio/issues/8522) , [#8762](https://github.com/bambulab/BambuStudio/issues/8762))
 12. 修复了多AMS连接时的显示排序问题。([#8590](https://github.com/bambulab/BambuStudio/issues/8590) , [#8553](https://github.com/bambulab/BambuStudio/issues/8553))
 13. 修复了部分用户OBS推流失败的问题。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "Bambu Studio 装配工具介绍"
 description: ""
 tags: []
 created: 2025-07-18T06:53:12.332Z
-updated: 2026-08-28T06:22:58.368Z
+updated: 2026-12-07T07:45:07.651Z
 source: https://wiki.bambulab.com/zh/bambu-studio/assemble-tool
 ---
 
@@ -68,9 +68,3 @@ source: https://wiki.bambulab.com/zh/bambu-studio/assemble-tool
 
 合并后，重合区域的内部面会被清除，生成一个连续、封闭的模型，从而避免切片过程中出现缝隙、重复区域或墙面等问题。  
 若未进行合并，切片器可能会错误地识别重叠区域，浪费材料并降低模型强度。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

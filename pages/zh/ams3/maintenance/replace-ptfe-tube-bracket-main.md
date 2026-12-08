@@ -4,7 +4,7 @@ title: "AMS 3H 主料管支架更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:24:43.429Z
-updated: 2026-11-03T13:24:44.499Z
+updated: 2026-12-07T07:53:56.373Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-ptfe-tube-bracket-main
 ---
 
@@ -107,9 +107,3 @@ AMS 3H 料管支架的主体部份，也是 AMS 3H 供料路径中的中间承�
 - 检查料管的连接顺序，主料管支架上的编号左右料管支架上的编号要一一对应。
 - 所有 PTFE 料管插入气动接头到位，接头锁紧无松动
 - 进料支架卡扣卡入正确，料管走向无弯折
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

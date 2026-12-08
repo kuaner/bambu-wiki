@@ -4,7 +4,7 @@ title: "A2L 单机开箱指南"
 description: "本文介绍 A2L 单机的开箱步骤。"
 tags: []
 created: 2026-06-01T13:01:09.653Z
-updated: 2026-12-01T07:48:41.667Z
+updated: 2026-12-07T07:50:31.542Z
 source: https://wiki.bambulab.com/zh/a2l/manual/unboxing-a2l
 ---
 
@@ -224,9 +224,3 @@ source: https://wiki.bambulab.com/zh/a2l/manual/unboxing-a2l
 
 使用料管中继接头，A2L 可以直接连接单台 AMS、AMS 2 Pro 和 AMS HT，详细操作请参见 [A2L AMS 连接指南](a2l-ams-connection-guide.md)。  
 ![a2l-120-apxb-relay-overview.png](https://public-cdn.bblmw.com/wiki/new/a2l/manual/unbox/a2l-120-apxb-relay-overview.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

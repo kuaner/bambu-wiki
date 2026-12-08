@@ -4,7 +4,7 @@ title: "AMS 供料缓冲板更换指南"
 description: "本指南简要介绍了如何更换AMS缓冲区内部的供料缓冲板"
 tags: ["供料缓冲器", "供料缓冲板"]
 created: 2023-12-31T03:50:42.880Z
-updated: 2026-08-28T08:27:29.895Z
+updated: 2026-12-07T07:41:22.719Z
 source: https://wiki.bambulab.com/zh/ams/filament-buffer-connection-board-replacement-guide
 ---
 
@@ -103,9 +103,3 @@ AMS 供料缓冲器使用过程中，当出现以下情况时，需要对供料�
 > 下图中标记为红色的一面表示北极（N），请根据该标记安装磁铁。
 >
 > ![](https://wiki.bambulab.com/ams/filament-buffer-connection-board/%E5%8C%97%E6%9E%81.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

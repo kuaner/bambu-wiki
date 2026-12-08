@@ -4,7 +4,7 @@ title: "更换精细尖刀"
 description: "本文介绍了如何更换刀切模组的精细尖刀"
 tags: []
 created: 2025-04-10T04:14:20.763Z
-updated: 2026-08-28T06:21:48.610Z
+updated: 2026-12-07T07:44:17.027Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-fine-point-blade
 ---
 
@@ -53,9 +53,3 @@ H2DL
 2. 使用辅助工具小心将刀架插回刀切模组中。
 
 ![安装刀架.webp](https://wiki.bambulab.com/h2/maintenance/replace-fine-point-blade/%E5%AE%89%E8%A3%85%E5%88%80%E6%9E%B6.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

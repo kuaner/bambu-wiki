@@ -4,7 +4,7 @@ title: "P2S 热床线缆刮蹭背板异响及处理方案"
 description: ""
 tags: ["p2s", "热床", "异响"]
 created: 2025-11-26T15:43:59.378Z
-updated: 2026-08-28T06:34:55.354Z
+updated: 2026-12-07T07:48:45.214Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/heatbed_cable_noise
 ---
 
@@ -53,9 +53,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/heatbed_cable_noise
 - 安装好打印机后，重新检查，确认噪音已消失。
 
 您的浏览器不支持音频播放。可以直接[下载音频文件](https://wiki.bambulab.com/p2s/maintenance/z-noise/after_applying_tapes.m4a)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

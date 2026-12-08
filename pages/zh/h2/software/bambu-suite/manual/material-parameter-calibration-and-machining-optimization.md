@@ -4,7 +4,7 @@ title: "Bambu Suite 材料参数标定、录入和加工优化指导"
 description: ""
 tags: []
 created: 2025-03-25T13:29:45.956Z
-updated: 2026-08-28T08:34:17.794Z
+updated: 2026-12-07T07:43:36.817Z
 source: https://wiki.bambulab.com/zh/h2/software/bambu-suite/manual/material-parameter-calibration-and-machining-optimization
 ---
 
@@ -76,7 +76,7 @@ source: https://wiki.bambulab.com/zh/h2/software/bambu-suite/manual/material-par
 （仅激光）当图片不包含标定矩阵，矩阵的视觉标记不清晰，或者识别出多个矩阵时，可能导致自动图像处理失效。请重新拍摄或微调矩阵的字符加工参数，以保证视觉标记被清晰地雕刻出来。  
 如果矩阵无法被雕刻清晰，用户也可以使用旋转和缩放工具对矩阵进行手动调整，直到视觉标记与目标对齐。
 
-点击下一步，Bambu Suite 会在界面上，将识别出来参数棋盘和每一个格子对应的参数绘制出来。此时用户只需要选择画布上的对应格子，即可将其设置为默认加工参数。
+点击“下一步”，BambuSuite 将根据此前选择或输入的参数，在上传图像的对应位置叠加绘制参数棋盘，并显示各格子对应的参数。用户只需选中画布上的相应格子，即可将该格子对应的参数设为默认加工参数。
 
 ![zh_pickrslt.png](https://wiki.bambulab.com/software/bambu-suite/manual/material-parameter-calibration-and-machinig-optimization/zh_pickrslt.png)
 
@@ -208,9 +208,3 @@ source: https://wiki.bambulab.com/zh/h2/software/bambu-suite/manual/material-par
    - 解决方案：细化刀压范围，重新标定，找到恰好部分切穿、部分未切穿的临界值。
 
 通过上述标定流程，用户可以精准确定最佳刀压参数，确保切割效果的同时延长刀具和垫板的使用寿命。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

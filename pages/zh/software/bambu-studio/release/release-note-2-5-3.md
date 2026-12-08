@@ -4,7 +4,7 @@ title: "Bambu Studio 2.5.3 版本说明"
 description: ""
 tags: []
 created: 2026-04-14T10:45:07.999Z
-updated: 2026-08-28T06:37:50.887Z
+updated: 2026-12-07T07:49:27.422Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-5-3
 ---
 
@@ -266,9 +266,3 @@ H2C打印机同步后，切换页面、设备或重启后返回准备页面，�
 ## 已知问题
 
 受MacOS Tahoe 26系统变更影响，默认下载路径可能被修改为无写入权限的系统目录，导致 Makerworld 文件下载失败。如遇此问题，请前往偏好设置重新指定存储路径即可解决。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "A2L 更换 X 轴惰轮组件"
 description: "本文介绍了如何更换A2L 的 X 轴惰轮组件。"
 tags: []
 created: 2026-08-10T01:42:11.640Z
-updated: 2026-08-28T06:48:34.150Z
+updated: 2026-12-07T07:51:51.095Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-x-axis-idler-pulley
 ---
 
@@ -130,9 +130,3 @@ X 轴惰轮是安装在 A2L 打印机 X 轴一端的滑轮。主要用于支撑�
 | --- | --- |
 |  |  |
 |  |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

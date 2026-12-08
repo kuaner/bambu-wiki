@@ -4,7 +4,7 @@ title: "拓竹打印机和 AMS 功率参数"
 description: "本文介绍了拓竹打印机和 AMS 的功率参数"
 tags: ["功耗"]
 created: 2024-02-29T11:50:57.158Z
-updated: 2026-11-16T08:46:33.535Z
+updated: 2026-12-07T07:41:28.938Z
 source: https://wiki.bambulab.com/zh/general/power-consumption
 ---
 
@@ -137,9 +137,3 @@ source: https://wiki.bambulab.com/zh/general/power-consumption
 | PC 功耗测试 | 18m 34s 0.043-0.053 kWh | — |
 | PC 平均功率 | 150 W | — |
 | PC 功率因数 | 0.43-0.64 | — |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

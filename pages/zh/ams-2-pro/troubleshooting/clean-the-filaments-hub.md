@@ -4,7 +4,7 @@ title: "拆解和清洁 AMS 2 Pro 五通组件"
 description: "五通组件内部清洁"
 tags: []
 created: 2025-06-16T08:07:12.974Z
-updated: 2026-08-28T08:39:38.705Z
+updated: 2026-12-07T07:44:54.262Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/troubleshooting/clean-the-filaments-hub
 ---
 
@@ -194,9 +194,3 @@ source: https://wiki.bambulab.com/zh/ams-2-pro/troubleshooting/clean-the-filamen
 ![104_最后检查.gif](https://wiki.bambulab.com/ams-2-pro/maintenance/clean-the-filaments-hub/104_%E6%9C%80%E5%90%8E%E6%A3%80%E6%9F%A5.gif)
 
 > **注意**：如果拆解过程中拆卸过磁铁，请检查下磁铁安装方向是否正确。可以参考[移除和安装 AMS 五通磁铁教程](../../x1/maintenance/install-the-magnets-in-filaments-hub.md)重新正确安装磁铁。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

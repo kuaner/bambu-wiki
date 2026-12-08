@@ -4,7 +4,7 @@ title: "更换软脚垫-A1"
 description: "更换 A1 打印机软脚垫的详细步骤"
 tags: ["a1"]
 created: 2024-09-19T09:02:47.765Z
-updated: 2026-08-28T08:30:03.052Z
+updated: 2026-12-07T07:42:36.923Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/supportive-footpad
 ---
 
@@ -65,9 +65,3 @@ A1 系列
 打印机的稳定性主要由硬脚垫提供，软脚垫的作用主要是减小机器晃动的幅度。只要下图中标记的 4 个硬脚垫能触碰桌面，软脚垫悬空不会对打印机本身和打印质量造成影响。
 
 ![hard-footpad.png](https://wiki.bambulab.com/a1/maintenance/supportive-footpad/hard-footpad.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

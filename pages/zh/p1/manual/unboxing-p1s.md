@@ -4,7 +4,7 @@ title: "开箱 P1S"
 description: "本指南提供开箱和组装 P1S 的详细步骤。"
 tags: ["p1s", "开箱", "单品", "配件", "清单"]
 created: 2023-07-05T13:32:19.698Z
-updated: 2026-12-01T08:08:55.591Z
+updated: 2026-12-07T07:40:38.806Z
 source: https://wiki.bambulab.com/zh/p1/manual/unboxing-p1s
 ---
 
@@ -159,9 +159,3 @@ P1S 包装内有屏幕、料盘支架、耗材、电源线、疏通针工具、P
 | 蓝牙 | 频率范围 | 2402MHz-2480MHz(CE/FCC)  2400MHz-2483.5MHz(SRRC) |
 | 发射功率（EIRP） | ≤20dBm(FCC/SRRC)  <10dBm(CE) |  |
 | 协议 | BLE5.0 |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

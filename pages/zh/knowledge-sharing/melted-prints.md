@@ -4,7 +4,7 @@ title: "打印层过热、下垂的原因和解决方式"
 description: ""
 tags: []
 created: 2024-06-12T02:35:18.807Z
-updated: 2024-06-14T08:16:34.584Z
+updated: 2026-12-07T07:42:17.971Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/melted-prints
 ---
 
@@ -56,11 +56,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/melted-prints
 根据不同类型的耗材要求对其进行微调。PLA 通常需要尽可能高的冷却参数，而 ABS 和 ASA 等耗材则需要较少的冷却。
 
 如果出现散热不足，最好将**最短层时间**增加几秒钟，确保模型有足够的时间冷却，然后再打印下一层。**注意：通常，在打印非常小的物体时需要注意此问题。较大的模型通常不受此影响，因为打印更大的层需要更长的时间，耗材有足够时间冷却下来。**
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

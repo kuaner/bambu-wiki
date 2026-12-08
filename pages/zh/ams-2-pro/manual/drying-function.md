@@ -4,7 +4,7 @@ title: "AMS 2 Pro 和 AMS HT 烘干指南"
 description: "本文将介绍 AMS 2 Pro 和 AMS HT 的烘干工作流程。"
 tags: ["ams 2 pro", "ams ht"]
 created: 2025-05-27T11:28:24.077Z
-updated: 2026-08-28T06:21:53.661Z
+updated: 2026-12-08T03:13:40.493Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/manual/drying-function
 ---
 
@@ -66,6 +66,8 @@ AMS 2 Pro 和 AMS HT 都内置了烘干模块，当耗材长时间未使用时�
 ![ams_(6).png](https://wiki.bambulab.com/ams-2-pro/manual/drying-function/ams_(14).png)
 
 ![ams_(6).png](https://wiki.bambulab.com/ams-2-pro/manual/drying-function/ams_(15).png)
+
+> 在环境湿度比较大，或烘干含水量比较高的耗材（饱和吸水的PVA）时，请注意观察设备内壁是否出现冷凝水。若存在，请及时打开上盖散出水汽，避免冷凝水导致硬件短路。
 
 ### 远程操作流程
 
@@ -207,9 +209,3 @@ AMS 具备主动控制的进气口与出气口。在烘干过程中，系统会�
 您可以点击“编辑”或“重新读取”来确认耗材信息后，再开启烘干功能。
 
 ![ams_(6).png](https://wiki.bambulab.com/ams-2-pro/manual/drying-function/ams_(2).png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

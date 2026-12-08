@@ -4,7 +4,7 @@ title: "水箱更换指南"
 description: ""
 tags: []
 created: 2026-10-10T09:57:56.086Z
-updated: 2026-10-10T09:57:57.141Z
+updated: 2026-12-07T07:52:23.217Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-water-tank
 ---
 
@@ -210,9 +210,3 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/replace-water-tank
 ### 步骤 5.重新加入冷却液
 
 参照[R1 冷却液更换教程](coolant.md)重新加入冷却液，如果使用环境温度较低还需要配比防冻液，以免冷却液结冰损坏设备。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

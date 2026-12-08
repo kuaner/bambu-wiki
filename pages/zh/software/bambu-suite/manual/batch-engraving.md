@@ -4,7 +4,7 @@ title: "批量雕刻功能使用指南"
 description: ""
 tags: []
 created: 2025-03-25T13:01:19.878Z
-updated: 2026-11-27T07:15:30.557Z
+updated: 2026-12-07T07:43:35.499Z
 source: https://wiki.bambulab.com/zh/software/bambu-suite/manual/batch-engraving
 ---
 
@@ -96,9 +96,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-suite/manual/batch-engraving
 6. **处理时间**
 
 具体处理时间取决于您的计算机配置和操作系统运行状态。通常，批量雕刻的计算会在确定雕刻图案和位置后的1s内完成。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

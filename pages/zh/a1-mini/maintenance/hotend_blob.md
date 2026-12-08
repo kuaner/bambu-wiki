@@ -4,7 +4,7 @@ title: "A 系列打印机热端裹头处理指引"
 description: "介绍如何处理A系列打印机热端被打印材料完全附着导致不能正常使用的处理方法。"
 tags: ["a1", "喷嘴", "热端"]
 created: 2023-11-25T06:24:05.061Z
-updated: 2026-11-10T08:18:43.625Z
+updated: 2026-12-07T07:41:10.080Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/hotend_blob
 ---
 
@@ -173,9 +173,3 @@ source: https://wiki.bambulab.com/zh/a1-mini/maintenance/hotend_blob
 ![20240913-180442.jpg](https://wiki.bambulab.com/blob-cleaning/20240913-180442.jpg)
 
 > **注意**：如有损坏，请通过官方商城购买相关的配件，或点击下方链接联系在线技术支持。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "H2D 升级 H2C 指引全流程指引 - 下篇"
 description: "本文概述了从 H2D 升级至 H2C 的完整流程，包括打印机注册、硬件更换、线缆连接及关键注意事项，帮助用户顺利完成升级并保持设备稳定运行。"
 tags: []
 created: 2025-11-24T01:36:57.383Z
-updated: 2026-08-28T06:34:48.769Z
+updated: 2026-12-07T07:48:43.322Z
 source: https://wiki.bambulab.com/zh/h2c/maintenance/upgrade-from-h2d-to-h2c-part-b
 ---
 
@@ -404,9 +404,3 @@ source: https://wiki.bambulab.com/zh/h2c/maintenance/upgrade-from-h2d-to-h2c-par
 ---
 
 关于热床、工具头线轨及 AP 板的具体操作说明，请跳转至 [H2D 升级 H2C 指引全流程指引 - 上篇](upgrade-from-h2d-to-h2c.md) 查阅。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

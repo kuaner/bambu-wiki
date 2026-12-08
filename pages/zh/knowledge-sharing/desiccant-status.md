@@ -4,7 +4,7 @@ title: "AMS 干燥剂"
 description: "请注意包装盒内的使用状况"
 tags: []
 created: 2022-07-29T12:29:44.475Z
-updated: 2026-08-28T04:25:28.880Z
+updated: 2026-12-07T07:39:48.336Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/desiccant-status
 ---
 
@@ -186,9 +186,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/desiccant-status
 放置干燥剂。
 
 ![compressed_ams1.1.png](https://wiki.bambulab.com/x1/maintenance/replace-desiccant/compressed_ams1.1.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

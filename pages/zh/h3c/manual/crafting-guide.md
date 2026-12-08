@@ -4,7 +4,7 @@ title: "拓竹H3C / P3C 刀切加工介绍"
 description: ""
 tags: []
 created: 2026-11-03T12:12:20.629Z
-updated: 2026-12-04T04:06:01.141Z
+updated: 2026-12-07T07:53:05.391Z
 source: https://wiki.bambulab.com/zh/h3c/manual/crafting-guide
 ---
 
@@ -208,9 +208,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/crafting-guide
 | **刀切垫板偏移检测** **（垫板在位检测）** | **工具头摄像头**分别在垫板左上角和左下角拍摄两张图，通过视觉检测计算出垫板是否偏移  Image |
 | **平面加工偏移校准** | 刀尖自动在材料上切割**一横一竖两道参考线**，工具头摄像头扫描参考线位置，计算刀尖实际偏移量 Image |
 | **自动热床调平** | 根据检测数据自动调平热床 |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

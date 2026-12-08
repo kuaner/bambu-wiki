@@ -4,16 +4,16 @@ title: "更换 H2S 左/右侧板"
 description: "本文介绍了如何更换 H2S 左/右侧板"
 tags: []
 created: 2025-08-26T06:44:50.218Z
-updated: 2026-08-28T08:41:19.131Z
+updated: 2026-12-08T11:48:03.062Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-side-panel
 ---
 
 ## 左/右侧板
 
 左侧板安装在打印机的左侧（左）。  
-![dsc00157_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-side-panel/dsc00157_compressed.jpg)  
+![dsc00157_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-side-panel/dsc00157_compressed.jpg)  
 右侧板安装在打印机的右侧（右）。  
-![dsc00163_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/aether/h2s/replace-side-panel/dsc00163_compressed.jpg)
+![dsc00163_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/replace-side-panel/dsc00163_compressed.jpg)
 
 **左侧板的备件中包含以下物品：**
 
@@ -370,9 +370,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-side-panel
 ## 如何验证完成/成功
 
 安装后侧板无浮起，所有卡扣均扣入打印机中即可。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

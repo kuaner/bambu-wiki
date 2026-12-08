@@ -4,7 +4,7 @@ title: "挤出模块组件拆装指引 - A1 系列"
 description: "本指引详细介绍了如何卸下和安装A1系列挤出模块"
 tags: []
 created: 2023-09-12T10:49:09.213Z
-updated: 2026-11-10T07:32:15.312Z
+updated: 2026-12-07T07:40:51.268Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/a1-extruder
 ---
 
@@ -232,9 +232,3 @@ H1.5/H2.0内六角扳手
 ## 设备校准
 
 无
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

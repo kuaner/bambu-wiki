@@ -4,7 +4,7 @@ title: "X1/P1 系列皮带张紧"
 description: "关于 P1 和 X1 系列打印机 XY 轴皮带张紧的操作"
 tags: ["张紧", "p1", "x1"]
 created: 2022-07-29T06:21:16.059Z
-updated: 2026-08-28T04:25:18.735Z
+updated: 2026-12-07T07:39:45.704Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/belt-tension
 ---
 
@@ -49,9 +49,3 @@ X1 系列打印机可以通过 Screen 直接进行校准操作。
 P1 系列和 X1 系列设备均可通过 Bambu Studio 进行校准。
 
 ![](https://wiki.bambulab.com/20240422-195418.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

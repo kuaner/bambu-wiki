@@ -4,7 +4,7 @@ title: "拓竹H3C 废料滑梯更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:40:39.875Z
-updated: 2026-12-07T07:53:21.535Z
+updated: 2026-12-07T07:53:22.421Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-purge-chute
 ---
 

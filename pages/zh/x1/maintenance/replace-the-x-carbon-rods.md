@@ -4,7 +4,7 @@ title: "更换 X 轴碳杆组件"
 description: "更换 X1 / P1 系列打印机 X 轴碳杆组件的操作流程"
 tags: ["p1p", "x1", "x1c", "碳杆"]
 created: 2023-04-23T06:45:00.443Z
-updated: 2026-08-28T08:24:39.180Z
+updated: 2026-12-07T07:40:15.807Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replace-the-x-carbon-rods
 ---
 
@@ -88,9 +88,3 @@ X 轴碳杆组件主要是由两个 Y 轴滑车、工具头滑车（含挤出电
 ![selftest.png](https://wiki.bambulab.com/screen-operation/selftest.png)
 
 如果有异常了，请按照操作步骤排查组装是否有问题，排除后，再次运行设备自检。如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步的帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

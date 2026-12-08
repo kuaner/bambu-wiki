@@ -4,7 +4,7 @@ title: "MakerWorld 独家模型版权支持 FAQ（中国站）"
 description: "本文列举了有关 MakerWorld 独家模型版权支持的常见问答"
 tags: []
 created: 2025-12-18T07:27:57.191Z
-updated: 2026-06-30T07:36:22.085Z
+updated: 2026-12-07T07:48:53.331Z
 source: https://wiki.bambulab.com/zh/makerworld/exclusive-model-copyright-support-faq
 ---
 
@@ -201,9 +201,3 @@ MakerWorld 公开发表身份证明信息截图（MakerWorld 账号信息）：
 ### **Q13：系统提示我补充材料应该怎么办？**
 
 如系统提示您补充材料，说明该项材料是帮助您维权的关键材料，请您按照相关要求和指引准备相关材料并再次提交申请，否则我们可能无法顺利推进您的维权申请。如您在材料准备过程中有疑问，可通过邮件联系：creatorprotection@makerworld.com 寻求帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请提交服务工单](https://makerworld.com.cn/zh/my/support/tickets/create?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

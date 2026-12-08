@@ -4,7 +4,7 @@ title: "P3C XY 轴惰轮维护指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:33.723Z
-updated: 2026-11-24T14:06:34.707Z
+updated: 2026-12-07T07:56:21.874Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/idle-gear
 ---
 
@@ -86,9 +86,3 @@ XY 轴的传动总共包含 12 个惰轮，而惰轮内的轴承可能因为润�
 完成以上工作后，推拉工具头左右滑动，更有利于润滑油进入轴承中。
 
 ![016.webp](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/idle-gear/zh/016.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "MakerWorld 加载异常排查"
 description: "本文介绍了提交服务工单，协助排查无法打开 MakerWorld 网页、加载缓慢或网页上部分资源无法加载的步骤。"
 tags: []
 created: 2025-02-28T10:35:58.128Z
-updated: 2026-09-11T04:04:07.277Z
+updated: 2026-12-07T07:42:55.838Z
 source: https://wiki.bambulab.com/zh/makerworld/troubleshooting-loading-issues
 ---
 
@@ -109,9 +109,3 @@ MakerWorld 加载异常分为网页加载异常及访问被阻止。
 
 - 触发问题的详细操作步骤
 - console.log 日志及 network 网络请求信息
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

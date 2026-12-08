@@ -4,7 +4,7 @@ title: "Swaptek 闪切系统工作流程介绍"
 description: "本文 Swaptek 闪切系统的工作流程。"
 tags: []
 created: 2026-11-03T12:10:02.972Z
-updated: 2026-11-25T02:17:00.967Z
+updated: 2026-12-07T07:52:44.663Z
 source: https://wiki.bambulab.com/zh/h3c/manual/swaptek-workflow-and-function
 ---
 
@@ -57,9 +57,3 @@ source: https://wiki.bambulab.com/zh/h3c/manual/swaptek-workflow-and-function
 - 当挂架接收到换打印头命令时，挂架会预先降低高度至工作位置，等待工具头将打印头送回待载位置。当工具头移动至预设位置并将打印头解锁后，挂架会吸附打印头至固定位置，并上升回到待命状态。
 
 ![009.webp](https://public-cdn.bblmw.com/wiki/new/h3c/manual/swaptek-workflow-and-function/zh/009.webp)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

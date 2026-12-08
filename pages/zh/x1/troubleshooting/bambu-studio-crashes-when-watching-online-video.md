@@ -4,7 +4,7 @@ title: "用Bambu Studio观看在线视频时软件崩溃"
 description: ""
 tags: []
 created: 2022-08-31T07:45:58.828Z
-updated: 2024-05-28T10:32:25.087Z
+updated: 2026-12-07T07:39:56.051Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/bambu-studio-crashes-when-watching-online-video
 ---
 
@@ -37,11 +37,3 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/bambu-studio-crashes-whe
 ![](https://wiki.bambulab.com/x1/troubleshooting/bambu-studio-crash/bambu_studio设置为集成图形.png)
 
 4.然后重新启动Bambu studio，这时候应该就可以正常连接摄像头观看视频了。若仍有问题，请创建工单联系售后团队。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)

@@ -4,7 +4,7 @@ title: "Bambu Studio 2.3.1 版本说明"
 description: ""
 tags: []
 created: 2025-10-30T06:29:46.734Z
-updated: 2026-08-28T06:30:26.972Z
+updated: 2026-12-07T07:47:43.525Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-3-1
 ---
 
@@ -19,9 +19,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-
 5. 修复了部分语言下发送任务界面的显示异常问题。([#8332](https://github.com/bambulab/BambuStudio/issues/8332)，[#8465](https://github.com/bambulab/BambuStudio/issues/8465)，[#8467](https://github.com/bambulab/BambuStudio/issues/8467)，[#8487](https://github.com/bambulab/BambuStudio/issues/8487))
 6. 修复了A1 mini部分工艺预设中的若干兼容性问题。
 7. 修复了A1 mini、P2S、X1E和H2D Pro机型的部分耗材预设的若干兼容性问题。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

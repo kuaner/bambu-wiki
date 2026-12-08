@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 打印头进料霍尔排查指南"
 description: ""
 tags: []
 created: 2026-11-03T12:08:51.669Z
-updated: 2026-11-24T14:11:26.769Z
+updated: 2026-12-07T07:52:35.900Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 ---
 
@@ -80,9 +80,3 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 | 图 | 图 |
 
 确保摇臂状态正常后，复原打印头重新进行测试，若故障依旧则可能是传感器故障，需要[更换打印头基座](../maintenance/replace-printtool.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

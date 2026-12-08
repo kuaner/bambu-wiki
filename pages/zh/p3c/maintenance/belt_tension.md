@@ -4,7 +4,7 @@ title: "P3C 同步带张紧"
 description: "本指南介绍拓竹 P3C 打印机 XY 和 Z 同步带的张紧方法、所需工具及操作注意事项，并指导您在张紧后完成振动补偿校准，以保持稳定的打印质量。"
 tags: []
 created: 2026-11-24T14:06:30.917Z
-updated: 2026-12-03T07:45:12.762Z
+updated: 2026-12-07T07:56:20.462Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/belt_tension
 ---
 
@@ -77,9 +77,3 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/belt_tension
 通电开机，在屏幕上点击“设置-维护-校准”，选中振动补偿，完成一次校准流程。
 
 ![015.jpg](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/belt_tension/zh/015.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

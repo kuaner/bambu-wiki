@@ -4,7 +4,7 @@ title: "拓竹H3C 变距电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:47.089Z
-updated: 2026-12-07T07:53:38.394Z
+updated: 2026-12-07T07:53:39.305Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2012-flexfeed-motor
 ---
 

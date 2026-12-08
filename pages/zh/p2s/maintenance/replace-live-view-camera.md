@@ -4,7 +4,7 @@ title: "更换 P2S 实况摄像头"
 description: "本文介绍了如何更换 P2S 实况摄像头"
 tags: []
 created: 2025-10-14T13:14:08.817Z
-updated: 2026-11-03T09:50:25.590Z
+updated: 2026-12-07T07:47:17.322Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-live-view-camera
 ---
 
@@ -88,9 +88,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-live-view-camera
 连接电源线并打开电源，在 Bambu Studio/Bambu Handy 中点击播放视频，检查是否可以正常播放。
 
 如果无法正常查看视频，则请检查线缆是否连接正确，然后重试。如果问题仍然存在，请联系 Bambu Lab 技术支持寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

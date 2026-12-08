@@ -4,7 +4,7 @@ title: "R1 电机定位校准"
 description: "本文介绍了 R1 电机定位校准"
 tags: []
 created: 2026-09-22T13:29:17.656Z
-updated: 2026-09-22T13:29:18.890Z
+updated: 2026-12-07T07:52:19.854Z
 source: https://wiki.bambulab.com/zh/r1/manual/magnetic-encoder-calibration
 ---
 
@@ -67,7 +67,7 @@ R1 的 XY 电机配备了磁编码器，主要用于在**电机下电或解锁�
 1. 确认工具头运动区域内没有异物阻挡；
 2. 确认电机、皮带、导轨等运动部件无卡滞；
 3. 确认工具头没有被人为移动，也没有受到外力干扰；
-4. 如果 HMS 报错提示磁编码器超时或返回值异常，请关闭电源后检查磁编码器接线，参考此 wiki：[更换主板](https://wiki.bambulab.com/zh/r1/maintenance/replace-mainboard)。
+4. 如果 HMS 报错提示磁编码器超时或返回值异常，请关闭电源后检查磁编码器接线，参考此 wiki：[更换主板](../maintenance/replace-mainboard.md)。
 
 ![007.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/magnetic-encoder-calibration/zh/007.png)
 
@@ -76,9 +76,3 @@ R1 的 XY 电机配备了磁编码器，主要用于在**电机下电或解锁�
 ![007.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/magnetic-encoder-calibration/zh/007.png)
 
 5. 完成检查后，请重新执行电机定位校准。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "耗材指南 —— 耗材与机型、喷嘴、AMS、打印板、胶水�
 description: "耗材指南可帮助您选择合适的耗材打印材料，包括喷嘴和打印面板的兼容性、打印设置及存储办法。"
 tags: []
 created: 2023-05-12T03:43:34.799Z
-updated: 2026-11-25T03:41:54.449Z
+updated: 2026-12-07T07:40:36.716Z
 source: https://wiki.bambulab.com/zh/general/filament-guide-material-table
 ---
 
@@ -258,9 +258,3 @@ AMS 与 AMS Lite 对耗材物理特性有明确要求，不推荐使用以下三
 | **PA-CF/GF，PAHT-CF/GF** | ⭐⭐⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **PET-CF/GF** | ⭐⭐⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **TPU** | ⭐ | ⭐⭐⭐⭐⭐ | ⭐ |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "R1 激光使用安全指引"
 description: ""
 tags: []
 created: 2026-09-22T12:47:19.413Z
-updated: 2026-11-05T13:37:32.458Z
+updated: 2026-12-07T07:51:59.183Z
 source: https://wiki.bambulab.com/zh/r1/manual/laser-important-info
 ---
 
@@ -69,9 +69,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/laser-important-info
 - 任何不确定的异常状况。
 
 安全提示会持续更新，请以随机《激光安全文档》及官方安全指导的最新版本为准。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

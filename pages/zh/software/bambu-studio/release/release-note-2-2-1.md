@@ -4,7 +4,7 @@ title: "Bambu Studio 2.2.1 版本说明"
 description: ""
 tags: []
 created: 2025-08-26T11:17:51.549Z
-updated: 2026-08-28T06:24:35.977Z
+updated: 2026-12-07T07:45:46.838Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release/release-note-2-2-1
 ---
 
@@ -23,9 +23,3 @@ V2.2.1是基于V2.2.0的一个版本，新增支持[Bambu Lab H2S](https://bambu
 7. 修复了自动朝向功能在命令行中行为与GUI不一致的问题。([#6092](https://github.com/bambulab/BambuStudio/issues/6092))
 8. 修复了因新文字工具导致的部分居中与文字间隔错误。([#7842](https://github.com/bambulab/BambuStudio/issues/7842), [#7835](https://github.com/bambulab/BambuStudio/issues/7835), [#7893](https://github.com/bambulab/BambuStudio/issues/7893), [#7828](https://github.com/bambulab/BambuStudio/issues/7828))
 9. 给H2D机型新增Polymaker Fiberon系列耗材的预设，感谢[@Pepe-Polymaker](https://github.com/Pepe-Polymaker)的贡献。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

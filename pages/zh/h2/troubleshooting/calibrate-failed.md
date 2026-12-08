@@ -4,7 +4,7 @@ title: "开机校准过程故障排查"
 description: ""
 tags: ["h2d"]
 created: 2025-10-17T02:26:46.652Z
-updated: 2026-11-24T14:30:18.492Z
+updated: 2026-12-07T07:47:33.071Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/calibrate-failed
 ---
 
@@ -49,9 +49,3 @@ source: https://wiki.bambulab.com/zh/h2/troubleshooting/calibrate-failed
 若上表无对应 HMS 链接，请点击打印机屏幕右上角 **“跳过”** 开机校准，进入主页点击 **“[助手](../../x1/troubleshooting/how-to-enter-the-specific-code-page.md)”** 查看 HMS 信息，然后在 [HMS 主页面](../../hms/home.md) 查询具体的 HMS 代码并进行故障排除。
 
 ![20251223-151435.jpg](https://wiki.bambulab.com/h2c/troubleshoting/unclogging/20251223-151435.jpg)
-
-## 结束语
-
-> 我们希望本指南可以为您提供清晰实用的帮助。  
-> 如果问题仍未解决，请提交[服务工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)并附上您近期的打印机日志，以及相关的照片或其他详细信息，我们的技术团队将随时为您答疑解惑并提供支持。  
-> 您也可以访问 [Bambu AI](https://support.bambulab.cn/cn)，它能够即时解答常见问题，并为您提供操作指导。

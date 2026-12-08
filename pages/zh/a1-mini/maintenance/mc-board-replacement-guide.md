@@ -4,7 +4,7 @@ title: "A1 mini 主板更换指南"
 description: "本指南详细介绍了如何卸下和安装A1 mini的主板。"
 tags: ["a1 mini", "主板"]
 created: 2024-05-24T09:32:38.525Z
-updated: 2026-09-29T04:52:40.314Z
+updated: 2026-12-07T07:41:44.968Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/mc-board-replacement-guide
 ---
 
@@ -348,9 +348,3 @@ A1 系列 3D 打印机**不支持热插拔卡**，因此请在打印机断电情
 11. 热床信号电缆接口
 12. AMS Lite 接口
 13. SD 卡
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

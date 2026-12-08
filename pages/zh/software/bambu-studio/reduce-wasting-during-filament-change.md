@@ -4,7 +4,7 @@ title: "减少多色打印时的材料浪费"
 description: ""
 tags: []
 created: 2023-08-14T11:01:20.275Z
-updated: 2026-08-28T06:19:49.974Z
+updated: 2026-12-07T07:40:44.516Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/reduce-wasting-during-filament-change
 ---
 
@@ -311,9 +311,3 @@ Bambu Studio 会在换料时 **自动计算所需的冲刷体积**。主要参�
 这说明决定耗材浪费的根本因素是**每层的换料次数**，而不是整体共享耗材的数量。
 
 > **提醒**：综上所述，在比较多材料零件的不同排布方式时，建议始终在 Bambu Studio 中进行切片并对比总耗材用量。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

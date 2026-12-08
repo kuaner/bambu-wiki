@@ -4,7 +4,7 @@ title: "H2S 打印机裹头处理指引"
 description: "本文介绍 H2S 打印机热端裹头的修复方法"
 tags: ["h2s"]
 created: 2026-03-23T07:31:03.049Z
-updated: 2026-04-10T23:44:34.005Z
+updated: 2026-12-07T07:49:20.957Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/hotend_blob
 ---
 
@@ -173,9 +173,3 @@ source: https://wiki.bambulab.com/zh/h2s/maintenance/hotend_blob
 - 根据 [纹理 PEI 板清洁指南](../../filament-acc/acc/pei-plate-clean-guide.md) **周期性清洗**打印板，避免再次发生裹头；并进入设置-打印选项中，**开启设备的裹头检测功能**，这能够及时预警大部分裹头。
 
 ![20251023-170809.jpg](https://wiki.bambulab.com/p2s/manual/screen/20251023-170809.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 我们希望能确保您安全有效地进行操作。如果您对本指南描述的过程有任何疑虑或问题，建议您在开始操作前联系我们友好的客户服务团队。  
-> 我们随时准备为您解答疑问并提供帮助。[*点击此处联系在线技术支持**（服务时间 9:00-21:00）*](https://support.bambulab.cn/cn/im?from=5)

@@ -4,7 +4,7 @@ title: "P1S 烘干版套装开箱指南"
 description: "本指南介绍 P1S  烘干版套装的开箱详细步骤。"
 tags: ["p1s", "p1s ams 2 pro combo"]
 created: 2026-06-29T10:24:56.539Z
-updated: 2026-12-01T08:10:09.173Z
+updated: 2026-12-07T07:51:38.558Z
 source: https://wiki.bambulab.com/zh/p1s/manual/unboxing-p1s_ams_2_pro_combo
 ---
 
@@ -152,9 +152,3 @@ AMS 包含两个存放干燥剂袋的隔间，以保持内部空气干燥，从�
 自检完成后记取下加热床下的固定泡沫。
 
 ![](https://wiki.bambulab.com/p1/manual/p1s-combo-unboxing/%E7%83%AD%E5%BA%8A%E6%B3%A1%E6%A3%89.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

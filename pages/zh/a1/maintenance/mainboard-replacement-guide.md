@@ -4,7 +4,7 @@ title: "A1 主板更换指南"
 description: "介绍更换 A1 主板的步骤。"
 tags: []
 created: 2024-08-16T06:39:18.713Z
-updated: 2026-10-16T01:41:11.973Z
+updated: 2026-12-07T07:42:28.449Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/mainboard-replacement-guide
 ---
 
@@ -279,9 +279,3 @@ A1 系列 3D 打印机**不支持热插拔卡**，因此请在打印机断电情
 ### 打印机无法连接至 Bambu Lab 帐户
 
 新主板需要客户支持注册。因此，请向客户支持提供新主板的序列号以注册，请参考该wiki：[如何查找序列号及注册新序列号](../../general/find-sn.md)。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

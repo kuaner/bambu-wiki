@@ -4,7 +4,7 @@ title: "A1 mini 挤出主板更换指南"
 description: "本指南演示了如何更换A1 mini上的挤出主板（TH板）。"
 tags: []
 created: 2024-02-28T06:58:02.483Z
-updated: 2026-11-02T03:29:25.112Z
+updated: 2026-12-07T07:41:28.583Z
 source: https://wiki.bambulab.com/zh/a1-mini/th-board-replacement-guide
 ---
 
@@ -170,9 +170,3 @@ A1 mini 挤出主板需要更换的常见情况有：
 建议您在更换完挤出主板后进行一次全面校准，以确保打印机顺畅运行。
 
 此外，强烈建议在进行打印之前[清洗PEI构建板](../general/textured-PEI-plate-not-working-as-expected.md)，因为在更换挤出主板的过程中，构建板可能会受到污染。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

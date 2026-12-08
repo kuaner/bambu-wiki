@@ -4,7 +4,7 @@ title: "创建自定义材料预设"
 description: ""
 tags: ["bambu studio", "预设", "自定义材料", "自建材料"]
 created: 2024-03-27T11:26:50.404Z
-updated: 2026-12-04T07:02:25.704Z
+updated: 2026-12-07T07:41:32.797Z
 source: https://wiki.bambulab.com/zh/bambu-studio/create-filament
 ---
 
@@ -105,9 +105,3 @@ Bambu Studio 中的耗材分为两大类：
 软件在检查耗材配置文件时对文件结构数据有一些判断的数据，如果导入了字段类型不对、数据为空等，软件无法识别到耗材类型，无法正常匹配。此时用户可以在配置文件夹下的 “user\xxx\filament” 文件下中找到对应的耗材文件，查看一下数据是否合理：
 
 材料文件本身是否有这些数据，且不为空：`nozzle\_temp\_min`、`nozzle\_temp\_max`、`setting\_id`
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

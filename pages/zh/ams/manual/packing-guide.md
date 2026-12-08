@@ -4,7 +4,7 @@ title: "AMS 装箱指南"
 description: "本指南将为您介绍 AMS 的装箱流程及相关注意事项。"
 tags: []
 created: 2026-02-27T09:07:46.174Z
-updated: 2026-08-28T08:43:19.419Z
+updated: 2026-12-07T07:49:15.659Z
 source: https://wiki.bambulab.com/zh/ams/manual/packing-guide
 ---
 
@@ -93,9 +93,3 @@ source: https://wiki.bambulab.com/zh/ams/manual/packing-guide
 
 最后，用胶带将纸箱粘牢。  
 ![5.packing3.jpg](https://wiki.bambulab.com/ams/packing--guide/5.packing3.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

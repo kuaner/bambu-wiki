@@ -4,7 +4,7 @@ title: "H2D Pro 常见问题解答（FAQ）"
 description: "H2D Pro 的参数和功能、打印机使用相关常见问题以及解答"
 tags: []
 created: 2025-08-08T10:10:27.747Z
-updated: 2026-08-28T06:23:23.133Z
+updated: 2026-12-07T07:45:15.334Z
 source: https://wiki.bambulab.com/zh/h2/manual/h2d-pro-faq
 ---
 
@@ -122,9 +122,3 @@ H2D Pro 最多支持同时连接 4 台 AMS 2 Pro 和 8 台 AMS HT，一共 12 �
 H2D Pro是在H2D的基础上为企业渠道的专业级用户进行版本升级，因此大部分H2D的常见问题解答同样适用于H2D Pro。如果您希望了解更多关于H2D Pro的详细信息或有其他疑问，请点击H2D 的FAQ页面。
 
 - [H2D 打印机 FAQ](h2d-faq.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

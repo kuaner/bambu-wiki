@@ -4,7 +4,7 @@ title: "局部拉丝或漏料"
 description: "本文介绍了如何识别并改善 3D 打印中的局部拉丝与漏料问题，详解常见原因及解决方案。"
 tags: ["打印质量", "拉丝", "漏料"]
 created: 2023-12-10T05:55:46.220Z
-updated: 2026-08-28T06:20:28.043Z
+updated: 2026-12-07T07:41:17.715Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/stringing-oozing
 ---
 
@@ -111,9 +111,3 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/stringi
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E6%96%B0%E6%97%A7%E5%96%B7%E5%98%B4%E5%AF%B9%E6%AF%94.png)
 
 **左：磨损喷嘴；右：新喷嘴**
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "X1 系列升级失败"
 description: "本指南介绍X1 系列打印机固件升级失败的表现、原因和解决方法。"
 tags: ["x1"]
 created: 2024-11-18T08:04:43.294Z
-updated: 2026-08-28T08:30:47.837Z
+updated: 2026-12-07T07:42:46.555Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/upgrade-fail
 ---
 
@@ -53,9 +53,3 @@ source: https://wiki.bambulab.com/zh/x1/troubleshooting/upgrade-fail
 - 若打印机升级成功而 AMS 失败，可能是 AMS 与打印机间连接异常或 AMS 主板坏了。
 
 5. 若以上措施均无法解决问题，请[提交工单](https://bambulab.cn/zh-cn/my/support/tickets/create?from=5)并上传打印机日志。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

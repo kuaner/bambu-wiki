@@ -4,7 +4,7 @@ title: "断电续打"
 description: "什么是断电续打功能，应该如何使用？让我们深入了解一下。"
 tags: []
 created: 2025-12-10T04:12:04.945Z
-updated: 2026-08-28T06:35:12.371Z
+updated: 2026-12-07T07:48:49.013Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/power-loss-recovery
 ---
 
@@ -117,9 +117,3 @@ Bambu 打印机能够提前检测到电源中断，保存关键打印状态，�
 ABS、ASA 较为明显，断电越久越显眼。
 
 ![power_loss_line_wiki22.jpg](https://wiki.bambulab.com/knowledge-sharing/power-loss-recovery/power_loss_line_wiki22.jpg)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

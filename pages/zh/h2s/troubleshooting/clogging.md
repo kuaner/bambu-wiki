@@ -4,7 +4,7 @@ title: "H2S 堵塞排查"
 description: "本文介绍如何进行 H2S 堵塞排查"
 tags: []
 created: 2025-08-26T02:17:15.138Z
-updated: 2026-08-28T06:23:56.281Z
+updated: 2026-12-07T07:45:24.103Z
 source: https://wiki.bambulab.com/zh/h2s/troubleshooting/clogging
 ---
 
@@ -69,9 +69,3 @@ source: https://wiki.bambulab.com/zh/h2s/troubleshooting/clogging
 若耗材无法正常挤出或回抽，说明挤出机堵塞或者卡料了，需要拆开挤出机清理，请跳转至 [H2S 挤出机清理指南](extruder-cleaning-guide.md)。
 
 > **提示：** 为了更好地帮助诊断问题，请在提交工单时 **上传手动挤出** 的视频。确保视频内容包括：**清晰展示进料路径、手动进料步骤及最后结果**。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

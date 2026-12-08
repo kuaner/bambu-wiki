@@ -4,7 +4,7 @@ title: "AMS 2 Pro 指示灯状态解析"
 description: "本文介绍了不同指示灯对应的 AMS 2 Pro 工作状态"
 tags: []
 created: 2025-04-15T02:00:16.708Z
-updated: 2026-08-28T06:21:50.248Z
+updated: 2026-12-07T07:44:25.660Z
 source: https://wiki.bambulab.com/zh/ams-2-pro/troubleshooting/led-status
 ---
 
@@ -30,9 +30,3 @@ source: https://wiki.bambulab.com/zh/ams-2-pro/troubleshooting/led-status
 | 3 | 白灯常亮 | 该槽位正在进行预上料、读取 RFID 或者正常打印过程中（包含进退料） |  |
 | 4 | 白灯熄灭 | 1. 息屏后 15 分钟内该槽无预上料、读取 RFID 或打印（进退料）动作，白灯熄灭；  2. 在预上料或者读取 RFID 时白灯会再次点亮，动作结束 10 秒后白灯熄灭；  3. AMS 上电初始化结束后，20 分钟内无预上料、读取 RFID 或打印（进退料）动作，白灯熄灭。 |  |
 | 5 | 4 个槽白灯同时呼吸 | 正常烘干状态 |  |
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

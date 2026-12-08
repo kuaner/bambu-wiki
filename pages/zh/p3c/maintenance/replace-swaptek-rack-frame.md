@@ -1,16 +1,14 @@
 ---
 path: zh/p3c/maintenance/replace-swaptek-rack-frame
-title: "P3C 闪切挂架框架更换指南"
-description: "本文介绍了如何更换 P3C 闪切挂架框架"
+title: "P3C 闪切挂架框架及挂架升降电机更换指南"
+description: "本文介绍了如何更换 P3C 闪切挂架框架与挂架升降电机。"
 tags: []
 created: 2026-11-24T14:06:31.823Z
-updated: 2026-12-07T07:56:19.836Z
+updated: 2026-12-08T07:18:44.873Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-swaptek-rack-frame
 ---
 
 ## 闪切挂架框架
-
-简述：
 
 闪切挂架安装在机箱前侧，是用于挂载空闲 / 待命打印头的可升降组件，由闪切挂架框架、挂架升降电机、泊位组件\*7 构成，在移除挂架升降电机、泊位组件\*7 后，剩下的就是闪切挂架框架。
 

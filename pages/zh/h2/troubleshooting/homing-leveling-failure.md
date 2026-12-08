@@ -4,7 +4,7 @@ title: "H2D 回零&调平失败故障排查"
 description: "本文将详细为您介绍可能会导致 H2D 回零&调平失败的原因以及解决方案。"
 tags: []
 created: 2025-06-17T04:16:05.264Z
-updated: 2026-08-28T08:39:48.406Z
+updated: 2026-12-07T07:44:56.859Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/homing-leveling-failure
 ---
 
@@ -118,9 +118,3 @@ source: https://wiki.bambulab.com/zh/h2/troubleshooting/homing-leveling-failure
 |  |  |
 
 重新安装完成后，请再次进行回零测试，检查是否已解决报错。如果故障仍然存在，建议您联系[拓竹技术支持](https://bambulab.cn/zh-cn/my/support/tickets/create)并提交打印机近期日志。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

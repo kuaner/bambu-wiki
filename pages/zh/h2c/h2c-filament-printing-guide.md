@@ -4,7 +4,7 @@ title: "H2C 3D 打印耗材建议"
 description: ""
 tags: []
 created: 2025-11-18T12:41:30.116Z
-updated: 2026-11-27T03:53:22.289Z
+updated: 2026-12-07T07:48:08.288Z
 source: https://wiki.bambulab.com/zh/h2c/h2c-filament-printing-guide
 ---
 
@@ -105,9 +105,3 @@ H2C 支持使用左热端打印硬耗材，右热端打印 TPU 耗材，实现�
 该热端属于精密部件，严禁用户自行拆解感应热端，否则可能影响保修。若出现异常，请联系售后处理；若需更换或移除安装感应热端，请参考[更换感应热端组件](maintenance/replace-induction-hotend.md)进行操作。
 
 此外，建议定期进行冷拔清洁，并使用随附的海绵清理热端残料，可提高更换热端的成功率，降低打印风险。请参考 [H2C 喷嘴冷拔维护清理](maintenance/nozzle-cold-pull-maintenance-and-cleaning.md)进行操作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

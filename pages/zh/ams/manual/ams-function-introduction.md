@@ -4,7 +4,7 @@ title: "AMS 主要功能和工作流程介绍"
 description: ""
 tags: []
 created: 2023-04-20T11:38:20.070Z
-updated: 2026-08-28T08:24:37.427Z
+updated: 2026-12-07T07:40:15.756Z
 source: https://wiki.bambulab.com/zh/ams/manual/ams-function-introduction
 ---
 
@@ -169,9 +169,3 @@ Bambu官方的耗材卷的两侧都有RFID标签，在AMS上有两个读取RFID�
 ![](https://wiki.bambulab.com/ams/ams-function-introduction/ams%E5%8A%A9%E5%8A%9B.gif)
 
 **AMS 把料送至挤出机后 AMS 就会切换到助力模式，在打印结束料线退回 AMS 或者机器重启后，AMS 就会从助力模式切换回空闲状态。** 助力模式仅根据缓冲区的信号反馈来判断是否需要送料，与当前是否有打印任务无关。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

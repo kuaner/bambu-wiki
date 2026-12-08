@@ -4,7 +4,7 @@ title: "使用 0.2mm 喷嘴打印 - FAQ"
 description: "本文收集了使用 0.2mm 喷嘴打印时的常见问题"
 tags: ["nozzle"]
 created: 2024-07-02T09:39:17.631Z
-updated: 2026-10-14T02:56:30.756Z
+updated: 2026-12-07T07:42:20.801Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/02-mm-nozzle-FAQ
 ---
 
@@ -57,13 +57,3 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/02-mm-nozzle-FAQ
 > ### 打印的模型有多坚固？
 >
 > 模型强度的主要因素是层间粘合。使用 0.2mm 喷嘴打印时，打印的层线非常薄，会导致层粘合效果不理想。因此，与 0.4mm 或 0.6mm 喷嘴相比，0.2mm 喷嘴的大多数打印件的强度会较低。
-
-## 结束语
-
-> 希望这篇指南能对您有所帮助。
->
-> 我们希望确保您能够安全有效地进行操作。如果您对本文描述的过程有任何疑问，我们建议您在开始操作前联系我们的技术支持团队。我们的团队会随时帮助您，并解答您可能会遇到的问题。
->
-> 您可以[点击此处开启新的工单](https://bambulab.com/zh/my/support/tickets?from=5)。
->
-> 我们将尽力及时回复并为您提供您所需的帮助。

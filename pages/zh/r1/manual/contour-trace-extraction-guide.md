@@ -4,7 +4,7 @@ title: "Bambu Suite 循边提取功能介绍"
 description: "本文介绍了 Bambu Suite 循边提取功能"
 tags: []
 created: 2026-09-22T12:49:09.690Z
-updated: 2026-12-07T07:52:06.860Z
+updated: 2026-12-07T07:52:06.897Z
 source: https://wiki.bambulab.com/zh/r1/manual/contour-trace-extraction-guide
 ---
 

@@ -4,7 +4,7 @@ title: "0300800B：切刀卡住，请确保切刀刀柄已弹出。"
 description: "0300800B"
 tags: ["a1"]
 created: 2025-11-18T06:31:50.302Z
-updated: 2026-08-28T06:31:36.246Z
+updated: 2026-12-08T12:46:02.534Z
 source: https://wiki.bambulab.com/zh/hmscode/0300800B-cutter-is-stuck
 ---
 
@@ -30,7 +30,7 @@ source: https://wiki.bambulab.com/zh/hmscode/0300800B-cutter-is-stuck
 当切刀刀片磨损时，无法切断耗材，切刀刀柄就会卡在按下的位置。请检查刀片是否磨损，若磨损,请参考 [更换切刀-A1系列](../a1-mini/maintenance/filament-cutter-replacement.md) 更换刀片。  
 ![](https://wiki.bambulab.com/a1m/replace-filament-cutter/worn_filament_cutter_blade.png)  
 当挤出机组件内部有灰尘或耗材碎屑时，也会出现同样的问题。在这种情况下，您可以按照相同的步骤拆卸耗材切割刀片，从侧面清洁挤出机。请参考[A1 系列挤出机清理](../a1-mini/troubleshooting/extruder-clog.md)。  
-![](https://wiki.bambulab.com/n1/troubleshooting/extruder-clog/%E6%AD%A5%E9%AA%A42-%E6%8B%A7%E6%9D%BE%E5%88%87%E5%88%80-3.png)
+![](https://public-cdn.bblmw.com/wiki/new/a1/refresh_assets/%E6%AD%A5%E9%AA%A42-%E6%8B%A7%E6%9D%BE%E5%88%87%E5%88%80-3.png)
 
 ### 步骤2. 检查切刀刀柄的磁铁
 
@@ -44,9 +44,3 @@ source: https://wiki.bambulab.com/zh/hmscode/0300800B-cutter-is-stuck
 霍尔传感器故障常见原因是与其连接的黑色扁平电缆损坏。如果您对五通组件进行过维护或其他操作，则扁平电缆可能已损坏或与挤出主板断开连接。  
 ![](https://wiki.bambulab.com/a1m/replace-filament-cutter/filament_sensor_cable.png)  
 请参考[A1 系列进料霍尔板更换指南](../a1/maintenance/filament-sensor-replacement.md)对线缆进行检查以及重新拔插。若线缆破损，请更换线缆。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

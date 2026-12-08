@@ -4,7 +4,7 @@ title: "加装 P2S 辅助部件冷却风扇"
 description: "本文介绍了如何为 P2S 加装辅助部件冷却风扇。"
 tags: []
 created: 2025-10-14T13:15:15.239Z
-updated: 2026-08-28T08:42:32.994Z
+updated: 2026-12-07T07:47:23.912Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/install-auxiliary-part-cooling-fan-left
 ---
 
@@ -119,9 +119,3 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/install-auxiliary-part-cool
 连接电源线并开启电源，在屏幕上点击辅助部件冷却风扇图标，开启辅助部件冷却风扇。如果辅助部件冷却风扇按预期工作，那么更换完成。
 
 如果您遇到任何问题，请先回溯您的步骤并检查线缆是否连接正常，然后再次检查是否可以正常使用。如果问题仍然存在，请联系 Bambu Lab 服务团队寻求进一步帮助。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

@@ -4,7 +4,7 @@ title: "自动摆盘功能"
 description: ""
 tags: []
 created: 2023-08-09T02:56:47.679Z
-updated: 2026-08-28T08:25:35.305Z
+updated: 2026-12-07T07:40:44.078Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/auto-arranging
 ---
 
@@ -102,9 +102,3 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/auto-arranging
 因此，逐件打印的物体排列距离要比逐层打印的物体排列距离远得多。
 
 您可能会注意到工具头不是对称的。如果严格按照"从下到上，再从左到右"的打印顺序，可以把物品排列得更紧密。然而，由于我们允许自由移动物体、自由调整打印顺序，必须使用最大避让半径进行碰撞检测。为了保持一致性，自动摆盘算法也必须使用相同的避让半径。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

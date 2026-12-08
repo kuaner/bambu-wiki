@@ -4,7 +4,7 @@ title: "更换连接 AMS 2 Pro 和 H2D 的 PTFE 管"
 description: ""
 tags: []
 created: 2025-06-20T08:04:16.906Z
-updated: 2026-08-28T06:22:33.374Z
+updated: 2026-12-07T07:44:59.495Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-ptfe-tube-from-ams-2-pro-to-h2d-printer
 ---
 
@@ -79,9 +79,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/replace-ptfe-tube-from-ams-2
 ![](https://wiki.bambulab.com/h2/maintenance/disassemble-and-install-h2d-toolhead/image-278.png)
 
 > 请注意，拖链上方的铁氟龙料管需要连接到右挤出机，拖链下方的铁氟龙料管需要连接到左挤出机。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

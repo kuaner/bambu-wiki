@@ -4,7 +4,7 @@ title: "R1 振动补偿校准"
 description: "本文介绍了 R1 振动补偿校准"
 tags: []
 created: 2026-09-22T12:48:43.533Z
-updated: 2026-09-22T12:48:44.730Z
+updated: 2026-12-07T07:52:05.165Z
 source: https://wiki.bambulab.com/zh/r1/manual/vibration-compensation-calibration
 ---
 
@@ -37,9 +37,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/vibration-compensation-calibratio
 
 - 校准过程中若识别到机器**丢步**，系统会进行提示，此时可选择“继续校准”或“结束校准”；
 - 除丢步外的问题不会导致校准流程中断，但如果校准过程中发现问题，则会在校准结束后进行提示，如共振频率偏低等。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

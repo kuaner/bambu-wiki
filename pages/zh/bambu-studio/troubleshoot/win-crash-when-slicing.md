@@ -4,7 +4,7 @@ title: "Windows系统切片崩溃故障排查"
 description: ""
 tags: []
 created: 2024-07-05T09:28:47.936Z
-updated: 2026-08-28T08:29:08.534Z
+updated: 2026-12-07T07:42:22.230Z
 source: https://wiki.bambulab.com/zh/bambu-studio/troubleshoot/win-crash-when-slicing
 ---
 
@@ -55,9 +55,3 @@ source: https://wiki.bambulab.com/zh/bambu-studio/troubleshoot/win-crash-when-sl
 ![](https://wiki.bambulab.com/bambu-studio/troubleshoot/win-crash-when-slicing/%E6%94%B9%E4%B8%BA54.png)
 
 步骤 4. 再次尝试在 Bambu Studio 中切片，观察是否还会出现崩溃或闪退。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

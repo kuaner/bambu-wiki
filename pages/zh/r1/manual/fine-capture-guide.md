@@ -4,7 +4,7 @@ title: "R1 精细拍照功能介绍"
 description: "本文介绍了 R1 精细拍照功能"
 tags: []
 created: 2026-09-22T12:48:24.259Z
-updated: 2026-09-22T12:48:25.495Z
+updated: 2026-12-07T07:52:02.683Z
 source: https://wiki.bambulab.com/zh/r1/manual/fine-capture-guide
 ---
 
@@ -85,9 +85,3 @@ source: https://wiki.bambulab.com/zh/r1/manual/fine-capture-guide
 若需要重新拍照，可右击加工区域并选择 **“清除照片”**，该操作会清除整个加工平面的背景照片（包括俯视摄像头拍摄的加工平面图）。清除后，重新点击“精细拍照”即可。
 
 ![014.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/fine-capture-guide/zh/014.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

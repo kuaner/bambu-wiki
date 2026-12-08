@@ -4,7 +4,7 @@ title: "更换 H2 系列前门安装配件"
 description: "本文介绍了如何更换 H2 系列前门安装配件"
 tags: []
 created: 2025-03-28T09:43:36.128Z
-updated: 2026-03-13T03:58:06.062Z
+updated: 2026-12-07T07:43:48.108Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-front-door-mounting-kit
 ---
 
@@ -106,11 +106,3 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/replace-front-door-mounting-
 ## 如何验证成功
 
 检查前门无晃动，开合前门顺畅，闭合位置正常即可。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以在开始操作前联系我们的客户服务团队。 我们随时准备为您提供帮助并回答您的任何问题。
->
-> [点击此处联系在线技术支持 （服务时间 9:00-21:00）](https://support.bambulab.cn/cn/im)

@@ -4,7 +4,7 @@ title: "A1 mini 产品维护与保养"
 description: "关于打印机的一些日常维护和保养建议"
 tags: []
 created: 2023-10-01T05:11:41.113Z
-updated: 2026-11-10T08:18:49.012Z
+updated: 2026-12-07T07:41:00.393Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/period-maintenance
 ---
 
@@ -372,9 +372,3 @@ A1 mini 的擦嘴组件实际上包括两个配件，硅胶擦嘴和金属擦片
 A1 mini标配了纹理PEI打印板，它由PEI材料喷涂在不锈钢板上而成，能够用于打印PLA/PETG/TPU等各类材料，并无需使用任何的粘合剂。为保持最佳的粘附力，建议定期清洁打印板，同时应避免手指直接接触打印板表面的情况，以防止皮肤油脂附着到打印板表面，影响附着效果。PEI打印板的清洁方式请查阅以下链接：
 
 [Bambu Textrued PEI Plate清理指南](../../filament-acc/acc/pei-plate-clean-guide.md)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

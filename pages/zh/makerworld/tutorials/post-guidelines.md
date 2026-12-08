@@ -4,7 +4,7 @@ title: "MakerWorld社区动态准则"
 description: ""
 tags: ["makerworld"]
 created: 2026-04-07T05:05:12.959Z
-updated: 2026-04-27T02:55:47.488Z
+updated: 2026-12-07T07:49:26.940Z
 source: https://wiki.bambulab.com/zh/makerworld/tutorials/post-guidelines
 ---
 
@@ -40,9 +40,3 @@ source: https://wiki.bambulab.com/zh/makerworld/tutorials/post-guidelines
 - 无实质信息的评分或评价内容（高质量评分的帖子应包括：评分、打印后的详细描述以及打印模型的实物图）
 - 发布与 3D 打印无关的投票、图片或话题内容
 - 涉及敏感仇恨、违法违禁、色情低俗、恐怖暴力、广告营销等违反[通用社区准则](https://makerworld.com.cn/zh/community-guidelines)的内容
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请提交服务工单](https://makerworld.com.cn/zh/my/support/tickets/create?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

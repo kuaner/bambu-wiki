@@ -4,7 +4,7 @@ title: "S1 首次使用"
 description: "首次开机前，建议使用充电设备将电量充满，保证使用体验。"
 tags: []
 created: 2026-11-26T14:00:51.427Z
-updated: 2026-11-30T08:34:41.963Z
+updated: 2026-12-07T07:56:49.860Z
 source: https://wiki.bambulab.com/zh/s1/manual/first-scan
 ---
 
@@ -326,9 +326,3 @@ S1 配备了 3 种实体按键，熟悉按键功能将帮助您顺利完成首�
 尝试了扫描雕塑，并熟悉软件操作后，可再进一步体验“蓝色激光+标记点”的扫描方式，详细内容可阅读[标记点使用教程](marker.md)。
 
 ![053.png](https://public-cdn.bblmw.com/wiki/new/s1/manual/first-scan/zh/053.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

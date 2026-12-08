@@ -4,7 +4,7 @@ title: "P2S 主要部件介绍"
 description: "本文介绍 P2S 打印机的主要部件，帮助您快速了解设备结构与功能。"
 tags: []
 created: 2025-10-14T13:15:06.916Z
-updated: 2026-08-28T06:29:21.828Z
+updated: 2026-12-07T07:47:21.599Z
 source: https://wiki.bambulab.com/zh/p2s/manual/p2s-intro
 ---
 
@@ -277,9 +277,3 @@ P2S 在左侧及前侧各配备有一个 LED 灯条，为腔体内提供充足�
 
 腔温传感器主要提供打印机腔体内温度信息，位于打印机内部前门上侧。  
 ![40-temp-sensor.png](https://public-cdn.bblmw.com/wiki/new/p2s/manual/p2s-intro/40-temp-sensor.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

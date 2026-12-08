@@ -4,7 +4,7 @@ title: "连接 AMS 2 Pro 到 P1S"
 description: "学习如何连接 AMS 2 Pro 到 P1S"
 tags: ["ams 2 pro", "p1s"]
 created: 2025-08-26T08:30:38.272Z
-updated: 2026-07-09T10:13:43.599Z
+updated: 2026-12-07T07:45:44.803Z
 source: https://wiki.bambulab.com/zh/p1/manual/installing-ams-2-pro-to-p1s
 ---
 
@@ -140,9 +140,3 @@ AMS 2 Pro 背面可能已经预装了一根 PTFE 料管；如果没有，则在�
 - **AMS 2 Pro 功能异常**：如果 AMS 2 Pro 无法正常工作，尤其是无法使用烘干功能，请确保 P1S 固件已更新至最新版本，同时确认您使用的是拓竹电源适配器。
 - **电缆走线错误**：请避免将电缆绕过尖锐转角或靠近打印机的运动部件。过度拉扯或反复弯折可能导致线缆内部断裂，从而引发 AMS 2 Pro 故障。
 - **AMS 2 Pro 无法烘干**：在 P1S 上使用烘干功能时，AMS 2 Pro必须连接电源适配器。
-
-## 结束语
-
-> 我们希望这份指南为您提供了有效的信息，并真实地帮助了您。
->
-> 如果您对本文中描述的过程有任何疑虑或疑问，您可以[点击这里提交服务工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)。我们随时准备为您提供帮助并回答您的任何问题。

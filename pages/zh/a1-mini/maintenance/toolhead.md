@@ -4,7 +4,7 @@ title: "A1 系列工具头拆装指引"
 description: "本指引详细介绍了如何卸下和安装 A1 系列工具头"
 tags: ["工具头", "a1"]
 created: 2023-09-14T02:29:15.014Z
-updated: 2026-11-10T08:18:55.656Z
+updated: 2026-12-07T07:40:52.798Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/toolhead
 ---
 
@@ -284,9 +284,3 @@ source: https://wiki.bambulab.com/zh/a1-mini/maintenance/toolhead
 
 - 启动打印，确认能正常启动机器。
 - 在显示屏操作，运行一次设备校准，确认热端、风扇、挤出机等都能正常工作。
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！

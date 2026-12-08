@@ -4,7 +4,7 @@ title: "AMS 3P 部件介绍"
 description: "本文介绍了 AMS 3P 的主要部件及功能。"
 tags: []
 created: 2026-11-24T14:03:56.359Z
-updated: 2026-12-02T06:10:51.151Z
+updated: 2026-12-07T07:56:10.378Z
 source: https://wiki.bambulab.com/zh/ams3p/manual/component-introduction
 ---
 
@@ -113,9 +113,3 @@ AMS 3P 出厂配备**变色硅胶干燥剂**，可放置在撑杆旁及烘干仓
 AMS 3P 设有 5 个专用的 TPU 进料口，分别在 1、3、4、5、7 号槽，无需通过料管即可直接将 TPU 耗材输送至工具头进行打印，从而降低打印阻力。关于 TPU 打印的具体步骤请参考：[TPU 打印指南](../../p3c/manual/tpu-printing-guide.md)。
 
 ![ams_3p_____-image-14.png](https://public-cdn.bblmw.com/wiki/new/ams3p/manual/component-introduction/zh/ams_3p_____-image-14.png)
-
-## 结束语
-
-> 我们希望本指南能为您提供有用的信息，帮助您解决问题。  
-> 如果本指南未解决您的问题，[请联系在线技术支持（服务时间 9:00-21:00）](https://support.bambulab.cn/liveChat/?from=5)，我们随时准备为您解答疑问并提供帮助。  
-> 如果您对本篇 Wiki 有任何建议或反馈，欢迎在评论区留言，感谢您的支持与关注！
