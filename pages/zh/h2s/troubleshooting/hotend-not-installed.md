@@ -4,7 +4,7 @@ title: "05FF-4094：H2S"
 description: ""
 tags: []
 created: 2025-12-23T08:38:32.750Z
-updated: 2026-12-08T11:50:54.820Z
+updated: 2026-12-08T11:50:55.902Z
 source: https://wiki.bambulab.com/zh/h2s/troubleshooting/hotend-not-installed
 ---
 

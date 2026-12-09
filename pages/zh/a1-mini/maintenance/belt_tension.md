@@ -4,7 +4,7 @@ title: "A1mini 同步带张紧"
 description: "本指南介绍了如何调整 A1 mini 打印机的 X 轴/ Y 轴/ Z 轴皮带的松紧度。"
 tags: []
 created: 2026-04-30T03:29:38.815Z
-updated: 2026-12-08T12:30:00.808Z
+updated: 2026-12-08T12:30:01.845Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/belt_tension
 ---
 

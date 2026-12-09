@@ -4,7 +4,7 @@ title: "拓竹H3C"
 description: ""
 tags: []
 created: 2026-11-02T07:17:52.824Z
-updated: 2026-11-27T01:38:04.357Z
+updated: 2026-12-08T06:31:27.286Z
 source: https://wiki.bambulab.com/zh/h3c
 ---
 
@@ -12,13 +12,13 @@ source: https://wiki.bambulab.com/zh/h3c
 
 ![](https://wiki.bambulab.com/general/widgets/firmware-widget-icon.jpg)
 
-固件更新
-敬请期待
+[固件更新](https://bambulab.cn/zh-cn/support/firmware-download/h3c)
+获取最新固件，查阅历史版本。
 
 ![](https://wiki.bambulab.com/general/widgets/replacement-parts-widget-icon_ready.jpg)
 
-配件购买
-敬请期待
+[配件购买](https://mall.jd.com/view_search-2380482-1027175559-99-1-24-1.html)
+本机型常用配件，一站选购。
 
 ![](https://wiki.bambulab.com/general/widgets/bambu-studio-widget-icon_ready.jpg)
 
@@ -32,8 +32,8 @@ source: https://wiki.bambulab.com/zh/h3c
 
 ![](https://wiki.bambulab.com/general/widgets/academy-widget-icon_ready.jpg)
 
-拓竹学院
-敬请期待
+[拓竹学院](https://bambulab.cn/zh-cn/support/academy/43)
+从入门到进阶，掌握 H3C 的使用与打印技能。
 
 本页介绍拓竹H3C 的相关内容。如需了解 AMS 3H，请点击[此链接](ams3h.md)。
 

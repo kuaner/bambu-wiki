@@ -4,7 +4,7 @@ title: "H2S 配件清单"
 description: "本文汇总 H2S 多色打印套装\ H2S 激光全能套装的包装配件清单"
 tags: []
 created: 2025-08-26T06:25:46.139Z
-updated: 2026-08-24T03:36:04.120Z
+updated: 2026-12-08T11:48:21.141Z
 source: https://wiki.bambulab.com/zh/h2s/manual/acc-in-the-box
 ---
 
