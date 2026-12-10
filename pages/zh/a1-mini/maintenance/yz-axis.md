@@ -4,7 +4,7 @@ title: "A1 mini Y轴&Z轴拆装指引"
 description: ""提供A1 mini Z轴&Y轴相关联配件的拆解和组装的指引和注意事项。""
 tags: ["y张紧器", "z轴", "z电机", "y皮带", "联轴器", "z上盖", "y电机"]
 created: 2023-09-13T05:11:55.292Z
-updated: 2026-12-07T07:40:51.966Z
+updated: 2026-12-09T02:47:31.616Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/yz-axis
 ---
 
@@ -159,7 +159,7 @@ Y轴& Z轴组件
 
 - 转动丝杆，如图所示，将丝杆的扁平面露出；
 
-![](https://public-cdn.bblmw.com/wiki/new/a1/refresh_assets/img_b01a557a.png)
+![](https://wiki.bambulab.com/a1/maintenance/y-axis/a1_1.png)
 
 - 装入垫圈，将联轴器的顶丝位置对齐丝杆的扁平位，安装到Z轴丝杆上，拧紧两颗顶丝；
 

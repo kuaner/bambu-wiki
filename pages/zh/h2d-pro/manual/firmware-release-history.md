@@ -4,7 +4,7 @@ title: "H2D Pro 固件发布记录"
 description: "本指南提供 H2D Pro 所有固件发布记录。"
 tags: []
 created: 2025-08-11T12:10:13.071Z
-updated: 2026-05-21T03:10:09.047Z
+updated: 2026-12-09T01:52:56.924Z
 source: https://wiki.bambulab.com/zh/h2d-pro/manual/firmware-release-history
 ---
 
@@ -27,7 +27,7 @@ source: https://wiki.bambulab.com/zh/h2d-pro/manual/firmware-release-history
    ![ai弹窗.png](https://wiki.bambulab.com/h2/releasenote/ai%E5%BC%B9%E7%AA%97.png)
 8. 新增热床低功率模式，以便于在用户打印机供电功率受限的情况下，通过延长热床升温时间降低峰值功率。
 9. 新增认证电子标签信息页。  
-   ![电子标签.png](https://wiki.bambulab.com/h2/releasenote/o1e%E7%94%B5%E5%AD%90%E6%A0%87%E7%AD%BE.png)
+   ![h2dpro电子标签.png](https://wiki.bambulab.com/h2/releasenote/h2dpro%E7%94%B5%E5%AD%90%E6%A0%87%E7%AD%BE.png)
 10. 新增打印结束后净化空气选项。打印完成后，打印机会自动进行 3 分钟的空气净化。需配合 Bambu Studio 2.6.1.55 及以上版本。  
     ![打印结束后净化空气.png](https://wiki.bambulab.com/h2/releasenote/%E6%89%93%E5%8D%B0%E7%BB%93%E6%9D%9F%E5%90%8E%E5%87%80%E5%8C%96%E7%A9%BA%E6%B0%94.png)
 11. 支持按动打印机右上角物理按键以暂停打印。
@@ -89,7 +89,7 @@ source: https://wiki.bambulab.com/zh/h2d-pro/manual/firmware-release-history
 3. 优化一代 AMS 的湿度显示。  
 4. 优化挤出机控制，降低挤出机过载的出现概率。  
 5. 优化 HMS 消息的提示，增加条数显示。  
-![hms消息提示优化-o1e.png](https://wiki.bambulab.com/h2/releasenote/hms%E6%B6%88%E6%81%AF%E6%8F%90%E7%A4%BA%E4%BC%98%E5%8C%96-o1e.png)  
+![hms消息提示优化.png](https://wiki.bambulab.com/h2/releasenote/hms%E6%B6%88%E6%81%AF%E6%8F%90%E7%A4%BA%E4%BC%98%E5%8C%96-h2dpro.png)  
 6. 优化含激光工艺的混合加工场景下的测厚精度和位置精度。  
 7. 优化火焰检测精度。
 

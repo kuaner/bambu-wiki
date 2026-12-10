@@ -4,13 +4,16 @@ title: "更换 P2S 电源"
 description: "本篇介绍了如何更换 P2S 电源"
 tags: []
 created: 2025-10-14T12:54:57.053Z
-updated: 2026-12-07T07:47:02.964Z
+updated: 2026-12-09T03:52:19.527Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-supply
 ---
 
 ## 电源
 
-P2S 打印机的电源是一个输入电压为 AC 100-240V 的交流电，转换为输出电压为 DC 24V 的直流电源的装置，它能为除热床以外的整台打印机提供稳定、干净且符合要求的直流电源。  
+P2S 打印机的电源是一个输入电压为 AC 100-240V 的交流电，转换为输出电压为 DC 24V 的直流电源的装置，它能为除热床以外的整台打印机提供稳定、干净且符合要求的直流电源。
+
+> 注意：由于供应商不同，电源模块的外观会有差异，可相互替代使用。
+
 ![fac173.jpg](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/p2s-sku-pics/fac165.jpg)  
 电源的备件包含如下：
 

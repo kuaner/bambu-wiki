@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 首层打印质量改善"
 description: ""
 tags: []
 created: 2026-11-03T12:19:39.862Z
-updated: 2026-12-08T08:09:07.191Z
+updated: 2026-12-09T01:58:29.615Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-calibration
 ---
 
@@ -110,7 +110,7 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-cal
 
 - 然后重新打印测试模型，直到首层质量符合预期。
 
-### 建立首层模型
+## 打印验证
 
 在切片软件中添加方块。
 

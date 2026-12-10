@@ -4,7 +4,7 @@ title: "AMS 3H"
 description: ""
 tags: []
 created: 2026-11-02T06:51:38.960Z
-updated: 2026-11-25T10:18:10.577Z
+updated: 2026-12-09T03:53:29.910Z
 source: https://wiki.bambulab.com/zh/ams3h
 ---
 
@@ -29,6 +29,8 @@ source: https://wiki.bambulab.com/zh/ams3h
 
 - [拓竹H3C / AMS 3H 料管断裂耗材移除指南](h3c/troubleshooting/clear-filament-jam.md)
 - [AMS 3H 指示灯状态解析](h3c/troubleshooting/ams-led-status.md)
+- [AMS 3H 通电失败故障排查](troubleshooting/power-failure.md)
+- [AMS 3H 耗材信息识别异常指南](troubleshooting/rfid-failure.md)
 
 ## 🚧 维护指南
 

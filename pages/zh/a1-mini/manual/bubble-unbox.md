@@ -4,7 +4,7 @@ title: "A1 mini 泡泡罩 | 开箱指南"
 description: ""
 tags: ["\"a1 mini"]
 created: 2026-11-11T04:18:57.166Z
-updated: 2026-12-08T06:55:25.047Z
+updated: 2026-12-09T03:52:04.674Z
 source: https://wiki.bambulab.com/zh/a1-mini/manual/bubble-unbox
 ---
 
@@ -157,13 +157,13 @@ source: https://wiki.bambulab.com/zh/a1-mini/manual/bubble-unbox
 
 打印配件
 
-1废料滑梯[获取模型](https://makerworld.com.cn/models/3076723 "在 MakerWorld 获取模型")
+废料滑梯[获取模型](https://makerworld.com.cn/models/3076723 "在 MakerWorld 获取模型")
 
 安装在吐料组件外侧，可将废料运出罩外。
 
 ![print_models_1.gif](/a1-mini/manual/unboxing-a1-mini-bubble/print_models_1.gif)
 
-2净化器转接环[获取模型](https://makerworld.com.cn/models/3076836 "在 MakerWorld 获取模型")
+净化器转接环[获取模型](https://makerworld.com.cn/models/3076836 "在 MakerWorld 获取模型")
 
 使用标配的 BT3×8 螺丝固定在后罩开口处，可连接净化器。
 
