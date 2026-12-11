@@ -4,7 +4,7 @@ title: "X2D"
 description: ""
 tags: []
 created: 2026-04-13T03:43:10.298Z
-updated: 2026-08-30T09:22:54.354Z
+updated: 2026-12-10T07:17:52.913Z
 source: https://wiki.bambulab.com/zh/x2d
 ---
 
@@ -107,6 +107,7 @@ source: https://wiki.bambulab.com/zh/x2d
 - [更换 X2D 前面盖](maintenance/replace-front-cover.md)
 - [更换 X2D 前门安装配件](p2s/maintenance/replace-front-door-mounting-kit.md)
 - [更换 X2D 辅助挤出机配件](maintenance/replace-auxiliary-extruder.md)
+- [更换 X2D 内衬](maintenance/replace-inner-lining.md)
 
 ### 热床
 

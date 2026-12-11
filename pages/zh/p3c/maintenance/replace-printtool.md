@@ -4,7 +4,7 @@ title: "P3C 打印头组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:20.420Z
-updated: 2026-12-07T07:56:17.941Z
+updated: 2026-12-10T11:21:44.995Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 ---
 
@@ -171,6 +171,29 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 ## 功能验证
 
 工具头抓取打印头组件，并执行进退料操作，耗材能正常挤出和完成退料动作。
+
+如遇报错，请检查该工具的连接线是否松动，插头是否未插入到位，并重新拔插，确保插头插紧。
+
+![cable_connection.webp](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300_0200_0001_000b/cable_connection.webp)
+
+具体检查步骤如下：
+
+- 解锁卡扣，将插头往前推紧，防止松动。
+- 重新接上插头后，单独控制该热端升温，观察是否正常。
+
+[cn-how\_to\_plug\_in\_properly.mp4](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300_0200_0001_000b/cn-how_to_plug_in_properly.mp4)
+
+您可以去摸一下 6-pin 插头解锁卡扣的状态来确认是否插到位：
+
+- 如果已经插到位了：卡扣是有弹性的，用手是可以按动的；
+- 如果没插到位：扣子因为被内部结构顶起来，摸起来会是硬的、按不动的。
+
+> 💡 **小建议**：  
+> 操作时，建议您稍微用点力将插头往里顶到位，同时可以顺手按一下扣子的尾部，这样能辅助它顺利弹回并卡到位。
+
+您可以通过 6-pin 插头的位置是否对齐来判断线缆是否插到位。
+
+![check_cable_fully_seated.png](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300_0200_0001_000b/check_cable_fully_seated.png)
 
 ## 所涉及到的螺丝（非必要）
 

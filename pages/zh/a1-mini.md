@@ -4,7 +4,7 @@ title: "A1 mini"
 description: ""
 tags: ["a1 mini"]
 created: 2023-09-20T13:13:46.125Z
-updated: 2026-11-30T03:14:08.393Z
+updated: 2026-12-10T06:05:57.523Z
 source: https://wiki.bambulab.com/zh/a1-mini
 ---
 
@@ -99,6 +99,7 @@ source: https://wiki.bambulab.com/zh/a1-mini
 - [修复 AMS lite 五通组件/料管拓展口无法固定料管](a1/troubleshooting/ams-lite-filament-hub-cannot-hold-tube.md)
 - [A1 mini 热床异响修复指南](troubleshooting/heatbed-repair-guide.md)
 - [无法拆下热端—热端背面残料造成的低温黏连](maintenance/clean-hotend-assembly.md)
+- [A 系列打印机无法检测到 AMS](ams-lite/manual/ams-lite-cannot-be-detected.md)
 
 ## 📡 远程诊断
 

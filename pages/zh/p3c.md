@@ -4,7 +4,7 @@ title: "P3C"
 description: ""
 tags: []
 created: 2026-11-24T14:11:32.521Z
-updated: 2026-12-08T07:21:16.847Z
+updated: 2026-12-11T09:33:34.686Z
 source: https://wiki.bambulab.com/zh/p3c
 ---
 
@@ -52,6 +52,7 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C AMS 套装开箱指南](manual/unboxing-p3c-ams-combo.md)
 - [P3C AMS 套装装箱指南](manual/packing-p3c-ams-combo.md)
 - [P3C 首次打印指南](manual/first-print.md)
+- [P3C 批量进退料指南](manual/batch-load-unload-filament-guide.md)
 - [P3C AMS 套装包装清单](manual/acc-in-the-box.md)
 - [P3C 部件介绍](manual/main-components.md)
 - [P3C 外接 AMS 指南](manual/ams-connection-guide.md)
@@ -103,6 +104,7 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C/拓竹H3C 打印头进料霍尔排查指南](h3c/troubleshooting/filament-sensor-test.md)
 - [P3C/拓竹H3C 平面加工质量指南](h3c/manual/crafttool-quality.md)
 - [拓竹H3C / P3C 吐料组件松动导致擦嘴异常的排查指南](troubleshooting/p3c-h3c-nozzle-wiping-issues-loose-purge-wiper.md)
+- [P3C 切料顶杆跳齿修复指南](h3c/troubleshooting/fix-the-filament-cutter-stopper.md)
 
 ## 🚧 维护指南
 

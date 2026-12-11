@@ -4,7 +4,7 @@ title: "P3C 进料待确认状态介绍"
 description: ""
 tags: []
 created: 2026-11-24T14:01:59.438Z
-updated: 2026-12-07T07:56:06.461Z
+updated: 2026-12-10T07:49:03.896Z
 source: https://wiki.bambulab.com/zh/p3c/manual/unconfirmed-load-introduction
 ---
 
@@ -61,6 +61,6 @@ source: https://wiki.bambulab.com/zh/p3c/manual/unconfirmed-load-introduction
 | p3c__________-image.png | p3c__________-screenshot_20261112_104220.png |
 
 - 当机器检测到进料异常时，若已确认耗材成功进入打印头热端且耗材类型正确，机器仅会给出温馨提示，不会阻止打印；
-- **AMS 3P 在线时，请勿将外挂耗材直接插入打印头**，以免打印机误识别为 AMS 3P 槽内耗材；此时请通过屏幕 \*\*“外挂进料”\*\*入口进料。
+- **AMS 3P 在线时，请勿将外挂耗材直接插入打印头**，以免打印机误识别为 AMS 3P 槽内耗材；此时请通过屏幕 **“外挂进料”** 入口进料。
 
 ![p3c__________-image-1.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/unconfirmed-load-introduction/zh/p3c__________-image-1.png)

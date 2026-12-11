@@ -4,7 +4,7 @@ title: "支撑耗材指南"
 description: ""
 tags: ["耗材"]
 created: 2025-10-10T01:49:27.982Z
-updated: 2026-12-07T07:46:14.160Z
+updated: 2026-12-10T02:12:44.091Z
 source: https://wiki.bambulab.com/zh/filament/support
 ---
 
@@ -80,6 +80,8 @@ Support for ABS、PVA、Support for PA/PET 对于烘干条件要求严苛，AMS 
 
 ### 2.2 PVA 打印注意事项
 
+> 打印 PVA 的详细教程请查阅： [**PVA 打印指南**](../filament-acc/filament/pva-printing-guide.md)。
+
 - **PVA 可溶于水，对湿气极为敏感，因此对烘干和保存有更严格的要求。**
 - 为避免打印质量问题，需在打印前对受潮耗材进行充分烘干；**在打印过程中，应始终将耗材存放在密封容器或 AMS 中，并配合干燥剂使用**，确保环境湿度保持在 **20% RH 以下**，以防耗材在烘干后迅速再次吸潮。
 - 另外，耗材烘干后会变硬，这是正常现象。
@@ -94,48 +96,6 @@ Support for ABS、PVA、Support for PA/PET 对于烘干条件要求严苛，AMS 
 > - RH 越低，空气越干燥；RH 越高，空气越潮湿。
 
 ![支撑耗材_篇_ch.jpg](https://wiki.bambulab.com/filament-acc/support/%E6%94%AF%E6%92%91%E8%80%97%E6%9D%90_%E7%AF%87_ch.jpg)
-
-#### 2.2.1 H2D 机型
-
-1. **H2D 搭配 AMS HT 使用**
-
-当搭配 AMS HT 使用时就可以进行边打边烘，但 AMS HT 无法使用自动进退料功能，但可作为干燥箱使用，防止材料受潮。以下是操作步骤：
-
-**步骤1：开启烘干**
-
-**开启烘干模式，并关闭烘干时旋转料盘**功能，将温度设置为 85 ℃ 左右。
-
-![](https://wiki.bambulab.com/filament-acc/support/image.png)
-
-**步骤2：进料**
-
-**建议将 AMS HT 放置在机器上方，使用 TPU 专用出料口出料，其出料口到打印机的进料口（如 H2D 应使用 TPU 进料口）间最好有料管连接，以避免材料过早的变形。**
-
-![image-29.png](https://wiki.bambulab.com/filament-acc/support/image-29.png)
-
-**步骤3：确保耗材能够正常挤出**
-
-在进料时，请先先尝试手动送入耗材，在手动挤出耗材的过程中检查喷嘴是否能顺利挤出耗材。
-
-确认耗材已完全干燥，且挤出温度已正确设置在 **240℃–250℃** 后，若仍出现挤出不畅，或挤出时料线不能直线下垂等情况，请尝试冷拔喷嘴，或更换新的喷嘴。
-
-|  |  |  |
-| --- | --- | --- |
-| 正常挤出示意图 | 异常挤出1 | 异常挤出2 |
-
-2. **H2D 搭配其他密封盒使用**
-
-H2D 可以通过切换喷嘴实现耗材切换，因此可以使用其他密封盒保持耗材的干燥，模型网站有相关优秀案例，可以参考 [MakerWorld 中的米桶模型](https://makerworld.com/zh/search/models?keyword=%E7%B1%B3%E6%A1%B6)。
-
-![image-30.png](https://wiki.bambulab.com/filament-acc/support/image-30.png)
-
-#### 2.2.2 其他机型
-
-X 系列、P 系列、H2S 打印 PVA 耗材时，均需要搭配 AMS 进行换料。因此无法边烘干边打印，需要做好打印前耗材的干燥与打印时耗材的防潮保存。PVA 耗材用在 AMS Lite 上时则不建议打印过长时间（约 1h 以内），长时间打印容易让 PVA 再次受潮从而影响打印质量。
-
-**打印时的耗材防潮工作也需要做到位**，建议更换新的干燥剂并盖好 AMS 上盖，确保其中湿度小于 20% RH，以避免已经烘干过的耗材过快地再次受潮。
-
-![image-31.png](https://wiki.bambulab.com/filament-acc/support/image-31.png)
 
 ## 3. 参数设置
 

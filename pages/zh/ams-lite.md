@@ -4,7 +4,7 @@ title: "AMS lite"
 description: ""
 tags: []
 created: 2023-09-20T14:33:49.060Z
-updated: 2026-05-06T03:28:30.813Z
+updated: 2026-12-10T04:17:45.192Z
 source: https://wiki.bambulab.com/zh/ams-lite
 ---
 
@@ -20,7 +20,7 @@ source: https://wiki.bambulab.com/zh/ams-lite
 
 ## 💡 故障排除
 
-- [打印机无法检测到 AMS lite](manual/ams-lite-cannot-be-detected.md)
+- [A1 打印机无法检测到 AMS](manual/ams-lite-cannot-be-detected.md)
 - [AMS lite 进退料失败故障排查](troubleshooting/amslite-loading-unloading-failure.md)
 - [AMS 系列电阻测量与故障判断方法](ams/troubleshooting/troubleshooting_for_AMS_motherboard.md)
 - [AMS lite 指示灯状态解析](manual/led-status.md)

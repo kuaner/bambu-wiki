@@ -4,7 +4,7 @@ title: "A2L"
 description: ""
 tags: []
 created: 2026-06-01T11:24:26.177Z
-updated: 2026-12-01T03:32:10.723Z
+updated: 2026-12-10T06:05:34.112Z
 source: https://wiki.bambulab.com/zh/a2l
 ---
 
@@ -77,6 +77,7 @@ source: https://wiki.bambulab.com/zh/a2l
 - [A2L 首层打印质量改善指南](maintenance/first-layer-quality-calibration.md)
 - [A2L 升级失败](a1/troubleshooting/upgrade-fail.md)
 - [A 系列打印机热端裹头处理指引](a1-mini/maintenance/hotend_blob.md)
+- [A 系列打印机无法检测到 AMS](ams-lite/manual/ams-lite-cannot-be-detected.md)
 
 ### 远程诊断
 

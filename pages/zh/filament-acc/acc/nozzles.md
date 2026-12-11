@@ -1,10 +1,10 @@
 ---
 path: zh/filament-acc/acc/nozzles
 title: "拓竹热端喷嘴介绍"
-description: "本篇指南详细介绍了拓竹各类喷嘴组件的特点、功能、尺寸、材质，以及喷嘴硅胶套的基本信息。"
+description: "本篇指南详细介绍了拓竹各类喷嘴（热端）组件的特点、功能、尺寸、材质，以及喷嘴硅胶套的基本信息。"
 tags: []
 created: 2025-12-30T10:35:04.180Z
-updated: 2026-12-07T10:30:52.598Z
+updated: 2026-12-11T08:55:48.266Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/nozzles
 ---
 

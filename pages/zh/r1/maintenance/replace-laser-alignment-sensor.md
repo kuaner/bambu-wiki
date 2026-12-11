@@ -4,7 +4,7 @@ title: "光路校准传感器使用指南"
 description: ""
 tags: []
 created: 2026-09-22T13:10:51.007Z
-updated: 2026-12-07T07:52:15.453Z
+updated: 2026-12-10T03:44:46.735Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-laser-alignment-sensor
 ---
 
@@ -30,7 +30,7 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/replace-laser-alignment-sens
 
 ### 步骤 2.光路校准
 
-参照[调光教程](https://wiki.bambulab.com/zh/r1/manual/motion-accuracy-calibration)完成光路校准。
+参照[调光教程](../manual/laser-alignment-guide.md)完成光路校准。
 
 ## 移除光路校准传感器
 

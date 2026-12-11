@@ -4,11 +4,13 @@ title: "AMS 3P"
 description: ""
 tags: []
 created: 2026-11-24T14:11:27.032Z
-updated: 2026-11-25T10:19:23.271Z
+updated: 2026-12-10T07:33:43.797Z
 source: https://wiki.bambulab.com/zh/ams3p
 ---
 
 ![3p-cn.png](https://wiki.bambulab.com/general/widgets/3p-cn.png)
+
+本页介绍 AMS 3P 的相关内容。AMS 3P 需搭配 P3C 使用，请点击[此页面](p3c.md)了解 P3C。
 
 ## ⚡ 快速入门
 

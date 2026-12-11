@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 堵塞（挤出阻力异常或者空打）排查指南"
 description: "当设备提示挤出阻力异常，或出现悬空打印时，可参考本文进行排查。"
 tags: []
 created: 2026-11-03T12:57:47.714Z
-updated: 2026-12-07T07:53:45.762Z
+updated: 2026-12-10T01:51:08.370Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/clogging
 ---
 
@@ -84,6 +84,8 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/clogging
 | 烘干前后料盘涨大对比 |
 
 3. **建议使用塑料材质的耗材料盘**，以便料盘在 AMS 内正常地工作。如果您选择使用纸料盘，建议搭配[料盘适配器](https://makerworld.com/zh/models/474947?from=search#profileId-385594)/[料盘适配环](https://makerworld.com/zh/models/164562?from=search#profileId-180726)，以降低滑盘和碎屑残留的风险。
+
+![20261202-152329.jpg](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300-0900-0002-0001/20261202-152329.jpg)
 
 纸料盘在 AMS 内转动时的阻力通常会比塑料料盘大。如果同一槽位使用纸料盘会空打、换成塑料料盘后恢复正常，建议优先改用转动顺畅的塑料料盘，并确认料盘能够自由旋转。
 

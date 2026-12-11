@@ -4,7 +4,7 @@ title: "拓竹H3C 热床组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:54.616Z
-updated: 2026-12-07T07:53:25.420Z
+updated: 2026-12-11T06:22:42.286Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-heatbed-assembly
 ---
 
@@ -44,7 +44,7 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-heatbed-assembly
 
 **方式一：利用原厂开箱固定件螺丝（适用于仅拆装热床、无新配件更换的场景）**
 
-- **操作说明**：下载并打印**专用模型**，搭配**开箱时从固定支架上拆下的 4 颗螺丝**进行固定。
+- **操作说明**：下载并打印**专用模型**（[点击下载模型](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-z-motor/heatbed-block.3mf)），搭配**开箱时从固定支架上拆下的 4 颗螺丝**进行固定。
 
 |  |  |
 | --- | --- |
