@@ -4,7 +4,7 @@ title: "废料滑梯"
 description: "拆装打印机废料滑梯的操作步骤"
 tags: []
 created: 2022-12-06T08:16:46.950Z
-updated: 2025-12-24T12:18:39.659Z
+updated: 2026-12-11T07:32:44.934Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/excess-chute
 ---
 
@@ -27,6 +27,8 @@ H2.0/H1.5 内六角扳手
 ### **第 1 步 -**  移除后面板
 
 参考 [后面板](rear-panel.md) 的相关内容，移除后面板。
+
+> P1S 可参考[P1S背板拆装](p1s-rear-panel.md)
 
 ![](https://wiki.bambulab.com/p1/maintenance/excess-chute/rear_panel_removed.jpg)
 

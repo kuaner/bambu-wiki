@@ -4,7 +4,7 @@ title: "打印结束后的工作（取下模型、清洁打印板、外观处理
 description: "本文介绍了 3D 打印完成后的全套收尾与后处理操作。"
 tags: []
 created: 2023-09-08T02:59:40.384Z
-updated: 2026-12-07T07:40:49.967Z
+updated: 2026-12-11T09:08:52.785Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 ---
 
@@ -20,6 +20,9 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 
 - 从**多个角度弯折打印板**，使模型与之分离。
 - 借助**铲刀**等工具，将模型底面各边角轻轻铲开，直到模型能取下。
+
+> 请勿将铲刀朝向自身或他人，注意使用安全。
+
 - 用**清水浸泡**模型与打印板的粘结面，待胶溶解后再轻轻拆下。
 - 参考下方移除 TPU 模型的方法。
 

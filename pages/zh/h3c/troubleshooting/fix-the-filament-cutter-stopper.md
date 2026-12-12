@@ -1,16 +1,16 @@
 ---
 path: zh/h3c/troubleshooting/fix-the-filament-cutter-stopper
-title: "拓竹H3C 切料顶杆跳齿修复教程"
-description: ""
+title: "拓竹H3C/P3C 切料顶杆跳齿修复教程"
+description: "切料顶杆出现异常时，会导致设备的 XY 轴移动出现阻碍，本文将介绍如何复原切料顶杆。"
 tags: []
 created: 2026-11-03T12:08:55.849Z
-updated: 2026-12-07T07:52:36.589Z
+updated: 2026-12-11T09:31:20.579Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/fix-the-filament-cutter-stopper
 ---
 
 ## 切料顶杆功能介绍
 
-拓竹H3C 右侧有一个切刀顶杆，用于触发工具头上的切刀实现切料。切刀顶杆通过 X 轴整体在 Y 方向上的移动自动切换位置，在打印过程中有两种状态：
+拓竹H3C/P3C 右侧有一个切刀顶杆，用于触发工具头上的切刀实现切料。切刀顶杆通过 X 轴整体在 Y 方向上的移动自动切换位置，在打印过程中有两种状态：
 
 - **零点位置**：当 X 轴沿 Y 轴移动到机箱前侧时，切刀顶杆会顺势收回，避免干涉打印区域；
 

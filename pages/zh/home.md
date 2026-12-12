@@ -4,7 +4,7 @@ title: "主页"
 description: ""
 tags: []
 created: 2022-07-27T15:03:58.612Z
-updated: 2026-11-30T06:05:44.970Z
+updated: 2026-12-11T02:07:49.497Z
 source: https://wiki.bambulab.com/zh/home
 ---
 
@@ -25,38 +25,36 @@ source: https://wiki.bambulab.com/zh/home
 
 ### Bambu Lab 3D 打印机
 
-类似格式展示
-
 [![拓竹H3C](https://wiki.bambulab.com/general/widgets/h3c--home.jpg)
-  
+
 拓竹H3C](https://wiki.bambulab.com/zh/h3c)
 
 [![H2 系列](https://wiki.bambulab.com/h2s/h2d1_compressed.png)
-  
+
 H2 系列](https://wiki.bambulab.com/zh/h-series)
 
 [![X 系列](https://wiki.bambulab.com/x2d_main_page_wiki.jpg)
-  
+
 X 系列](https://wiki.bambulab.com/zh/x-series)
 
 [![P 系列](https://wiki.bambulab.com/h2s/test3_compressed.png)
-  
+
 P 系列](https://wiki.bambulab.com/zh/p-series)
 
 [![A 系列](https://wiki.bambulab.com/stock-images/new/a1.png)
-  
+
 A 系列](https://wiki.bambulab.com/zh/a-series)
 
 ### Bambu Lab 激光类产品
 
-[![AMS lite](https://wiki.bambulab.com/r1/homepage/bambu-lab-r1end.png)
-  
+[![R1](https://wiki.bambulab.com/r1/homepage/bambu-lab-r1end.png)
+
 R1](https://wiki.bambulab.com/zh/r1)
 
 ### Bambu Lab 扫描仪类产品
 
-[![s1](https://wiki.bambulab.com/s1/s1_device.png)
-  
+[![S1](https://wiki.bambulab.com/s1/s1_device.png)
+
 S1](https://wiki.bambulab.com/zh/s1)
 
 ### Bambu Lab AMS
@@ -88,65 +86,65 @@ AMS lite](https://wiki.bambulab.com/zh/ams-lite)
 ### Bambu Lab 软件
 
 [![Bambu Suite](https://wiki.bambulab.com/wiki/bambu-suit-image_wiki_home_new.jpg)
-  
+
 Bambu Suite](https://wiki.bambulab.com/zh/studio-handy#bambu-suite)
 
 [![Bambu Studio](https://wiki.bambulab.com/wiki/studio_wiki_home_new.jpg)
-  
+
 Bambu Studio](https://wiki.bambulab.com/zh/bambu-studio#bambu-studio)
 
 [![Bambu Handy](https://wiki.bambulab.com/wiki/handy-en_wiki_home_new.jpg)
-  
+
 Bambu Handy](https://wiki.bambulab.com/zh/software#bambu-handy-1)
 
 [![Bambu Farm Manager](https://wiki.bambulab.com/wiki/bambu_farm_manager_wiki_home_new.jpg)
-  
+
 拓竹农场管家](https://wiki.bambulab.com/zh/software#%E6%8B%93%E7%AB%B9%E5%86%9C%E5%9C%BA%E7%AE%A1%E5%AE%B6-1)
 
 [![Bambu Connect](https://wiki.bambulab.com/wiki/bambu_connect_wiki_home_new.jpg)
-  
+
 Bambu Connect](https://wiki.bambulab.com/zh/software/bambu-connect)
 
 [![Cyberbrick](https://wiki.bambulab.com/wiki/cyberbrick-en_wiki_home_new.jpg)
-  
+
 CyberBrick](https://wiki.bambulab.com/zh/cyberbrick)
 
 [![Bambu Scan](https://wiki.bambulab.com/software/software-scan-zh.png)
-  
+
 Bambu Scan](https://wiki.bambulab.com/zh/software/bambu-scan)
 
 ### MakerWorld
 
 MakerWorld 是一个由社区驱动的平台，用户可以在这里分享、发现和下载 3D 模型。对于初学者和有经验的 3D 打印爱好者来说，这是一个非常宝贵的资源。
 
-[![AMS](https://wiki.bambulab.com/makerworld02.jpg)
-  
+[![MakerWorld](https://wiki.bambulab.com/makerworld02.jpg)
+
 MakerWorld](https://makerworld.com.cn)
 
 ### 耗材和配件
 
-[![AMS](https://wiki.bambulab.com/a1-sd/starter_pack_-_a1.jpg)
-  
+[![耗材指南](https://wiki.bambulab.com/a1-sd/starter_pack_-_a1.jpg)
+
 耗材指南](https://wiki.bambulab.com/zh/filament-acc)
 
-[![AMS](https://wiki.bambulab.com/general/widgets/accessories_&_consumables.png)
-  
+[![配件 & 工具](https://wiki.bambulab.com/general/widgets/accessories_&_consumables.png)
+
 配件 & 工具](https://wiki.bambulab.com/zh/filament-acc/acc)
 
 ## 通用
 
 💡 在这里，您可以找到 Bambu Lab Wiki 中最常被查阅的页面。
 
-[![knowledge-sharing-thumbnail_bambu_lab_wiki.jpg](https://wiki.bambulab.com/wiki_know_icon.jpg)
-  
+[![知识分享](https://wiki.bambulab.com/wiki_know_icon.jpg)
+
 知识分享](https://wiki.bambulab.com/zh/knowledge-sharing)
 
-[![unboxing_bambu_lab_wiki.jpg](https://wiki.bambulab.com/wiki_box_icon.jpg)
-  
+[![开箱&装箱指南](https://wiki.bambulab.com/wiki_box_icon.jpg)
+
 开箱&装箱指南](https://wiki.bambulab.com/zh/general/unboxing-guide)
 
-[![faq-thumbnail_bambu_lab_wiki.jpg](https://wiki.bambulab.com/wiki_questions_icon.jpg)
-  
+[![常见问答](https://wiki.bambulab.com/wiki_questions_icon.jpg)
+
 常见问答](https://wiki.bambulab.com/zh/faq)
 
 ## 🆕 更新动态

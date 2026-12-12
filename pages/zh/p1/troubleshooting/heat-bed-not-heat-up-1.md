@@ -4,7 +4,7 @@ title: "P1 系列打印机热床不升温问题排查"
 description: "P1 系列打印机热床加热失败，排查指导"
 tags: []
 created: 2023-02-24T08:32:05.537Z
-updated: 2026-12-07T07:40:05.470Z
+updated: 2026-12-11T07:27:08.390Z
 source: https://wiki.bambulab.com/zh/p1/troubleshooting/heat-bed-not-heat-up-1
 ---
 
@@ -162,21 +162,9 @@ source: https://wiki.bambulab.com/zh/p1/troubleshooting/heat-bed-not-heat-up-1
 | --- | --- |
 |  |  |
 
-#### 步骤 3：移除背板
+#### 步骤 3：移除背板和废料滑梯
 
-- 移除 4 颗粗牙螺丝；
-
-![](https://wiki.bambulab.com/p1/maintenance/rear-panel/remove_4_screws.jpg)
-
-- 移除 7 颗细牙螺丝；
-
-![](https://wiki.bambulab.com/p1/maintenance/rear-panel/lock_7_screws.jpg)
-
-- 取下后面板。
-
-![](https://wiki.bambulab.com/p1/maintenance/protective-cover/excess_chute_removed.jpg)
-
-> P1S 请参考：[更换 P1 系列金属背板](../maintenance/p1s-rear-panel.md)
+参考[更换废料滑梯](../maintenance/excess-chute.md)，拆卸背板以及废料滑梯。
 
 #### 步骤 4：移除走线槽
 

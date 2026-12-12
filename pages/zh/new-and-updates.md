@@ -4,9 +4,53 @@ title: "Wiki 新页面和内容更新"
 description: "本页包含更新日志，显示最近 Wiki 里新发布或有更改的页面。"
 tags: ["更新"]
 created: 2024-05-06T08:21:04.998Z
-updated: 2026-12-04T10:21:25.308Z
+updated: 2026-12-11T10:14:11.882Z
 source: https://wiki.bambulab.com/zh/new-and-updates
 ---
+
+## 2026-W50
+
+### 新页面
+
+| 标题+URL | Wiki 简介 | 分类 |
+| --- | --- | --- |
+| [AMS 3H 通电失败故障排查](ams3h/troubleshooting/power-failure.md) | 介绍 AMS 3H 连接设备后无法通电、无法识别时的排查步骤与可能原因。 | AMS 3H,AMS 2 Pro,AMS 3P,AMS HT,AMS,拓竹H3C,P 系列,X 系列 |
+| [AMS 3H 耗材信息识别异常指南](ams3h/troubleshooting/rfid-failure.md) | 介绍 AMS 3H 无法识别耗材信息时的排查方法，包括槽位指示灯、供电与进料识别检查。 | AMS 3H |
+| [HMS\_0300-1000-0002-0001：X轴共振频率偏低，可能是同步带松了。](h2c/troubleshooting/hmscode/0300_1000_0002_0001.md) | 介绍拓竹H2C出现 X 轴共振频率偏低报错的原因与排查方法，包括皮带维护、张紧和传感器异常处理。 | H2C |
+| [HMS\_0300-1E00-0001-0001: 左挤出机喷嘴温控异常，加热器可能短路。](h2c/troubleshooting/hmscode/0300_1E00_0001_0001.md) | 介绍拓竹H2C 左挤出机喷嘴温控异常、加热器可能短路的告警含义与排查处理方向。 | H2C |
+| [HMS\_0300-0100-0001-0005：热床温控异常，加热模块损坏，请立即断开设备电源并停止使用。参考Wiki更换AC板。](h3c/troubleshooting/hmscode/0300_0100_0001_0005.md) | 介绍 0300-0100-0001-0005 报错的排查与处理方法，包括检查热床加热情况及必要时更换 AC 板。 | 拓竹H3C,P3C |
+| [HMS\_0300-0100-0001-0006：热床温控异常，温度传感器可能短路。](h3c/troubleshooting/hmscode/0300_0100_0001_0006.md) | 介绍 0300-0100-0001-0006 故障的排查与处理方法，涵盖热床温度显示异常时的检查及更换指引。 | 拓竹H3C,P3C |
+| [HMS\_0300-0100-0001-000A：热床温控异常，AC板可能故障。](h3c/troubleshooting/hmscode/0300_0100_0001_000A.md) | 本页说明 0300-0100-0001-000A 故障码的含义，帮助排查热床温控异常及 AC 板故障。 | 拓竹H3C |
+| [HMS\_0300-2900-0001-0001：视觉编码板图案识别异常，可能原因有：图案变形或破损、光源过曝、编码板摆放不对等。](h3c/troubleshooting/hmscode/0300_2900_0001_0001.md) | 介绍拓竹H3C运动精度校准时报错 0300-2900-0001-0001 的原因及排查方法，包括编码板、相机镜头与连接线检查。 | 拓竹H3C |
+| [HMS\_0500-0300-0001-0005：内部服务异常，请重启设备。](h3c/troubleshooting/hmscode/0500_0300_0001_0005.md) | 介绍设备软件异常报错 HMS\_0500-0300-0001-0005 的含义及重启、联系技术支持等排查建议。 | 拓竹H3C |
+| [拓竹农场管家客户端 V3.3.0 & 服务器端 V3.3.0.0 版本说明](software/bambu-farm-release-notes/3-3-0.md) | 介绍拓竹农场管家客户端 V3.3.0 与服务器端 V3.3.0.0 的下载链接、新增拓竹P3C支持及性能与添加流程优化。 | P3C |
+| [HMS\_0500-0600-0002-0034：未连接实况摄像头，请检查硬件及线路连接。](x2d/troubleshooting/hmscode/0500_0600_0002_0034.md) | 介绍 X2D 出现 HMS\_0500-0600-0002-0034 报错时，对实况摄像头硬件及线路连接的排查处理。 | X2D |
+
+### 更新页面
+
+| 标题+URL | 更新简要 | 关键词搜索 | 分类 |
+| --- | --- | --- | --- |
+| [拓竹H3C 热床组件更换指南](h3c/maintenance/replace-heatbed-assembly.md) | 补充专用模型下载链接。 | 热床组件更换 | 拓竹H3C |
+| [拓竹H3C打印头组件更换指南](h3c/maintenance/replace-printtool.md) | 补充报错时检查6-pin插头连接与复位的方法 | 6-pin插头 | 拓竹H3C |
+| [P3C 打印头组件更换指南](p3c/maintenance/replace-printtool.md) | 补充报错时检查 6-pin 插头连接与插到位判断方法 | 6-pin 插头 | P3C,拓竹H3C |
+| [AMS lite](ams-lite.md) | 更新故障排除条目标题，明确适用于 A1 打印机无法检测到 AMS。 | A1 打印机无法检测到 AMS | AMS lite,AMS,A1 |
+| [AMS 3H](ams3h.md) | 补充 AMS 3H 通电失败与耗材信息识别异常排查入口 | AMS 3H | AMS 3H |
+| [E1 Pro 净化器常见问答](e1p/manual/faq.md) | 补充 E1 Pro 搭配 R1 的排烟能力与风管长度说明 | R1排烟能力 | E1 Pro,R1 |
+| [拓竹打印机 LED 指示灯灯语解释](general/indicator-led-explanation.md) | 补充 P3C 多块控制板及接口板正常指示灯状态说明 | P3C | P3C,AMS 3H,AMS,拓竹H3C |
+| [HMS\_2A00-5000-0002-0001：AMS 3H 通信异常，请检查 AMS 的连接线。](h3c/troubleshooting/hmscode/2A00_5000_0002_0001.md) | 更新故障排查流程，补充检查 6-pin 接口板与插头重插步骤。 | 6-pin 接口板 | AMS 3H,AMS,拓竹H3C |
+| [拓竹农场管家软件快速入门](software/bambu-farm-manager.md) | 补充 P3C 支持版本要求，并更新农场管家服务端和客户端下载版本。 | P3C | P3C |
+| [拓竹农场管家版本说明](software/bambu-farm-release-notes.md) | 补充拓竹农场管家客户端/服务器端 V3.3.0 版本说明入口 | V3.3.0 | / |
+| [更换 P2S 电源](p2s/maintenance/replace-power-supply.md) | 补充不同供应商电源模块外观有差异但可相互替代使用的说明 | 电源模块 | P2S |
+| [更换 MC-AP 连接电缆（P1 系列）](p1/maintenance/mc-ap-cable.md) | 补充拆装拖链盖板步骤及所需 H1.5 内六角扳手信息 | 拖链盖板 | P1 系列 |
+| [AMS 3H 部件介绍](ams3/manual/component-introduction.md) | 更新 AMS 3H TPU 进料口说明，补充对应槽位及烘干仓支持边烘边打信息 | AMS 3H | AMS 3H,拓竹H3C |
+| [E1 空气净化器开箱和安装指南](e1/manual/unboxing-installation-guide.md) | 补充 X2D 对 E1 全部功能的固件版本要求。 | X2D | X2D |
+| [PVA 打印指南](filament-acc/filament/pva-printing-guide.md) | 补充 PVA 特性、存储方式及 AMS 2 Pro 自动进料打印说明 | PVA | 耗材 |
+| [支撑耗材指南](filament/support.md) | 补充 PVA 打印指南入口链接。 | PVA | 耗材 |
+| [H2 系列的 TPU 打印准备工作](h2/h2d-tpu-printing-guide.md) | 更新 H2 系列 TPU 的热端、喷嘴、打印板和 AMS 适配说明 | TPU | 耗材 |
+| [拓竹H3C TPU 打印指南](h3c/manual/tpu-printing-guide.md) | 补充1.75 mm TPU退料步骤适用范围 | TPU退料 | 耗材 |
+| [HMS\_0300-0200-0001-0002：1 号喷嘴温控异常，加热器可能开路。](h3c/troubleshooting/hmscode/0300_0200_0001_0002.md) | 补充6-pin线缆未插到位原因及重新插拔检查步骤。 | 6-pin线缆 | 拓竹H3C |
+| [HMS\_0300-0200-0001-0005：1 号喷嘴温控异常，可能为加热模块损坏。请立即断开设备电源并停止使用，联系售后获取排故指引。](h3c/troubleshooting/hmscode/0300_0200_0001_0005.md) | 补充 6-pin 线缆未插紧的排查方法与判断标准。 | 6-pin线缆 | 拓竹H3C |
+| [HMS\_0300-0200-0001-000B：1 号工具通信断联，请检查工具与打印头控制板之间的连接线是否松动，并重新插紧。](h3c/troubleshooting/hmscode/0300_0200_0001_000B.md) | 补充 6-pin 线缆插紧检查方法、判断标准及操作示意。 | 6-pin 插头 | 拓竹H3C |
 
 ## 2026-W49
 

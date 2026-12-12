@@ -4,7 +4,7 @@ title: "AMS 3H 部件介绍"
 description: "本文介绍了 AMS 3H 的主要部件及功能。"
 tags: []
 created: 2026-11-03T13:23:44.371Z
-updated: 2026-12-07T07:53:53.665Z
+updated: 2026-12-11T02:16:20.535Z
 source: https://wiki.bambulab.com/zh/ams3/manual/component-introduction
 ---
 
@@ -123,6 +123,6 @@ AMS 3H 出厂配备**变色硅胶干燥剂**，可放置在撑杆旁及烘干仓
 
 ## 耗材直通口
 
-AMS 3H 设有 7 个专用的 TPU 进料口，无需通过料管即可直接将 TPU 耗材输送至工具头进行打印，从而降低打印阻力。关于 TPU 打印的具体步骤请参考：[TPU 打印指南](../../h3c/manual/tpu-printing-guide.md)。
+AMS 3H 共有 7 个耗材直通口，即 TPU 耗材进料口，分别为 1、3、5、6、7、8、9 号槽，其中 6 号和 8 号槽位于烘干仓内，支持边烘边打。耗材直通口无需通过料管即可直接将 TPU 耗材输送至工具头进行打印，从而降低打印阻力。关于 TPU 打印的具体步骤请参考：[TPU 打印指南](../../h3c/manual/tpu-printing-guide.md)。
 
 ![019.png](https://public-cdn.bblmw.com/wiki/new/ams3/manual/component-introduction/zh/019.png)

@@ -4,7 +4,7 @@ title: "拓竹农场管家软件快速入门"
 description: "本文介绍了拓竹农场管家软件。"
 tags: []
 created: 2024-10-24T10:07:33.966Z
-updated: 2026-12-07T07:42:42.620Z
+updated: 2026-12-11T01:47:50.030Z
 source: https://wiki.bambulab.com/zh/software/bambu-farm-manager
 ---
 
@@ -42,13 +42,14 @@ source: https://wiki.bambulab.com/zh/software/bambu-farm-manager
 - A2L：自 01.00.03.00 起支持
 - H2C：自 01.02.00.00 起支持
 - 拓竹H3C：V01.00.00.00 及以上
+- P3C：V01.00.00.00 及以上
 
 ## 下载最新版本
 
 | 软件组件 | 最新版本 | 下载链接 |
 | --- | --- | --- |
-| **农场管家服务器** | 03.02.00.00 | [点击下载](https://public-cdn.bblmw.cn/upgrade/farm-manager/Bambu_Farm_Manager_Server_win-v03.02.00.00-20261106180019.exe) |
-| **农场管家客户端** | 03.02.00 | [点击下载](https://public-cdn.bblmw.cn/upgrade/farm-manager/bambu-farm-manager-client-v3.2.0-660453f4-win32-x64.exe) |
+| **农场管家服务器** | 03.03.00.00 | [点击下载](https://public-cdn.bblmw.cn/upgrade/farm-manager/Bambu_Farm_Manager_Server_win-v03.03.00.00-20261201143233.exe) |
+| **农场管家客户端** | 03.03.00 | [点击下载](https://public-cdn.bblmw.cn/upgrade/farm-manager/bambu-farm-manager-client-v3.3.0-x64.exe) |
 
 [查看历史版本与发布说明](bambu-farm-release-notes.md)
 

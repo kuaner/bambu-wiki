@@ -4,7 +4,7 @@ title: "P3C TPU 打印指南"
 description: "本文介绍了如何使用 P3C 打印 TPU 耗材。"
 tags: []
 created: 2026-11-24T14:02:15.540Z
-updated: 2026-12-07T07:56:09.006Z
+updated: 2026-12-11T08:58:48.178Z
 source: https://wiki.bambulab.com/zh/p3c/manual/tpu-printing-guide
 ---
 
@@ -54,7 +54,11 @@ TPU 具有较强的吸湿性，在自然环境中容易吸收水分。若含有�
 
 ![p3c_tpu_____-image-12.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/tpu-printing-guide/zh/p3c_tpu_____-image-12.png)
 
-> **注意**：若料盘因烘干膨胀等原因导致宽度超出 AMS 的兼容范围、无法正常放入，建议将耗材放进米桶中，并放置干燥剂。
+若料盘因烘干膨胀等原因导致宽度超出 AMS 的兼容范围、无法正常放入，建议改用外挂方式进料。使用外挂方式进料时，耗材需穿过 AMS 支架和卡扣，具体操作请参考下图；此时建议使用靠近左/右侧板的 1 或 7 号打印头进行打印。如需长时间打印，建议使用米桶等密封箱，防止耗材打印中途受潮。
+
+|  |  |
+| --- | --- |
+|  |  |
 
 ### 检查热端硬料残留
 

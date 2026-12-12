@@ -4,7 +4,7 @@ title: "拓竹打印机 LED 指示灯灯语解释"
 description: ""
 tags: []
 created: 2024-06-12T03:28:02.473Z
-updated: 2026-12-07T09:06:18.213Z
+updated: 2026-12-11T06:27:05.280Z
 source: https://wiki.bambulab.com/zh/general/indicator-led-explanation
 ---
 
@@ -15,6 +15,47 @@ source: https://wiki.bambulab.com/zh/general/indicator-led-explanation
 总之，指示灯的状态可以反映主要硬件模块的供电情况，但并不能完全代表打印机的整体工作状态。用户需要综合考虑各种因素才能判断打印机的实际工作状态。
 
 本指南中的部分视频在手机端的浏览器上可能无法正常加载,建议您改用电脑端浏览器观看。
+
+## P3C
+
+### 正常状态：AP 板指示灯
+
+关机后移除左侧视窗。  
+![图](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/image_19.png)
+
+开机观察指示灯状态。3 个常亮，1 个高亮度闪烁，1 个低亮度闪烁  
+![图](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/mvi_7999.gif)
+
+### 正常状态：MC 板指示灯
+
+关机后参考[背板更换教程](../p3c/maintenance/replace-back-panel.md)，[废料滑梯更换教程](../p3c/maintenance/replace-purge-chute.md)，拆除背板和废料滑梯，在废料滑梯左侧可开机观察 MC 板。2 个闪烁，1 个常亮。
+
+![](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/mvi_7998.gif)
+
+### 正常状态：TH 板指示灯
+
+关机状态下参考[工具头外壳更换指南](../h3c/maintenance/replace-toolhead-front-cover.md)拆卸工具头外壳。
+
+完成后通电开机，从工具头背后可观察 TH 板指示灯（正常状态下两个常亮，一个闪烁）。  
+![图](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/mvi_8018.gif)
+
+工具头顶部可观察接口板指示灯（正常状态下两颗都常亮）。  
+![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/h3c-circuit-troubleshooting-guide/zh/02_h3c_______-________-15.png)
+
+### 正常状态：打印头控制板
+
+请参考WIKI: [AMS 3H 舱体拆装指南](../h3c/maintenance/replace-chamber.md)，完成将 AMS 舱体从AMS 支架上移除和安装的操作。
+
+开机观察指示灯状态。  
+![图](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/mvi_8002_1.gif)
+
+### 正常状态：热端挂架控制板
+
+用H2.0六角扳手拆掉打印机右侧的四颗螺丝，取下侧窗。  
+![图](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/image_18.png)
+
+开机后观察指示灯。2 个白灯常亮，1 个绿灯低亮度常亮,1 个白灯闪烁。  
+![图](https://public-cdn.bblmw.com/wiki/new/p3c/troubleshooting/p3c-circuit-troubleshooting-guide/zh/mvi_8004.gif)
 
 ## 拓竹H3C
 
