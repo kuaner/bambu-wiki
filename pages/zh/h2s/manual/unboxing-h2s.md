@@ -4,7 +4,7 @@ title: "H2S 单机版开箱指南"
 description: ""
 tags: ["h2s"]
 created: 2025-09-28T08:20:07.656Z
-updated: 2026-12-08T11:48:51.853Z
+updated: 2026-12-08T11:48:52.955Z
 source: https://wiki.bambulab.com/zh/h2s/manual/unboxing-h2s
 ---
 

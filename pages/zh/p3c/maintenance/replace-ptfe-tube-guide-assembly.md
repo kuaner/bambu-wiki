@@ -4,7 +4,7 @@ title: "P3C 料管导向组件更换指南"
 description: "本文介绍了如何更换 P3C 料管导向组件"
 tags: []
 created: 2026-11-24T14:06:31.120Z
-updated: 2026-12-07T07:56:20.652Z
+updated: 2026-12-12T10:19:09.869Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-ptfe-tube-guide-assembly
 ---
 
@@ -37,6 +37,8 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-ptfe-tube-guide-ass
 ## 拆装提示
 
 > 本指南是在已移除 AMS 3P 舱体的情况操作的，请参考WIKI: [AMS 3P 舱体拆装指南](replace-chamber.md) ，完成将 AMS 舱体从AMS 支架上移除和安装的操作。
+>
+> 料管导向组件气动接头颜色存在差异，拆装步骤一致。
 
 ## 移除料管导向组件
 
