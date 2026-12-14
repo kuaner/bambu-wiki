@@ -4,7 +4,7 @@ title: "AMS 3P"
 description: ""
 tags: []
 created: 2026-11-24T14:11:27.032Z
-updated: 2026-12-10T07:33:43.797Z
+updated: 2026-12-10T07:33:44.892Z
 source: https://wiki.bambulab.com/zh/ams3p
 ---
 

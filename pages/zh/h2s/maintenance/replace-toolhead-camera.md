@@ -4,7 +4,7 @@ title: "更换 H2S 工具头摄像头"
 description: ""
 tags: ["h2s"]
 created: 2025-08-26T02:41:07.662Z
-updated: 2026-12-08T11:47:59.980Z
+updated: 2026-12-08T11:48:01.066Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-toolhead-camera
 ---
 

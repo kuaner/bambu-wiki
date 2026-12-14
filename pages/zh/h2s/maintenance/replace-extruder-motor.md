@@ -4,7 +4,7 @@ title: "更换 H2S 挤出电机"
 description: ""
 tags: []
 created: 2025-08-26T06:10:47.034Z
-updated: 2026-12-08T11:47:29.275Z
+updated: 2026-12-08T11:47:30.320Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-extruder-motor
 ---
 

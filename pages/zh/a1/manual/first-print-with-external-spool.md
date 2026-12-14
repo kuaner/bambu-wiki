@@ -4,7 +4,7 @@ title: "A1 初次打印指南（使用外挂料盘）"
 description: "本文介绍了如何在 A1 系列打印机上使用外挂料盘开启首次打印"
 tags: ["a1"]
 created: 2023-12-18T02:48:47.191Z
-updated: 2026-12-08T12:45:27.702Z
+updated: 2026-12-08T12:45:28.806Z
 source: https://wiki.bambulab.com/zh/a1/manual/first-print-with-external-spool
 ---
 

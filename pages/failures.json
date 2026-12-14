@@ -55,5 +55,6 @@
   "zh/cyberbrick/components/input-modules/staging": "HTTP 403",
   "zh/p3c/maintenance/ams_3h": "HTTP 404",
   "zh/e1p/maintenance/replace-air-filter": "HTTP 404",
-  "zh/r1/maintenance/replace-y-axis-motor](../../maintenance/replace-x-axis-motor.md": "HTTP 404"
+  "zh/r1/maintenance/replace-y-axis-motor](../../maintenance/replace-x-axis-motor.md": "HTTP 404",
+  "zh/filament-acc/acc/terminal-insulating-sleeve-change": "HTTP 403"
 }

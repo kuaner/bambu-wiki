@@ -4,7 +4,7 @@ title: "AMS lite"
 description: ""
 tags: []
 created: 2023-09-20T14:33:49.060Z
-updated: 2026-12-10T04:17:45.192Z
+updated: 2026-12-10T04:17:46.204Z
 source: https://wiki.bambulab.com/zh/ams-lite
 ---
 

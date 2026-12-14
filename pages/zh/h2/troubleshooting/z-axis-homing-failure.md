@@ -4,7 +4,7 @@ title: "0300-4000：H2S/H2D/H2D Pro/H2C"
 description: ""
 tags: []
 created: 2025-12-23T07:45:16.715Z
-updated: 2026-12-08T11:45:55.035Z
+updated: 2026-12-08T11:45:56.087Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/z-axis-homing-failure
 ---
 

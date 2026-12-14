@@ -4,7 +4,7 @@ title: "H2S 首层打印优化指南"
 description: "本文将为您详尽介绍如何优化 H2S 首层打印质量的实用方法。"
 tags: []
 created: 2025-08-26T02:19:50.422Z
-updated: 2026-12-08T11:48:58.919Z
+updated: 2026-12-08T11:49:00.020Z
 source: https://wiki.bambulab.com/zh/h2s/troubleshooting/first-layer-printing-optimization-guide
 ---
 

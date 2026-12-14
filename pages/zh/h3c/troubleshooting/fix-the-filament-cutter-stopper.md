@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 切料顶杆跳齿修复教程"
 description: "切料顶杆出现异常时，会导致设备的 XY 轴移动出现阻碍，本文将介绍如何复原切料顶杆。"
 tags: []
 created: 2026-11-03T12:08:55.849Z
-updated: 2026-12-11T09:31:20.579Z
+updated: 2026-12-11T09:31:21.673Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/fix-the-filament-cutter-stopper
 ---
 

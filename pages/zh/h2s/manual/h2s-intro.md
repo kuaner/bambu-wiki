@@ -4,7 +4,7 @@ title: "H2S 主要部件介绍"
 description: "本文将详细为您介绍 H2S 打印机的部件功能原理。"
 tags: []
 created: 2025-08-26T06:22:53.898Z
-updated: 2026-12-08T11:48:22.435Z
+updated: 2026-12-08T11:48:23.488Z
 source: https://wiki.bambulab.com/zh/h2s/manual/h2s-intro
 ---
 

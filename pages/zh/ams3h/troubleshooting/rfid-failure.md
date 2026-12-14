@@ -4,7 +4,7 @@ title: "AMS 3H 耗材信息识别异常指南"
 description: "本文将介绍当 AMS 3H 无法识别耗材信息时的故障排查方法。"
 tags: []
 created: 2026-12-09T03:49:12.435Z
-updated: 2026-12-09T03:55:39.713Z
+updated: 2026-12-09T03:55:40.786Z
 source: https://wiki.bambulab.com/zh/ams3h/troubleshooting/rfid-failure
 ---
 

@@ -4,7 +4,7 @@ title: "更换 H2 系列 Z 轴丝杆"
 description: ""
 tags: []
 created: 2025-09-19T02:29:09.752Z
-updated: 2026-12-08T11:45:59.581Z
+updated: 2026-12-08T11:46:00.658Z
 source: https://wiki.bambulab.com/zh/h2/replace-z-axis
 ---
 

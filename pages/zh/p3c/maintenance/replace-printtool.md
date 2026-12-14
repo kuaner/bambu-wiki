@@ -4,7 +4,7 @@ title: "P3C 打印头组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:20.420Z
-updated: 2026-12-10T11:21:44.995Z
+updated: 2026-12-14T01:46:27.145Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 ---
 
@@ -33,6 +33,8 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 > - 拆装过程中请避免暴力操作，防止造成零部件或连接结构的二次损伤。
 > - 拆除部件前，请妥善保管拆除的固定螺丝，以免丢失。
 > - 在您对打印机进行维护或故障排查时，请先确认热端和热床的温度，避免在高温状态下操作，如果必须在高温状态下操作，请佩戴好隔热手套，以确保安全有效地执行维护工作。
+
+## 视频指南
 
 ## 移除打印头组件
 

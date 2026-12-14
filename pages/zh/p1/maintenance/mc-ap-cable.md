@@ -4,7 +4,7 @@ title: "更换 MC-AP 连接电缆（P1 系列）"
 description: "拆装 P1 系列打印机 MC-AP 连接电缆的操作步骤"
 tags: ["p1", "mc-ap 连接电缆"]
 created: 2022-12-14T10:35:17.331Z
-updated: 2026-12-09T02:03:38.297Z
+updated: 2026-12-09T02:03:39.381Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/mc-ap-cable
 ---
 

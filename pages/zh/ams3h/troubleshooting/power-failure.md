@@ -4,7 +4,7 @@ title: "AMS 3H 通电失败故障排查"
 description: "将 AMS 3H 连接到设备上时，若 AMS 3H 指示灯、选料组件均无法工作，则可能是通电失败。"
 tags: []
 created: 2026-12-08T07:27:13.747Z
-updated: 2026-12-09T02:30:31.334Z
+updated: 2026-12-09T02:30:32.448Z
 source: https://wiki.bambulab.com/zh/ams3h/troubleshooting/power-failure
 ---
 

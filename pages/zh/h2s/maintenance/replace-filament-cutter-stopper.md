@@ -4,7 +4,7 @@ title: "更换 H2S 切刀顶块组件"
 description: "本文介绍了如何更换 H2S 切刀顶块组件"
 tags: []
 created: 2025-08-26T06:44:29.571Z
-updated: 2026-12-08T11:47:07.170Z
+updated: 2026-12-08T11:47:08.243Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-cutter-stopper
 ---
 

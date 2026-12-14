@@ -4,7 +4,7 @@ title: "更换 H2S 吐料组件"
 description: ""
 tags: []
 created: 2025-08-26T06:23:12.258Z
-updated: 2026-12-08T11:47:58.184Z
+updated: 2026-12-08T11:47:59.297Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-purge-wiper
 ---
 

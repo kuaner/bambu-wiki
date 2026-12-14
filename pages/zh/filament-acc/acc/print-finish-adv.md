@@ -4,7 +4,7 @@ title: "打印结束后的工作（取下模型、清洁打印板、外观处理
 description: "本文介绍了 3D 打印完成后的全套收尾与后处理操作。"
 tags: []
 created: 2023-09-08T02:59:40.384Z
-updated: 2026-12-11T09:08:52.785Z
+updated: 2026-12-11T09:08:53.852Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 ---
 

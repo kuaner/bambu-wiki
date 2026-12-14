@@ -4,7 +4,7 @@ title: "A2L"
 description: ""
 tags: []
 created: 2026-06-01T11:24:26.177Z
-updated: 2026-12-10T06:05:34.112Z
+updated: 2026-12-10T06:05:35.173Z
 source: https://wiki.bambulab.com/zh/a2l
 ---
 

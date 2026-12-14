@@ -4,7 +4,7 @@ title: "更换 H2S 挤出机组件"
 description: ""
 tags: []
 created: 2025-08-26T06:10:34.480Z
-updated: 2026-12-08T11:47:25.144Z
+updated: 2026-12-08T11:47:26.183Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-extruder-unit
 ---
 

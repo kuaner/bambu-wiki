@@ -4,7 +4,7 @@ title: "A2L 更换热床组件"
 description: "本文介绍了如何更换 A2L 热床组件"
 tags: []
 created: 2026-06-01T13:15:06.763Z
-updated: 2026-12-07T07:51:15.469Z
+updated: 2026-12-14T09:51:01.042Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-heatbed-unit
 ---
 
@@ -61,7 +61,10 @@ A2L 热床
 ![rc001.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc001.webp)
 
 参照图示先拔出插头保护套，使用螺丝刀等尖锐工具将插头弹片向后解锁后拔出插头。  
-![rc003.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc003.webp)![ac002.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/ac002.jpg)
+![rc003.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc003.webp)  
+![ac002.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/ac002.jpg)
+
+> **ℹ️ 提示**：插簧绝缘保护套已由透明/蓝色变更为白色，部分型号的插拔方式随之调整。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。
 
 参照图示向上抬起热床线缆卡扣解锁，将热床线缆从底座拉出。  
 ![rc004.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc004.jpg)![rc006.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc006.webp)

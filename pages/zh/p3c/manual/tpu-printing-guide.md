@@ -4,7 +4,7 @@ title: "P3C TPU 打印指南"
 description: "本文介绍了如何使用 P3C 打印 TPU 耗材。"
 tags: []
 created: 2026-11-24T14:02:15.540Z
-updated: 2026-12-11T08:58:48.178Z
+updated: 2026-12-14T01:43:36.822Z
 source: https://wiki.bambulab.com/zh/p3c/manual/tpu-printing-guide
 ---
 
@@ -76,6 +76,8 @@ TPU 具有较强的吸湿性，在自然环境中容易吸收水分。若含有�
 | p3c_tpu_____-screenshot_20260918_174439.png |
 
 > **注意：2.85 mm 热端**不支持上述程序自动冷拔功能，如果遇到堵塞场景，建议使用通针处理，通针清理方法请参考：[冷拔指南](../../h3c/troubleshooting/unclogging.md)。
+
+## 视频指南
 
 ## 进料步骤
 

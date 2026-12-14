@@ -4,7 +4,7 @@ title: "支撑耗材指南"
 description: ""
 tags: ["耗材"]
 created: 2025-10-10T01:49:27.982Z
-updated: 2026-12-10T02:12:44.091Z
+updated: 2026-12-14T01:37:16.357Z
 source: https://wiki.bambulab.com/zh/filament/support
 ---
 
@@ -154,7 +154,9 @@ PVA 支撑耗材需要主体与界面一致，且支撑种类需要切换成普�
 
 使用 PVA 耗材作为支撑主体时，**应尽量避免切片时使用树状支撑（局部过于瘦高、单薄），** 以免打印过程中树状支撑倒塌。为了获得较好的效果，推荐按照以下切片设置，使用普通支撑进行打印。更详细的 PVA 参数设置可以参考 [PVA 打印指南](../filament-acc/filament/pva-printing-guide.md)。
 
-![image-35.png](https://wiki.bambulab.com/filament-acc/support/image-35.png)
+| **1. 速度设置** | **2. 支撑设置** |
+| --- | --- |
+|  | 55-3.jpg |
 
 ## 4. 打印完成模型后处理及耗材保存
 

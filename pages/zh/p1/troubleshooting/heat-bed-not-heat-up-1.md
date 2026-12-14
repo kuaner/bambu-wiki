@@ -4,7 +4,7 @@ title: "P1 系列打印机热床不升温问题排查"
 description: "P1 系列打印机热床加热失败，排查指导"
 tags: []
 created: 2023-02-24T08:32:05.537Z
-updated: 2026-12-11T07:27:08.390Z
+updated: 2026-12-11T07:27:09.493Z
 source: https://wiki.bambulab.com/zh/p1/troubleshooting/heat-bed-not-heat-up-1
 ---
 

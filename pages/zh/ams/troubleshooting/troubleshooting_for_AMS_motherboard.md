@@ -4,7 +4,7 @@ title: "AMS 系列电阻测量与故障判断方法"
 description: "适用于 AMS 系列的电阻检测指南"
 tags: []
 created: 2025-07-28T12:37:14.987Z
-updated: 2026-12-08T12:46:06.945Z
+updated: 2026-12-08T12:46:08.017Z
 source: https://wiki.bambulab.com/zh/ams/troubleshooting/troubleshooting_for_AMS_motherboard
 ---
 

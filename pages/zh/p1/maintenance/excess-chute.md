@@ -4,7 +4,7 @@ title: "废料滑梯"
 description: "拆装打印机废料滑梯的操作步骤"
 tags: []
 created: 2022-12-06T08:16:46.950Z
-updated: 2026-12-11T07:32:44.934Z
+updated: 2026-12-11T07:32:46.002Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/excess-chute
 ---
 

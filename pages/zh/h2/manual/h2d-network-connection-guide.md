@@ -4,7 +4,7 @@ title: "H系列/ X 系列/ P3C/ P2S 打印机网络连接指南"
 description: ""
 tags: []
 created: 2025-06-18T07:56:09.512Z
-updated: 2026-12-08T09:27:11.665Z
+updated: 2026-12-08T09:27:12.708Z
 source: https://wiki.bambulab.com/zh/h2/manual/h2d-network-connection-guide
 ---
 

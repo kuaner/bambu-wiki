@@ -4,7 +4,7 @@ title: "H2S 喷嘴冷拔维护清理"
 description: "本文介绍如何对 H2S 进行冷拔维护清理"
 tags: ["h2s"]
 created: 2025-08-26T06:22:33.304Z
-updated: 2026-12-08T11:46:05.201Z
+updated: 2026-12-08T11:46:06.275Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/nozzle-cold-pull-maintenance-and-cleaning
 ---
 

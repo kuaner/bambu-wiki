@@ -4,7 +4,7 @@ title: "更换 H2S 热床组件"
 description: "本文介绍了如何更换 H2S 热床组件"
 tags: []
 created: 2025-08-26T06:44:37.159Z
-updated: 2026-12-08T11:47:18.173Z
+updated: 2026-12-08T11:47:19.224Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-heatbed-unit
 ---
 

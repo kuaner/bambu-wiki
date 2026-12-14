@@ -4,7 +4,7 @@ title: "更换 H2S 切刀刀柄"
 description: "本文将详细为您介绍 H2D 切刀刀柄的更换步骤以及注意事项。"
 tags: []
 created: 2025-08-26T04:21:01.734Z
-updated: 2026-12-08T11:46:56.348Z
+updated: 2026-12-08T11:46:57.424Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cutter-lever
 ---
 

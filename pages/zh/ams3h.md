@@ -4,7 +4,7 @@ title: "AMS 3H"
 description: ""
 tags: []
 created: 2026-11-02T06:51:38.960Z
-updated: 2026-12-09T03:53:29.910Z
+updated: 2026-12-09T03:53:31.012Z
 source: https://wiki.bambulab.com/zh/ams3h
 ---
 

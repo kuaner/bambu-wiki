@@ -4,7 +4,7 @@ title: "R1 固件发布记录"
 description: "本指南提供 R1 所有固件发布记录"
 tags: []
 created: 2026-09-22T13:09:43.194Z
-updated: 2026-12-11T09:44:22.394Z
+updated: 2026-12-11T09:44:23.463Z
 source: https://wiki.bambulab.com/zh/r1/manual/r1-firmware-release-history
 ---
 

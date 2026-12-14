@@ -4,7 +4,7 @@ title: "R1 运动精度校准"
 description: "本文介绍了 R1 运动精度校准"
 tags: []
 created: 2026-09-22T12:52:56.699Z
-updated: 2026-12-11T11:19:49.495Z
+updated: 2026-12-11T11:19:50.575Z
 source: https://wiki.bambulab.com/zh/r1/manual/motion-accuracy-calibration
 ---
 

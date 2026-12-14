@@ -4,7 +4,7 @@ title: "光路校准传感器使用指南"
 description: ""
 tags: []
 created: 2026-09-22T13:10:51.007Z
-updated: 2026-12-10T03:44:46.735Z
+updated: 2026-12-10T03:44:47.801Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-laser-alignment-sensor
 ---
 

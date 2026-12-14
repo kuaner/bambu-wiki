@@ -4,7 +4,7 @@ title: "更换 P2S 电源"
 description: "本篇介绍了如何更换 P2S 电源"
 tags: []
 created: 2025-10-14T12:54:57.053Z
-updated: 2026-12-09T03:52:19.527Z
+updated: 2026-12-09T03:52:20.608Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-supply
 ---
 

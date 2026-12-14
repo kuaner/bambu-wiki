@@ -4,7 +4,7 @@ title: "更换 H2S 上盖组件"
 description: "本文介绍了如何更换 H2S 上盖组件"
 tags: []
 created: 2025-08-26T06:44:56.846Z
-updated: 2026-12-08T11:46:59.932Z
+updated: 2026-12-08T11:47:01.026Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-enclosure-top-frame
 ---
 

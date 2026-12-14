@@ -4,7 +4,7 @@ title: "H2S 喷嘴/热端堵塞清理指南"
 description: "本文介绍当 H2S 热端堵塞时如何清理"
 tags: ["h2s", "热端堵塞"]
 created: 2025-08-26T02:19:58.844Z
-updated: 2026-12-08T11:50:57.990Z
+updated: 2026-12-08T11:50:59.109Z
 source: https://wiki.bambulab.com/zh/h2s/troubleshooting/nozzle-clog
 ---
 

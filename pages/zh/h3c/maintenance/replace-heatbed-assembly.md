@@ -4,7 +4,7 @@ title: "拓竹H3C 热床组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:41:54.616Z
-updated: 2026-12-11T06:22:42.286Z
+updated: 2026-12-11T06:22:43.367Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-heatbed-assembly
 ---
 

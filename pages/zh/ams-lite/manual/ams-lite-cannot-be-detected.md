@@ -4,7 +4,7 @@ title: "A 系列打印机无法检测到 AMS"
 description: ""
 tags: []
 created: 2024-01-10T13:07:05.602Z
-updated: 2026-12-10T06:04:39.401Z
+updated: 2026-12-10T06:04:40.492Z
 source: https://wiki.bambulab.com/zh/ams-lite/manual/ams-lite-cannot-be-detected
 ---
 

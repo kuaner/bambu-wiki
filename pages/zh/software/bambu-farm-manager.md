@@ -4,7 +4,7 @@ title: "拓竹农场管家软件快速入门"
 description: "本文介绍了拓竹农场管家软件。"
 tags: []
 created: 2024-10-24T10:07:33.966Z
-updated: 2026-12-11T01:47:50.030Z
+updated: 2026-12-11T01:47:51.157Z
 source: https://wiki.bambulab.com/zh/software/bambu-farm-manager
 ---
 

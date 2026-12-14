@@ -4,7 +4,7 @@ title: "更换 H2S 铁氟龙料管"
 description: "本文介绍如何更换 H2S 的铁氟龙料管。"
 tags: []
 created: 2025-09-17T09:57:00.659Z
-updated: 2026-12-08T11:47:58.776Z
+updated: 2026-12-08T11:47:59.800Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-ptfe-tube-on-h2s-printer
 ---
 

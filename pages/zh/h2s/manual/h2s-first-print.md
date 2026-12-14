@@ -4,7 +4,7 @@ title: "H2S 首次打印指南"
 description: "本文将详细为您介绍使用 H2S 进行首次打印的流程和注意事项。"
 tags: []
 created: 2025-08-26T06:17:01.623Z
-updated: 2026-12-08T11:48:21.166Z
+updated: 2026-12-08T11:48:22.224Z
 source: https://wiki.bambulab.com/zh/h2s/manual/h2s-first-print
 ---
 

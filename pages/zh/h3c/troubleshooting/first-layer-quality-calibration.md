@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 首层打印质量改善"
 description: ""
 tags: []
 created: 2026-11-03T12:19:39.862Z
-updated: 2026-12-09T01:58:29.615Z
+updated: 2026-12-09T01:58:30.678Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-calibration
 ---
 

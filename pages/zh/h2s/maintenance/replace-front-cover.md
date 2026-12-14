@@ -4,7 +4,7 @@ title: "更换 H2S 前面盖"
 description: "本文介绍了如何更换 H2S 前面盖"
 tags: []
 created: 2025-08-26T06:44:43.745Z
-updated: 2026-12-08T11:47:37.195Z
+updated: 2026-12-08T11:47:38.277Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-front-cover
 ---
 

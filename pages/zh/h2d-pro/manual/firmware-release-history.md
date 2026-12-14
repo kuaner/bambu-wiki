@@ -4,7 +4,7 @@ title: "H2D Pro 固件发布记录"
 description: "本指南提供 H2D Pro 所有固件发布记录。"
 tags: []
 created: 2025-08-11T12:10:13.071Z
-updated: 2026-12-09T01:52:56.924Z
+updated: 2026-12-09T01:52:58.009Z
 source: https://wiki.bambulab.com/zh/h2d-pro/manual/firmware-release-history
 ---
 

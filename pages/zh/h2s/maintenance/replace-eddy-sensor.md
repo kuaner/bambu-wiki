@@ -4,7 +4,7 @@ title: "更换 H2S 涡流线圈"
 description: ""
 tags: []
 created: 2025-08-26T06:15:59.569Z
-updated: 2026-12-08T11:46:55.990Z
+updated: 2026-12-08T11:46:57.110Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-eddy-sensor
 ---
 

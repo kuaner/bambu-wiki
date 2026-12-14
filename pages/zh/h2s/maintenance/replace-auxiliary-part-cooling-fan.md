@@ -4,7 +4,7 @@ title: "更换 H2S 辅助部件冷却风扇"
 description: "本文介绍了如何更换 H2S 辅助部件冷却风扇"
 tags: []
 created: 2025-09-18T02:13:29.902Z
-updated: 2026-12-08T11:46:10.582Z
+updated: 2026-12-08T11:46:11.648Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-auxiliary-part-cooling-fan
 ---
 

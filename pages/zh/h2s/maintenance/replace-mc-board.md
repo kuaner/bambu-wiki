@@ -4,7 +4,7 @@ title: "更换 H2S MC 板"
 description: "本文介绍了如何更换 H2S MC 板"
 tags: []
 created: 2025-08-26T06:23:04.420Z
-updated: 2026-12-08T11:47:30.303Z
+updated: 2026-12-08T11:47:31.356Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-mc-board
 ---
 

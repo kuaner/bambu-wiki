@@ -4,7 +4,7 @@ title: "0300800B：切刀卡住，请确保切刀刀柄已弹出。"
 description: "0300800B"
 tags: ["a1"]
 created: 2025-11-18T06:31:50.302Z
-updated: 2026-12-08T12:46:02.534Z
+updated: 2026-12-08T12:46:03.603Z
 source: https://wiki.bambulab.com/zh/hmscode/0300800B-cutter-is-stuck
 ---
 

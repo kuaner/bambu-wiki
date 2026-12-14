@@ -4,7 +4,7 @@ title: "拓竹H3C TPU 打印指南"
 description: "本文介绍了如何使用拓竹H3C 打印 TPU 耗材。"
 tags: []
 created: 2026-11-03T13:19:28.813Z
-updated: 2026-12-10T07:27:13.957Z
+updated: 2026-12-10T07:27:15.073Z
 source: https://wiki.bambulab.com/zh/h3c/manual/tpu-printing-guide
 ---
 

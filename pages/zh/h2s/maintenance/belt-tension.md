@@ -4,7 +4,7 @@ title: "H2S 皮带张紧"
 description: ""
 tags: []
 created: 2025-08-26T06:22:53.520Z
-updated: 2026-12-08T11:45:57.491Z
+updated: 2026-12-08T11:45:58.496Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/belt-tension
 ---
 

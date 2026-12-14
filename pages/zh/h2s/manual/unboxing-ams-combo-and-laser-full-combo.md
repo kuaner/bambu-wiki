@@ -4,7 +4,7 @@ title: "开箱 H2S AMS 套装 和 H2S 激光全能套装"
 description: ""
 tags: []
 created: 2025-08-26T06:12:33.936Z
-updated: 2026-12-08T11:48:54.237Z
+updated: 2026-12-08T11:48:55.380Z
 source: https://wiki.bambulab.com/zh/h2s/manual/unboxing-ams-combo-and-laser-full-combo
 ---
 

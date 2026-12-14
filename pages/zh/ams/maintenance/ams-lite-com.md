@@ -4,7 +4,7 @@ title: "AMS lite 组装和拆解指引"
 description: "提供整机组装和拆解的相关指引和注意事项。"
 tags: ["ams lite", "回转轴", "支架"]
 created: 2023-08-23T02:24:28.545Z
-updated: 2026-12-08T12:44:42.925Z
+updated: 2026-12-08T12:44:44.005Z
 source: https://wiki.bambulab.com/zh/ams/maintenance/ams-lite-com
 ---
 

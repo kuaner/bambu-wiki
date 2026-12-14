@@ -4,7 +4,7 @@ title: "E1 Pro 净化器常见问答"
 description: ""
 tags: []
 created: 2026-11-11T07:07:42.715Z
-updated: 2026-12-11T03:59:49.839Z
+updated: 2026-12-11T03:59:50.906Z
 source: https://wiki.bambulab.com/zh/e1p/manual/faq
 ---
 

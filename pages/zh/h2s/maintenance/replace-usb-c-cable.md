@@ -4,7 +4,7 @@ title: "更换 H2S USB-C线缆"
 description: "本文将详细为您介绍更换 H2S 工具头 USB-C 线缆的步骤以及注意事项。"
 tags: []
 created: 2025-08-26T06:16:14.417Z
-updated: 2026-12-08T11:47:56.920Z
+updated: 2026-12-08T11:47:57.980Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-usb-c-cable
 ---
 

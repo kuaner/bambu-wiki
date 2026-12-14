@@ -4,7 +4,7 @@ title: "H2系列空调系统"
 description: ""
 tags: []
 created: 2025-04-03T10:38:50.836Z
-updated: 2026-12-08T11:45:19.000Z
+updated: 2026-12-08T11:45:20.098Z
 source: https://wiki.bambulab.com/zh/h2/manual/cooling-fan-system
 ---
 

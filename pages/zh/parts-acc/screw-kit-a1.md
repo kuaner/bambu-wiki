@@ -4,7 +4,7 @@ title: "A1系列螺丝包"
 description: "对螺丝包内螺丝的使用位置进行说明"
 tags: ["螺丝包"]
 created: 2024-01-13T08:14:37.444Z
-updated: 2026-12-08T12:45:29.326Z
+updated: 2026-12-08T12:45:30.399Z
 source: https://wiki.bambulab.com/zh/parts-acc/screw-kit-a1
 ---
 

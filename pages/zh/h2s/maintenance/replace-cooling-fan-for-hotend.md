@@ -4,7 +4,7 @@ title: "更换 H2S 热端风扇"
 description: ""
 tags: []
 created: 2025-08-26T12:57:07.526Z
-updated: 2026-12-08T11:46:19.461Z
+updated: 2026-12-08T11:46:20.514Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-cooling-fan-for-hotend
 ---
 

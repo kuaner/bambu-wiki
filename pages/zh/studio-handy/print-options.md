@@ -4,7 +4,7 @@ title: "打印选项"
 description: ""
 tags: []
 created: 2024-05-24T03:32:03.992Z
-updated: 2026-12-08T12:32:22.612Z
+updated: 2026-12-08T12:32:23.661Z
 source: https://wiki.bambulab.com/zh/studio-handy/print-options
 ---
 

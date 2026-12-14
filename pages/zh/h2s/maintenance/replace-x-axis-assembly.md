@@ -4,7 +4,7 @@ title: "H2S X轴线轨组件拆装指南"
 description: "本文将详细为您讲述拓竹 H2S X轴线轨组件拆装步骤。"
 tags: []
 created: 2025-08-25T13:42:34.615Z
-updated: 2026-12-08T11:48:22.478Z
+updated: 2026-12-08T11:48:23.584Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-x-axis-assembly
 ---
 

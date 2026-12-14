@@ -4,7 +4,7 @@ title: "拓竹H3C打印头组件更换指南"
 description: "本文介绍了如何更换打印头组件。"
 tags: []
 created: 2026-11-03T12:36:56.980Z
-updated: 2026-12-10T11:22:22.624Z
+updated: 2026-12-10T11:22:23.714Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-printtool
 ---
 

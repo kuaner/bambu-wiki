@@ -4,7 +4,7 @@ title: "H2S 装箱指南"
 description: ""
 tags: []
 created: 2025-08-26T06:14:26.819Z
-updated: 2026-12-08T11:49:30.722Z
+updated: 2026-12-08T11:49:31.795Z
 source: https://wiki.bambulab.com/zh/h2s/manual/packing-guide
 ---
 

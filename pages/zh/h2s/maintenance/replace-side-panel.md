@@ -4,7 +4,7 @@ title: "更换 H2S 左/右侧板"
 description: "本文介绍了如何更换 H2S 左/右侧板"
 tags: []
 created: 2025-08-26T06:44:50.218Z
-updated: 2026-12-08T11:48:03.062Z
+updated: 2026-12-08T11:48:04.153Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-side-panel
 ---
 

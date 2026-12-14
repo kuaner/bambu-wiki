@@ -4,7 +4,7 @@ title: "更换 H2S 缓冲器及连接线"
 description: "本文介绍了如何更换 H2S 缓冲器及连接线"
 tags: []
 created: 2025-08-26T06:45:04.455Z
-updated: 2026-12-08T11:46:47.510Z
+updated: 2026-12-08T11:46:48.608Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-filament-buffer
 ---
 

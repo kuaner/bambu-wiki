@@ -4,7 +4,7 @@ title: "拓竹农场管家版本说明"
 description: ""
 tags: []
 created: 2025-04-14T02:50:12.073Z
-updated: 2026-12-11T01:50:07.667Z
+updated: 2026-12-11T01:50:08.688Z
 source: https://wiki.bambulab.com/zh/software/bambu-farm-release-notes
 ---
 

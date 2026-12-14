@@ -4,7 +4,7 @@ title: "R1 俯视摄像头校准指南"
 description: ""
 tags: []
 created: 2026-12-11T09:58:27.983Z
-updated: 2026-12-11T11:08:42.561Z
+updated: 2026-12-11T11:08:43.642Z
 source: https://wiki.bambulab.com/zh/r1/manual/birdseye-camera-calibration
 ---
 

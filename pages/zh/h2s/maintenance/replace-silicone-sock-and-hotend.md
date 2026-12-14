@@ -4,7 +4,7 @@ title: "更换 H2S 热端硅胶套与热端"
 description: ""
 tags: []
 created: 2025-08-26T07:36:10.402Z
-updated: 2026-12-08T11:48:01.483Z
+updated: 2026-12-08T11:48:02.524Z
 source: https://wiki.bambulab.com/zh/h2s/maintenance/replace-silicone-sock-and-hotend
 ---
 
