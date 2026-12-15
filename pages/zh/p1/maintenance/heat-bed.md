@@ -4,7 +4,7 @@ title: "热床拆装指引"
 description: "拆装 P1 打印机热床的操作步骤"
 tags: ["热床", "p1"]
 created: 2022-12-11T15:41:56.410Z
-updated: 2026-05-11T02:27:15.165Z
+updated: 2026-12-15T02:00:21.442Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/heat-bed
 ---
 
@@ -38,6 +38,9 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/heat-bed
 |  |  |
 | --- | --- |
 |  |  |
+
+> **ℹ️ 提示**：热床线缆的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### **第 3 步 -** 断开热床传感器线缆
 

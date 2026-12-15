@@ -4,11 +4,13 @@ title: "更换 P2S/X2D  空气滤芯盖和空气滤芯"
 description: "本文介绍了如何更换 P2S/X2D  空气滤芯盖/空气滤芯"
 tags: []
 created: 2025-10-14T12:55:50.045Z
-updated: 2026-12-07T07:47:08.164Z
+updated: 2026-12-15T11:24:49.173Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-air-filter
 ---
 
 ## 空气滤芯盖/空气滤芯
+
+本文适用于 P2S 和 X2D，两个机型的空气滤芯盖和空气滤芯更换方式相同。
 
 - 空气滤芯：安装在打印机内侧，用于过滤打印机腔内的空气，能够有效的去除 VOCs。  
   ![fac158.jpg](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/p2s-sku-pics/fac158.jpg)

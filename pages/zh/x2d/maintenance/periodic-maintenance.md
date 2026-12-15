@@ -4,7 +4,7 @@ title: "X2D 定期清洁维护建议"
 description: "关于 X2D 打印机的一些日常维护和保养建议。"
 tags: []
 created: 2026-04-14T13:10:22.116Z
-updated: 2026-12-07T07:49:44.271Z
+updated: 2026-12-14T09:46:09.141Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/periodic-maintenance
 ---
 
@@ -140,7 +140,20 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/periodic-maintenance
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/period-maintenance/003.png)
 
-## 三、主挤出机清洁
+## 三、喷嘴清洁
+
+屏幕上控制喷嘴加热到250℃左右，**佩戴隔热手套**，小心取下两个喷嘴，用干净的纸巾擦拭喷嘴，确保表面干净整洁。  
+取喷嘴的具体步骤请参考： [更换 X2D 喷嘴和硅胶套](replace-hotend-and-silicone-sock.md)。
+
+![喷嘴擦拭清理.webp](https://wiki.bambulab.com/h2/maintenance/period-maintenance/%E5%96%B7%E5%98%B4%E6%93%A6%E6%8B%AD%E6%B8%85%E7%90%86.webp)
+
+> **请务必带上隔热手套完成这项清洁工作，注意高温烫伤！**
+
+清理完喷嘴后请检查屏幕上加热组件的温度是否仍维持在 250℃，再清理加热组件表面，确保表面干净整洁。
+
+![how_to_clean_heater_block.jpg](https://wiki.bambulab.com/x2d/periodic-maintenance/how_to_clean_heater_block.jpg)
+
+## 四、主挤出机清洁
 
 ### 快速清洁
 
@@ -170,7 +183,7 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/periodic-maintenance
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/period-maintenance/014.png)
 
-## 四、辅助挤出机清洁
+## 五、辅助挤出机清洁
 
 ### 快速清洁
 
@@ -204,7 +217,7 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/periodic-maintenance
 
 ![014.webp](https://public-cdn.bblmw.com/wiki/new/x2d/replace_auxiliary_extruder/016.webp)
 
-## 五、打印板清洁
+## 六、打印板清洁
 
 X2D 打印机标配**纹理 PEI 打印板**，该打印板由 PEI 材料喷涂于不锈钢板制成，适配多种常用打印耗材，且打印 PLA 时无需使用任何胶水。为保持打印板最佳的耗材粘附力，需定期清洁，清洁完成后**严禁手指直接接触打印板表面**，防止皮肤油脂附着影响耗材贴合效果。
 
@@ -212,13 +225,13 @@ X2D 打印机标配**纹理 PEI 打印板**，该打印板由 PEI 材料喷涂�
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/period-maintenance/015.png)
 
-## 六、清洁实况摄像头
+## 七、清洁实况摄像头
 
 打印机长期使用后，挥发性有机物颗粒可能附着在摄像头镜头上，导致远程查看画面模糊等问题。建议每6个月清洁一次摄像头（强挥发材料如ABS等需要缩短清洁时间）。
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/period-maintenance/002.webp)
 
-## 七、更换活性炭滤芯
+## 八、更换活性炭滤芯
 
 当滤芯出现严重脏污时，为保证过滤效果，建议及时更换。从侧边卡扣处打开并拆除活性炭滤芯盖，拉住滤芯上下拉手即可取出。
 
@@ -228,7 +241,7 @@ X2D 打印机标配**纹理 PEI 打印板**，该打印板由 PEI 材料喷涂�
 
 > 若滤芯盖脏污严重且常规清洁无效，可将其置于水龙头下冲洗，同时用刷子清理。**注意**：水洗后必须彻底擦干滤芯盖，因其周围存在电子器件，残留水分可能影响器件正常功能。
 
-## 八、更换擦嘴硅胶
+## 九、更换擦嘴硅胶
 
 硅胶擦嘴用于清除喷嘴上的残余废料。若硅胶擦嘴出现损坏或变形，为确保喷嘴清洁效果，建议及时更换。
 
@@ -236,7 +249,7 @@ X2D 打印机标配**纹理 PEI 打印板**，该打印板由 PEI 材料喷涂�
 | --- | --- |
 |  |  |
 
-## 九、更换辅助挤出机/辅助热端料管
+## 十、更换辅助挤出机/辅助热端料管
 
 辅助挤出机出料口和辅助热端进料口均通过辅助料管夹紧螺母固定料管。长期使用后，料管可能逐渐松动并发生位移，在料管接头夹持位置产生磨损，进而导致拉丝、回抽不良及打印质量下降。  
 在螺母固定的状态下，如果发现料管可上下移动，则说明料管端部出现磨损，无法被正常夹紧，建议及时更换料管，以确保打印质量。
@@ -245,7 +258,7 @@ X2D 打印机标配**纹理 PEI 打印板**，该打印板由 PEI 材料喷涂�
 | --- | --- |
 |  |  |
 
-## 十、工具头切刀维护
+## 十一、工具头切刀维护
 
 工具头切刀负责在换料流程中切割耗材。随使用时长增加，刀片会逐渐磨损变钝，进而导致切割阻力增大。**若在使用 AMS 过程中频繁出现退料失败，通常是由于切刀刀片未能彻底切断耗材所致，此时应优先检查刀片状态。**
 

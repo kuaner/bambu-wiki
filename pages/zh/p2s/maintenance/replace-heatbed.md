@@ -4,7 +4,7 @@ title: "更换 P2S 热床"
 description: "本文介绍了如何更换 P2S 热床"
 tags: []
 created: 2025-10-14T12:55:26.370Z
-updated: 2026-12-07T07:47:04.323Z
+updated: 2026-12-15T01:22:51.078Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-heatbed
 ---
 
@@ -61,6 +61,9 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-heatbed
 | --- | --- |
 |  |  |
 | 版本1：红、蓝、灰 3 根线缆 | 版本2：红、灰 2 根线缆 |
+
+> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 3. 使用 H2.0 内六角扳手移除一颗地线固定螺丝（STW3.5x6），将地线从框架上取出，并将地线从线扣中取出；
 

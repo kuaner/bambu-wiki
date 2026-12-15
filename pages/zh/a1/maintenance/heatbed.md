@@ -4,7 +4,7 @@ title: "A1 热床更换指引"
 description: "本文提供将 A1 热床拆装指引及注意事项。"
 tags: ["热床"]
 created: 2024-03-23T10:27:23.797Z
-updated: 2026-12-07T07:41:31.979Z
+updated: 2026-12-15T01:41:51.728Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 ---
 
@@ -112,11 +112,14 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 | --- | --- | --- |
 |  |  |  |
 
-用H2.0内六角扳手拧下1颗地线螺丝，松出黄绿色的地线，从左侧抬起线材胶塞后将其拔出，移除热床线缆。
+用H2.0内六角扳手拧下1颗地线螺丝，松出黄绿色的地线，从左侧抬起插簧绝缘保护套后将其拔出，移除热床线缆。
 
 |  |  |  |
 | --- | --- | --- |
 |  |  |  |
+
+> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### 步骤6:  正放打印机
 

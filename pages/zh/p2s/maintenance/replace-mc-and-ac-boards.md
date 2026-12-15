@@ -4,7 +4,7 @@ title: "更换 P2S AC/MC 板"
 description: "本文介绍了如何更换 P2S 的 MC 板 及 AC 板"
 tags: []
 created: 2025-10-14T12:50:31.109Z
-updated: 2026-12-07T07:47:01.906Z
+updated: 2026-12-15T01:48:04.120Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-mc-and-ac-boards
 ---
 
@@ -34,8 +34,8 @@ AC 板是用于给打印机的热床提供交流电源并实现输出控制的�
 1. AC 板 \* 1；
 2. BT2x5 螺丝 \* 3- 用于固定 AC 板。
 
-> 产品工艺变更，不同批次细节有所变化，新版 AC 板增加一圈胶带。  
-> ![ac_upgrade.png](https://wiki.bambulab.com/x2d/maintenance/replace-ac-board/ac_upgrade.png)
+> 产品工艺变更，不同批次细节有所变化，新版 AC 板在供电线附近增加一圈胶带。  
+> ![p2s-acboard.jpg](https://wiki.bambulab.com/p2s/maintenance/replace-mc-and-ac-boards/p2s-acboard.jpg)
 
 ## 何时更换
 
@@ -118,6 +118,9 @@ AC 板是用于给打印机的热床提供交流电源并实现输出控制的�
 | --- | --- |
 |  |  |
 | 版本1：红、蓝、灰 3 根线缆 | 版本2：红、灰 2 根线缆 |
+
+> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 - **线缆拆除方式**：推开绝缘胶套后，使用螺丝刀**压住锁止铁片**后（下图标记），**小幅左右摆动拔出** 。
 

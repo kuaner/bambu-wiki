@@ -4,7 +4,7 @@ title: "更换 P1 系列打印机 AC 板"
 description: "拆装 P1 系列打印机 AC 板的操作步骤"
 tags: ["ac 电源板", "p1"]
 created: 2022-12-15T15:01:21.248Z
-updated: 2026-12-03T02:30:03.109Z
+updated: 2026-12-15T02:02:03.199Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 ---
 
@@ -37,6 +37,9 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 ![](https://wiki.bambulab.com/p1/maintenance/ac-board/disconnect_power_sockets.jpg)
 
+> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
+
 ### **第 3 步 -** 断开 AC 板电源线
 
 揭开保护盖，用十字螺丝刀拧松 3 颗螺丝，拔出电源线，再断开 AC-MC 连接线。
@@ -51,7 +54,7 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 ## 安装
 
-> 最新的 AC 板包装中增加云母片，对折过程中可能产生掉屑，属于正常情况。
+> 最新的 AC 板包装中增加云母片，对折过程中可能产生掉屑，属于正常情况。操作过程中建议佩戴丁腈手套。
 
 ### **第 1 步** - 对折云母片
 
@@ -59,7 +62,7 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 |  |  |
 | --- | --- |
-| yunmu1.jpg | yunmu2.jpg |
+| yunmu1.1.jpg | yunmu2.1.jpg |
 
 再将新 AC 板放在云母片上。  
 ![yunmu3.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/yunmu3.jpg)

@@ -4,7 +4,7 @@ title: "更换 X2D 的腔温加热组件"
 description: "本文介绍了如何更换 X2D 的腔温加热组件"
 tags: []
 created: 2026-04-14T13:09:33.266Z
-updated: 2026-12-07T07:49:40.716Z
+updated: 2026-12-15T01:35:07.926Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-chamber-heater-unit
 ---
 
@@ -12,7 +12,7 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-chamber-heater-unit
 
 腔温加热组件由PTC加热片和腔体加热风扇组成，PTC 加热片用做腔室的主动热源，风扇在切换成低温模式时可作为辅助部件风扇使用。
 
-> 腔温加热组件有区分高压版本和低压版本，与AC 板要配套使用，不可用错！
+> 腔温加热组件有区分高压版本和低压版本，与 AC 板要配套使用，不可用错！
 
 ## 适用打印机型号
 
@@ -50,8 +50,12 @@ X2D
 按住线缆接头的卡扣，将通信线缆从 MC 板上断开连接，  
 ![003_mc_board_cable.png](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/remove_chamber_heater_unit/003_mc_board_cable.png)
 
-按住线缆接头的卡扣，将供电线从AC板上断开。  
+按住线缆接头的卡扣，将供电线从AC板上断开。
+
 ![004_ac_board_cable.png](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/remove_chamber_heater_unit/004_ac_board_cable.png)
+
+> **ℹ️ 提示**：腔温加热组件的**插簧绝缘保护套**（位于 AC 板上），已由原来的蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 将通信线从线缆理线扣中取出，  
 ![005_mc_cable_clip_.png](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/remove_chamber_heater_unit/005_mc_cable_clip_.png)

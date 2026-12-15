@@ -4,7 +4,7 @@ title: "更换 X2D 热床"
 description: "本文介绍了如何更换 X2D 的热床"
 tags: []
 created: 2026-04-14T13:09:47.971Z
-updated: 2026-12-07T07:49:42.000Z
+updated: 2026-12-15T01:29:26.188Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-heatbed
 ---
 
@@ -63,6 +63,9 @@ X2D
 ![003_mc_heatbed_cable.jpg](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/replace-heatbed/003_mc_heatbed_cable.jpg)
 
 然后从 AC 板上断开热床供电线。注意在断开热床供电线时，需先按下接口处的卡扣解锁，然后才能拔出线缆。
+
+> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 |  |  |
 | --- | --- |

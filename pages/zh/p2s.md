@@ -4,7 +4,7 @@ title: "P2S"
 description: ""
 tags: []
 created: 2025-10-14T13:07:42.724Z
-updated: 2026-10-12T08:50:21.805Z
+updated: 2026-12-14T04:00:48.831Z
 source: https://wiki.bambulab.com/zh/p2s
 ---
 

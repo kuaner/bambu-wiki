@@ -4,7 +4,7 @@ title: "延时摄影套件使用指南"
 description: "本页面介绍了延时摄影套件与打印机的连接、设置和相关技术参数。"
 tags: ["cyberbrick", "makerworld"]
 created: 2025-06-09T01:50:49.437Z
-updated: 2026-12-07T07:44:40.874Z
+updated: 2026-12-14T09:13:12.395Z
 source: https://wiki.bambulab.com/zh/makerworld/cyberbrick/example-projects/time-lapse
 ---
 
@@ -89,7 +89,7 @@ Bambu PETG Translucent - 32101（透明），多功能按钮，需要透光。
 连接方式：
 
 - 对于 A1 机型，可使用 4-pin 线缆连接至打印机的 4-pin 接口。对于 A1 机型，该接口位于打印机后部；对于 A1 mini 机型，接口则位于打印机右侧。
-- 对于 A2L 机型，可以试用 4-pin 或 6-pin 线缆连接打印机后部的接口。
+- 对于 A2L 机型，可以使用 4-pin 或 6-pin 线缆连接打印机后部的接口。
 
 ### X1 系列及 P1 系列
 
@@ -102,6 +102,10 @@ Bambu PETG Translucent - 32101（透明），多功能按钮，需要透光。
 ### H2 系列
 
 连接方式：请使用 4-pin 线缆连接打印机背后的的 4-pin 接口，或需使用 6-pin 线缆连接 AMS 的 6-pin 接口。
+
+### 拓竹H3C/ P3C
+
+连接方式：使用 6-pin 线缆连接至打印机背部的 6-pin 接口。
 
 ## 三. 摄影设备连接
 

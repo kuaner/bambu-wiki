@@ -4,13 +4,16 @@ title: "A2L 更换 AC 板"
 description: "本文介绍了如何更换 A2L AC 板"
 tags: []
 created: 2026-06-01T13:12:56.134Z
-updated: 2026-12-07T07:51:10.282Z
+updated: 2026-12-15T08:22:32.596Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-ac-board
 ---
 
 ## A2L AC板
 
 ![dlb079.png](https://public-cdn.bblmw.com/wiki/new/a2l/danpintu/dlb079.png)
+
+> **ℹ️ 提示**：热床、电源模块线缆的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ## 何时使用本指南？
 
@@ -86,29 +89,46 @@ A2L 主板
 
 ## **安装教程**
 
+新 AC 板包装中附加云母片，正确对折并摆放云母片，便于后续安装。
+
+> 操作过程中需佩戴丁腈手套。
+
+![pixpin_2026-12-15_16-04-58.jpg](https://wiki.bambulab.com/a2l/maintenance/replace-ac-board/pixpin_2026-12-15_16-04-58.jpg)
+
 ### 1. 安装 AC 板
 
 将新的转接线插入 AC 板，向上轻拔插头确认插头已经牢固插好。注意线缆颜色顺序需与图片一致。  
 ![ac011.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/ac011.jpg)
 
-将AC板装入原位，使用 H1.5 内六角螺丝刀锁入两颗螺丝固定。
+再将云母片先塞入 AC 板安装槽，注意 4 个孔位需对其螺丝孔和限位柱。  
+![pixpin_2026-12-15_16-06-07.jpg](https://wiki.bambulab.com/a2l/maintenance/replace-ac-board/pixpin_2026-12-15_16-06-07.jpg)
 
-![ac010.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/ac010.webp)![ac008.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/ac008.jpg)
+最后将 AC 板装入原位，使用 H1.5 内六角螺丝刀锁入两颗螺丝固定。
+
+![pixpin_2026-12-15_16-06-30.jpg](https://wiki.bambulab.com/a2l/maintenance/replace-ac-board/pixpin_2026-12-15_16-06-30.jpg)
 
 ### 2. 连接 AC 板插头
 
-1、2、5号位置插头可以直接插入，注意将2号插头保护套装回。  
-![ac001.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/ac001.jpg)
+1、2、5号位置插头可以直接插入，注意将2号插头保护套装回。
+
+![pixpin_2026-12-15_16-07-49.jpg](https://wiki.bambulab.com/a2l/maintenance/replace-ac-board/pixpin_2026-12-15_16-07-49.jpg)
 
 3、4号插头，先将端子插入方形垫片下方，然后使用十字螺丝刀锁紧螺丝固定。**注意插头及线缆颜色需要与图示保持一致**。  
-![ac111.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-y-axis-linear-guide-assembly/ac111.jpg)
+![pixpin_2026-12-15_16-08-23.jpg](https://wiki.bambulab.com/a2l/maintenance/replace-ac-board/pixpin_2026-12-15_16-08-23.jpg)
 
 > 插头位置和线缆颜色必须与图示完全一致，接错可能导致设备烧毁！
+
+> **ℹ️ 提示**：热床、电源模块线缆的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
+
+最后盖上另一块云母片即可。  
+![pixpin_2026-12-15_16-05-24.jpg](https://wiki.bambulab.com/a2l/maintenance/replace-ac-board/pixpin_2026-12-15_16-05-24.jpg)
 
 ### 3. 安装前底盖
 
 将前底盖装回，按压四周确保安装到位，使用 H2.0 内六角螺丝刀锁入 12 颗螺丝。蓝色标记位置螺丝与其他 10 颗螺丝不同，请注意区分。  
-![dk011.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-bottom-cover/dk011.webp)![dk019.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-bottom-cover/dk019.jpg)
+![pixpin_2026-12-15_16-08-38.jpg](https://wiki.bambulab.com/a2l/maintenance/replace-ac-board/pixpin_2026-12-15_16-08-38.jpg)  
+![dk019.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-bottom-cover/dk019.jpg)
 
 装回 Y 轴张紧器盖板  
 ![dk007.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-bottom-cover/dk007.webp)

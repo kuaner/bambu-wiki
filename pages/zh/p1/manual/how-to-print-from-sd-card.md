@@ -1,14 +1,14 @@
 ---
 path: zh/p1/manual/how-to-print-from-sd-card
-title: "如何在 Bambu Lab P1 系列 3D 打印机中使用 SD 卡进行打印"
-description: "本指南介绍从 SD 卡中进行打印的步骤"
+title: "P1 系列首次使用指南"
+description: "本文介绍了 P1 系列打印机的首次打印方法，引导您通过打印机屏幕、Bambu Handy 和 Bambu Studio 软件发起打印任务。"
 tags: ["p1", "p1p", "p1s", "sd卡"]
 created: 2024-09-05T01:48:34.146Z
-updated: 2026-12-07T07:42:31.796Z
+updated: 2026-12-14T09:13:45.024Z
 source: https://wiki.bambulab.com/zh/p1/manual/how-to-print-from-sd-card
 ---
 
-在本指南中，我们将介绍使用 P1 系列 3D 打印机的 SD 卡进行打印的步骤。
+在本指南中，我们将介绍使用 P1 系列打印机进行打印的步骤。
 
 ## 适用打印机型号
 
@@ -20,11 +20,11 @@ source: https://wiki.bambulab.com/zh/p1/manual/how-to-print-from-sd-card
 - 打印机未联网时，可将文件导出至 SD 卡，并从中发起打印任务；
 - 打印机联网时，可通过云端服务器发起打印任务，也可选择通过局域网将文件发送至 SD 卡，并从打印机屏幕发起打印任务。
 
-## 如何在 P1P/P1S 中使用 SD 卡进行打印？
+## 仅使用 SD 卡
 
 ### 1. 弹出 SD 卡
 
-Bambu Lab P1 系列 3D 打印机**不支持热插拔卡**，因此每次取出 SD 卡时，**请务必从菜单中安全弹出**，具体步骤如下：
+> Bambu Lab P1 系列 3D 打印机**不支持热插拔卡**，因此每次取出 SD 卡时，**请务必从菜单中安全弹出**，具体步骤如下：
 
 - 进入 **设置 → SD 卡**
 - 在 SD 卡菜单中点击**弹出**
@@ -75,17 +75,15 @@ Bambu Lab P1 系列 3D 打印机**不支持热插拔卡**，因此每次取出 S
 
 ### 4. 开始打印
 
-文件切片完成并复制到打印机的 SD 卡后，可开始进行打印。
-
 - 点击屏幕上的文件夹选项
 - 选择之前保存的文件
 - 按 **OK 键**即可开始打印
 
 ![](https://wiki.bambulab.com/p1/manual/print-from-sd/start_the_print.jpeg)
 
-### 发送单盘打印任务
+## 远程发送
 
-#### 1. 使用 Bambu Studio 对 3D 模型进行切片
+### 1. 使用 Bambu Studio 对 3D 模型进行切片
 
 打开 Bambu Studio，导入要打印的模型，按照以下步骤进行操作：
 
@@ -96,7 +94,7 @@ Bambu Lab P1 系列 3D 打印机**不支持热插拔卡**，因此每次取出 S
 
 ![p1-发送单盘.jpg](https://wiki.bambulab.com/p1/screen-operation/p1-%E5%8F%91%E9%80%81%E5%8D%95%E7%9B%98.jpg)
 
-#### 2. 发送模型至打印机 SD 卡
+### 2. 发送模型
 
 模型切片完成后，将显示模型预览。
 
@@ -109,6 +107,12 @@ Bambu Lab P1 系列 3D 打印机**不支持热插拔卡**，因此每次取出 S
 在弹出的窗口中选择想要发送的打印机，并点击**发送**。
 
 ![a1-发送2-中.png](https://wiki.bambulab.com/a1-sd/a1-%E5%8F%91%E9%80%812-%E4%B8%AD.png)
+
+### 3. 打印模型
+
+若设备和电脑连接了互联网，可点击“打印”，任务将通过云端发送给打印机并开启任务。
+
+![pixpin_2026-12-14_16-59-02.jpg](https://wiki.bambulab.com/p1/manual/how-to-print-from-sd-card/pixpin_2026-12-14_16-59-02.jpg)
 
 > ***注意**：强烈建议在开始打印前清洗打印表面。*  
 > *这将最大限度地提高打印成功的几率，并将因附着不良导致打印失败的风险降到最低。*  

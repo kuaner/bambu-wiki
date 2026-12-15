@@ -4,7 +4,7 @@ title: "零件跳过"
 description: "针对不同系列打印机，本指南为您提供零件跳过的操作方式。"
 tags: []
 created: 2023-11-06T12:23:19.577Z
-updated: 2026-12-07T07:41:06.987Z
+updated: 2026-12-14T06:21:18.070Z
 source: https://wiki.bambulab.com/zh/general/skipping-objects
 ---
 
@@ -42,13 +42,14 @@ source: https://wiki.bambulab.com/zh/general/skipping-objects
 | P1 系列 | 01.04.02.00 |
 | A1 mini | 01.01.00.00 |
 | A1 | 01.01.00.00 |
+| A2L | 01.01.00.00 |
 | Bambu Studio | 1.7 |
 
 ### 在打印机屏幕操作
 
 在打印过程中，您可以在打印机屏幕使用零件跳过功能。
 
-> 注意：A1 系列打印机暂不支持通过打印机屏幕进行零件跳过，可参考下文其他方式进行。
+> 注意：A 系列打印机暂不支持通过打印机屏幕进行零件跳过，可参考下文其他方式进行。
 
 1. 在屏幕打印任务页面，点击“**跳过**”选项卡。
 
@@ -117,7 +118,7 @@ source: https://wiki.bambulab.com/zh/general/skipping-objects
 **支持的打印机型号**：
 
 - X1 系列、H2 系列和 P2S;
-- A1 系列和 P1 系列将在后续固件中逐步支持。
+- A 系列和 P1 系列将在后续固件中逐步支持。
 
 > ⚠️ 请确保您的打印机固件已更新至最新版本，以使用此功能。
 

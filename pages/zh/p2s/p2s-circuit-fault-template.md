@@ -4,7 +4,7 @@ title: "打印机电路故障排查 - P2S"
 description: "P2S 打印机开机后设备无法通电的故障排查方法"
 tags: ["p2s"]
 created: 2026-02-25T08:13:36.437Z
-updated: 2026-12-07T07:49:13.087Z
+updated: 2026-12-14T04:00:41.297Z
 source: https://wiki.bambulab.com/zh/p2s/p2s-circuit-fault-template
 ---
 
@@ -89,18 +89,31 @@ MC 板指示灯常亮（上）、慢速闪烁（下）
 
 #### 流程图
 
-%%{init: {"flowchart": {"htmlLabels": true, "curve": "linear"}}}%%
+%%{init: {"themeVariables": {"fontSize": "11px"}, "themeCSS": ".edgePath .path, path.flowchart-link {stroke-width: 0.5px; } "}}%%
 flowchart TD
-classDef proc fill:#dae8fc,stroke:#6c8ebf,color:#000;
+A{"MC 指示灯是否正常？"}
+B["进一步检查 AP 板和 TH 板工作状态"]
+C["关机断开 MC-AP 电源线(2)、信号线(3)<br/>和 MC-TH 线缆(10)，开机观察 MC 指示灯"]
+D{"MC 是否恢复？"}
+E["关机逐个安装 2、3、10 线缆<br/>开机确定故障与 AP 或 TH 的相关性并排查"]
+F["拔下所有插头，保留 MC 电源线(9)<br/>重新开机观察 MC 板"]
+G{"是否恢复？"}
+H["关机逐个安装拔下的插头<br/>开机观察灯语是否再次异常"]
+I["定位并更换故障组件"]
+J["更换 MC 板"]
+A -->|正常| B
+A -->|异常| C
+C --> D
+D -->|恢复正常| E
+D -->|依旧异常| F
+F --> G
+G -->|恢复正常| H
+G -->|依旧故障| J
+H --> I
+classDef process fill:#D6ECFF,stroke:#4A90E2,stroke-width:1px,color:#000;
 classDef decision fill:#fff2cc,stroke:#d6b656,color:#000;
-A{MC 板指示灯是否正常?}:::decision -- 是 --> B[进一步检查 AP 板和 TH 板工作状态]:::proc
-A -- 否 --> C[关机后断开 2/3/10 线缆<br/>开机观察 MC 板指示灯是否依然异常]:::proc
-C --> D{MC 板是否恢复正常?}:::decision
-D -- 是 --> E[故障原因在 AP 板或 TH 板<br/>关机后逐个安装 MC-AP / MC-TH 线缆<br/>逐次开机确认与 AP 或 TH 相关<br/>再进行后续排查]:::proc
-D -- 否 --> F[可能为 MC 板本身故障或连接模块故障<br/>关机后拔下 MC 板所有插头<br/>仅保留 9 电源线<br/>开机观察 MC 板是否恢复正常]:::proc
-F --> G{MC 板是否恢复正常?}:::decision
-G -- 否 --> H[更换 MC 板]:::proc
-G -- 是 --> I[关机后逐个安装拔下的插头<br/>逐次开机定位引发故障的组件]:::proc
+class B,C,E,F,H,I,J process;
+class A,D,G decision;
 
 #### MC 板指示灯正常
 
@@ -110,75 +123,90 @@ G -- 是 --> I[关机后逐个安装拔下的插头<br/>逐次开机定位引发
 
 请关机后断开 MC-AP 的**电源线**（序号 2）和**信号线**（序号 3）和**MC-TH 线缆**（序号 10），然后开机观察 MC 板指示灯是否依然异常。
 
-- MC 板恢复正常：说明故障原因在 AP 板或 TH 板，请关机后逐个安装 MC-AP 的**电源线**（序号 2）和**信号线**（序号 3）和**MC-TH 线缆**（序号 10），开机确定故障与 AP 或 TH 相关，并进行后续排查。
+- MC 板恢复正常：说明故障原因在 AP 板或 TH 板，请关机后逐个安装 MC-AP 的**电源线**（序号 2）和**信号线**（序号 3）和**MC-TH 线缆**（序号 10），开机确定故障与 AP 或 TH 的相关性，并进行后续排查。
 
 ![mc_board_connectors_027.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-mc-and-ac-boards/mc_board_connectors_028.png)
 
-- MC 板依旧异常：说明 MC 板本身存在故障，或者 MC 板上连接模块存在故障。请拔下所有插头，保留 MC 电源线（序号 9），重新开机观察 MC 板是否恢复正常。若**依旧故障**，则需要更换 MC 板；若**恢复正常**，请关机后逐个安装拔下的插头，开机观察灯语是否再次异常，找到具体故障组件后更换该组件。
+- MC 板依旧异常：说明 MC 板本身存在故障，或者 MC 板上连接模块存在故障。请拔下所有插头，保留 MC 电源线（序号 9），重新开机观察 MC 板是否恢复正常。  
+  若**依旧故障**，则需要更换 MC 板；  
+  若**恢复正常**，请关机后逐个安装拔下的插头，开机观察灯语是否再次异常，找到具体故障组件后更换该组件。
 
 ### 3. 排查 AP 板模块
 
 #### 流程图
 
+%%{init: {"themeVariables": {"fontSize": "11px"}, "themeCSS": ".edgePath .path, path.flowchart-link {stroke-width: 0.5px; } "}}%%
 flowchart TD
-A["检查 AP 板指示灯状态"] --> B{"AP 板指示灯是否正常？"}
-B -->|正常| C["进一步检查 TH 板工作状态"]
-B -->|异常| D["关机后断开 AP 板上的所有插头<br/>再开机观察 MC 板指示灯"]
-D --> E{"MC 板指示灯是否正常？"}
-E -->|恢复正常| F["先重新连接 8 号和 9 号线缆<br/>开机观察灯语"]
-F --> G{"此时灯语是否依然正常？"}
-G -->|正常| H["AP 主板正常<br/>关机后逐个安装其他组件插头<br/>每装一个就开机观察灯语"]
-H --> I{"灯语是否再次异常？"}
-I -->|是| J["定位到具体故障组件<br/>更换该组件"]
-I -->|否| K["全部组件连接完成<br/>状态正常"]
-G -->|异常| L["AP 主板异常<br/>需要更换新的 AP 板"]
-E -->|MC 板出现异常| M["判定 MC-AP 线缆故障<br/>更换新的 MC-AP 线缆"]
-%% 样式
+A["关机后断开 AP 板所有插头<br/>开机观察 MC 板指示灯"]
+B{"MC 是否正常？"}
+C["重新连接 8 号和 9 号线缆<br/>开机观察 AP 灯语"]
+D["更换 MC-AP 线缆"]
+E{"AP 是否正常？"}
+F["更换 AP 主板"]
+G["关机逐个安装其他插头<br/>开机观察灯语"]
+H{"是否再次异常？"}
+I["定位并更换故障组件"]
+A --> B
+B -->|正常| C
+B -->|异常| D
+C --> E
+E -->|异常| F
+E -->|正常| G
+G --> H
+H -->|是| I
 classDef process fill:#D6ECFF,stroke:#4A90E2,stroke-width:1px,color:#000;
 classDef decision fill:#fff2cc,stroke:#d6b656,color:#000;
-class A,C,D,F,H,J,K,L,M process;
-class B,E,G,I decision;
-
-#### AP 板指示灯正常
-
-请进一步检查 TH 板工作状态。
+class A,C,D,F,G,I process;
+class B,E,H decision;
 
 #### AP 板指示灯异常
 
-关机后参考[更换 P2S AP 板](maintenance/replace-ap-board.md)断开 AP 板上的所有插头，然后开机观察 AP 和 MC 板指示灯是否依然异常。
+关机后参考[更换 P2S AP 板](maintenance/replace-ap-board.md)断开 AP 板上的所有插头，然后开机观察 MC 板指示灯状态。
 
 ![ap_connectors_007.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-ap-board/ap_connectors_007.png)
 
-- AP 和 MC 板恢复正常：说明故障原因在 AP 板或其他拔下的某个插头中。**先重新连接 8 号和 9 号线缆**，若灯语异常，则 AP 主板存在故障，需要 [更换 AP 主板](maintenance/replace-ap-board.md)。若此时开机后灯语依然正常，则 AP 主板正常，再关机逐个安装其他组件的插头，并开机**观察灯语是否再次异常**，找到具体故障组件后更换该组件。
-- MC 板出现异常：说明 MC-AP 线缆存在故障，需要[更换 MC-AP 线缆](https://wiki.bambulab.com/zh/p2s/maintenance/replace-mc-ap-cable-pack-(2-in-1))。
+- MC 板正常：说明故障原因在 AP 板或其他拔下的某个插头中。**先重新连接 8 号和 9 号线缆**，再开机观察 AP 灯语。  
+  若灯语异常，则 AP 主板存在故障，需要 [更换 AP 主板](maintenance/replace-ap-board.md)。  
+  若灯语依然正常，则 AP 主板正常，再关机逐个安装其他组件的插头，并开机**观察灯语是否再次异常**，找到具体故障组件后更换该组件。
+- MC 板出现异常：说明 MC-AP 线缆存在异常，需要[更换 MC-AP 线缆](https://wiki.bambulab.com/zh/p2s/maintenance/replace-mc-ap-cable-pack-(2-in-1))。
 
 ### 4. 排查 TH 板模块
 
 #### 流程图
 
+%%{init: {"themeVariables": {"fontSize": "11px"}, "themeCSS": ".edgePath .path, path.flowchart-link {stroke-width: 0.5px; } "}}%%
 flowchart TD
-A["断开 TH 板上的所有插头<br/>然后开机观察 MC 板指示灯是否依然异常"] --> B{"MC 板指示灯是否恢复正常？"}
-B -->|恢复正常| C["先重新连接 6 号线缆并开机<br/>观察灯语"]
-C --> D{"此时 TH 板灯语是否异常？"}
-D -->|异常| E["TH 主板存在故障<br/>需要更换 TH 主板"]
-D -->|正常| F["TH 主板正常<br/>关机后逐个安装其他组件插头<br/>每装一个就开机观察灯语"]
-F --> G{"灯语是否再次异常？"}
-G -->|是| H["定位到具体故障组件<br/>更换该组件"]
-G -->|否| I["全部组件连接完成<br/>状态正常"]
-B -->|依旧异常| J["工具头线缆故障<br/>需要更换工具头线缆"]
-%% 样式
+A["关机后断开 TH 板所有插头<br/>开机观察 MC 板指示灯"]
+B{"MC 是否正常？"}
+C["重新连接 6 号线缆并开机"]
+D["更换工具头线缆"]
+E{"MC 是否正常？"}
+F["更换 TH 主板"]
+G["关机逐个安装其他插头<br/>开机观察灯语"]
+H{"是否再次异常？"}
+I["定位并更换故障组件"]
+A --> B
+B -->|正常| C
+B -->|异常| D
+C --> E
+E -->|异常| F
+E -->|正常| G
+G --> H
+H -->|是| I
 classDef process fill:#D6ECFF,stroke:#4A90E2,stroke-width:1px,color:#000;
 classDef decision fill:#fff2cc,stroke:#d6b656,color:#000;
-class A,C,E,F,H,I,J process;
-class B,D,G decision;
+class A,C,D,F,G,I process;
+class B,E,H decision;
 
 #### 操作步骤
 
-关机后断开 TH 板上的所有插头，然后开机观察 MC 板指示灯是否依然异常。
+关机后断开 TH 板上的所有插头，然后开机观察 MC 板指示灯状态。
 
 |  |  |
 | --- | --- |
 | 22_022.png | connector1.png |
 
-- MC 板恢复正常：说明故障原因在 TH 板或其他拔下的某个插头中。**先重新连接 6 号线缆**并开机，若此时灯语异常，则 TH 主板存在故障，需要 [更换 TH 主板](maintenance/replace-th-boards-and-fpc-cable.md)。若此时开机后灯语依然正常，则 TH 主板正常，再关机逐个安装其他组件的插头，并开机**观察灯语是否再次异常**，找到具体故障组件后更换该组件。
+- MC 板正常：说明故障原因在 TH 板或其他拔下的某个插头中。**先重新连接 6 号线缆**并开机。  
+  若 MC 板灯语异常，则 TH 主板存在故障，需要 [更换 TH 主板](maintenance/replace-th-boards-and-fpc-cable.md)。  
+  若 MC 灯语依然正常，则 TH 主板正常，再关机逐个安装其他组件的插头，并开机**观察灯语是否再次异常**，找到具体故障组件后更换该组件。
 - MC 板依旧异常：说明工具头线缆存在故障，需要 [更换工具头线缆](maintenance/replace-toolhead-cable.md)。

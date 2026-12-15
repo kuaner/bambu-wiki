@@ -4,7 +4,7 @@ title: "更换 X2D 热端风扇"
 description: "本文介绍了如何更换 X2D 左热端风扇及右辅助热端风扇"
 tags: []
 created: 2026-04-14T13:08:34.275Z
-updated: 2026-12-07T07:49:36.299Z
+updated: 2026-12-14T06:26:02.111Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-cooling-fan-for-hotend
 ---
 
@@ -86,7 +86,7 @@ H1.5 内六角螺丝刀
 
 ### 第 1 步：安装右辅助热端风扇
 
-将辅助热端风扇支架卡进实况摄像头的槽位中，  
+将辅助热端风扇支架卡进工具头摄像头的槽位中。  
 ![012_right_fan_position.png](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/replace_hotend_cooling_fan/012_right_fan_position.png)  
 用H 1.5 内六角扳手拧紧 2 颗螺丝，固定风扇，固定好后用手轻轻摇动右辅助热端风扇，查看是否有松动，如有松动则需要检查螺丝是否锁紧。  
 ![006_remove_right_cooling_fan_screws.png](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/replace_hotend_cooling_fan/006_remove_right_cooling_fan_screws.png)

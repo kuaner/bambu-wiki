@@ -4,7 +4,7 @@ title: "A1 AC 板更换指南"
 description: "本指南详细介绍了如何卸下和安装A1的AC板。"
 tags: ["a1", "ac 电源板"]
 created: 2024-05-31T02:03:16.213Z
-updated: 2026-12-07T07:42:12.088Z
+updated: 2026-12-15T01:47:02.249Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/ac-board-replacement
 ---
 
@@ -63,11 +63,14 @@ A1
 
 ### **步骤 4：移除热床电源线缆**
 
-移除 1、2 号位热床电源线缆（插接该线缆不分左右），移除硅胶套，并用螺丝刀或者镊子抵住解锁扣移除线缆。
+移除 1、2 号位热床电源线缆（插接该线缆不分左右），移除保护套，并用螺丝刀或者镊子抵住解锁扣移除线缆。
 
 |  |  |
 | --- | --- |
 |  |  |
+
+> **ℹ️ 提示**：热床、电源开关的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### **步骤 5：移除热床信号线缆**
 
@@ -94,6 +97,9 @@ A1
 > |  |  |
 > | --- | --- |
 > | 旧版 | 新版 |
+
+> **ℹ️ 提示**：热床、电源开关的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### **步骤 8：取出旧的 AC 板**
 

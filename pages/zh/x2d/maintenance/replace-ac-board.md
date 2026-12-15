@@ -4,7 +4,7 @@ title: "更换  X2D AC 板"
 description: "本文介绍了如何更换 X2D AC 板"
 tags: []
 created: 2026-04-14T14:02:11.043Z
-updated: 2026-12-07T07:50:09.377Z
+updated: 2026-12-15T03:26:35.336Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-ac-board
 ---
 
@@ -15,8 +15,8 @@ AC 板是用于给打印机的热床提供交流电源并实现输出控制的�
 
 > AC 板有区分高压版本和低压版本，与热床组件和腔温加热组件要配套使用，不可用错！
 
-> 产品工艺变更，不同批次细节有所变化，新版 AC 板增加一圈胶带。  
-> ![ac_upgrade.png](https://wiki.bambulab.com/x2d/maintenance/replace-ac-board/ac_upgrade.png)
+> 产品工艺变更，不同批次细节有所变化，新版 AC 板在供电线附近增加一圈胶带。  
+> ![p2s-acboard.jpg](https://wiki.bambulab.com/p2s/maintenance/replace-mc-and-ac-boards/p2s-acboard.jpg)
 
 ## 适用打印机型号
 
@@ -94,6 +94,9 @@ AC 板出现明显的损坏；
 |  |  |
 | --- | --- |
 | 高压版 | 低压版 |
+
+> **ℹ️ 提示**：热床、腔温加热组件的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### 步骤 6. 移除 AC 板
 

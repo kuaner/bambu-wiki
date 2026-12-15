@@ -4,7 +4,7 @@ title: "Bambu Studio 快速上手教程"
 description: "这篇文章简要介绍了Bambu Studio，并提供了一份指南，帮助您快速安装、设置、切片，并立即开始打印。"
 tags: ["bambu studio"]
 created: 2023-03-23T09:00:57.080Z
-updated: 2026-12-07T07:40:14.107Z
+updated: 2026-12-14T09:09:24.098Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/studio-quick-start
 ---
 

@@ -4,7 +4,7 @@ title: "A1 电源开关更换指南"
 description: "本指南主要讲述 A1 更换电源开关的详细步骤。"
 tags: ["a1"]
 created: 2025-03-11T12:02:18.569Z
-updated: 2026-12-07T07:42:58.392Z
+updated: 2026-12-15T01:45:18.201Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/replacement_of_power_switch
 ---
 
@@ -78,6 +78,9 @@ A1
 
 > 注意：如果移除 1、2、3 号接头移除比较困难可以使用内六角扳手抵住解锁扣再移除线缆接头。  
 > ![20250311-213017.jpg](https://wiki.bambulab.com/a1/maintenance/ac-board-replacement/connector.jpg)
+
+> **ℹ️ 提示**：电源开关线缆的**插簧绝缘保护套**（位于 AC 板上），已由原来的蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### 5.移除电源开关
 

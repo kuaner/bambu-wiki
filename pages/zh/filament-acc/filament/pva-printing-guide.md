@@ -4,7 +4,7 @@ title: "PVA 打印指南"
 description: ""
 tags: []
 created: 2024-02-20T08:18:56.284Z
-updated: 2026-12-14T08:23:06.320Z
+updated: 2026-12-14T08:23:07.247Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/pva-printing-guide
 ---
 

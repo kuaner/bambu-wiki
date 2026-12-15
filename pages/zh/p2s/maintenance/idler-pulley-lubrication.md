@@ -4,13 +4,15 @@ title: "P2S XY 轴惰轮润滑保养"
 description: "本文将详细为您介绍 P2S XY轴惰轮润滑方法。"
 tags: []
 created: 2025-10-14T15:02:43.099Z
-updated: 2026-12-07T07:47:29.390Z
+updated: 2026-12-14T03:30:15.859Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/idler-pulley-lubrication
 ---
 
 XY 轴惰轮作为打印机传动系统的关键部件，其顺畅运行直接影响打印精度与设备寿命。定期对惰轮进行润滑保养，可有效减少机械磨损、降低运行噪音，保障设备长期稳定工作。
 
 **建议维护周期**：每 3-6 个月进行一次全面保养；若出现 XY 轴打印异响、传动卡顿等异常情况，应立即停机检查并执行维护操作。
+
+## 视频指南
 
 ## 所需材料
 
@@ -36,7 +38,10 @@ XY 轴惰轮作为打印机传动系统的关键部件，其顺畅运行直接�
 
 首先来到打印机后方，润滑左张紧惰轮，润滑前需要将工具头移动到左侧方便后续移动使润滑油进入惰轮。
 
-![](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/idle-pulley-lubrication/018.png)
+|  |  |
+| --- | --- |
+|  |  |
+| 移动工具头 | 位置 |
 
 按下图所示位置，在皮带顶部位置滴注 1-2 滴润滑油。
 
@@ -46,7 +51,10 @@ XY 轴惰轮作为打印机传动系统的关键部件，其顺畅运行直接�
 
 > 经过大量实验测试该润滑方式不会对皮带强度及使用寿命产生影响寿命，请放心润滑。
 
-> 若润滑油无法直接加注到背部惰轮位置，也可将其涂抹在机舱内皮带的上下边缘；随后移动工具头，润滑油会随皮带运转被带入惰轮，该方法同样能达到消音润滑的效果。
+> 若润滑油无法直接加注到背部惰轮位置，也可将其涂抹在机舱内皮带的上下边缘；随后移动工具头，润滑油会随皮带运转被带入惰轮，该方法同样能达到消音润滑的效果。  
+> **位置示意图：**  
+> ![upper_and_lower_edges_of_the_belt_inside_the_chamber_location.png](https://wiki.bambulab.com/p2s/maintenance/idler-pulley-lubrication/upper_and_lower_edges_of_the_belt_inside_the_chamber_location.png)  
+> **细节示意图：**
 >
 > |  |  |
 > | --- | --- |
