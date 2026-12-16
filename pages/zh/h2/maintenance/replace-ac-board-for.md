@@ -4,7 +4,7 @@ title: "更换 H2 系列 AC 板/AC 板理线盖"
 description: "本文介绍了如何更换 H2 系列 AC 板/AC 板理线盖"
 tags: []
 created: 2025-03-25T01:57:19.202Z
-updated: 2026-12-07T07:43:03.905Z
+updated: 2026-12-15T02:12:21.328Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-ac-board-for
 ---
 
@@ -136,6 +136,9 @@ AC 板是安装在打印机左内衬中，用于给热床和腔温加热模块�
 ![](https://wiki.bambulab.com/ams-2-pro/maintenance/replace-ac-board-for/image-22.png)
 
 ![](https://wiki.bambulab.com/ams-2-pro/maintenance/replace-ac-board-for/image-21.png)
+
+> **ℹ️ 提示**：热床、腔温加热组件的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 3. 向上扣开电源线的保护盖，然后使用十字螺丝刀拧松拧松螺丝，将三根电源线向下抽出。
 

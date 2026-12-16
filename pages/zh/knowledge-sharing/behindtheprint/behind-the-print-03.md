@@ -4,7 +4,7 @@ title: "模型幕后故事 03：不完美之美"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:21:43.840Z
-updated: 2026-12-08T02:00:11.346Z
+updated: 2026-12-15T09:20:24.157Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-03
 ---
 
@@ -14,7 +14,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 在 **模型幕后故事** 系列中，我们分享这些作品背后的挑战、创意解决方案以及从实践中积累的经验。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261020/3402465590/a590827edcd63f8f.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-03/zh/001.png)
 
 ## 当草地完美得有些不真实
 
@@ -28,7 +28,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 有些测试样件中的草叶排列整齐，形态一致；另一些则呈现出更不规则的纹理，草叶弯曲、交错重叠，反而显得格外自然。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261020/3402465590/6d68d6d9c0e7b2cb.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-03/zh/002.png)
 
 相似的草叶结构在打印过程中，也可能呈现出明显不同的纹理。
 
@@ -52,7 +52,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 对于大多数功能性零件来说，这些变化通常是我们希望避免的。但对于微缩草地来说，它们却能带来一种可贵的效果：**视觉上的随机感**。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261020/3402465590/52501b07a71609c5.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-03/zh/003.png)
 
 草叶向外伸出，形成纤细的悬垂结构，因此最终形态很容易受到冷却条件的影响。
 
@@ -66,7 +66,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 并非每个模块都呈现出同样不规则的草地纹理，而是模型中的某些区域表现得更明显。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261020/3402465590/8a9b131f6b3e044b.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-03/zh/004.png)
 
 在打印模型中，某一区域的草地纹理差异更为明显。
 
@@ -78,7 +78,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 此前使用 A1 打印机进行测试时，打印出的纹理则更为规整。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261020/3402465590/4bf2dc13d4e0b7b0.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-03/zh/005.png)
 
 打印机的气流布局和模型的摆放位置都会影响模型的冷却条件。
 
@@ -92,7 +92,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 我们希望让每片草叶的形态有所变化，同时保持草地整体结构的稳定。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261020/3402465590/41416808a97335ea.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-03/zh/006.png)
 
 调整冷却条件，也能改变精细打印结构的外观。
 
@@ -104,7 +104,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 与其照搬某个特定的风扇设置，不如理解冷却如何影响打印结构，并观察调整后打印效果的变化。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261020/3402465590/79ae0eba11290bbf.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-03/zh/007.png)
 
 草叶方向和形状上的细微变化，让草地表面看起来更自然。
 

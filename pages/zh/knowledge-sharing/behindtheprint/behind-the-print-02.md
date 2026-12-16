@@ -4,7 +4,7 @@ title: "模型幕后故事 02： 3D 打印草地的艺术"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:18:29.032Z
-updated: 2026-12-08T02:00:18.315Z
+updated: 2026-12-15T07:57:50.853Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-02
 ---
 
@@ -14,11 +14,11 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 在**模型幕后**系列中，我们分享这些作品制作过程中遇到的挑战、富有创意的解决方案，以及从实践中总结的经验。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/a44f209c773b021d.jpeg)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/001.jpeg)
 
 ## 本周设计故事：3D 打印的草地
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/e158a939b2c3c205.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/002.png)
 
 有时，即使是最简单的细节，也会带来意想不到的设计挑战。
 
@@ -28,7 +28,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 沿 Z 轴竖直打印草叶时，其尺寸会受到喷嘴的限制，因此很难形成细密的质感。此外，细长的草叶也比较脆弱，在打印或拿取过程中容易折断。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/8e15181fc5dad7bc.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/003.png)
 
 打印密集的细丝结构，对打印质量和结构稳定性都提出了挑战
 
@@ -55,9 +55,9 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这样一来，草叶就可以通过连续的挤出路径成形，而无需打印成细长的竖直结构，同时还能显著缩短打印时间。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/51d4525552280590.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/004.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/c5a2ad549da9b7fc.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/005.png)
 
 ## 为什么打印路径很重要
 
@@ -67,7 +67,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 采用这一宽度时，切片软件可以生成两条相邻的挤出线，在草叶及其支撑底座之间形成连续的打印路径。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/f950897dd687a143.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/006.png)
 
 但如果草叶的宽度变了，会怎样呢？
 
@@ -75,25 +75,25 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 切片软件可能会为每片草叶生成独立的打印路径。这些路径的起点和终点位于底座附近，可能形成薄弱点，使草叶更容易折断。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/f0cae2628fdc6148.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/007.gif)
 
 **过宽，或大于线宽的两倍**
 
 切片软件可能会先打印轮廓，再填充内部。由于草叶向外延伸并悬空，其轮廓可能在喷嘴完成其余部分的打印之前就发生变形。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/a64beb25b992d862.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/008.gif)
 
 **宽度适中，即线宽的两倍**
 
 两条相邻的挤出线可以形成连续的打印路径，有助于提高连接强度，同时避免不必要的填充。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/512b4527ae8e10b4.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/009.gif)
 
 **有时，提高打印件的强度，要从理解喷嘴的运动路径开始。**
 
 ## 找到合适的柔韧性和长度
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/c4310931c91f99a3.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/010.png)
 
 确定草叶的宽度和打印方向后，还有两个尺寸会影响打印效果：厚度和长度。
 
@@ -101,13 +101,13 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 为了兼顾柔韧性和结构稳定性，我们将草叶厚度控制在 **0.8 毫米以内**。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/0477bce67fb6f62f.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/011.gif)
 
 **长度影响草叶的柔韧性**。草叶越长，越容易弯曲，但也越容易在冷却前发生变形。因此，设计时需要综合考虑草叶的长度和厚度。
 
 对于需要草叶长度超过 10 毫米的设计，我们发现，更实用的做法是将模型拆分成多个独立部分，每部分在高度方向上只保留一排草叶。这些部分可以一起排列在打印板上打印，完成后再用胶水或其他合适的方法拼接，形成完整的草地纹理。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261016/3402465590/16cd86e35ba56595.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-02/zh/012.png)
 
 将草地分成多个单排部分，分别打印，再拼装成更大面积的草地
 

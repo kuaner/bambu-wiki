@@ -4,7 +4,7 @@ title: "模型幕后故事 01： 当设计留下痕迹"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T03:13:05.645Z
-updated: 2026-12-08T02:00:27.491Z
+updated: 2026-12-15T09:20:22.431Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-01
 ---
 
@@ -14,13 +14,13 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 **沙盘展览项目**是我们探索这些可能性的一种方式。我们用 3D 打印打造规模宏大、细节精致的微缩世界，从建筑结构到完整的主题场景，将设计、工程技术与精湛工艺融为一体，呈现引人入胜的视觉效果。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/7e71842afd83abe8.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/001.png)
 
 这些微缩世界的背后，是一支用心打磨每处细节的设计团队。从整体布局到最小的打印零件，我们不断完善设计，解决意料之外的难题，并尝试不同的方法，力求呈现最佳效果。
 
 往往是最微小的细节，最需要花心思。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/568fd5c0672438ec.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/002.png)
 
 在这些项目的开发过程中，我们在 3D 建模、打印优化、结构设计和视觉呈现方面积累了宝贵的经验。
 
@@ -34,7 +34,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 ## 本周设计故事：机场塔台
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/2439ff90b29547c1.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/003.png)
 
 塔台的原设计
 
@@ -44,7 +44,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 起初，这看起来只是打印质量问题，但后来我们发现，它与模型的结构设计密切相关。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/a6a9049476b802ef.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/004.png)
 
 表面上明显可见的层纹
 
@@ -56,27 +56,27 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 修改模型时，我们增加了支撑柱，让外围立柱与中心结构沿 Z 轴（即打印时的竖直方向）形成连续连接，从而提高这些细长结构的刚性。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/d1d72633505560a7.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/005.png)
 
 修改前的立柱支撑
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/b91cfc1632a6b9f5.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/006.png)
 
 修改后的立柱支撑外观
 
 这一改动让外围立柱更加稳固，同时保留了塔台的整体外观。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/31b55daeaae4f731.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/007.png)
 
 原设计: 只有少部分连接
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/1a80e35579ffbe2c.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/008.png)
 
 修改后的设计: 立柱沿中心结构整个长度连续连接
 
 修改后，打印成品的外围立柱表面上已看不到明显的层纹。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/c985d761093a5b4f.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/009.png)
 
 ## 为什么原来的设计会出问题？
 
@@ -88,9 +88,9 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 每根外围立柱的底部都向一侧延伸，而不是两侧都有对称的支撑。加上立柱本身又高又细，随着打印高度增加，立柱就更容易晃动和振动。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/71ec0cce79507b87.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/010.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/be046498a9d4eed1.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/011.png)
 
 ### 层与层之间的结构变化，使打印表面出现了明显的纹路
 
@@ -100,7 +100,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这也有助于解释，为什么这些瑕疵集中出现在某些高度，而不是均匀分布在整个打印表面。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/586d0f5c51fd7726.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/012.png)
 
 直观地表明，问题出在设计上
 
@@ -112,13 +112,13 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 确认这一改动不会影响预期外观后，我们在塔台内部增加了支撑柱，使外围部分在整个打印高度上都与中心结构直接相连。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/6b953e950ef97611.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/013.png)
 
 沿模型整个高度连续连接
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/44142330ae503e27.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/014.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261014/3402465590/d4abd83c5ab624f1.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-01/zh/015.png)
 
 ## 我们能从中学到什么？
 

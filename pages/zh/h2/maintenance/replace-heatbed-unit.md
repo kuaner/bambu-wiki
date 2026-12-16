@@ -4,7 +4,7 @@ title: "更换 H2 系列热床组件"
 description: "本文介绍了如何更换 H2 系列热床组件"
 tags: []
 created: 2025-03-25T12:11:48.201Z
-updated: 2026-12-07T07:43:34.176Z
+updated: 2026-12-15T02:10:24.799Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/replace-heatbed-unit
 ---
 
@@ -116,6 +116,9 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/replace-heatbed-unit
 ![](https://wiki.bambulab.com/h2/maintenance/replace-heatbed-unit/image-21.png)
 
 ![](https://wiki.bambulab.com/h2/maintenance/replace-heatbed-unit/image-23.png)
+
+> **ℹ️ 提示**：热床、腔温加热组件的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 3. 将热床地线从卡扣中取出并撕开泡棉，然后使用 H2.0 内六角扳手拧松一颗热床地线固定螺丝（STW3x5），将热床地线松开；
 

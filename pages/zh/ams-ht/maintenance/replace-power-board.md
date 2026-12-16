@@ -4,7 +4,7 @@ title: "更换 AMS HT 电源板"
 description: "本文介绍了如何更换 AMS HT 电源板"
 tags: []
 created: 2025-10-28T03:07:25.841Z
-updated: 2026-12-07T07:47:40.932Z
+updated: 2026-12-16T09:31:46.933Z
 source: https://wiki.bambulab.com/zh/ams-ht/maintenance/replace-power-board
 ---
 

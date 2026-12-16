@@ -4,7 +4,7 @@ title: "模型幕后故事 05：光，让我们看到真相"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:26:04.919Z
-updated: 2026-12-08T01:59:57.314Z
+updated: 2026-12-15T09:20:25.888Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-05
 ---
 
@@ -14,7 +14,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 在 **模型幕后故事** 系列中，我们将分享这些作品创作过程中遇到的挑战、巧妙的解决方案，以及从实践中积累的经验。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/b83951a806208ea1.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/001.png)
 
 火星电梯是众多细节之一，让 3D 打印的火星沙盘更加生动鲜活。
 
@@ -34,7 +34,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这些不均匀的纹路究竟是怎么产生的？更重要的是，我们能否在保留灯光设计的同时，改善最终效果？
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/9ce564d02e9c45c5.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/002.png)
 
 灯光亮起后，表面上那些在普通光照下不易察觉的不平整之处就会显现出来。
 
@@ -48,13 +48,13 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 如果模型内部有填充结构，光线透过时就会因材料厚薄不同而产生明暗差异，使内部填充结构显现出来。材料较厚的区域可能显得更暗，较薄的区域则会透出更多光线。因此，设计带灯光的部件时，保持材料厚度一致尤为重要。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/10888d7444db1120.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/003.png)
 
 当光线穿过打印的灯罩时，内部的填充图案可能会清晰地显现出来。
 
 在最初的设计中，我们采用了较厚的灯罩结构，并在内部设计了一层用于柔化光线的结构。但在以 0% 填充密度打印时，这种设计会形成大面积的桥接区域。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/9888602094bb1019.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/004.gif)
 
 **而这片桥接区域，恰恰是造成问题的重要原因**。
 
@@ -70,9 +70,9 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 原本为了改善灯光效果而增加的设计，最终反而妨碍了预期效果的实现。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/7b1bac2400565cbd.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/005.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/4770eb851b6cfa9d.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/006.png)
 
 ## 更简洁的设计，更纯净的光效
 
@@ -90,11 +90,11 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 因此，我们在灯罩设计中去掉了这一层，消除了大面积的桥接区域，使结构更简单，壁厚也更均匀。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/21d4c83243790cc8.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/007.png)
 
 COB LED 灯带，发光均匀。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/d800161cbd593fe0.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/008.png)
 
 在这款设计中，COB LED 灯带本身就能提供足够均匀的照明，无需额外设置内部均光板。
 
@@ -102,13 +102,13 @@ COB LED 灯带，发光均匀。
 
 这一改动还优化了打印时间，并避免了原先桥接层带来的冷却难题。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/f60a371cb4520c67.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/009.png)
 
 灯罩结构：修改前（左）与修改后（右）。
 
 归根结底，我们并不需要更复杂的打印方案。我们只需要意识到，光源本身就已经起到了那层额外均光层的作用。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261027/3402465590/035cfb3ac080201e.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-05/zh/010.png)
 
 从实际对比来看，修改后的灯罩在点亮后，已不再出现原先明显的条纹。
 

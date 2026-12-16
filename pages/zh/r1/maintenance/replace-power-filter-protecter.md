@@ -4,7 +4,7 @@ title: "R1 电源过滤与保护器更换指南"
 description: ""
 tags: []
 created: 2026-11-10T02:25:18.701Z
-updated: 2026-12-07T07:55:48.407Z
+updated: 2026-12-15T02:15:23.924Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-power-filter-protecter
 ---
 
@@ -57,6 +57,9 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/replace-power-filter-protect
 > 注意：此处插头均有卡扣，需要按下卡扣后依次拔除。
 
 ![006.webp](https://public-cdn.bblmw.com/wiki/new/r1/maintenance/replace-power-filter-protecter/zh/006.webp)
+
+> **ℹ️ 提示**：此处的 **插簧绝缘保护套** 已由透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ## 安装电源过滤与保护器
 

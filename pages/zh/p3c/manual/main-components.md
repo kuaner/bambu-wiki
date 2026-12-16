@@ -4,7 +4,7 @@ title: "P3C 主要部件介绍"
 description: "本文介绍了 P3C 的主要部件。"
 tags: []
 created: 2026-11-24T14:02:11.832Z
-updated: 2026-12-07T07:56:08.879Z
+updated: 2026-12-15T11:06:33.041Z
 source: https://wiki.bambulab.com/zh/p3c/manual/main-components
 ---
 
@@ -17,6 +17,8 @@ P3C 是一台熔融沉积成型 3D 打印机，通过加热熔化塑料耗材，
 在打印开始前，需使用切片软件（如 Bambu Studio）对模型文件进行预处理：软件会将 STL 等格式的 3D 模型切分为许多薄层，并将每一层的信息转换为打印机可识别的指令（G-code），用于控制打印过程中各轴的移动路径与速率，同时还可设置打印温度、挤出速度、支撑结构等参数。
 
 打印时，P3C 依据这些指令，由各核心部件协同工作完成模型构建。下面将逐一介绍 P3C 打印机的主要部件及主要功能。
+
+如果您想了解 AMS 3P 的结构与功能，请参考独立页面：[AMS 3P 工作流程和功能介绍](../../ams3p/manual/workflow-and-features.md)。
 
 ## CoreXY 运动系统
 

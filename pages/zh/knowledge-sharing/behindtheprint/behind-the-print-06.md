@@ -4,7 +4,7 @@ title: "模型幕后故事 06：隐藏的角度"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:28:16.571Z
-updated: 2026-12-08T01:59:50.842Z
+updated: 2026-12-15T08:05:16.930Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-06
 ---
 
@@ -14,7 +14,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 在 **模型幕后故事** 系列中，我们将分享这些作品创作过程中遇到的挑战、巧妙的解决方案，以及从实践中积累的经验。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/bc40952aecbc3ba2.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/001.png)
 
 在我们打造的微缩世界里，即使是最细微的建筑细节，也可能带来意想不到的 3D 打印挑战。
 
@@ -28,9 +28,9 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 直边部分看起来比较平整，边角处的表面却粗糙不平。这一问题在模型的绿色区域尤为明显。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/e5d1ee9a053e2009.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/002.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/98d619cb9e39fec2.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/003.png)
 
 直边部分打印得比较平整，但边角处却出现了意想不到的表面缺陷。
 
@@ -58,7 +58,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 乍看之下，只多出了一点，却足以让实际悬垂角度发生明显变化。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/951e8e93d785db9d.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/004.png)
 
 边角比直边向外伸出得更远，使相邻层之间的实际悬垂角度更大。
 
@@ -88,13 +88,13 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 直边处的悬垂角度同样为 40°，但经计算，边角处的最大悬垂角度从约 49.9° 降到了仅 **42.2°**。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/fd64792bbdc06edd.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/005.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/9367f3a8e360d3f5.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/006.png)
 
 *增加边数，可以让边角处的实际悬垂角度更接近直边处设计的 40°。*
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/7555bc0d6c53d256.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/007.png)
 
 四边形柱体在打印时出现的问题，多边形柱体从未出现过。
 
@@ -112,9 +112,9 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这种几何调整比较简单直接，不过，坡度变缓后，这一结构的整体比例也会随之改变。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/69904dab21fd542f.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/008.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/ca1a53c52b2b64f0.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/009.png)
 
 让坡度更平缓，就能在不改变边数的情况下，减小边角处的实际悬垂角度。
 
@@ -126,9 +126,9 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这样可以减小边角沿对角线方向向外伸出的距离，使最大悬垂角度更接近直边的设计倾斜角度。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/83d9c2c88e74b278.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/010.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/9493f6e41588f4f6.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/011.png)
 
 圆角可以缓和边角处的几何突变，从而减小该处的悬垂角度。
 
@@ -140,7 +140,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 不妨试一试，看看直线段的坡度或转角数量会如何影响转角角度。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/f1f70f16cfd03f83.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/012.png)
 
 ## 换个角度看悬垂结构
 
@@ -150,7 +150,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 正如前面所见，这些边角的表现可能大不相同。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/77cde272343e7fd8.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-06/zh/013.png)
 
 这并不意味着每个尖角都会带来打印问题。实际打印质量还取决于冷却效果、材料、打印速度等因素。
 

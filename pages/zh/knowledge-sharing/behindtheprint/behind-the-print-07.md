@@ -4,7 +4,7 @@ title: "模型幕后故事 07：跑道打印，一波三折"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:29:52.174Z
-updated: 2026-12-08T01:59:41.170Z
+updated: 2026-12-15T09:20:27.613Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-07
 ---
 
@@ -14,7 +14,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 在 **模型幕后故事** 系列中，我们将分享这些作品创作过程中遇到的挑战、巧妙的解决方案，以及从实践中积累的经验。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/e2e0c35b3a196d26.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/001.png)
 
 ## 一条不那么平整的跑道
 
@@ -32,7 +32,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 那么，究竟是什么让看似平坦的表面变得如此不平整？
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/e077ef8ac6ab18b8.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/002.png)
 
 跑道顶面出现了划痕和小鼓包，破坏了原本平整光滑的表面。
 
@@ -68,15 +68,15 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这使得部分区域缺乏足够的支撑，尤其是小型装饰细节、末端以及转角附近。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/3a2b8a78cedf41eb.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/003.png)
 
 末端和转角处没有与填充结构重叠
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/e6abfa6a50a5be34.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/004.png)
 
 被分割的彩色层
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/79b9590c685f4b0e.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/005.png)
 
 弧形墙壁
 
@@ -88,7 +88,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 **也就是说，问题是从下方的打印层逐步发展而来的。**
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/70c2fa749032db5e.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/006.png)
 
 通过观察打印过程，我们发现，最终外观面下方的打印层已经出现了桥接问题。
 
@@ -107,13 +107,13 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 新增的这两层让打印基础更加稳固，既能为细小的彩色结构提供支撑，也有助于避免原先因打印路径中断而出现的问题。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/c700637a3f1f5235.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/007.png)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/91c2c4129790eb76.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/008.png)
 
 在五层彩色图案下方打印两层连续的支撑层，为外观表面提供更稳定的基础。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/4eefb39f63b76210.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/009.gif)
 
 那么，效果如何？
 
@@ -121,7 +121,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 改动主要藏在模型内部，却让外观有了明显改善。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261105/3402465590/fdc6056808e95197.jpeg)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/010.jpeg)
 
 调整后的分层结构让跑道表面更加平整，同时保留了原有的多彩设计
 
@@ -145,4 +145,4 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 > 文件为 ZIP 压缩包，需在电脑端下载并解压后使用 Bambu Studio 打开。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261126/3402465590/6fa5a4f019cfd4c9.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-07/zh/011.png)

@@ -4,7 +4,7 @@ title: "更换 H2 系列右内衬上盖/腔温加热组件/腔温加热循环风
 description: ""
 tags: []
 created: 2025-04-09T10:30:02.323Z
-updated: 2026-12-07T07:44:11.354Z
+updated: 2026-12-15T02:09:15.279Z
 source: https://wiki.bambulab.com/zh/h2/maintenance/repalce-right-inner-lining
 ---
 
@@ -126,7 +126,10 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/repalce-right-inner-lining
 | --- | --- | --- |
 |  |  |  |
 
-### 步骤 7：移除右内衬
+> **ℹ️ 提示**：热床、腔温加热组件的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
+
+### 步骤 6：移除右内衬
 
 1. 使用 H2.0 内六角扳手移除3颗右内衬固定螺丝（ST3x8 \* 1，BT3x8 \* 2），另一版本使用5颗螺丝固定，并将顶部的电机线和霍尔线从线槽中取出；
 
@@ -142,7 +145,7 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/repalce-right-inner-lining
 | --- | --- | --- |
 |  |  |  |
 
-### 步骤 8：分离右内衬上盖/腔温加热组件
+### 步骤 7：分离右内衬上盖/腔温加热组件
 
 > 在分离右内衬上盖和腔温加热组件之前，请先查看挡风片是否位于顶部！如果不是位于顶部，请先用手推动挡风片至右内衬顶部。
 >
@@ -162,7 +165,7 @@ source: https://wiki.bambulab.com/zh/h2/maintenance/repalce-right-inner-lining
 | --- | --- |
 |  |  |
 
-### 步骤 9：选择所需更换的组件
+### 步骤 8：选择所需更换的组件
 
 将右内衬上盖和腔温加热组件分离后，您可以根据实际情况来选择更换。
 

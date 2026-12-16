@@ -64,7 +64,7 @@ A2L 热床
 ![rc003.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/rc003.webp)  
 ![ac002.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-mainboard/ac002.jpg)
 
-> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
 > ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 参照图示向上抬起热床线缆卡扣解锁，将热床线缆从底座拉出。  

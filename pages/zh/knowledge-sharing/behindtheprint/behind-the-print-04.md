@@ -4,7 +4,7 @@ title: "模型幕后故事 04：深入了解"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:24:24.462Z
-updated: 2026-12-08T02:00:04.484Z
+updated: 2026-12-15T09:25:58.383Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-04
 ---
 
@@ -14,7 +14,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 在 **模型幕后故事** 系列中，我们将分享这些作品创作过程中遇到的挑战、巧妙的解决方案，以及从实践中积累的经验。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/9951722acc2ff419.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/001.png)
 
 一台迷你钻机置于岩石之中，旋转的锥形钻头为场景增添了动感。
 
@@ -32,7 +32,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 后来我们发现，要解决这个问题，还得在设计上“再挖深一点”。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/82b1af5815c81da6.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/002.png)
 
 顶盖上的几处橙色小装饰在拿取和组装过程中容易脱落。
 
@@ -44,7 +44,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 切片后，这些橙色细节形成了附着在白色顶盖表面的小结构。它们与主体的连接，主要依靠自身与下方打印层之间的粘结。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/2a0fcd002fd74120.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/003.gif)
 
 在最初的设计中，这些彩色细节仅靠表面上较小的粘结面积与主体连接。
 
@@ -68,7 +68,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这一关键变化从外部看不出来，却改变了零件内部的连接方式。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/7c696bc7e3080018.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/004.png)
 
 修改后的设计让橙色装饰延伸至主体内部，同时保持外观不变。
 
@@ -83,29 +83,29 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 - **单独建模装饰细节**。每个橙色装饰都设计为向白色顶盖内部延伸约 0.6 mm。
 - **在切片软件中处理模型组件**。导入模型后，根据需要将各个装饰拆分为独立零件。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/2e794a56978df7ce.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/005.png)
 
 - **为各个组件指定颜色。** 为每个装饰零件单独指定颜色，让切片软件按照模型中定义的几何结构进行切片。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/ac0d71d8a9cbfef4.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/006.png)
 
 这种方式让我们能更好地控制彩色装饰与主体之间的连接。
 
 最重要的是，外观保持不变，内部连接却更加牢固。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/7f5dc9bf7ace753c.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/007.png)
 
 附着在表面的彩色细节。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/325775b9d4cf1c4d.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/008.png)
 
 嵌入式结构延伸至周围材料内部，形成更牢固的连接。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/b7bf752f76012bbe.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/009.gif)
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/f6ef1e48e5572d6a.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/010.gif)
 
-![](https://makerworld.bblmw.cn/makerworld/post/user/20261106/3236581757/3ce8da727fc98345.gif)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/011.gif)
 
 其他多色小细节如果需要连接得更牢固，也可以采用同样的方法。
 
@@ -127,4 +127,4 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 **有时，要让打印件更牢固，就得更深入地理解模型的结构。**
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261026/3402465590/9960719250a096ae.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-04/zh/012.png)

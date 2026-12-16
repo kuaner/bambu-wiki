@@ -4,7 +4,7 @@ title: "更换 X2D 的左霍尔检测板"
 description: "本文介绍了如何更换 X2D 的左霍尔检测板"
 tags: []
 created: 2026-04-14T13:09:16.966Z
-updated: 2026-12-07T07:49:39.014Z
+updated: 2026-12-15T08:48:24.377Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-extruder-filament-sensor-left
 ---
 
@@ -12,6 +12,11 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-extruder-filament-s
 
 左霍尔检测板组件是安装在挤出机左侧，主要由霍尔开关板、挤出机入料口和固定座组装而成的组件。它除了是挤出机的供料入口，还同时具备检测料线的功能。  
 ![dlb067.png](https://public-cdn.bblmw.com/wiki/new/x2d/sku_pics/dlb067.png)
+
+> **✅ 说明**：为减少打印过程中料管晃动带来的磨损，我们为该部件增加了**卡扣固定设计**。若配件包装中未配备**气动接头卡扣**，您也可以下载下方模型文件自行打印安装。  
+> ![p2-x2-pneumatic_connector_mount.png](https://wiki.bambulab.com/p2s/maintenance/replace_filament_sensor/p2-x2-pneumatic_connector_mount.png)
+>
+> **模型下载**：[release\_ring\_clamp.3mf](https://wiki.bambulab.com/p2s/maintenance/replace_filament_sensor/release_ring_clamp.3mf)
 
 ## 适用打印机型号
 

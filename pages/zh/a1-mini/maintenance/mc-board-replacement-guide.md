@@ -2,9 +2,9 @@
 path: zh/a1-mini/maintenance/mc-board-replacement-guide
 title: "A1 mini 主板更换指南"
 description: "本指南详细介绍了如何卸下和安装A1 mini的主板。"
-tags: ["a1 mini", "主板"]
+tags: []
 created: 2024-05-24T09:32:38.525Z
-updated: 2026-12-07T07:41:44.968Z
+updated: 2026-12-16T09:24:29.622Z
 source: https://wiki.bambulab.com/zh/a1-mini/maintenance/mc-board-replacement-guide
 ---
 

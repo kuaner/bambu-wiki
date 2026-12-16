@@ -4,7 +4,7 @@ title: "P3C 3D 打印耗材兼容性指南"
 description: "本文介绍了 P3C 打印机的耗材兼容性。"
 tags: []
 created: 2026-11-24T14:01:56.940Z
-updated: 2026-12-07T07:56:06.320Z
+updated: 2026-12-15T03:10:44.133Z
 source: https://wiki.bambulab.com/zh/p3c/manual/filament-compatibility-guide
 ---
 
@@ -22,9 +22,12 @@ source: https://wiki.bambulab.com/zh/p3c/manual/filament-compatibility-guide
 - ⚠️：不推荐（有较高的打印失败风险）
 - ❌：不可用
 
-|  | **标准热端** |  |  |  | **HF 热端** |  |  | **2.85 mm 线径用热端** |  |  |
+热端与耗材兼容表
+
+| 耗材类型 | 1.75 mm 线径用热端 | | | | | | | 2.85 mm 线径用热端 | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **耗材类型** | **0.2mm** | **0.4mm** | **0.6mm** | **0.8mm** | **0.4mm** | **0.6mm** | **0.8mm** | **0.4mm** | **0.6mm** | **0.8mm** |
+| 标准热端 | | | | HF 热端 | | |
+| 0.2mm | 0.4mm | 0.6mm | 0.8mm | 0.4mm | 0.6mm | 0.8mm | 0.4mm | 0.6mm | 0.8mm |
 | PLA Basic | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | PLA Basic Gradient | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | PLA Matte | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |

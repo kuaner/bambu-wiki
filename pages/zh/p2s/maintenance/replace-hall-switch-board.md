@@ -4,7 +4,7 @@ title: "更换 P2S 霍尔开关板组件"
 description: "更换 P2S 工具头霍尔开关板的操作指引"
 tags: ["p2s"]
 created: 2025-11-26T02:39:29.552Z
-updated: 2026-12-07T07:48:44.206Z
+updated: 2026-12-15T08:47:59.270Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-hall-switch-board
 ---
 
@@ -13,6 +13,11 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-hall-switch-board
 霍尔开关板组件是安装在挤出机上，主要由霍尔开关板、挤出机入料口和固定座组装而成的组件。它除了是挤出机的供料入口，还同时具备检测料线和切刀状态的功能。
 
 ![filament_sensor_p2s.jpg](https://wiki.bambulab.com/p2s/maintenance/replace_filament_sensor/filament_sensor_p2s.jpg)
+
+> **✅ 说明**：为减少打印过程中料管晃动带来的磨损，我们为该部件增加了**卡扣固定设计**。若配件包装中未配备**气动接头卡扣**，您也可以下载下方模型文件自行打印安装。  
+> ![p2-x2-pneumatic_connector_mount.png](https://wiki.bambulab.com/p2s/maintenance/replace_filament_sensor/p2-x2-pneumatic_connector_mount.png)
+>
+> **模型下载**：[release\_ring\_clamp.3mf](https://wiki.bambulab.com/p2s/maintenance/replace_filament_sensor/release_ring_clamp.3mf)
 
 ## 适用打印机型号
 

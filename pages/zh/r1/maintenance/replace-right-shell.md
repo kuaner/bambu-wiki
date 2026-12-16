@@ -4,7 +4,7 @@ title: "R1 右壳体更换指南"
 description: "本文介绍了如何更换 R1 右壳体"
 tags: []
 created: 2026-11-09T10:10:43.030Z
-updated: 2026-12-07T07:55:43.255Z
+updated: 2026-12-15T02:16:41.300Z
 source: https://wiki.bambulab.com/zh/r1/maintenance/replace-right-shell
 ---
 
@@ -79,6 +79,9 @@ source: https://wiki.bambulab.com/zh/r1/maintenance/replace-right-shell
 > 触碰急停开关连接线前请务再次检查设备后方电源输入插头是否已经完全断开，仅关闭急停开关并不能完全切断设备电源。
 
 ![010.webp](https://public-cdn.bblmw.com/wiki/new/r1/maintenance/replace-right-shell/zh/010.webp)
+
+> **ℹ️ 提示**：此处的 **插簧绝缘保护套** 已由透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 移除右侧上盖。
 

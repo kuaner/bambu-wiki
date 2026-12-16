@@ -4,7 +4,7 @@ title: "模型幕后故事 08: 通往完美的崎岖之路"
 description: ""
 tags: []
 created: 2026-12-08T02:06:25.302Z
-updated: 2026-12-08T02:06:26.170Z
+updated: 2026-12-15T09:20:29.347Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-08
 ---
 
@@ -12,7 +12,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 我们通过沙盘展览项目，打造细节丰富的微缩世界，探索 3D 打印的创意可能。这些作品融合了设计、工程技术与制作工艺，展现了 3D 打印能够实现的精彩成果。
 
-![](https://makerworld.bblmw.cn/makerworld/post/user/20261204/3236581757/16f1636779552dd7.png?x-oss-process=image/resize,w_800/format,webp/ignore-error,1)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-08/zh/001.png)
 
 在 **#模型幕后故事** 系列中，我们将分享这些作品创作过程中遇到的挑战、巧妙的解决方案，以及从实践中积累的经验。
 
@@ -32,7 +32,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 有些路段打印出来后，表面纹理均匀，呈现哑光质感；另一些路段的表面却出现了一块块不均匀的区域，这些区域的反光各不相同，使黑色路面的部分区域显得更亮。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261201/3402465590/9fbaab57841dcb4f.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-08/zh/002.png)
 
 \*同一条微缩道路的两个部分：一段表面颗粒感均匀，另一段则反光不均，呈现出明显的斑驳感。\*
 
@@ -58,7 +58,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这在打印农场中尤其有用，因为打印板需要反复使用。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261201/3402465590/5fa926d53078c32c.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-08/zh/003.png)
 
 \*胶层位于打印件与 PEI 涂层之间，既有助于增强附着力，也能在取下打印件时保护打印板。\*
 
@@ -86,7 +86,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这些差异又会影响成品路面的反光效果。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261201/3402465590/0401cf9c74729b18.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-08/zh/004.png)
 
 \*放大后可以看到，表面的纹理形态有所不同。即使清洁后，先前受胶水影响的区域仍然凸起较少，间距也更大。\*
 
@@ -112,7 +112,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 这样，耗材就能直接接触打印板表面的纹理，让打印出的路面呈现更均匀的沥青质感。
 
-![](https://public-dev-cdn.bambulab.net/makerworld/post/user/20261201/3402465590/7b0398dce611acfe.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-08/zh/005.png)
 
 \*没有胶层隔在中间，干净的打印板就能将自身纹理更均匀地印在路面上。\*
 
@@ -149,4 +149,4 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the
 
 下图 Logo 的左侧在未涂胶水的热床上打印，右侧在涂了一层胶水的热床上打印，两侧表面看不出明显差异。
 
-![](https://makerworld.bblmw.cn/makerworld/post/user/20261204/3236581757/9c91d127d6586e55.png)
+![](https://wiki.bambulab.com/knowledge-sharing/behindtheprint/behind-the-print-08/zh/006.png)
