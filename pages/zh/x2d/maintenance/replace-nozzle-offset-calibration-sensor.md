@@ -4,7 +4,7 @@ title: "更换 X2D 喷嘴偏移校准器"
 description: "本文介绍了如何更换 X2D 喷嘴偏移校准器及擦嘴钢片"
 tags: []
 created: 2026-04-14T13:10:00.974Z
-updated: 2026-12-07T07:49:42.954Z
+updated: 2026-12-17T01:23:39.604Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-nozzle-offset-calibration-sensor
 ---
 
@@ -65,7 +65,8 @@ X2D
 | --- | --- |
 |  |  |
 
-安装喷嘴偏移校准器的 2 颗螺丝。  
+安装喷嘴偏移校准器的 2 颗螺丝。
+
 ![004_remove_screws.png](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/replace-nozzle-offset-calibration-sensor/004_remove_screws.png)
 
 ## 移除擦嘴钢片
@@ -75,7 +76,10 @@ X2D
 
 ## 安装擦嘴钢片
 
-将擦嘴钢片安装到喷嘴偏移校准器右侧，然后锁 1 颗螺丝。  
+将擦嘴钢片安装到喷嘴偏移校准器右侧，然后锁 1 颗螺丝。
+
+> **ℹ️ 提示**：锁擦嘴钢片的螺丝存在不同批次，有长度差异是正常现象。
+
 ![007_remove_wiper.png](https://public-cdn.bblmw.com/wiki/new/x2d/maintenance/replace-nozzle-offset-calibration-sensor/007_remove_wiper.png)
 
 ## 功能验证

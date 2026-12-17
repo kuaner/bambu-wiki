@@ -4,7 +4,7 @@ title: "AMS 3H 进料导向块更换指南"
 description: ""
 tags: []
 created: 2026-12-15T12:14:59.276Z
-updated: 2026-12-15T14:51:16.918Z
+updated: 2026-12-15T14:51:17.971Z
 source: https://wiki.bambulab.com/zh/ams3h/maintenance/replace-filament-guide-block
 ---
 

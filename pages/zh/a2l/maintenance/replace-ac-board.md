@@ -4,7 +4,7 @@ title: "A2L 更换 AC 板"
 description: "本文介绍了如何更换 A2L AC 板"
 tags: []
 created: 2026-06-01T13:12:56.134Z
-updated: 2026-12-16T09:23:43.337Z
+updated: 2026-12-16T09:23:44.435Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-ac-board
 ---
 

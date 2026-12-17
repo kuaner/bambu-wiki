@@ -4,9 +4,15 @@ title: "APP 端 CyberBrick 版本说明"
 description: ""
 tags: []
 created: 2025-09-15T01:47:32.341Z
-updated: 2026-12-07T07:45:55.029Z
+updated: 2026-12-16T05:17:06.774Z
 source: https://wiki.bambulab.com/zh/software/cyberbrick-apps/APP-release-notes
 ---
+
+## 1.8.1 (20261216)
+
+### 改进
+
+- 修复已知问题
 
 ## 1.8.0 (20261104)
 

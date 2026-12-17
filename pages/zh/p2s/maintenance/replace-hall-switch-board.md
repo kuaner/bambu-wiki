@@ -4,7 +4,7 @@ title: "更换 P2S 霍尔开关板组件"
 description: "更换 P2S 工具头霍尔开关板的操作指引"
 tags: ["p2s"]
 created: 2025-11-26T02:39:29.552Z
-updated: 2026-12-15T08:47:59.270Z
+updated: 2026-12-15T08:48:00.340Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-hall-switch-board
 ---
 

@@ -4,9 +4,35 @@ title: "H2D Pro 固件发布记录"
 description: "本指南提供 H2D Pro 所有固件发布记录。"
 tags: []
 created: 2025-08-11T12:10:13.071Z
-updated: 2026-12-09T01:52:58.009Z
+updated: 2026-12-16T02:37:18.314Z
 source: https://wiki.bambulab.com/zh/h2d-pro/manual/firmware-release-history
 ---
+
+## 01.03.00.00 (20261216)
+
+### 新功能
+
+1. 新增对耗材变轨器的支持。  
+   耗材变轨器专为双喷嘴打印机设计，配备 2 个进料口与 2 个出料口，可支持 AMS 与双喷嘴的任意映射。详见 Wiki：[耗材变轨器](../../general/manual/filament-track-switch-h2.md)。该功能需配合 Bambu Studio V2.5.3.61 或更高版本 / Bambu Handy V3.24.0 或更高版本。  
+   ![01.03.00.00-track-switch-1.png](https://wiki.bambulab.com/h2d-pro/manual/firmware-release-history/01.03.00.00-track-switch-1.png)  
+   ![01.03.00.00-track-switch-2.jpg](https://wiki.bambulab.com/h2d-pro/manual/firmware-release-history/01.03.00.00-track-switch-2.jpg)
+2. 支持手动设置覆盖 AMS 中已 RFID 识别完毕的耗材颜色。  
+   ![01.03.00.00-rfid-color-zh.png](https://wiki.bambulab.com/h2d-pro/manual/firmware-release-history/01.03.00.00-rfid-color-zh.png)
+3. 增加异物检测开关。  
+   ![01.03.00.00-foreign-object-zh.png](https://wiki.bambulab.com/h2d-pro/manual/firmware-release-history/01.03.00.00-foreign-object-zh.png)
+
+### 功能优化
+
+1. 优化升级页面。
+2. 优化打印板在位检测，增加了对无打印板的场景检测。
+3. 优化剩余材料量预估的准确度，需配合 AMS 01.00.07.00 版本、AMS 2 Pro 05.00.22.22 版本、AMS-HT 05.00.22.19 版本。
+4. 优化圆孔精度补偿，生成的圆孔将与切片文件标准值更加贴合。对于已在进行中的项目，建议先完成所有相关打印任务，再更新至该固件版本，混用更新前后打印的零件可能会导致装配或适配问题。
+5. 优化视觉检测展示效果，在实景图片上指示出异常发生的位置。
+6. 优化打印后刀切功能，提升了刀切偏移检测的成功率，带来更优秀的加工质量。
+
+### 已知问题
+
+1. 料管脱落检测该版本暂时关闭。
 
 ## 01.02.00.00 (20260427)
 

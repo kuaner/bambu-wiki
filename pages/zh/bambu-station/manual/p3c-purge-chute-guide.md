@@ -4,7 +4,7 @@ title: "拓竹工作站废料滑梯模型安装指南"
 description: "本文为您介绍如何安装 P3C 拓竹工作站废料滑梯模型。安装后，打印过程中产生的废料可通过滑梯落入收纳盒，便于集中清理。"
 tags: []
 created: 2026-11-24T14:14:02.027Z
-updated: 2026-12-07T07:56:42.959Z
+updated: 2026-12-16T02:47:26.730Z
 source: https://wiki.bambulab.com/zh/bambu-station/manual/p3c-purge-chute-guide
 ---
 
@@ -14,7 +14,7 @@ source: https://wiki.bambulab.com/zh/bambu-station/manual/p3c-purge-chute-guide
 
 ## 所需材料与工具
 
-- 废料滑梯模型（[点击下载.3mf](https://public-cdn.bblmw.com/wiki/new/bambu-station/manual/p3c-purge-chute-guide/purge-chute-guide_for_bambu-station.3mf)）
+- 废料滑梯模型（[点击下载.3mf](https://wiki.bambulab.com/bambu-station/manual/p3c-purge-chute-guide/p3c-purge-chute-guide-for-bambu-station.3mf)）
 - H2.0 内六角扳手
 
 ## 安全提示
@@ -29,7 +29,7 @@ source: https://wiki.bambulab.com/zh/bambu-station/manual/p3c-purge-chute-guide
 
 下载并打印 P3C 拓竹工作站废料滑梯模型。
 
-**下载链接**：[拓竹工作站废料滑梯模型.3mf](https://public-cdn.bblmw.com/wiki/new/bambu-station/manual/p3c-purge-chute-guide/purge-chute-guide_for_bambu-station.3mf)
+**下载链接**：[拓竹工作站废料滑梯模型.3mf](https://wiki.bambulab.com/bambu-station/manual/p3c-purge-chute-guide/p3c-purge-chute-guide-for-bambu-station.3mf)
 
 **推荐耗材**：PLA 具有较好的刚性与尺寸精度，适合打印此模型。也可以使用 PETG 打印，以获得更好的耐用性。
 

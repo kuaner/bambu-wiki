@@ -4,7 +4,7 @@ title: "P3C 屏幕操作指南"
 description: "本文介绍 P3C 屏幕各页面的功能与操作。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:17.629Z
-updated: 2026-12-07T07:56:09.078Z
+updated: 2026-12-16T09:04:26.012Z
 source: https://wiki.bambulab.com/zh/p3c/manual/screen-operation-guide
 ---
 
@@ -183,9 +183,9 @@ source: https://wiki.bambulab.com/zh/p3c/manual/screen-operation-guide
 
 ### 校准
 
-校准包括打印校准、挂架对位校准、平面加工偏移校准和平面加工调节（平面工艺校准），以及首层质量校准。
+校准包括打印校准、挂架对位校准以及首层质量校准。
 
-![34.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/screen-operation-guide/zh/34.png)
+![screenshot_20261112_150359.png](https://wiki.bambulab.com/p3c/manual/screen-operation-guide/screenshot_20261112_150359.png)
 
 **打印校准**
 
@@ -201,20 +201,6 @@ source: https://wiki.bambulab.com/zh/p3c/manual/screen-operation-guide
 当挂架运动异常进而影响打印过程时，可进行挂架对位校准。系统将通过在预设坐标附近搜索磁铁记录其精确三维坐标，并在初步标定与取放测试后进行二次标定对比：差值在阈值内则判定标定可靠，超出阈值则识别出人工放置不正导致的异常并判定为不可靠。
 
 ![36.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/screen-operation-guide/zh/36.png)
-
-**平面加工偏移校准**
-
-当多刀具的实际位置与理论位置存在偏差时，用于校准各刀具之间的偏置。
-
-![37.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/screen-operation-guide/zh/37.png)
-
-**平面加工调平**
-
-用于提高切割均匀性，避免出现局部切不穿或局部线条过深的情况。
-
-> 注意：安装画笔头时，只可进行平面加工偏移校准；如需进行平面加工调节，请**安装刀切头**。
-
-![38.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/screen-operation-guide/zh/38.png)
 
 **首层质量校准**
 

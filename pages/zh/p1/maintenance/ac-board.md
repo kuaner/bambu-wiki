@@ -2,9 +2,9 @@
 path: zh/p1/maintenance/ac-board
 title: "更换 P1 系列打印机 AC 板"
 description: "拆装 P1 系列打印机 AC 板的操作步骤"
-tags: ["ac 电源板", "p1"]
+tags: []
 created: 2022-12-15T15:01:21.248Z
-updated: 2026-12-15T02:02:03.199Z
+updated: 2026-12-16T09:19:24.464Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 ---
 
@@ -27,7 +27,7 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 ### **第 1 步 -**  拆除背板、废料滑梯、电源板保护盖
 
-参考拆装[电源板保护盖](power-board-protective-cover.md)的相关内容，移除背板、废料滑梯和电源板保护盖。
+参考拆装电源板保护盖的相关内容，移除背板、废料滑梯和电源板保护盖。
 
 ![](https://wiki.bambulab.com/p1/maintenance/ac-board/ac.png)
 
@@ -36,9 +36,6 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 移除保护胶套，用镊子协助解除锁扣，拔出 2 根热床电源线。
 
 ![](https://wiki.bambulab.com/p1/maintenance/ac-board/disconnect_power_sockets.jpg)
-
-> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
-> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### **第 3 步 -** 断开 AC 板电源线
 
@@ -54,30 +51,17 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 ## 安装
 
-> 最新的 AC 板包装中增加云母片，对折过程中可能产生掉屑，属于正常情况。操作过程中建议佩戴丁腈手套。
-
-### **第 1 步** - 对折云母片
-
-将云母片对折成方盒结构，
-
-|  |  |
-| --- | --- |
-| yunmu1.1.jpg | yunmu2.1.jpg |
-
-再将新 AC 板放在云母片上。  
-![yunmu3.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/yunmu3.jpg)
-
 ### **第 1 步 -** 安装 AC 电源板
 
 将 AC 电源板安装到内衬上，锁入 3 颗螺丝进行固定。
 
-![anzhuang1.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/anzhuang1.jpg)
+![](https://wiki.bambulab.com/p1/maintenance/ac-board/3_screws_for_ac_board.jpg)
 
 ### **第 2 步 -** 连接 AC 板电源线
 
 将 3 根电缆连接到输入端子上，锁紧螺丝，合上保护盖，然后再接上 AC-MC 连接线。
 
-![anzhuang2.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/anzhuang2.jpg)
+![](https://wiki.bambulab.com/x1/maintenance/replace-ac-board/mc-ac.png)
 
 ### **第 3 步 -** 连接热床电源线
 
@@ -85,17 +69,13 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 |  |  |
 | --- | --- |
-|  | anzhuang2.jpg |
+|  |  |
 
 ### **第 4 步 -** 组装好打印机
 
-整理好电缆后，盖上云母片。
+整理好电缆后，参考拆装电源板保护盖的相关内容，依次装上电源保护盖、废料滑梯和背板，将打印机组装好。
 
-![anzhuang2.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/anzhuang4.jpg)
-
-参考拆装[电源板保护盖](power-board-protective-cover.md)的相关内容，依次装上电源保护盖、废料滑梯和背板，将打印机组装好。
-
-![anzhuang2.jpg](https://wiki.bambulab.com/p1/maintenance/ac-board/anzhuang5.jpg)
+![](https://wiki.bambulab.com/p1/maintenance/power-board/rear_panel_installed.jpg)
 
 ## 如何验证完成
 

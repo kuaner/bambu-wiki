@@ -4,7 +4,7 @@ title: "模型幕后故事 05：光，让我们看到真相"
 description: "  每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。"
 tags: []
 created: 2026-12-04T06:26:04.919Z
-updated: 2026-12-15T09:20:25.888Z
+updated: 2026-12-15T09:20:26.967Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-05
 ---
 

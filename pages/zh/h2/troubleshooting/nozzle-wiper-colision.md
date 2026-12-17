@@ -4,7 +4,7 @@ title: "H2D 吐料组件错位引发擦嘴异常的故障排查指南"
 description: "针对吐料组件位置偏移导致擦嘴异常的原因分析与排查步骤"
 tags: []
 created: 2025-07-10T01:21:40.704Z
-updated: 2026-12-07T07:45:05.111Z
+updated: 2026-12-16T03:13:03.540Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/nozzle-wiper-colision
 ---
 
@@ -73,3 +73,63 @@ source: https://wiki.bambulab.com/zh/h2/troubleshooting/nozzle-wiper-colision
 操作完成后，擦拭器将如下图所示，问题将得到解决。
 
 ![pixpin_2025-07-10_16-09-32.jpg](https://wiki.bambulab.com/h2/troubleshooting/discharge-fault-troubleshooting/pixpin_2025-07-10_16-09-32.jpg)
+
+## 4. 工具头丢步或坐标偏移
+
+### 所需文件
+
+校准文件: [calibration.rar](https://wiki.bambulab.com/h2/troubleshooting/purge-wiper-position-calibration/calibration.rar)
+
+### 验证是否存在吐料偏移
+
+通过屏幕选择进料，观察进料冲刷过程中，喷嘴是否对齐吐料组件。  
+![function.png](https://wiki.bambulab.com/h2/troubleshooting/purge-wiper-position-calibration/function.png)
+
+**不同的偏移程度，对应不同故障排查方法。**
+
+| 轻微偏移 | 较大偏移 |
+| --- | --- |
+| pixpin_2026-12-16_10-59-03.jpg | pixpin_2026-12-16_10-57-36.jpg |
+
+### 较大偏移：工具头回中异常
+
+- 请检查下图框出的位置是否有物体阻碍工具头回中，特别注意排查光轴后方的视线遮挡区域，确认是否存在磁铁等异物吸附的情况。
+
+|  |  |
+| --- | --- |
+| pixpin_2026-12-16_10-58-35.jpg | pixpin_2026-12-16_10-58-22.jpg |
+
+### 轻微偏移：工具头坐标偏移
+
+#### 1. 准备校准文件
+
+解压校准文件，并将解压后的所有 G-code 文件复制至 U 盘根目录。该文件包包含适配不同喷嘴与垃圾桶偏移量的专用校准文件。
+
+#### 2. 插入 U 盘
+
+将存储有校准文件的 U 盘正确插入打印机的 USB 接口。
+
+![u.jpg](https://public-cdn.bblmw.com/wiki/new/p2s/manual/offline-firmware-update/u.jpg)
+
+#### 3. 执行校准文件
+
+先运行基准校准文件（offset -0\_0mm），运行该文件后喷嘴会自动完成坐标设定，并移动至垃圾桶吐料位置；  
+此时观察喷嘴与吐料组件凹槽的实际偏移量，根据偏移方向选择对应校准文件进行精准修正。
+
+> 例如:  
+> “offset (-3\_0mm)\_cali” 表示喷嘴组件向左偏移 3mm，  
+> “offset (+3\_0mm)\_cali” 则表示喷嘴组件向右偏移 3mm。
+
+|  |  |
+| --- | --- |
+|  |  |
+
+示例： 如下图所示，喷嘴在吐料组件凹槽位置明显偏右，请执行 -3\_0mm 对应的校准文件，以将喷嘴的目标坐标向左侧修正。
+
+|  |  |
+| --- | --- |
+|  |  |
+
+> 如果喷嘴位于凹槽左侧，请选择正值的校准文件向右，例如 offset（+2\_0mm）。
+
+确保喷嘴与下方吐料组件的凹槽保持中心对齐后，正确坐标信息将自动保存至打印机的固件中。

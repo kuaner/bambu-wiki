@@ -4,7 +4,7 @@ title: "模型幕后故事 08: 通往完美的崎岖之路"
 description: ""
 tags: []
 created: 2026-12-08T02:06:25.302Z
-updated: 2026-12-15T09:20:29.347Z
+updated: 2026-12-15T09:20:30.406Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/behindtheprint/behind-the-print-08
 ---
 

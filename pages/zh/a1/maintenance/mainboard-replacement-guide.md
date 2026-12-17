@@ -4,13 +4,15 @@ title: "A1 主板更换指南"
 description: "介绍更换 A1 主板的步骤。"
 tags: []
 created: 2024-08-16T06:39:18.713Z
-updated: 2026-12-07T07:42:28.449Z
+updated: 2026-12-16T01:28:33.960Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/mainboard-replacement-guide
 ---
 
-## 适用型号
+## A1 主板
 
-A1
+> 新批次的 A1 主板左上角有所改动，如出现外观差异，请视为正常现象。
+
+![pixpin_2026-12-16_09-26-12.jpg](https://wiki.bambulab.com/a1/maintenance/mainboard-replacement-guide/pixpin_2026-12-16_09-26-12.jpg)
 
 ## 可解决的问题
 

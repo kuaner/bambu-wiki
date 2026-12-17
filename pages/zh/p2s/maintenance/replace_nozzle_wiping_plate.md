@@ -4,7 +4,7 @@ title: "更换 P2S 擦嘴钢片"
 description: "本文介绍了如何更换P2S热床上的擦嘴钢片"
 tags: ["p2s", "擦嘴钢片"]
 created: 2025-11-13T01:18:38.287Z
-updated: 2026-12-07T07:48:00.732Z
+updated: 2026-12-16T13:25:26.589Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace_nozzle_wiping_plate
 ---
 
@@ -26,7 +26,7 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace_nozzle_wiping_plate
 
 ### 第1步 - 移除擦嘴钢片上的螺丝
 
-用H2.0 内六角扳手移除固定在擦嘴钢片上的2颗螺丝。  
+用 H2.0 内六角扳手移除固定在擦嘴钢片上的2颗螺丝。  
 ![nozzle_wiping_plate-1.png](https://wiki.bambulab.com/p2s/maintenance/nozzle_wiping_plate_replacement_guide/nozzle_wiping_plate-1.png)
 
 ### 第2步 - 移除擦嘴钢片
@@ -54,7 +54,10 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace_nozzle_wiping_plate
 
 ### 第3步 - 安装擦嘴钢片
 
-依次预锁入2颗螺丝（不锁紧），检查擦嘴钢片与热床边缘基本持平，然后再拧紧2颗螺丝。  
+依次预锁入2颗螺丝（不锁紧），检查擦嘴钢片与热床边缘基本持平，然后再拧紧2颗螺丝。
+
+> **ℹ️ 提示**：锁擦嘴钢片的螺丝存在不同批次，有长度差异是正常现象。
+
 ![nozzle_wiping_plate-1.png](https://wiki.bambulab.com/p2s/maintenance/nozzle_wiping_plate_replacement_guide/nozzle_wiping_plate-1.png)
 
 ### 如何验证完成/成功
