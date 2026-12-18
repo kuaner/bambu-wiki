@@ -4,7 +4,7 @@ title: "密封盒"
 description: "本文介绍了耗材密封盒（料桶）的基本信息，包括其功能作用、使用方法、耗材储存的湿度要求等。"
 tags: []
 created: 2023-09-05T09:51:23.300Z
-updated: 2026-12-07T07:40:48.838Z
+updated: 2026-12-17T06:58:30.455Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/sealed-box
 ---
 
@@ -38,7 +38,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/sealed-box
 
 ## 使用指南
 
-1. **放置温湿度计**：对于吸水性较强、较易受潮的耗材（如 PA、PA-CF、PAHT-CF、PA6-CF、PA12-CF 等），可以在盒子内放入温湿度计来监控密封盒中的湿度情况，一般以湿度值低于 20% RH 为宜。
+1. **放置温湿度计**：对于吸水性较强、较易受潮的耗材（如 PA、PAHT-CF、PA6-CF、PA12-CF 等），可以在盒子内放入温湿度计来监控密封盒中的湿度情况，一般以湿度值低于 20% RH 为宜。
 2. **放置干燥剂**：在密封盒内放入足量的有效干燥剂，有助于保持内部环境干燥。此外，建议**定期检查干燥剂**状态，并更换失效的干燥剂。有关干燥剂的更多信息，请参阅：[AMS 干燥剂](../../knowledge-sharing/desiccant-status.md)。
 
 |  |  |

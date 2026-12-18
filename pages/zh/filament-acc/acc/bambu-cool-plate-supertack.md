@@ -4,7 +4,7 @@ title: "拓竹增稳低温打印板"
 description: "本文介绍了拓竹增稳低温打印板"
 tags: ["打印板"]
 created: 2024-11-21T03:43:01.361Z
-updated: 2026-12-07T07:42:46.809Z
+updated: 2026-12-17T06:33:42.372Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/bambu-cool-plate-supertack
 ---
 
@@ -86,7 +86,7 @@ SuperTack 增稳涂层赋予打印模型平滑的底面效果，同时避免过�
 ### 耗材打印建议
 
 - 该打印板不可用于打印 TPU，否则会损坏打印板。
-- 不建议在该打印板上打印 Bambu PLA Silk。由于打印板的粘附性较强，而 PLA Silk 的层间很弱，容易损坏模型。对于使用第三方 PLA Silk 材料打印的用户，请在 Bambu Studio 中选择 Generic PLA Silk 预设，并根据具体情况评估材料兼容性。
+- 不建议在该打印板上打印 Bambu PLA Silk+。由于打印板的粘附性较强，而 PLA Silk+ 的层间很弱，容易损坏模型。对于使用第三方 PLA Silk+ 材料打印的用户，请在 Bambu Studio 中选择 Generic PLA Silk+ 预设，并根据具体情况评估材料兼容性。
 - 使用该打印板打印 support for PLA/PETG 时，可能会损坏打印板。如果需要打印该耗材，请先打印筏层，参考[此 wiki](../../PLA/PETG-with-bambu-bool-plate-supertack.md)。
 
 ### X1 系列机型

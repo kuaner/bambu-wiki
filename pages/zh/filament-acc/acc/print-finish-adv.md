@@ -4,7 +4,7 @@ title: "打印结束后的工作（取下模型、清洁打印板、外观处理
 description: "本文介绍了 3D 打印完成后的全套收尾与后处理操作。"
 tags: []
 created: 2023-09-08T02:59:40.384Z
-updated: 2026-12-11T09:08:53.852Z
+updated: 2026-12-17T06:57:53.846Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 ---
 
@@ -57,7 +57,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 
 打印带有支撑结构的模型时，应在打印结束后**尽早拆除支撑**，以免其受潮变软后变得难以拆除。
 
-- 建议在打印结束 **2 小时**内拆除支撑，尤其是对于易吸水的 PA-CF、PAHT-CF、PA6-CF 等 PA 类耗材而言。
+- 建议在打印结束 **2 小时**内拆除支撑，尤其是对于易吸水的 PAHT-CF、PA6-CF 等 PA 类耗材而言。
 - 若支撑结构确实已因放置太久而变得难拆，请把整个模型烘干、放置冷却后再及时拆除。
 
 不同支撑类型的拆除方式略有不同：
@@ -135,7 +135,6 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/print-finish-adv
 | PC, PC-CF |
 | TPU | 一般不退火 | |
 | PA | 结晶型 | 结晶度升高，部分热应力消除，强度、刚度、耐热性、耐水性、耐油脂性、耐溶剂性等得到提高 | 打印件可能会变形、翘曲，尤其是对于大尺寸、单薄的而言；打印件的韧性可能会下降 |
-| PA-CF/GF |
 | PA6-CF/GF, PA12-CF/GF |
 | PAHT-CF/GF |
 | PET-CF/GF |

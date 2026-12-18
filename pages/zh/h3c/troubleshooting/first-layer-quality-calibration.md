@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 首层打印质量改善"
 description: ""
 tags: []
 created: 2026-11-03T12:19:39.862Z
-updated: 2026-12-09T01:58:30.678Z
+updated: 2026-12-17T03:23:55.142Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-calibration
 ---
 
@@ -16,7 +16,7 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/first-layer-quality-cal
 
 理想的首层应无明显缝隙、无多余堆料。不过在实际打印过程中，受打印板表面附着力差异或耗材粘嘴，可能导致首层出现少量轻微瑕疵，这属于正常现象，通常不会影响最终打印结果。
 
-例如，若首层仅约 10% 的区域存在轻微线宽波动或细小褶皱，而其余大部分区域均打印平整，通常不会对打印成功率和成品质量造成明显影响。只要整体附着力正常，且不影响后续层的稳定成型，即可视为可接受的首层状态。
+例如，若首层仅存在轻微线宽波动或细小褶皱，而其余大部分区域均打印平整，通常不会对打印成功率和成品质量造成明显影响。只要整体附着力正常，且不影响后续层的稳定成型，即可视为可接受的首层状态。
 
 高质量首层
 

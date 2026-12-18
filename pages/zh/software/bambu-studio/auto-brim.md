@@ -4,7 +4,7 @@ title: "Brim"
 description: "介绍在Bambu studio中brim的生成，手动和自动模式的区别"
 tags: []
 created: 2023-08-26T15:44:25.583Z
-updated: 2026-04-16T02:00:47.686Z
+updated: 2026-12-17T07:08:29.012Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/auto-brim
 ---
 
@@ -37,7 +37,7 @@ Brim参数在左侧栏的**其他**设置。它是一个针对对象设置的参
 
 #### 耗材类型
 
-材料类型为PC，ABS，PA-CF，PET-CF或PLA-CF的零件通常会生成更宽的Brim，因为这些材料具有高的热膨胀系数和高成型温度，从而导致零件底部的高热应力。相反，TPU打印的零件通常需要更窄的Brim。
+材料类型为PC，ABS，PA6-CF，PET-CF或PLA-CF的零件通常会生成更宽的Brim，因为这些材料具有高的热膨胀系数和高成型温度，从而导致零件底部的高热应力。相反，TPU打印的零件通常需要更窄的Brim。
 
 ![](https://wiki.bambulab.com/software/brim-generation/thermal.png)
 

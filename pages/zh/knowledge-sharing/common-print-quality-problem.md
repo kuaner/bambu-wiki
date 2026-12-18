@@ -4,7 +4,7 @@ title: "常见打印质量问题和解决办法"
 description: ""
 tags: ["打印质量", "翘边", "拉丝", "漏料", "首层不粘"]
 created: 2023-03-26T06:01:12.450Z
-updated: 2026-12-07T07:40:14.372Z
+updated: 2026-12-17T07:05:40.923Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-problem
 ---
 
@@ -126,7 +126,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-prob
 
 **线填充，单层无交叉**
 
-**3. 模型局部翘边，通常是由于模型与热床的粘接力不足、模型冷却过快或模型局部收缩过大导致的。模型的尺寸越大越易收缩，填充率越高越易收缩；ABS、ASA、PC、POM、PP、PA、PA-CF 等材料更容易收缩。**
+**3. 模型局部翘边，通常是由于模型与热床的粘接力不足、模型冷却过快或模型局部收缩过大导致的。模型的尺寸越大越易收缩，填充率越高越易收缩；ABS、ASA、PC、POM、PP、PA、PA6-CF 等材料更容易收缩。**
 
 - 床温温度偏低，导致模型与热床的粘接力不足——适当提高热床温度。
 - 腔温偏低、风扇转速过高，导致模型冷却过快——适当提高热床温度，并关闭打印机的前门、盖上顶盖，适当调小风扇转速。
@@ -147,9 +147,9 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-prob
 
 **5. 其他减轻翘曲的方法（仅适合部分模型）**
 
-**尺寸越大、填充密度越高的模型越容易翘曲，ABS、ASA、PC、PA、PA-CF 等高温耗材较易翘曲，且腔温越低越容易翘曲。要减少或避免翘曲，可以从以下几个点着手来减轻翘曲：**
+**尺寸越大、填充密度越高的模型越容易翘曲，ABS、ASA、PC、PA、PA6-CF 等高温耗材较易翘曲，且腔温越低越容易翘曲。要减少或避免翘曲，可以从以下几个点着手来减轻翘曲：**
 
-- **A. 模型本身：**避免打印与热床接触面积较大的大型模型。如果必须打印大型模型，可以考虑将其切成较小的部分，或者将模型在某个角度旋转，使较大的部分在Z方向上倾斜，模型与打印床之间呈约 45 ° 角。注意，模型的层间强度通常明显低于垂直于层间的强度，即 Z 向的强度低于通常明显低于 X、Y 方向的强度，故如果打印的是对承载力要求较高的模型，摆盘时应避免模型的层间区域成为主要受力点。假如要用 PA-CF 打印一个要承受较大载荷的大尺寸结构件时，可以参考下图对模型进行摆盘**（所用简单模型仅因便于示意而使用，实际打印场景中它和打印板的接触面积很小，需优化，如切割出一个小平面，以增大首层面积）**。
+- **A. 模型本身：避免打印与热床接触面积较大的大型模型。如果必须打印大型模型，可以考虑将其切成较小的部分，或者将模型在某个角度旋转，使较大的部分在Z方向上倾斜，模型与打印床之间呈约 45 ° 角。注意，模型的层间强度通常明显低于垂直于层间的强度，即 Z 向的强度低于通常明显低于 X、Y 方向的强度，故如果打印的是对承载力要求较高的模型，摆盘时应避免模型的层间区域成为主要受力点。假如要用 PA6-CF 打印一个要承受较大载荷的大尺寸结构件时，可以参考下图对模型进行摆盘（所用简单模型仅因便于示意而使用，实际打印场景中它和打印板的接触面积很小，需优化，如切割出一个小平面，以增大首层面积）**。
 
 ![](https://wiki.bambulab.com/filament-acc/slice-param/%E5%B8%B8%E8%A7%84%E6%91%86%E7%9B%98%E6%96%B9%E5%BC%8F.png)
 
@@ -169,8 +169,8 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-prob
 
 按图 3 方式摆盘，模型在 X、Y 方向的占比和在 Y 方向的占比接近，既能避免翘曲，又能避免强度过低。注意，此时模型会有较多的悬垂区域，需要适当给模型添加支撑：根据模型特点，选择自动支撑或[手绘支撑](../software/bambu-studio/support-painting.md)。
 
-- \*\*B. 耗材选择：\*\*ABS、ASA、PC、PA、PA-CF 等高温耗材较易翘曲，应尽量避免，可优先考虑 PLA、PLA-CF、PETG、PETG-CF、PET-CF 等不易翘曲的耗材。
-- \*\*C. 调整打印参数等：\*\*使用较低的填充率以减少收缩趋势，选择相对较高的热床温度，并关闭前门和上盖以提高腔内温度（但 PLA、PETG、TPU 类耗材不可用高腔温，热床温度较高时需要打开前门、上盖散热，以免腔温过高而造成堵头）。
+- \*\*B. 耗材选择：\*\* ABS、ASA、PC、PA、PA6-CF 等高温耗材较易翘曲，应尽量避免，可优先考虑 PLA、PLA-CF、PETG、PETG-CF、PET-CF 等不易翘曲的耗材。
+- \*\*C. 调整打印参数等：\*\* 使用较低的填充率以减少收缩趋势，选择相对较高的热床温度，并关闭前门和上盖以提高腔内温度（但 PLA、PETG、TPU 类耗材不可用高腔温，热床温度较高时需要打开前门、上盖散热，以免腔温过高而造成堵头）。
 
 **6. 其他说明**
 
@@ -197,7 +197,6 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-prob
 对于 PETG 类耗材，流量比例在 0.93 - 0.96 之间较合适，如果低于 0.93，缺料的风险会升高，且模型的层间结合强度会偏低；如果高于 0.96，层间强度会较高，但漏料、粘嘴风险会升高。Bambu PETG Basic 和 Bambu PETG-CF 的默认流量比例为 0.95，请尽量不要将此值调大。当您使用烤干（非常重要）的这两种线材来打印某些模型，遇到了粘嘴问题时，先排查喷嘴是否已磨损，若已磨损，则更换；若未磨损，则可尝试将流量比例稍微调小至 0.93 到 0.94 之间。
 
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E6%B5%81%E9%87%8F%E6%AF%94%E4%BE%8B-petg.jpg)
-
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E6%96%B0%E6%97%A7%E5%96%B7%E5%98%B4%E5%AF%B9%E6%AF%94.png)
 
 **左：磨损喷嘴；右：新喷嘴**
@@ -350,7 +349,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-prob
 
 ## 模型层间开裂
 
-**直接原因：层间粘接力弱，导致模型表面裂开，通常会发生在打印 ABS、ASA、PC、PET-CF、PA-CF 等材料时，表现如下图：**
+**直接原因：层间粘接力弱，导致模型表面裂开，通常会发生在打印 ABS、ASA、PC、PET-CF、PA6-CF 等材料时，表现如下图：**
 
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E5%B1%82%E9%97%B4%E5%BC%80%E8%A3%82.png)
 
@@ -375,7 +374,6 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-prob
 **在 FDM 3D 打印中，每层打印的起始点和终点的走线交界处都会形成一个接缝，这是正常的现象。要了解更多关于接缝的知识，可以点击这个 wiki 链接：**[**Seam | Bambu Lab Wiki。**](../../en/software/bambu-studio/Seam.md)
 
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E5%88%87%E7%89%87%E6%8E%A5%E7%BC%9D.jpeg)
-
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E5%9C%86%E6%9F%B1%E6%8E%A5%E7%BC%9D.png)
 
 **可以采用以下方法来适当改善接缝的质量：**

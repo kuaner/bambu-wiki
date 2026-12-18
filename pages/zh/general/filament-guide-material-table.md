@@ -4,7 +4,7 @@ title: "耗材指南 —— 耗材与机型、喷嘴、AMS、打印板、胶水�
 description: "耗材指南可帮助您选择合适的耗材打印材料，包括喷嘴和打印面板的兼容性、打印设置及存储办法。"
 tags: []
 created: 2023-05-12T03:43:34.799Z
-updated: 2026-12-07T07:40:36.716Z
+updated: 2026-12-17T06:12:28.539Z
 source: https://wiki.bambulab.com/zh/general/filament-guide-material-table
 ---
 
@@ -18,7 +18,7 @@ source: https://wiki.bambulab.com/zh/general/filament-guide-material-table
 
 | 耗材类型 | 打印要求 | 推荐机型 |
 | --- | --- | --- |
-| **ABS、ASA、PC、PA 及其 CF/GF 增强材料**（如 ABS-GF、PC-CF、PA-CF/GF、PA6-CF/GF、PAHT-CF/GF 等） | 需要有较高的热床温度、机箱温度来抑制模型翘曲、脱落和保证足够高的层间强度 | 封闭式打印机（Bambu X1、X1C、P1S 等） |
+| **ABS、ASA、PC、PA 及其 CF/GF 增强材料**（如 ABS-GF、PC-CF、PA6-CF/GF、PAHT-CF/GF 等） | 需要有较高的热床温度、机箱温度来抑制模型翘曲、脱落和保证足够高的层间强度 | 封闭式打印机（Bambu X1、X1C、P1S 等） |
 | **PLA、PETG、TPU 及其 CF/GF 增强材料** （如 PLA-CF/GF、PETG-CF/GF 等） | 不容易翘曲，无强制温度要求 | 开放式、封闭式打印机均可 |
 
 > **注意：** PETG 及 PETG-CF/GF 优先选封闭式打印机，避免环境温度过低导致层间强度下降。
@@ -48,7 +48,6 @@ source: https://wiki.bambulab.com/zh/general/filament-guide-material-table
 | **ABS-GF** | **不可用** | 可用 | 可用 | 可用 | 可用 | 可用 | 可用 | 需要 | 240 - 280 |
 | **ASA** | 可用 | 可用 | 可用 | 可用 | 可用 | 可用 | 可用 | 不需要 | 240 - 280 |
 | **PC** | **不推荐** | 可用 | 可用 | 可用 | 可用 | 可用 | 可用 | 不需要 | 260 - 290 |
-| **PA-CF/GF**    **PA6-CF/GF**    **PAHT-CF/GF** | **不可用** | 可用 | **推荐** | 可用 | **不推荐** | 可用 | 可用 | **需要** | 260 - 300 |
 | **PET-CF/GF** | **不可用** | 可用 | **推荐** | 可用 | **不推荐** | 可用 | 可用 | **需要** | 260 - 300 |
 | **Support for PA/PET** | **不可用** | 可用 | **推荐** | 可用 | 可用 | 可用 | 可用 | **需要** | 260 - 300 |
 | **PPA-CF/GF** | **不可用** | 可用 | **推荐** | 可用 | **不推荐** | 可用 | 可用 | **需要** | 285 - 320 |
@@ -56,13 +55,13 @@ source: https://wiki.bambulab.com/zh/general/filament-guide-material-table
 
 **表附注**
 
-- 本处 PLA 指**常规 PLA**（不含质地坚硬且颗粒尺寸较大的 碳纤维（CF），玻璃纤维（GF），或其他金属、无机非金属材质的填充物），包含 **PLA Basic/Matte/Tough/Metal/Silk/Aero/Dynamic** 等；不含 PLA-CF、PLA-GF、PLA Sparkle、PLA Marble 等特殊改性品类。
+- 本处 PLA 指**常规 PLA**（不含质地坚硬且颗粒尺寸较大的 碳纤维（CF），玻璃纤维（GF），或其他金属、无机非金属材质的填充物），包含 **PLA Basic/Matte/Tough+/Metal/Silk+/Aero** 等；不含 PLA-CF、PLA-GF、PLA Sparkle、PLA Marble 等特殊改性品类。
 - 拓竹H3C 各喷嘴与耗材兼容性请阅读：[拓竹H3C 3D 打印耗材兼容性指南](../h3c/manual/filament-compatibility-guide.md)
 - P3C 各喷嘴与耗材兼容性请阅读：[P3C 3D 打印耗材兼容性指南](../p3c/manual/filament-compatibility-guide.md)
 
 ---
 
-在 **打印碳纤维或玻璃纤维增强材料或颗粒填充材料**（如 PLA-CF/GF、PETG-CF/GF、ABS-CF/GF、PA-CF/GF、PAHT-CF/GF、PET-CF/ GF、PLA Marble、PLA Sparkle、Bambu PLA Glow 等）时，**请务必注意以下喷嘴选择和使用规范：**
+在 **打印碳纤维或玻璃纤维增强材料或颗粒填充材料**（如 PLA-CF/GF、PETG-CF/GF、ABS-CF/GF、PA6-CF/GF、PAHT-CF/GF、PET-CF/ GF、PLA Marble、PLA Sparkle、Bambu PLA Glow 等）时，**请务必注意以下喷嘴选择和使用规范：**
 
 **❌ 禁止：**
 
@@ -100,8 +99,8 @@ source: https://wiki.bambulab.com/zh/general/filament-guide-material-table
 AMS 与 AMS Lite 对耗材物理特性有明确要求，不推荐使用以下三类线材，具体如下：
 
 - **❌ 太软的线材** （如 TPU 95A/85A/83A/80A、受潮后的 PVA、BVOH）：无法顺利通过AMS、AMS lite 的通道，易引发进料失败、堵头等问题。
-- **❌ 太脆的线材** （部分品牌 PET-CF、PLA Wood、PA-CF/GF、PAHT-CF/GF）：容易断在 AMS、AMS lite 的通道中。
-- **❌ 太硬且表面粗糙的线材** （部分品牌 PET-CF、PA-CF/GF、PAHT-CF/GF、PLA-CF/GF）：**容易磨损 AMS、AMS lite 内部送线通道**。
+- **❌ 太脆的线材** （部分品牌 PET-CF、PLA Wood、PA6-CF/GF、PAHT-CF/GF）：容易断在 AMS、AMS lite 的通道中。
+- **❌ 太硬且表面粗糙的线材** （部分品牌 PET-CF、PA6-CF/GF、PAHT-CF/GF、PLA-CF/GF）：**容易磨损 AMS、AMS lite 内部送线通道**。
 
 此外，与 AMS lite 相比，AMS 配备额外送料齿轮，可与挤出机齿轮配合提供更强的进退料助力，能克服更大的送料阻力，因此可适配部分较软或较粗糙、进料阻力较大的耗材。而 AMS Lite 无额外送料助力结构，装载此类耗材时极易出现进退料失败，不推荐使用，这类耗材包括：PETG-CF，PLA 木质款。
 
@@ -132,16 +131,15 @@ AMS 与 AMS Lite 对耗材物理特性有明确要求，不推荐使用以下三
 | **ASA** | **不推荐** | **推荐** | 可用 |
 | **PC** | **不推荐** | **推荐** | 可用 |
 | **PA** | **不推荐** | **推荐** | 可用 |
-| **PA-CF/GF**    **PA6-CF/GF**    **PAHT-CF/GF** | **不推荐** | **推荐** | Bambu PA-CF、PAHT-CF 可用 |
+| **PA6-CF/GF**    **PAHT-CF/GF** | **不推荐** | **推荐** | Bambu PAHT-CF 可用 |
 | **PET-CF/GF** | **不推荐** | **推荐** | **不可用** |
 | **Support for PA/PET** | **不推荐** | **推荐** | **可用** |
-| **PPA-CF/GF** | **不推荐** | **推荐** | **不可用** |
 | **PPS** | **不推荐** | **推荐** | **可用** |
 | **PPS-CF/GF** | **不推荐** | **H2 系列、X1E 可用**；   **其余机型不可用** | **不可用** |
 
 **表附注**  
 ①仅从进退料角度说明 AMS、AMS Lite 与耗材的兼容性，**长期使用还需要检查耗材粗糙度是否会磨损 AMS 内部送线通道**。  
-②本处 PLA 指**常规 PLA**（不含质地坚硬且颗粒尺寸较大的 碳纤维（CF），玻璃纤维（GF），或其他金属、无机非金属材质的填充物），包含 **PLA Basic/Matte/Tough/Metal/Silk/Aero/Dynamic** 等；不含 PLA-CF、PLA-GF、PLA Sparkle、PLA Marble 等特殊改性品类。  
+②本处 PLA 指**常规 PLA**（不含质地坚硬且颗粒尺寸较大的 碳纤维（CF），玻璃纤维（GF），或其他金属、无机非金属材质的填充物），包含 **PLA Basic/Matte/Tough+/Metal/Silk+/Aero** 等；不含 PLA-CF、PLA-GF、PLA Sparkle、PLA Marble 等特殊改性品类。  
 ③**AMS 3H** 不同进料方式的耗材兼容性请参考：[拓竹H3C 3D 打印耗材兼容性指南](https://wiki.bambulab.com/zh/h3c/manual/filament-compatibility-guide#%E8%80%97%E6%9D%90%E8%BF%9B%E6%96%99%E5%BD%A2%E5%BC%8F%E9%80%82%E9%85%8D%E6%80%A7)  
 ④ **AMS 3P** 不同进料方式的耗材兼容性请参考：[P3C 3D 打印耗材兼容性指南](https://wiki.bambulab.com/zh/p3c/manual/filament-compatibility-guide#%E8%80%97%E6%9D%90%E8%BF%9B%E6%96%99%E5%BD%A2%E5%BC%8F%E9%80%82%E9%85%8D%E6%80%A7)
 
@@ -165,7 +163,7 @@ AMS 与 AMS Lite 对耗材物理特性有明确要求，不推荐使用以下三
 | **TPU** | 30 - 45 °C | 30 - 45 °C |
 | **PET-CF** | 80 - 100 °C | 不适配 |
 | **PC** | 100 - 120 °C | 不推荐 |
-| **PA / PA-CF / PAHT-CF** | 90 - 110 °C | 不推荐 |
+| **PA / PA6-CF / PAHT-CF** | 90 - 110 °C | 不推荐 |
 
 ### 2. 打印后取件注意事项
 
@@ -204,7 +202,7 @@ AMS 与 AMS Lite 对耗材物理特性有明确要求，不推荐使用以下三
 | **ASA** | **不建议使用** | 90 - 100 ℃ | 90 - 100 ℃ | 90 - 100 ℃ | 否 |
 | **PC** | **不建议使用** | 100 - 120 ℃ | 100 - 120 ℃ | 100 - 120 ℃ | 否 |
 | **PA** | **不建议使用** | 100 - 120 ℃ | 100 - 120 ℃ | 100 - 120 ℃ | 否 |
-| **PA-CF/GF，PA6-CF/GF，PAHT-CF/GF** | **不建议使用** | 100 - 120 ℃ | 100 - 120 ℃ | 100 - 120 ℃ | 否 |
+| **PA6-CF/GF，PAHT-CF/GF** | **不建议使用** | 100 - 120 ℃ | 100 - 120 ℃ | 100 - 120 ℃ | 否 |
 | **PET-CF/GF** | **不建议使用** | 80 - 120 ℃ | 100 - 120 ℃ | 100 - 120 ℃ | 否 |
 | **PPA-CF/GF** | **不建议使用** | 100 - 120 ℃ | 100 - 120 ℃ | 100 - 120 ℃ | 否 |
 | **PPS** | **不建议使用** | 100 - 120 ℃ | 100 - 120 ℃ | 100 - 120 ℃ | 否 |
@@ -239,7 +237,7 @@ AMS 与 AMS Lite 对耗材物理特性有明确要求，不推荐使用以下三
 了解耗材特性，有助于根据实际应用需求选择适配耗材：
 
 - **PLA：** 不建议在 50 ℃ 及以上的环境中使用，高温环境下易出现缓慢降解、软化变形的情况。
-- **PETG、ABS、ASA、PC、PA-CF/GF、PET-CF/GF：** 耐高温性能更优，是高温应用场景的理想选择。
+- **PETG、ABS、ASA、PC、PA6-CF/GF、PET-CF/GF：** 耐高温性能更优，是高温应用场景的理想选择。
 
 💡 提示：滑动表格查看更多内容。
 
@@ -255,6 +253,6 @@ AMS 与 AMS Lite 对耗材物理特性有明确要求，不推荐使用以下三
 | **ASA** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐ |
 | **PC** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **PA** | ⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐ |
-| **PA-CF/GF，PAHT-CF/GF** | ⭐⭐⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐⭐⭐ |
+| **PA6-CF/GF，PAHT-CF/GF** | ⭐⭐⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **PET-CF/GF** | ⭐⭐⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **TPU** | ⭐ | ⭐⭐⭐⭐⭐ | ⭐ |

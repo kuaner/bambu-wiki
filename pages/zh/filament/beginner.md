@@ -4,7 +4,7 @@ title: "耗材新手入门指南"
 description: "耗材新手入门指南，帮助新手快速学会如何使用耗材。"
 tags: []
 created: 2025-09-29T09:08:23.945Z
-updated: 2026-12-07T07:46:12.832Z
+updated: 2026-12-17T06:31:49.650Z
 source: https://wiki.bambulab.com/zh/filament/beginner
 ---
 
@@ -36,7 +36,7 @@ source: https://wiki.bambulab.com/zh/filament/beginner
 
 在开始打印之前，确保耗材处于干燥状态非常重要。湿气会严重影响打印效果，因此您需要按照以下步骤进行操作，从确认耗材状态，确认烘干温度与时间，再到选择合适的烘干方式，都有清晰的指引。
 
-> 提示：PLA 一般可以开箱即用，不需要进行烘干。PLA Silk/Silk+、PLA CF 和 PLA Wood 除外。
+> 提示：PLA 一般可以开箱即用，不需要进行烘干。PLA Silk+、PLA CF 和 PLA Wood 除外。
 
 ### 为什么要烘干耗材
 
@@ -83,7 +83,7 @@ source: https://wiki.bambulab.com/zh/filament/beginner
 | 耗材 | 使用前的烘干要求 | 使用时的干燥剂保护要求 | 鼓风型烤箱 温度(℃) | 鼓风型烤箱 时间(h) | 打印机 热床温度(℃) | 打印机 时间(h) | 翻面时间 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | PLA Basic / PLA Matte | 推荐 | 不需要但推荐 | 50 | 8 | 60-70 | 12 | 每 6 小时 |
-| PLA Silk | 推荐 | 不需要但推荐 | 50 | 8 | 60 - 70 | 12 | 6 |
+| PLA Silk+ | 推荐 | 不需要但推荐 | 50 | 8 | 60 - 70 | 12 | 6 |
 | PLA-CF/GF | 推荐 | 不需要但推荐 | 50 - 60 | 8 | 65 - 75 | 12 | 6 |
 | PLA Wood | 必须 | 必须 | 55 - 65 | 8 | 70 - 75 | 12 | 6 |
 | PLA Aero | 推荐 | 不需要但推荐 | 55 | 8 | 60 - 70 | 12 | 6 |

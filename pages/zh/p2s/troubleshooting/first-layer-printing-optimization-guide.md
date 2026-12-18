@@ -4,7 +4,7 @@ title: "P2S 首层打印质量改善指南"
 description: "本文将详细阐述当 P2S 首层打印出现异常时应如何处理。"
 tags: []
 created: 2025-10-14T12:59:11.286Z
-updated: 2026-12-07T07:47:10.791Z
+updated: 2026-12-17T03:24:19.584Z
 source: https://wiki.bambulab.com/zh/p2s/troubleshooting/first-layer-printing-optimization-guide
 ---
 
@@ -28,7 +28,7 @@ source: https://wiki.bambulab.com/zh/p2s/troubleshooting/first-layer-printing-op
 
 ![](https://public-cdn.bblmw.com/wiki/new/p2s/troubleshooting/first-layer-printing-optimization-guide/img_v3_02p3_cec67d80-1b1c-4c46-84d6-336ce2efd86g.jpg)
 
-**备注：少量线宽波动或褶皱等轻微瑕疵（如首层仅10% 区域有瑕疵，其他 90% 区域都是平整的）通常不会影响打印件的成功率，只要不影响整体附着力与层间结合，对最终的打印质量不会有明显影响（参考下图）。**
+**备注：少量线宽波动或褶皱等轻微瑕疵，通常不会影响打印件的成功率，只要不影响整体附着力与层间结合，对最终的打印质量不会有明显影响（参考下图）。**
 
 合格首层示例：
 

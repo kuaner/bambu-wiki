@@ -4,7 +4,7 @@ title: "H2C 首层打印质量改善指南"
 description: "本文介绍了如何改善 H2C 的首层打印质量"
 tags: []
 created: 2025-11-18T13:16:02.448Z
-updated: 2026-12-07T07:48:12.233Z
+updated: 2026-12-17T03:23:42.175Z
 source: https://wiki.bambulab.com/zh/h2c/troubleshooting/first-layer-printing-optimization-guide
 ---
 
@@ -28,7 +28,7 @@ source: https://wiki.bambulab.com/zh/h2c/troubleshooting/first-layer-printing-op
 
 ![](https://wiki.bambulab.com/h2/troubleshooting/first-layer-printing-optimization-guide/cn/img_v3_02l7_49089e85-9862-4ca2-9e98-ab352e98453g.jpg)
 
-> **备注：** 少量线宽波动、褶皱等轻微瑕疵（例如首层仅 5% 区域存在瑕疵，其余 95% 区域平整），通常不会影响打印件成功率。只要不破坏整体附着力与层间结合，就不会对最终打印质量产生明显影响。**下图为合格首层示例：**
+> **备注：** 少量线宽波动、褶皱等轻微瑕疵，通常不会影响打印件成功率。只要不破坏整体附着力与层间结合，就不会对最终打印质量产生明显影响。**下图为合格首层示例：**
 >
 > ![](https://wiki.bambulab.com/h2/troubleshooting/first-layer-printing-optimization-guide/cn/img_v3_02l7_20996330-df7e-48cd-812a-06896eb7f4fg.jpg)
 

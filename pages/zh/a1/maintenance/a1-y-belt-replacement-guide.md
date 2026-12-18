@@ -4,7 +4,7 @@ title: "Y 皮带更换指南 - A1"
 description: "介绍 A1 的 Y 皮带的详细更换步骤"
 tags: ["y 轴", "y 皮带"]
 created: 2024-08-26T04:04:59.763Z
-updated: 2026-12-07T07:42:29.786Z
+updated: 2026-12-17T03:20:06.558Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/a1-y-belt-replacement-guide
 ---
 
@@ -34,6 +34,7 @@ Y 皮带是安装在 Y 轴上，将工具头与 Y 电机连接起来并驱动工
 ## 所需工具和材料
 
 - 新的 Y 皮带（购买链接：请联系售后）
+- 速干胶
 - H2.0 内六角扳手
 - 镊子
 - 20 分钟

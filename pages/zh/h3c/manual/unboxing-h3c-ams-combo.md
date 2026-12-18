@@ -4,7 +4,7 @@ title: "拓竹H3C AMS 套装开箱指南"
 description: "本文介绍拓竹H3C 和 AMS 3H 的开箱及安装步骤。"
 tags: []
 created: 2026-11-03T12:11:10.268Z
-updated: 2026-12-07T07:52:54.991Z
+updated: 2026-12-17T07:35:59.896Z
 source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 ---
 
@@ -74,6 +74,8 @@ source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 ![008.png](https://public-cdn.bblmw.com/wiki/new/h3c/manual/unboxing-h3c-ams-combo/zh/008.png)
 
 - 移除机身顶部及四周的纸卡、泡棉和气垫。
+
+> **说明：** 机身顶部的缓冲泡沫颜色存在批次差异，均属正常现象，拆卸方法相同。
 
 |  |  |
 | --- | --- |

@@ -4,7 +4,7 @@ title: "拓竹热端喷嘴介绍"
 description: "本篇指南详细介绍了拓竹各类喷嘴（热端）组件的特点、功能、尺寸、材质，以及喷嘴硅胶套的基本信息。"
 tags: []
 created: 2025-12-30T10:35:04.180Z
-updated: 2026-12-11T08:55:49.339Z
+updated: 2026-12-17T06:56:03.674Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/nozzles
 ---
 
@@ -54,7 +54,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/nozzles
 
 | 热端材料 | 图片示例 | 外观区别 | 关键特性 | 推荐用途 | 适用耗材示例 |
 | --- | --- | --- | --- | --- | --- |
-| **硬化钢** | 8._硬化钢.png | 黑色散热鳍片 | 相较于不锈钢，硬化钢更坚硬、更耐磨，抗磨损能力更强。 | 适用于任何含有硬颗粒的磨损性耗材。 | PA-CF, PLA-CF, PETG-CF, Glow-in-the-Dark (夜光), Wood (木材填充) 等。 |
+| **硬化钢** | 8._硬化钢.png | 黑色散热鳍片 | 相较于不锈钢，硬化钢更坚硬、更耐磨，抗磨损能力更强。 | 适用于任何含有硬颗粒的磨损性耗材。 | PA6-CF, PLA-CF, PETG-CF, Glow-in-the-Dark (夜光), Wood (木材填充) 等。 |
 | **不锈钢** | 9._不锈钢.png | 灰色散热鳍片 | 耐高温、耐腐蚀，成本效益高。 | 适用于大多数不含纤维或者颗粒的非磨损性通用耗材。 | PLA, ABS, ASA, PETG, TPU, PVA 等。 |
 
 ## ✒️ 喷嘴种类及更换指南

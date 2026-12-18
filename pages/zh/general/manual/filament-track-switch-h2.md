@@ -4,7 +4,7 @@ title: "耗材变轨器使用指南 - H2 系列"
 description: "本指南涵盖耗材变轨器的详细介绍，以及 H2 系列打印机搭配耗材变轨器进行打印的具体操作步骤。"
 tags: []
 created: 2026-05-12T04:18:47.643Z
-updated: 2026-12-07T07:50:20.871Z
+updated: 2026-12-17T07:10:13.616Z
 source: https://wiki.bambulab.com/zh/general/manual/filament-track-switch-h2
 ---
 
@@ -257,7 +257,7 @@ source: https://wiki.bambulab.com/zh/general/manual/filament-track-switch-h2
 不可以。因为使用外挂料盘时，料盘会永久占用一条挤出通道，导致耗材变轨器无法将 AMS 中的耗材动态映射到两台挤出机。因此，如果需使用外挂料盘打印，则需断开耗材变轨器。
 
 **Q：使用耗材变轨器打印，是否存在耗材限制？**  
-部分耗材因为材料特性问题（如 PLA‑CF、PLA Glow 和 PLA Silk）受进料阻力影响较大，可能会导致进退料失败，所以尽量避免接入变轨器后使用此类耗材；如已出现异常，仍要继续打印，可进行以下尝试：
+部分耗材因为材料特性问题（如 PLA‑CF、PLA Glow 和 PLA Silk+）受进料阻力影响较大，可能会导致进退料失败，所以尽量避免接入变轨器后使用此类耗材；如已出现异常，仍要继续打印，可进行以下尝试：
 
 1. 手动调整异常耗材所在的 AMS 槽位；
 2. 使用官方推荐的料管长度；

@@ -4,13 +4,13 @@ title: "模型层间开裂"
 description: ""
 tags: ["打印质量", "层间开裂"]
 created: 2023-12-10T06:00:38.438Z
-updated: 2026-12-07T07:41:17.957Z
+updated: 2026-12-17T07:03:15.473Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/interlayer-cracking
 ---
 
 ## 模型层间开裂
 
-当模型层间附着力不足且材料收缩较明显时，打印件表面可能会沿 Z 方向出现开裂现象。此问题常见于 ABS、ASA、PC、PET-CF、PA-CF 等材料的打印过程中，具体表现如下图所示：
+当模型层间附着力不足且材料收缩较明显时，打印件表面可能会沿 Z 方向出现开裂现象。此问题常见于 ABS、ASA、PC、PET-CF、PA6-CF 等材料的打印过程中，具体表现如下图所示：
 
 ![](https://wiki.bambulab.com/knowledge-sharing/print-quality/%E5%B1%82%E9%97%B4%E5%BC%80%E8%A3%82.png)
 

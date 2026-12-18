@@ -4,7 +4,7 @@ title: "支撑耗材与支撑功能的介绍"
 description: ""
 tags: []
 created: 2023-03-14T14:00:57.625Z
-updated: 2026-12-07T07:40:12.009Z
+updated: 2026-12-17T06:19:39.734Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/support
 ---
 
@@ -34,7 +34,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/support
 
 ## 专用支撑耗材介绍
 
-根据在打印时成形的部位，可以把耗材分为主体耗材和支撑耗材。**主体耗材**包括 PLA、PLA-CF、PETG、PETG-CF、ABS、ASA、PC、PA、PA-CF/GF、PA6-CF/GF、PAHT-CF/GF、PET-CF/GF 等。通常，支撑耗材依据去除方式，可分为：
+根据在打印时成形的部位，可以把耗材分为主体耗材和支撑耗材。**主体耗材**包括 PLA、PLA-CF、PETG、PETG-CF、ABS、ASA、PC、PA、PA6-CF/GF、PAHT-CF/GF、PET-CF/GF 等。通常，支撑耗材依据去除方式，可分为：
 
 - **机械去除：**脆性材料（如 Support for PLA、Support for ABS 等）适合手动剥离，其工作原理是由于支撑耗材与主体耗材具有一定相容性、温度匹配性，但又易于分离，实现支撑耗材对主体耗材的高质量支撑和轻松分离，为了节约打印时间及耗材，建议仅使用机械去除型支撑耗材打印支撑界面。
 
@@ -61,7 +61,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/support
 
 | 支撑耗材类型 | Support for PLA | Support for PLA/PETG | PVA | Support for PA/PET |
 | --- | --- | --- | --- | --- |
-| 匹配的主体耗材类型 | PLA、PLA-CF 等 | PLA、PLA-CF、PETG、PETG-CF 等 | PLA、PLA-CF 等 | PA、PA-CF/GF、PA6-CF/GF、PAHT-CF/GF、PET-CF/GF 等 |
+| 匹配的主体耗材类型 | PLA、PLA-CF 等 | PLA、PLA-CF、PETG、PETG-CF 等 | PLA、PLA-CF 等 | PA、PA6-CF/GF、PAHT-CF/GF、PET-CF/GF 等 |
 | 特点 | 1. 支撑结构易拆除，支撑面质量高； 2. 不易受潮，对烘干、防潮的要求较低。 | 1. 支撑结构易拆除，支撑面质量高； 2. 可以兼容 PLA 和 PETG。 | 1. 可溶于水，适用于不便手动拆除支撑的场景； 2. 支撑结构易拆除，支撑面质量高； 3. 易受潮，对烘干、防潮的要求很高； 4. 打印前建议查询 [PVA 打印指南](../../filament-acc/filament/pva-printing-guide.md) | 1. 支撑结构易拆除，支撑面质量高； 2. 易受潮，对烘干、防潮的要求很高。 |
 
 **推荐的使用方案：**
@@ -202,13 +202,13 @@ Bambu Studio 拥有完整的支撑结构设置页面，如下图所示。
 
 ### 支撑耗材
 
-支撑由两部分组成：**支撑主体**和**支撑界面**。**支撑界面是与模型接触层**，其余的部分是支撑主体。这两个部分可以使用不同于类型的耗材。缺省表示不指定耗材，将使用当前层打印的耗材丝，以最大限度缩短更换耗材的时间。通常我们选用专门的支撑材料（例如support W和support G）作为支撑界面材料。
+支撑由两部分组成：**支撑主体**和**支撑界面**。**支撑界面是与模型接触层**，其余的部分是支撑主体。这两个部分可以使用不同于类型的耗材。缺省表示不指定耗材，将使用当前层打印的耗材丝，以最大限度缩短更换耗材的时间。通常我们选用专门的支撑材料（例如Support for PLA 和 Support for PA/PET）作为支撑界面材料。
 
 ![](https://wiki.bambulab.com/software/bambu-studio/support/%E6%94%AF%E6%92%91%E9%9D%A2%E8%80%97%E6%9D%90.png)
 
 ### 顶部 Z 距离和支撑/模型 XY 间距
 
-支撑物与物体之间的 XY 距离和顶部 Z 距离（即支撑顶部到模型的 Z 轴距离）如下图所示。当设置为 0 时，默认支撑耗材为专用支撑材料（如 Bambu Support W）。
+支撑物与物体之间的 XY 距离和顶部 Z 距离（即支撑顶部到模型的 Z 轴距离）如下图所示。当设置为 0 时，默认支撑耗材为专用支撑材料（如 Bambu Support for PLA）。
 
 ![顶部z距离和支撑xy间距.jpg](https://wiki.bambulab.com/software/bambu-studio/support/%E9%A1%B6%E9%83%A8z%E8%B7%9D%E7%A6%BB%E5%92%8C%E6%94%AF%E6%92%91xy%E9%97%B4%E8%B7%9D.jpg)
 
@@ -220,7 +220,7 @@ Bambu Studio 拥有完整的支撑结构设置页面，如下图所示。
 | 支撑拆除难易程度变化 | 变易 | 变难 |
 | 支撑面质量 | 变低 | 变高 |
 
-> **注意**：打印带有支撑的模型时，最好在 2 小时内把支撑结构拆除，以免其受潮变软后变得难以拆除或拆除时有较多残留，尤其是对于易吸水的 PA-CF、PA6-CF 等 PA 类主体材料和易吸水的 PVA、Support for PA/PET 等支撑材料而言。若确实已因放置太久而变得难拆，请把整个模型烘干、放置冷却后再及时拆除。
+> **注意**：打印带有支撑的模型时，最好在 2 小时内把支撑结构拆除，以免其受潮变软后变得难以拆除或拆除时有较多残留，尤其是对于易吸水的 PA6-CF 等 PA 类主体材料和易吸水的 PVA、Support for PA/PET 等支撑材料而言。若确实已因放置太久而变得难拆，请把整个模型烘干、放置冷却后再及时拆除。
 
 ![](https://wiki.bambulab.com/software/bambu-studio/support/top-z-distance.png)
 

@@ -4,7 +4,7 @@ title: "更换 P1 系列工具头电路板"
 description: "本文介绍了 P1P 和 P1S 拆装工具头电路板的教程，包括挤出主板（即 TH 板）、挤出接口板，以及连接两者的挤出连接线（FPC 排线）。"
 tags: ["p1p", "p1s"]
 created: 2022-12-04T14:11:39.350Z
-updated: 2026-12-07T07:40:00.095Z
+updated: 2026-12-17T03:31:12.931Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/pcb-boards-on-toolhead
 ---
 
@@ -289,6 +289,7 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/pcb-boards-on-toolhead
 ## 如何验证完成
 
 1. 目视检查外观，接合位置无错位、无浮起；
-2. 启动打印机，运行设备校准流程，如果校准过程顺利通过，说明操作成功。
+2. 启动打印机，检查并更新固件，且固件更新完成。
+3. 运行设备校准流程，如果校准过程顺利通过，说明操作成功。
 
 ![](https://wiki.bambulab.com/p1/maintenance/boards-on-toolhead/calibration2.jpg)

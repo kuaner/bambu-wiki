@@ -4,7 +4,7 @@ title: "AMS 3P PTFE 管更换指南"
 description: "本文主要介绍 AMS 3P PTFE 和 FEP 料管更换的具体操作方式。"
 tags: []
 created: 2026-11-24T14:06:55.123Z
-updated: 2026-12-07T07:56:27.231Z
+updated: 2026-12-17T09:49:38.706Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-ptfe-tube
 ---
 
@@ -19,7 +19,7 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-ptfe-tube
 > 料管支架组件后方的PTFE料管共7根，长度如下：
 >
 > - 2~7 号料管为 510 mm。
-> - 1 号打印头料管被气动接头分为两段：长段 71±3 mm，短段 423±3 mm。
+> - 1 号打印头料管被气动接头分为两段：短段 71±3 mm，长段 423±3 mm。
 
 - **打印头组件的 FEP 管：**
 

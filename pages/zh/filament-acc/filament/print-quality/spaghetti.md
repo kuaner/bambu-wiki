@@ -4,7 +4,7 @@ title: "3D 打印炒面问题排查与解决方案"
 description: "本文介绍了首层炒面与打印过程中炒面的常见原因与针对性的排查方法。"
 tags: []
 created: 2026-05-29T06:49:55.699Z
-updated: 2026-12-07T07:50:28.504Z
+updated: 2026-12-17T06:36:17.315Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/spaghetti
 ---
 
@@ -101,7 +101,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/spaghet
 
 ### 模型翘边导致炒面
 
-**现象描述**：模型边角在打印过程中逐渐翘起，当翘起高度超过喷嘴间隙时，模型会被喷嘴撞飞或整体脱离热床，导致后续耗材在空中堆积形成炒面。该问题常见于 ABS、ASA、PC、PA、PA-CF 等高收缩耗材。
+**现象描述**：模型边角在打印过程中逐渐翘起，当翘起高度超过喷嘴间隙时，模型会被喷嘴撞飞或整体脱离热床，导致后续耗材在空中堆积形成炒面。该问题常见于 ABS、ASA、PC、PA、PA6-CF 等高收缩耗材。
 
 ![打印机检测到炒面缺陷](https://wiki.bambulab.com/h2/troubleshooting/hmscode/0c00-0300-0003-0008/images-4_cn.png)
 

@@ -4,7 +4,7 @@ title: "A1 mini"
 description: ""
 tags: ["a1 mini"]
 created: 2023-09-20T13:13:46.125Z
-updated: 2026-12-10T06:05:57.523Z
+updated: 2026-12-17T08:36:57.630Z
 source: https://wiki.bambulab.com/zh/a1-mini
 ---
 
@@ -91,6 +91,7 @@ source: https://wiki.bambulab.com/zh/a1-mini
 - [A1 mini 吐料异常及解决方案](troubleshooting/excess-purge-abnormality.md)
 - [A1 mini -显示屏异常排查](troubleshooting/screen-not-working-as-expected.md)
 - [A1 系列打印机堵塞排查及解决方案](troubleshooting/how-to-check-which-part-is-clogged.md)
+- [A 系列打印机堵塞排查](a2l/troubleshooting/clogging.md)
 - [A1 mini热端堵塞清理](troubleshooting/nozzle-clog.md)
 - [A1 系列挤出机清理](troubleshooting/extruder-clog.md)
 - [A1 mini -热床升温异常排查指南](troubleshooting/heatbed-not-heat-up.md)

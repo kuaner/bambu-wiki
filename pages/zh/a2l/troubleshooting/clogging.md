@@ -1,16 +1,18 @@
 ---
 path: zh/a2l/troubleshooting/clogging
-title: "A2L 堵塞排查"
-description: "本文介绍如何排查 A2L 的堵塞情况"
+title: "A 系列打印机堵塞排查指南"
+description: "本文介绍如何排查 A系列打印机的堵塞情况"
 tags: []
 created: 2026-06-01T13:02:59.702Z
-updated: 2026-12-07T07:50:34.131Z
+updated: 2026-12-17T08:26:14.932Z
 source: https://wiki.bambulab.com/zh/a2l/troubleshooting/clogging
 ---
 
 ## 适用场景
 
 当打印机屏幕出现挤出电机过载、空打的报错，或者观察喷嘴无法挤出耗材时，可能是挤出机或喷嘴存在堵塞，可根据本文定位堵塞位置并完成疏通。
+
+> 本文以 A2L 为例，A1、A1mini在排查过程中的步骤相同。
 
 ## 问题可能发生的位置
 

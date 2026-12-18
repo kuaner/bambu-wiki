@@ -4,7 +4,7 @@ title: "耗材烘干操作指南"
 description: ""
 tags: []
 created: 2023-09-18T12:14:02.019Z
-updated: 2026-12-10T09:45:36.996Z
+updated: 2026-12-17T07:01:35.260Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/dry-filament
 ---
 

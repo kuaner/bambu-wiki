@@ -4,7 +4,7 @@ title: "支撑耗材指南"
 description: ""
 tags: ["耗材"]
 created: 2025-10-10T01:49:27.982Z
-updated: 2026-12-14T01:37:16.357Z
+updated: 2026-12-17T06:35:22.590Z
 source: https://wiki.bambulab.com/zh/filament/support
 ---
 
@@ -250,7 +250,7 @@ d-柠檬烯是一种有机化合物，主要存在于柑橘类植物的果皮中
 
 ![](https://wiki.bambulab.com/filament-acc/support/image-24.png)
 
-对于易吸水的 PA-CF、PA6-CF 等 PA 类主体材料和易吸水的 PVA、Support for PA/PET 等支撑材料而言。若确实已因放置太久而变得难拆，请把整个模型烘干、放置冷却后再及时拆除。
+对于易吸水的 PA6-CF 等 PA 类主体材料和易吸水的 PVA、Support for PA/PET 等支撑材料而言。若确实已因放置太久而变得难拆，请把整个模型烘干、放置冷却后再及时拆除。
 
 ### 5.4 模型与支撑面不粘
 

@@ -4,7 +4,7 @@ title: "H2C 3D 打印耗材建议"
 description: ""
 tags: []
 created: 2025-11-18T12:41:30.116Z
-updated: 2026-12-07T07:48:08.288Z
+updated: 2026-12-17T06:50:15.928Z
 source: https://wiki.bambulab.com/zh/h2c/h2c-filament-printing-guide
 ---
 
@@ -73,7 +73,7 @@ H2C 支持使用左热端打印硬耗材，右热端打印 TPU 耗材，实现�
 
 - **高温耗材**  
   此类耗材需以尽可能高的腔体温度打印，以保障充足的层间结合强度，同时有效控制收缩率等关键打印质量参数。  
-  常见高温耗材包括：ABS、ASA、ASA-CF、PC、PA、PA-CF、PA-GF、PA6-CF、PET-CF、PPS、PPS-CF、PPA-CF、PPA-GF、ABS-GF、ASA-Aero
+  常见高温耗材包括：ABS、ASA、ASA-CF、PC、PA、PA6-CF、PET-CF、PPS、PPS-CF、PPA-CF、PPA-GF、ABS-GF、ASA-Aero
 - **中温耗材**  
   该类耗材兼具优异耐温特性，无需开启腔体加热即可实现优质打印效果。  
   常见中温耗材包括：HIPS、PE、PP、EVA、PE-CF、PP-CF、PP-GF、PHA

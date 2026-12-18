@@ -4,7 +4,7 @@ title: "X2D 首层打印质量改善指南"
 description: "本文将详细阐述当 X2D 首层打印出现异常时应如何处理。"
 tags: []
 created: 2026-04-14T13:15:08.104Z
-updated: 2026-12-08T02:12:56.808Z
+updated: 2026-12-17T03:24:36.733Z
 source: https://wiki.bambulab.com/zh/x2d/troubleshooting/first-layer-printing-optimization-guide
 ---
 
@@ -28,7 +28,7 @@ source: https://wiki.bambulab.com/zh/x2d/troubleshooting/first-layer-printing-op
 
 ![](https://public-cdn.bblmw.com/wiki/new/x2d/first-layer-printing-optimization-guide/001.jpg)
 
-**备注：少量线宽波动或褶皱等轻微瑕疵（如首层仅10% 区域有瑕疵，其他 90% 区域都是平整的）通常不会影响打印件的成功率，只要不影响整体附着力与层间结合，对最终的打印质量不会有明显影响（参考下图）。**
+**备注：少量线宽波动或褶皱等轻微瑕疵，通常不会影响打印件的成功率，只要不影响整体附着力与层间结合，对最终的打印质量不会有明显影响（参考下图）。**
 
 合格首层示例：
 

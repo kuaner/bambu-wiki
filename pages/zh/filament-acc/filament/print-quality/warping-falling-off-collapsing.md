@@ -4,7 +4,7 @@ title: "模型翘边、脱落或倒塌"
 description: ""
 tags: ["打印质量", "翘边", "脱落", "倒塌"]
 created: 2023-12-10T05:42:42.482Z
-updated: 2026-12-07T07:41:16.726Z
+updated: 2026-12-17T07:02:48.737Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/warping-falling-off-collapsing
 ---
 
@@ -42,11 +42,11 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/warping
 
 **表现：** 模型边缘向上卷曲、脱离热床，通常发生在打印中途。喷嘴重新碰到翘起层的位置，会在模型侧面留下一条水平波纹线。
 
-**根本原因：** 热收缩。打印件的外缘比中心冷却得快，产生的张力将边角向上拉起。常见于较大的打印件、填充密度较高时，或所用耗材属易收缩的耗材时（如 `ABS`、`ASA`、`PC`、`PA` 和 `PA-CF`）。
+**根本原因：** 热收缩。打印件的外缘比中心冷却得快，产生的张力将边角向上拉起。常见于较大的打印件、填充密度较高时，或所用耗材属易收缩的耗材时（如 `ABS`、`ASA`、`PC`、`PA` 和 `PA6-CF`）。
 
 ![abs-warping.gif](https://wiki.bambulab.com/knowledge-sharing/print-quality/model-warping/abs-warping.gif)
 
-> **小贴士：** 耗材按易收缩程度从高到低排列为：`PC` → `PA-CF` → `PA` → `ABS` → `ASA` → `PETG` → `PLA`。因此，建议在进行大尺寸打印时，建议优先选择 `PLA`、`PLA-CF`、`PETG` 或 `PETG-CF`。
+> **小贴士：** 耗材按易收缩程度从高到低排列为：`PC` → `PA6-CF` → `PA` → `ABS` → `ASA` → `PETG` → `PLA`。因此，建议在进行大尺寸打印时，建议优先选择 `PLA`、`PLA-CF`、`PETG` 或 `PETG-CF`。
 
 > ℹ️ **注意：** 有时翘曲非常轻微，难以察觉，但仍会在打印件的侧壁和顶层造成明显缺陷。因此，容易将翘曲误判为挤出或流量问题，而实际起因其实是打印件轻微抬起或翘曲。
 >

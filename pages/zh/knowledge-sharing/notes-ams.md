@@ -1,11 +1,11 @@
 ---
-path: zh/knowledge-sharing/notes-AMS
+path: zh/knowledge-sharing/notes-ams
 title: "AMS 温馨提示"
 description: "AMS 温馨提示"
 tags: ["ams", "料线", "保养", "维护"]
 created: 2022-11-08T09:20:56.979Z
-updated: 2026-03-24T08:43:56.346Z
-source: https://wiki.bambulab.com/zh/knowledge-sharing/notes-AMS
+updated: 2026-12-17T09:03:59.969Z
+source: https://wiki.bambulab.com/zh/knowledge-sharing/notes-ams
 ---
 
 Bambu Lab AMS 是一个智能系统，可与打印机通信，以确保稳定的进料和自动切换耗材打印。
@@ -20,7 +20,7 @@ Bambu Lab AMS 是一个智能系统，可与打印机通信，以确保稳定的
 
 1. **AMS 支持宽度为 50-68 毫米、直径约为 197-202 毫米的料盘。** 操作 AMS 时，我们建议使用经过全面优化可与 AMS 配合使用的 Bambu 耗材。
 2. **避免使用 AMS 打印柔性材料，包括 TPU（除TPU For AMS）、TPE 或吸水后的 PVA，** 因为它们在打印过程中可能会在 AMS 通道里面卡住。
-3. **避免使用太硬（模量太高）或太脆（韧性不够）的材料，包括第三方的纤维增强材料（PA-CF/GF、PET-CF/GF、PLA-CF/GF等）、部分丝绸材料（PLA Silk）和夜光材料（PLA Glow-in-the-dark）等**，因为它们在打印过程中可能会出现磨损 AMS 通道、脆断等问题。但Bambu PLA-CF、PETG-CF、PAHT-CF等官方耗材为兼容 AMS 打印，特意在配方上做出了优化和调整，以确保不会产生以上问题。
+3. **避免使用太硬（模量太高）或太脆（韧性不够）的材料，包括第三方的纤维增强材料（PA6-CF/GF、PET-CF/GF、PLA-CF/GF等）、部分丝绸材料（PLA Silk+）和夜光材料（PLA Glow-in-the-dark）等**，因为它们在打印过程中可能会出现磨损 AMS 通道、脆断等问题。但Bambu PLA-CF、PETG-CF、PAHT-CF等官方耗材为兼容 AMS 打印，特意在配方上做出了优化和调整，以确保不会产生以上问题。
 
 > 🔗 更多拓竹耗材相关信息，请查看：[拓竹耗材指南](https://bambulab.cn/zh-cn/filament-guide)。
 

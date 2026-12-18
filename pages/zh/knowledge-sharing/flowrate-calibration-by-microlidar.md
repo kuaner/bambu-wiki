@@ -4,7 +4,7 @@ title: "自动流量比例校准注意事项"
 description: ""
 tags: ["自动流量"]
 created: 2023-08-01T09:47:12.851Z
-updated: 2024-06-18T08:17:55.920Z
+updated: 2026-12-17T06:59:11.336Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/flowrate-calibration-by-microlidar
 ---
 
@@ -90,7 +90,7 @@ For third party filaments, you can adjust the preset base on their specs or your
 |  |  |  |
 | --- | --- | --- |
 | 耗材类型 | 表面光泽 | 原因 |
-| PLA | Sparkle  Marble  Metal  Silk | 表面材质影响测量精度 |
+| PLA | Sparkle  Marble  Metal  Silk+ | 表面材质影响测量精度 |
 | 其他所有 | 透明的  半透明的 | （半）透明材料不兼容 |
 | TPU |  | 无法打印校准线 |
 

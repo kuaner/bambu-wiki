@@ -4,7 +4,7 @@ title: "X2D 耗材兼容性指南"
 description: "本文列出了 X2D 和耗材变轨器的耗材兼容性"
 tags: []
 created: 2026-04-14T13:20:31.079Z
-updated: 2026-12-07T07:50:05.691Z
+updated: 2026-12-17T06:44:55.991Z
 source: https://wiki.bambulab.com/zh/x2d/manual/filament-compatibility
 ---
 
@@ -41,11 +41,8 @@ source: https://wiki.bambulab.com/zh/x2d/manual/filament-compatibility
 | PLA Glow | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | PLA Silk+ | ✅ | ✅ | ⚠️ | ⚠️ | ✅ | ⚠️ | ⚠️ |
 | PLA Silk Dual Color | ✅ | ✅ | ⚠️ | ⚠️ | ✅ | ⚠️ | ⚠️ |
-| PLA Silk | ✅ | ✅ | ⚠️ | ⚠️ | ✅ | ⚠️ | ⚠️ |
 | PLA-CF | ❌ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |
 | PLA Aero | ❌ | ✅ | ⚠️ | ⚠️ | ✅ | ⚠️ | ⚠️ |
-| PLA Dynamic | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| PLA Tough | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | PETG 系列 | PETG HF | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | PETG Basic | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | PETG Matte | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -111,8 +108,6 @@ source: https://wiki.bambulab.com/zh/x2d/manual/filament-compatibility
 | PLA Silk+ | ⚠️ | ✅ | ⚠️ | ⚠️ | ✅ | ⚠️ | ⚠️ |
 | PLA-CF | ❌ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |
 | PLA Aero | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| PLA Dynamic | ⚠️ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| PLA Tough | ⚠️ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | PETG 系列 | PETG HF | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
 | PETG Basic | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
 | PETG Matte | ⚠️ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |

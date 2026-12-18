@@ -4,14 +4,20 @@ title: "拓竹H3C Z轴张紧器 及 Z 皮带更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:44:19.490Z
-updated: 2026-12-07T07:53:31.529Z
+updated: 2026-12-17T02:03:31.497Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-z-axis-tensioner
 ---
 
-## Z轴张紧器
+## Z 轴张紧器
 
 Z 轴张紧器是安装在打印机底部，用于张紧 Z 轴皮带的零件。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-z-axis-tensioner/zh/66_z_______z________z_axis_tensioner_and_z_belt_replacement_guide_36bddbec53.jpg)
+
+> **ℹ️ 提示**： Z 轴张紧器为拓竹H3C 与 P3C 共用，但弹簧长度不同。**请按机型选用弹簧**：
+>
+> - **拓竹H3C**：用长弹簧
+> - **P3C**：用短弹簧（若配件仅包含 1 个长弹簧，请先使用原机器上的张紧弹簧）  
+>   ![p3c-h3c-z-tensioner-spring-zh.jpg](https://wiki.bambulab.com/h3c/maintenance/replace-z-axis-tensioner/p3c-h3c-z-tensioner-spring-zh.jpg)
 
 ## 何时更换
 

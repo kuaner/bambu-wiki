@@ -4,7 +4,7 @@ title: "AMS lite 常见问答（FAQ）"
 description: ""
 tags: []
 created: 2023-09-24T14:57:43.443Z
-updated: 2026-11-10T12:50:41.511Z
+updated: 2026-12-17T09:05:29.302Z
 source: https://wiki.bambulab.com/zh/ams-lite/manual/faq
 ---
 
@@ -26,7 +26,7 @@ AMS lite单品赠送的管子长度与A1 combo套装的尺寸一致，即730 mm 
 
 ## AMS lite对使用的耗材有什么要求？
 
-请避免使用 AMS lite 来打印柔性材料，包括 TPU（具体见下方描述）、TPE 或潮湿的水溶性耗材 PVA。请避免使用太硬（即模量过高）或太脆（即韧性不足）的材料，包括第三方纤维增强材料，如 PA-CF/GF、PET-CF/GF 和 PLA-CF/GF、PLA Glow 等。如果您需要打印上述材料，请使用外挂料盘的方式来打印这些耗材。
+请避免使用 AMS lite 来打印柔性材料，包括 TPU（具体见下方描述）、TPE 或潮湿的水溶性耗材 PVA。请避免使用太硬（即模量过高）或太脆（即韧性不足）的材料，包括第三方纤维增强材料，如 PA6-CF/GF、PET-CF/GF 和 PLA-CF/GF、PLA Glow 等。如果您需要打印上述材料，请使用外挂料盘的方式来打印这些耗材。
 
 可用 AMS lite 打印：77D、55D 或硬度更大的 TPU。
 
