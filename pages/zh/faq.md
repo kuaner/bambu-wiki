@@ -4,7 +4,7 @@ title: "常见问题"
 description: ""
 tags: []
 created: 2022-08-03T03:01:56.447Z
-updated: 2026-11-27T08:35:03.916Z
+updated: 2026-12-18T06:32:46.064Z
 source: https://wiki.bambulab.com/zh/faq
 ---
 
@@ -163,9 +163,9 @@ source: https://wiki.bambulab.com/zh/faq
 
 ### AMS 系列
 
-▸ AMS 是否支持 PA-CF 耗材？
+▸ AMS 是否支持 PA6-CF 耗材？
 
-可以，但最好不要使用 AMS 打印 PA-CF，而是直接将 PA-CF 耗材插入打印机背面的套管，以避免耗材磨损造成的损坏。  
+可以，但最好不要使用 AMS 打印 PA6-CF，而是直接将 PA-CF 耗材插入打印机背面的套管，以避免耗材磨损造成的损坏。  
   
 请参考 Wiki [AMS 温馨提示](https://wiki.bambulab.com/zh/knowledge-sharing/notes-AMS)。
 
@@ -219,7 +219,7 @@ source: https://wiki.bambulab.com/zh/faq
   
 打印之前，我们还推荐您查看 Wiki [TPU 打印建议](knowledge-sharing/tpu-printing-guide.md)。
 
-▸ 使用 Bambu PA-CF 耗材时如何保证良好的打印质量？
+▸ 使用 Bambu PA6-CF 耗材时如何保证良好的打印质量？
 
 具体打印技巧请参阅 Wiki [高温耗材、工程材料打印小贴示](filament/petcf_ppacf.md)。
 

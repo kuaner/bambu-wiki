@@ -4,7 +4,7 @@ title: "X2D 单机开箱指南"
 description: "本文介绍 X2D 单机的开箱步骤及注意事项"
 tags: []
 created: 2026-04-14T13:19:34.458Z
-updated: 2026-12-07T07:50:02.849Z
+updated: 2026-12-18T06:58:51.518Z
 source: https://wiki.bambulab.com/zh/x2d/manual/unboxing-x2d
 ---
 
@@ -170,8 +170,10 @@ source: https://wiki.bambulab.com/zh/x2d/manual/unboxing-x2d
 
 ![x2d-unboxing-image-33.png](https://public-cdn.bblmw.com/wiki/new/x2d/manual/x2d-unboxing/x2d-unboxing-image-33.png)
 
-> 铁氟龙料管新增到位标识。安装时，请确保灰色贴纸右侧完全进入螺母。  
-> ![insert-tube-into-aux-extruder.png](https://wiki.bambulab.com/x2d/manual/unboxing/insert-tube-into-aux-extruder.png)
+> 料管插入长度约为 22 mm，如果长度不足，插入不到位，可能会导致送料失败。  
+> ![length22.png](https://wiki.bambulab.com/x2d/maintenance/aux_extruder/length22.png)  
+> 料管新增灰色到位标识，可通过贴纸辅助判断料管是否插入到位。如果锁紧螺母与贴纸中间**无缝隙**，即表明料管插入到位，无须将灰色标识完全插入。如果锁紧螺母与贴纸中间露出了白色料管，则料管未插入到位。本文部分相关配图料管无灰色标识，仅供参考。  
+> ![marking.jpg](https://wiki.bambulab.com/x2d/maintenance/replace-auxiliary-extruder/marking.jpg)
 
 - 将辅助挤出机插入打印机背部孔位，下压锁紧。
 

@@ -4,7 +4,7 @@ title: "透明/反光/深黑色物体扫描方式"
 description: "扫描仪扫描表面材质特殊的物体时，通常需要进行一些前处理工作，本文将介绍如何开始扫描。"
 tags: []
 created: 2026-11-26T14:02:10.317Z
-updated: 2026-12-07T07:56:57.541Z
+updated: 2026-12-18T01:36:48.077Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/transparent-reflective-dark-objects
 ---
 
@@ -92,7 +92,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/transparent-refl
 | --- | --- |
 | 023.png | 024.png |
 
-亮度过低，物体反射的光线不足以让扫描仪识别；亮度过高，激光线又会在物体表面/内部散射，对相机产生干扰。
+亮度过低时，物体反射的光线不足以让扫描仪识别；但仅提高亮度，激光线又会在物体表面/内部散射，对相机产生干扰，导致点云随机生成。
 
 |  |  |
 | --- | --- |

@@ -4,7 +4,7 @@ title: "扫描配置和扫描相关功能"
 description: ""
 tags: []
 created: 2026-11-26T14:02:07.925Z
-updated: 2026-12-07T07:56:56.328Z
+updated: 2026-12-18T02:02:03.822Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/scan
 ---
 
@@ -27,6 +27,8 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/scan
 ### 蓝色激光
 
 光束集中、抗环境光干扰能力强，可稳定扫描高反光金属及深色表面。扫描精度高，细节还原出色，适用于工业零部件、模具等对精度要求严苛的场景。包含三种模式：
+
+> 若使用蓝色激光模式时，点云出点速度较慢，请参考[S1 设备校准](../../../s1/manual/calibration.md)重新校准设备。
 
 - 交叉线：交叉线形成的网格交点能提供丰富的特征匹配点，单帧覆盖面积大，多条激光线同时采集，扫描效率高，适用于绝大部分激光扫描场景。
 - 平行线：对表面细节的还原度高，但扫描速率相对交叉线较慢，适合需要展现小物体局部细节或精扫的场景。

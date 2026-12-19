@@ -4,9 +4,60 @@ title: "Wiki 新页面和内容更新"
 description: "本页包含更新日志，显示最近 Wiki 里新发布或有更改的页面。"
 tags: ["更新"]
 created: 2024-05-06T08:21:04.998Z
-updated: 2026-12-14T09:09:24.098Z
+updated: 2026-12-18T10:19:47.494Z
 source: https://wiki.bambulab.com/zh/new-and-updates
 ---
+
+## 2026-W51
+
+### 新页面
+
+| 标题+URL | Wiki 简介 | 分类 |
+| --- | --- | --- |
+| [HMS\_1200-4500-0002-0002: 切刀刀柄行程异常，可能X电机丢步。](a2l/troubleshooting/hmscode/1200_4500_0002_0002.md) | 介绍 1200-4500-0002-0002 报错的现象、可能原因及排查处理方法，涵盖 X 轴、刀柄磁铁和传感器检查。 | A2L,A1 系列,AMS |
+| [HMS\_0500-0500-0002-0016：刀切工具 1 固件版本异常，请前往固件页面进行升级。](h3c/troubleshooting/hmscode/0500_0500_0002_0016.md) | 介绍刀切工具固件版本异常告警的原因、固件升级排查步骤，以及异常持续时的售后提交指引。 | 拓竹H3C,H2D,AMS 3H |
+| [P3C 玻璃前门异常排查指南](p3c/troubleshooting/front-door-not-closing-properly.md) | 介绍 P3C 玻璃前门上下门缝不均、无法关严时的排查与调整方法。 | P3C |
+
+### 更新页面
+
+| 标题+URL | 更新简要 | 关键词搜索 | 分类 |
+| --- | --- | --- | --- |
+| [补墨套装使用流程](h3c/manual/marker-refill-guide.md) | 补充补墨后需及时旋紧瓶盖，并更新笔头更换建议说明 | 补墨套装 | 拓竹H3C |
+| [更换 P2S 擦嘴钢片](p2s/maintenance/replace_nozzle_wiping_plate.md) | 补充说明擦嘴钢片螺丝不同批次长度差异属正常现象 | 擦嘴钢片螺丝 | P2S |
+| [HMS\_0500-0300-0002-000E: 检测到部分配件与打印机固件版本不匹配，可能影响正常使用。请在联网后前往“固件”页面进行升级。也可查看wiki进行离线升级。](h2/troubleshooting/hmscode/0500_0300_0002_000E.md) | 更新离线固件升级链接适用范围为H系列及P3C | P3C | P3C,H2D |
+| [HMS\_0300-0900-0002-0002：挤出阻力异常，可能堵头或者有耗材卡在工具头内。](h3c/troubleshooting/hmscode/0300_0900_0002_0002.md) | 补充 TPU 卷料缠绕挤出齿轮的清理方案，并细化耗材拉出方法 | TPU卷料清理方案 | 拓竹H3C |
+| [A1 系列打印机挤出异常故障排查](a1-mini/troubleshooting/how-to-check-which-part-is-clogged.md) | 更新热端堵塞处理指引，改为跳转 A 系列堵塞排查指南。 | 热端堵塞 | A1 系列 |
+| [Y 皮带更换指南 - A1](a1/maintenance/a1-y-belt-replacement-guide.md) | 补充 Y 皮带更换所需材料：速干胶 | 速干胶 | A1 |
+| [A1 主板更换指南](a1/maintenance/mainboard-replacement-guide.md) | 补充 A1 主板新批次外观差异说明及主板图片。 | A1 主板 | A1 |
+| [A 系列打印机堵塞排查指南](a2l/troubleshooting/clogging.md) | 补充说明本文以 A2L 为例，A1、A1 mini 排查步骤相同 | 堵塞排查 | A1,A1 mini,A2L |
+| [更换 AMS HT 电源板](ams-ht/maintenance/replace-power-board.md) | 更新电源板更换步骤，删除云母片粘贴及手套提示 | 云母片 | AMS HT,AMS |
+| [如何查找序列号及注册新序列号](general/find-sn.md) | 补充 AMS、AMS lite、AMS 2 Pro、AMS 3P、AMS 3H 的序列号前缀信息 | 序列号前缀 | AMS,AMS lite,AMS 2 Pro,AMS 3P,AMS 3H |
+| [H2D 吐料组件错位引发擦嘴异常的故障排查指南](h2/troubleshooting/nozzle-wiper-colision.md) | 补充工具头丢步或坐标偏移的排查与校准方法 | 坐标偏移 | H2D,P2S |
+| [HMS\_0500-0500-0001-001E：热端 1 认证失败，请重启打印机或拔插连接线。](h3c/troubleshooting/hmscode/0500_0500_0001_001E.md) | 补充 6-pin 线缆插紧检查方法及异常后续处理 | 6-pin 连接线 | 拓竹H3C |
+| [HMS\_0501-0400-0002-0068：1 号热端类型未知。请确保热端上的视觉识别标识洁净，并使用适配的热端。注意：热端温度较高，操作时请小心谨防烫伤。](h3c/troubleshooting/hmscode/0501_0400_0002_0068.md) | 更新喷嘴识别判定与可能原因描述，改为仅说明 marker/标签异常。 | marker | 拓竹H3C |
+| [HMS\_0501-0400-0002-0069：未检测到 1 号画笔，请确认画笔已正确安装，且标记无遮挡或脏污。](h3c/troubleshooting/hmscode/0501_0400_0002_0069.md) | 更新画笔检查说明，改为排查 marker 受损或脏污并清理。 | marker | 拓竹H3C |
+| [HMS\_0700-4500-0002-0002：切刀刀柄行程异常，可能电机丢步或 XY 未回零。](h3c/troubleshooting/hmscode/0700_4500_0002_0002.md) | 补充 PPS-CF、PPA-CF 退料易丢步的处理建议，并补充异物排查说明 | PPS-CF | 拓竹H3C,X1 |
+| [拓竹H3C/P3C 如何手动解锁工具头上的打印头](h3c/troubleshooting/how-to-place-printtool.md) | 补充耗材包裹导致无法放置时的自动解锁与手动解锁说明 | 解锁打印头 | 拓竹H3C,P3C |
+| [更换 P1 系列工具头电路板](p1/maintenance/pcb-boards-on-toolhead.md) | 补充更换后需检查并更新固件，再运行设备校准。 | 固件更新 | P1 系列 |
+| [P1P/P1S 固件发布记录](p1/manual/P1P-firmware-release-history.md) | 补充 P1 系列 01.11.00.00 固件发布说明与农场管家适配优化 | 01.11.00.00 | P1 系列,P1P,P1S,AMS,AMS HT,AMS 2 Pro |
+| [更换 P2S AC/MC 板](p2s/maintenance/replace-mc-and-ac-boards.md) | 更新新版 AC 板胶带位置说明并替换示意图。 | AC板 | P2S,X2D |
+| [扫描配置和扫描相关功能](software/bambu-scan/manual/scan.md) | 补充蓝色激光模式点云出点慢时参考 S1 设备校准的说明 | S1 设备校准 | S1 |
+| [透明/反光/深黑色物体扫描方式](software/bambu-scan/manual/transparent-reflective-dark-objects.md) | 更新高亮度干扰说明，补充会导致点云随机生成 | 点云随机生成 | / |
+| [无线连接失败的可能原因及解法](software/bambu-scan/troubleshooting/wireless-connection-failure.md) | 补充非官方网卡使用一段时间后断连的原因及建议 | 官方网卡 | / |
+| [动态流量校准](software/bambu-studio/calibration_pa.md) | 更新适用机型标题，加入 P3C 打印机。 | P3C | 拓竹H3C,P3C |
+| [X1/P1 打印机堵塞排查](x1/troubleshooting/how-to-check-which-part-is-clogged.md) | 补充 P1 打印机屏幕操作差异的参考说明。 | P1 系列屏幕操作指南 | P1 系列,X1 |
+| [更换 X2D AC 板](x2d/maintenance/replace-ac-board.md) | 更新新版 AC 板增加胶带的位置描述，并更换配图 | AC 板 | X2D |
+| [H2D Pro 固件发布记录](h2d-pro/manual/firmware-release-history.md) | 补充 01.03.00.00 固件新功能、优化项及已知问题 | 01.03.00.00 | H2D Pro,H2D,AMS,AMS 2 Pro,AMS HT |
+| [P3C 屏幕操作指南](p3c/manual/screen-operation-guide.md) | 更新校准说明，移除平面加工相关校准内容。 | 校准 | P3C |
+| [拓竹H3C Z轴张紧器 及 Z 皮带更换指南](h3c/maintenance/replace-z-axis-tensioner.md) | 补充拓竹H3C与P3C共用Z轴张紧器的弹簧选型说明 | Z轴张紧器弹簧 | 拓竹H3C,P3C |
+| [更换 P1 系列打印机 AC 板](p1/maintenance/ac-board.md) | 补充 P1 AC 板版本差异说明，并更新相关示意图片 | AC 板 | P1 系列,X1 |
+| [更换 P2S 挤出机配件](p2s/maintenance/replace-extruder-components.md) | 更新霍尔开关板组件说明，补充对应更换指南链接 | 霍尔开关板组件 | P2S |
+| [更换 X2D 挤出机配件](x2d/maintenance/replace-extruder-components.md) | 更新左霍尔检测板组件描述，补充对应更换指引链接 | 左霍尔检测板组件 | X2D |
+| [更换 X2D 喷嘴偏移校准器](x2d/maintenance/replace-nozzle-offset-calibration-sensor.md) | 补充锁擦嘴钢片螺丝不同批次长度差异属正常现象 | 锁擦嘴钢片螺丝 | X2D |
+| [拓竹H3C AMS 套装开箱指南](h3c/manual/unboxing-h3c-ams-combo.md) | 补充说明顶部缓冲泡沫颜色因批次不同属正常现象。 | 缓冲泡沫 | 拓竹H3C, AMS |
+| [支撑耗材与支撑功能的介绍](software/bambu-studio/support.md) | 更新支撑耗材示例名称，并调整适配主体耗材范围表述 | 支撑耗材 | / |
+| [X2D 单机开箱指南](x2d/manual/unboxing-x2d.md) | 补充铁氟龙料管插入长度与灰色到位标识判断说明 | 铁氟龙料管 | X2D |
+| [X2D AMS 套装开箱指南](x2d/manual/unboxing-x2d-combo.md) | 补充料管插入 22 mm 要求及灰色到位标识判断方法 | 料管到位标识 | X2D, AMS |
 
 ## 2026-W50
 
@@ -1451,7 +1502,7 @@ Wiki 评论区已全面更新：无需登录，仅需填写昵称和邮箱即可
 - [更换 H2S 铁氟龙料管](h2/maintenance/replace-ptfe-tube-on-h2d-printer.md)
 - [烟尘净化器插头松动排查指南](h2d/smoke-purifier-wiring-troubleshooting.md)
 - [HMS\_0501-0400-0003-0002: 请进行丝杆润滑。](h2/troubleshooting/hmscode/0501_0400_0003_0002.md)
-- [HMS\_0300-1800-0001-000C: 检测到挤出机挤出力传感器数据异常跳变，可能是传感器接触不良或损坏。](staging/h2s/troubleshooting/hmscode/0300_1800_0001_000C.md)
+- [HMS\_0300-1800-0001-000C: 检测到挤出机挤出力传感器数据异常跳变，可能是传感器接触不良或损坏。](https://wiki.bambulab.com/zh/staging/h2s/troubleshooting/hmscode/0300_1800_0001_000C)
 - [HMS\_0300-9100-0001-0003: 腔温加热器温控异常，加热器过温。](h2d/troubleshooting/hmscode/0300_9100_0001_0003.md)
 - [A1 Combo 装箱指南 v3.0](a1/manual/packing-a1-new.md)
 - [忘记设备连接 PIN 码，应该如何操作？](cyberbrick/troubleshooting/forget-the-pin-code.md)
@@ -1481,7 +1532,7 @@ Wiki 评论区已全面更新：无需登录，仅需填写昵称和邮箱即可
 - [A1 底座拆装指引](https://wiki.bambulab.com/zh/staging/a1/maintenance/bottom-base)
 - [更换右侧面板(新版)](x1/maintenance/replace-right-panel-new.md)
 - [固件升级](p1/manual/firmware-upgrading.md)
-- [更换 H2D 热端](staging/h2d/maintenance/replace-hotend.md)
+- [更换 H2D 热端](https://wiki.bambulab.com/zh/staging/h2d/maintenance/replace-hotend)
 - [H2S\_HMS\_0300\_0900\_0002\_0001: 挤出电机过载故障排查指南](https://wiki.bambulab.com/zh/h2/trubleshooting/extruder-motor-overload)
 - [打印错层](knowledge-sharing/layer-shifts.md)
 - [更换 H2S 热端风扇](a1-mini/maintenance/hotend-cooling-fan.md)
@@ -1507,7 +1558,7 @@ Wiki 评论区已全面更新：无需登录，仅需填写昵称和邮箱即可
 - [A1 底座拆装指引](https://wiki.bambulab.com/zh/staging/a1/maintenance/bottom-base)
 - [更换右侧面板(新版)](x1/maintenance/replace-right-panel-new.md)
 - [固件升级](p1/manual/firmware-upgrading.md)
-- [更换 H2D 热端](staging/h2d/maintenance/replace-hotend.md)
+- [更换 H2D 热端](https://wiki.bambulab.com/zh/staging/h2d/maintenance/replace-hotend)
 - [H2\_HMS\_0300\_0900\_0002\_0001 挤出电机过载故障排查指南](https://wiki.bambulab.com/zh/h2/trubleshooting/extruder-motor-overload)
 - [打印错层](knowledge-sharing/layer-shifts.md)
 - [更换 H2S 热端风扇](a1-mini/maintenance/hotend-cooling-fan.md)
@@ -1517,7 +1568,7 @@ Wiki 评论区已全面更新：无需登录，仅需填写昵称和邮箱即可
 ### 新页面
 
 - [如何使用万用表检测电路是否正常](knowledge-sharing/multimeter.md)
-- [Bambu Studio 的远程控制与监控功能](staging/software/bambu-studio/remote-control.md)
+- [Bambu Studio 的远程控制与监控功能](https://wiki.bambulab.com/zh/staging/software/bambu-studio/remote-control)
 - [H2S屏幕操作指南](h2s/manual/screen-operation.md)
 
 ### 更新页面
@@ -1527,7 +1578,7 @@ Wiki 评论区已全面更新：无需登录，仅需填写昵称和邮箱即可
 - [HMS\_0300-0A00-0001-0005: 热床的1号压力传感器在检测到异常持续外力，可能是被卡住或发生了电路损坏。](x1/troubleshooting/hmscode/0300_0A00_0001_0005.md)
 - [拓竹打印机 microSD 卡内置模型](general/bbl-printer-internal-sliced-files.md)
 - [支撑耗材与支撑功能的介绍](software/bambu-studio/support.md)
-- [AMS 的配置和上料步骤](staging/ams/manual.md)
+- [AMS 的配置和上料步骤](https://wiki.bambulab.com/zh/staging/ams/manual)
 - [电源开关座](x1/maintenance/replace-power-switch-assembly.md)
 - [更换 H2D 挤出机前盖导向](h2/maintenance/replace-dual-extruder-filament-guide.md)
 - [H2S 常见问题解答（FAQ）](h2/manual/h2s-faq.md)

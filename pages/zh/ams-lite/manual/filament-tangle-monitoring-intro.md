@@ -4,7 +4,7 @@ title: "缠料检测功能介绍"
 description: "本文介绍了缠料检测功能。"
 tags: ["ams lite", "a1", "a1 mini"]
 created: 2023-10-09T12:04:54.808Z
-updated: 2026-11-10T13:14:01.375Z
+updated: 2026-12-18T06:29:11.171Z
 source: https://wiki.bambulab.com/zh/ams-lite/manual/filament-tangle-monitoring-intro
 ---
 
@@ -82,7 +82,7 @@ Bambu A1 系列配备了一个缠料检测模块来应对这种情况，当检�
 
 > **注意：**如果缠料霍尔传感器出现故障，有时会导致误报错。当打印机进料失败并显示缠料错误，而实际上并没有缠料时，您可以先关闭缠料检测功能，再尝试进料。
 
-请避免使用太硬（即模量过高）或太脆（即韧性不足）的材料，包括第三方纤维增强材料，如 PA-CF/GF、PET-CF/GF 和 PLA-CF/GF 等。
+请避免使用太硬（即模量过高）或太脆（即韧性不足）的材料，包括第三方纤维增强材料，如 PA6-CF/GF、PET-CF/GF 和 PLA-CF/GF 等。
 
 打印前，请将 AMS lite 按照推荐位置放置到打印机旁，如下图所示：
 

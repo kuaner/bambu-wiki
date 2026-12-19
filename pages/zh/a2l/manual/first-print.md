@@ -4,7 +4,7 @@ title: "A2L 首次打印"
 description: "本文介绍了 A2L AMS 套装及单机的首次打印方法。引导您使用 AMS lite 或外挂料盘装载耗材并完成进料，通过打印机屏幕、Bambu Handy 和 Bambu Studio 软件发起打印任务。"
 tags: []
 created: 2026-06-01T13:02:09.025Z
-updated: 2026-12-07T07:50:32.716Z
+updated: 2026-12-18T06:31:14.498Z
 source: https://wiki.bambulab.com/zh/a2l/manual/first-print
 ---
 
@@ -70,7 +70,7 @@ source: https://wiki.bambulab.com/zh/a2l/manual/first-print
 
 > **提示**：AMS lite 支持宽度为 40–68 mm、内径为 53–58 mm 的料盘。
 
-> **注意**：请避免使用 AMS lite 来打印柔性材料，包括 TPU（AMS 专用 TPU 除外）、TPE 或潮湿的水溶性耗材 PVA。请避免使用太硬（即模量过高）或太脆（即韧性不足）的材料，包括第三方纤维增强材料，如 PA-CF/GF、PET-CF/GF 和 PLA-CF/GF 等。请使用外挂料盘的方式来打印这些耗材。
+> **注意**：请避免使用 AMS lite 来打印柔性材料，包括 TPU（AMS 专用 TPU 除外）、TPE 或潮湿的水溶性耗材 PVA。请避免使用太硬（即模量过高）或太脆（即韧性不足）的材料，包括第三方纤维增强材料，如 PA6-CF/GF、PET-CF/GF 和 PLA-CF/GF 等。请使用外挂料盘的方式来打印这些耗材。
 
 确认料盘安装到位后，按压释放按钮，并手动将耗材送入进料口，直至 AMS lite 自动拉入耗材。
 

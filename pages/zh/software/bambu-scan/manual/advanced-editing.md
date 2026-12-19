@@ -4,7 +4,7 @@ title: "高级编辑功能"
 description: ""
 tags: []
 created: 2026-11-26T14:02:10.225Z
-updated: 2026-12-08T02:32:36.392Z
+updated: 2026-12-18T08:04:33.358Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 ---
 
@@ -131,7 +131,11 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 - 套索：通过套索框选的方式选定需要进行拟合的区域。
 - 橡皮擦：如需取消选中区域的特定部分，可使用橡皮擦工具对该区域进行涂抹。
 
+拟合平面是选择该平面即可。  
 ![022.gif](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/022.gif)
+
+拟合圆柱体等立体特征时，选取侧面。  
+![20261218-160029.webp](https://wiki.bambulab.com/software/bambu-scan/manual/advanced-editing/20261218-160029.webp)
 
 ## 创建特征
 
@@ -189,7 +193,9 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 完成相关参数设置后，即可点击更新热力图按钮进行热力图创建或更新。或点击返回调整模型进行模型调整。
 
-![031.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/031.png)
+|  |  |
+| --- | --- |
+| 031.png | 20261218-160012.jpg |
 
 - 创建测量标签：热力图创建后，即可在模型上任意位置点击，创建局部的测量标签。
 

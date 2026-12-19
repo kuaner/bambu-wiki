@@ -4,7 +4,7 @@ title: "A1 初次打印指南（使用 AMS lite）"
 description: "本文介绍了如何在 A1 系列打印机上使用 AMS Lite 开启初次打印"
 tags: ["a1", "ams lite"]
 created: 2023-12-18T02:11:40.043Z
-updated: 2026-12-16T12:13:15.441Z
+updated: 2026-12-18T06:30:37.279Z
 source: https://wiki.bambulab.com/zh/a1/manual/first-print-with-ams-lite
 ---
 
@@ -41,7 +41,7 @@ source: https://wiki.bambulab.com/zh/a1/manual/first-print-with-ams-lite
 
 AMS lite 支持宽度为40-68毫米、内径为53-58毫米的料盘。
 
-请避免使用 AMS lite 来打印柔性材料，包括 TPU（除了 AMS 专用 TPU）、TPE 或潮湿的水溶性耗材 PVA。请避免使用太硬(即模量过高)或太脆(即韧性不足)的材料，包括第三方线纤维增强材料，如 PA-CF/GF、PET-CF/GF 和 PLA-CF/GF 等。请使用外挂料盘的方式来打印这些耗材。
+请避免使用 AMS lite 来打印柔性材料，包括 TPU（除了 AMS 专用 TPU）、TPE 或潮湿的水溶性耗材 PVA。请避免使用太硬(即模量过高)或太脆(即韧性不足)的材料，包括第三方线纤维增强材料，如 PA6-CF/GF、PET-CF/GF 和 PLA-CF/GF 等。请使用外挂料盘的方式来打印这些耗材。
 
 ![](https://public-cdn.bblmw.com/wiki/new/a1/refresh_assets/prepare3.png)
 

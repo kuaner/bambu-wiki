@@ -4,7 +4,7 @@ title: "补墨套装使用流程"
 description: ""
 tags: []
 created: 2026-11-03T12:12:11.307Z
-updated: 2026-12-07T07:53:04.048Z
+updated: 2026-12-18T09:49:14.574Z
 source: https://wiki.bambulab.com/zh/h3c/manual/marker-refill-guide
 ---
 
@@ -13,6 +13,8 @@ source: https://wiki.bambulab.com/zh/h3c/manual/marker-refill-guide
 本品为绘画/打印设备配套墨水补充液，**非食品、非饮料，禁止饮用或品尝**。仅限用于配套画笔/打印设备补墨，**不得用于食品装饰、皮肤彩绘、纹身或人体涂抹**。瓶身颜色或造型可能与饮料、调味品相似，请勿放在厨房、餐区或与食品、饮料混放。  
 使用时请保持通风，避免接触眼睛、口腔、黏膜及破损皮肤；使用后请洗手并盖紧瓶盖。请置于儿童和宠物不能触及处，儿童须在成人监护下使用。  
 如沾到皮肤，请用清水清洗；如进入眼睛，请立即用流动清水冲洗并就医；如误食，立即漱口，保留瓶身及标签，并及时就医或咨询当地急救/中毒咨询机构。空瓶及剩余墨水请按当地规定处理。
+
+## 视频指南
 
 ## 包装内物品
 
@@ -73,7 +75,7 @@ source: https://wiki.bambulab.com/zh/h3c/manual/marker-refill-guide
 
 ### 步骤 2：滴入墨水
 
-打开墨瓶盖，在补墨盒槽位中滴入适量的墨水。建议滴入 15-17 滴或滴至横线处。请确保墨水高度不触碰到画笔标记处，否则可能影响画笔识别。
+打开墨瓶盖，在补墨盒槽位中滴入适量的墨水。建议滴入 15-17 滴或滴至横线处。请确保墨水高度不触碰到画笔标记处，否则可能影响画笔识别。完成滴入墨水后，请及时旋紧墨水瓶盖。
 
 ![006.png](https://public-cdn.bblmw.com/wiki/new/h3c/manual/marker-refill-guide/zh/006.png)
 
@@ -97,11 +99,11 @@ source: https://wiki.bambulab.com/zh/h3c/manual/marker-refill-guide
 
 ## 更换笔头
 
-当同一笔头已补墨 3 次时，建议更换新笔头。
-
 ### 步骤 1：取出旧笔头
 
 使用钩针勾出旧笔头。
+
+> 提示：笔头寿命因使用情况而异，通常补墨约 3 次后建议更换，出现出墨不畅或磨损时请及时更换。
 
 ![remove_pen_tip_v2.gif](https://public-cdn.bblmw.com/wiki/new/h3c/manual/maker-refill-kit/remove_pen_tip_v2.gif)
 

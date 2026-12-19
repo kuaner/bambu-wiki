@@ -4,7 +4,7 @@ title: "A1 mini 初次打印指南（使用 AMS lite）"
 description: ""
 tags: ["a1 mini"]
 created: 2023-09-18T02:21:45.231Z
-updated: 2026-12-16T12:23:09.356Z
+updated: 2026-12-18T06:30:19.346Z
 source: https://wiki.bambulab.com/zh/a1-mini/manual/first-print-with-ams-lite
 ---
 
@@ -39,7 +39,7 @@ source: https://wiki.bambulab.com/zh/a1-mini/manual/first-print-with-ams-lite
 
 根据耗材绕线的方向，安装料盘。正确的料盘安装方是料头可以顺着绕线的方向从下方插入上下料嘴。
 
-AMS lite支持宽度为40-68毫米、内径为53-58毫米的料盘。请避免使用AMSlite来打印柔性材料,包括TPU、TPE或潮湿的水溶性耗材PVA。请避免使用太硬(即模量过高)或太脆(即韧性不足)的材料,包括第三方线纤维增强材料,如PA-CF/GF、PET-CF/GF和PLA-CF/GF等。请使用外挂料盘的方式来打印这些耗材。
+AMS lite支持宽度为40-68毫米、内径为53-58毫米的料盘。请避免使用AMSlite来打印柔性材料,包括TPU、TPE或潮湿的水溶性耗材PVA。请避免使用太硬(即模量过高)或太脆(即韧性不足)的材料,包括第三方线纤维增强材料,如PA6-CF/GF、PET-CF/GF和PLA-CF/GF等。请使用外挂料盘的方式来打印这些耗材。
 
 ![](https://public-cdn.bblmw.com/wiki/new/a1/refresh_assets/prepare3.png)
 

@@ -4,11 +4,13 @@ title: "无线连接失败的可能原因及解法"
 description: ""
 tags: []
 created: 2026-11-26T14:02:04.721Z
-updated: 2026-12-07T07:56:54.923Z
+updated: 2026-12-18T01:57:27.763Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/wireless-connection-failure
 ---
 
 ## 检查网卡状态
+
+> 以官方网卡为例。
 
 将网卡插上电脑后，在 Windows 搜索栏中搜索“设备管理器”。
 
@@ -51,3 +53,7 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/troubleshooting/wireles
 ## Windows 定位服务
 
 Windows 目前依赖于定位服务来发现 Wifi 设备，请打开定位服务选项后重试。<https://support.microsoft.com/zh-cn/windows/privacy/windows-location-service-and-privacy>
+
+## 非官方网卡使用一段时间后断连
+
+扫描过程中网卡需要进行大量数据交换，因此扫描过程中网卡会逐渐发热，Bambu 官方网卡自身配备了散热风扇来控制温度，确保扫描过程的通信质量。如遇到该情况，建议使用官方无线网卡。

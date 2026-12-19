@@ -4,7 +4,7 @@ title: "更换 P1 系列打印机 AC 板"
 description: "拆装 P1 系列打印机 AC 板的操作步骤"
 tags: []
 created: 2022-12-15T15:01:21.248Z
-updated: 2026-12-16T09:19:24.464Z
+updated: 2026-12-18T01:36:43.909Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 ---
 
@@ -12,7 +12,9 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 该 AC 电源板是专门为 X1 打印机的 V3 版本热床和 P1 系列打印机的热床提供交流电源的电路板。
 
-![](https://wiki.bambulab.com/p1/maintenance/ac-board/ac_board.jpg)
+> **✅ 说明**：P1 的 AC 板存在不同版本，该差异不影响产品功能与拆装步骤。
+
+![p1_ac_version.png](https://wiki.bambulab.com/p1/maintenance/ac-board/p1_ac_version.png)
 
 ## 工具
 
