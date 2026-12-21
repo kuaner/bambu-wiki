@@ -4,7 +4,7 @@ title: "X1E 常见问答（FAQ）"
 description: ""
 tags: []
 created: 2023-10-10T10:15:12.126Z
-updated: 2026-12-17T07:06:47.165Z
+updated: 2026-12-17T07:06:48.143Z
 source: https://wiki.bambulab.com/zh/x1/manual/x1e-faq
 ---
 

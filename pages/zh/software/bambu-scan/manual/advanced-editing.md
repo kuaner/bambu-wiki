@@ -4,7 +4,7 @@ title: "高级编辑功能"
 description: ""
 tags: []
 created: 2026-11-26T14:02:10.225Z
-updated: 2026-12-18T08:04:33.358Z
+updated: 2026-12-21T06:20:27.115Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 ---
 
@@ -181,21 +181,21 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 - 对齐操作：同添加参考模型步骤中的对齐操作，可使用自动对齐或手动选点对齐完成参考模型和扫描数据的对齐操作。点击“生成热图”按钮，进入热力图视图中。
 
-![030.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/030.png)
+![20261221-101711.png](https://wiki.bambulab.com/software/bambu-scan/manual/advanced-editing/20261221-101711.png)
 
 - 创建热力视图：在热力视图中，可指定特定的参数来创建热力视图，主要包含以下特定参数
 
-  - 搜索距离：偏差和色谱的显示范围（例如 ±0.20 mm），设置范围以外的数值不生成色谱图。
+  - **搜索距离**：偏差和色谱的显示范围（例如 ±0.20 mm），设置范围以外的数值不生成色谱图。
   - 显示极值标签：显示当前搜索范围内的最大值和最小值标签。
   - 色谱显示：色谱显示模式，目前支持4种色谱信息的显示。
   - 最大角度：最大角度影响纳入计算的热力图距离的邻近面片数量，角度越大则纳入计算的面片数量越多。
-  - 显示公差与公差范围：适用于创建标签显示的检测结果所在的公差范围。
+  - 显示公差与**公差范围**：适用于创建标签显示的检测结果所在的公差范围。
+
+> 热力图以颜色反映偏差大小：位于**公差范围**内的区域均呈绿色；超出公差范围的区域，依据其偏差值在**搜索距离**区间内的分布映射为相应色阶。
 
 完成相关参数设置后，即可点击更新热力图按钮进行热力图创建或更新。或点击返回调整模型进行模型调整。
 
-|  |  |
-| --- | --- |
-| 031.png | 20261218-160012.jpg |
+![20261221-101719.png](https://wiki.bambulab.com/software/bambu-scan/manual/advanced-editing/20261221-101719.png)
 
 - 创建测量标签：热力图创建后，即可在模型上任意位置点击，创建局部的测量标签。
 
@@ -205,4 +205,4 @@ source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/advanced-editing
 
 - 快照视图：同特征测量，热力图也可点击快照视图按钮，在视图中对生成的快照进行属性设置及拍照导出。
 
-![034.png](https://public-cdn.bblmw.com/wiki/new/software/bambu-scan/manual/advanced-editing/zh/034.png)
+![20261221-101738.png](https://wiki.bambulab.com/software/bambu-scan/manual/advanced-editing/20261221-101738.png)
