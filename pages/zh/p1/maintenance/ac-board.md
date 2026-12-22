@@ -4,7 +4,7 @@ title: "更换 P1 系列打印机 AC 板"
 description: "拆装 P1 系列打印机 AC 板的操作步骤"
 tags: []
 created: 2022-12-15T15:01:21.248Z
-updated: 2026-12-18T01:36:43.909Z
+updated: 2026-12-22T03:39:19.008Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 ---
 
@@ -36,6 +36,8 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 ### **第 2 步 -** 断开热床电源线
 
 移除保护胶套，用镊子协助解除锁扣，拔出 2 根热床电源线。
+
+> 各类线缆接头的拆装方式，可参考[打印机连接线缆的插头拆装](../../knowledge-sharing/printer-electronic-connectors-guide.md)
 
 ![](https://wiki.bambulab.com/p1/maintenance/ac-board/disconnect_power_sockets.jpg)
 

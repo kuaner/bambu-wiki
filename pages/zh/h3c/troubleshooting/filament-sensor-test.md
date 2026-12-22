@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 打印头进料霍尔排查指南"
 description: ""
 tags: []
 created: 2026-11-03T12:08:51.669Z
-updated: 2026-12-07T07:52:35.900Z
+updated: 2026-12-22T01:49:37.820Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 ---
 
@@ -58,7 +58,7 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 
 若插入或者拔出耗材后，线条不发生变化，则进行后续故障排查。
 
-### 步骤二：故障确认
+### 步骤二：检查磁铁和摇臂
 
 关闭打印机电源后，拧松固定热端的3个螺丝，取下热端。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/filament-sensor-test/zh/03_h3c___________-09.png)
@@ -66,17 +66,28 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 拧松打印头前盖的 4 颗固定螺丝，取下打印头前盖。  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/filament-sensor-test/zh/03_h3c___________-10.png)
 
+再拧松背面线缆盖的固定螺丝，取下线缆盖。  
+![pixpin_2026-12-21_10-10-38.jpg](https://wiki.bambulab.com/h3c/troubleshooting/filament-sensor-test/pixpin_2026-12-21_10-10-38.jpg)
+
 拧松打印头电路板的 2 颗固定螺丝  
 ![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/filament-sensor-test/zh/03_h3c___________-11.png)
 
-小心翻折打印头电路板，检查摇臂上的方形磁铁是否脱落。  
-若磁铁脱落则需要[更换打印头基座](../maintenance/replace-printtool.md)。  
-![图](https://public-cdn.bblmw.com/wiki/new/h3c/troubleshooting/filament-sensor-test/zh/03_h3c___________-12.png)
+小心翻折打印头电路板，避免排线破损。
 
-若摇臂无法回弹，可以拧下固定摇臂的螺丝，检查内部杂质，确保摇臂回弹正常。
+![pixpin_2026-12-21_10-09-19.jpg](https://wiki.bambulab.com/h3c/troubleshooting/filament-sensor-test/pixpin_2026-12-21_10-09-19.jpg)
+
+检查摇臂上的方形磁铁是否脱落，若磁铁脱落则需要[更换打印头基座](../maintenance/replace-printtool.md)。
+
+![pixpin_2026-12-21_10-09-42.jpg](https://wiki.bambulab.com/h3c/troubleshooting/filament-sensor-test/pixpin_2026-12-21_10-09-42.jpg)
+
+若磁铁正常，可以拧下固定摇臂的螺丝，检查内部杂质，确保摇臂回弹正常。
 
 |  |  |
 | --- | --- |
 | 图 | 图 |
 
-确保摇臂状态正常后，复原打印头重新进行测试，若故障依旧则可能是传感器故障，需要[更换打印头基座](../maintenance/replace-printtool.md)。
+可从后侧轻轻按压摇臂，或从前侧吸引磁铁。确保摇臂和磁铁状态正常后，复原打印头重新进行测试，若故障依旧则可能是传感器故障，需要[更换打印头基座](../maintenance/replace-printtool.md)。
+
+|  |  |
+| --- | --- |
+| 图 | 图 |

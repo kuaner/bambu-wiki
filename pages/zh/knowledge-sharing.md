@@ -4,7 +4,7 @@ title: "知识分享"
 description: ""
 tags: []
 created: 2022-07-28T10:19:10.545Z
-updated: 2026-12-08T02:07:12.475Z
+updated: 2026-12-21T03:03:47.561Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing
 ---
 
@@ -63,6 +63,7 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing
 - [如何获取打印机的序列号（SN）](general/find-sn.md)
 - [如何使用万用表检测电路是否正常](multimeter.md)
 - [喷嘴不堵塞，打印更顺畅](how_to_avoid_nozzle_clogs.md)
+- [设备开箱外壳或部件出现物理损坏异常处理指南](general/shipping-unboxing-damage.md)
 
 ## 打印质量与耗材
 

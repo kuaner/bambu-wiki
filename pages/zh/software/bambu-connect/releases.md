@@ -4,10 +4,11 @@ title: "Bambu Connect 版本说明"
 description: ""
 tags: []
 created: 2025-03-11T08:55:24.928Z
-updated: 2026-11-12T03:40:39.436Z
+updated: 2026-12-21T02:28:43.350Z
 source: https://wiki.bambulab.com/zh/software/bambu-connect/releases
 ---
 
+- [v2.7.1-beta.12](v2_7_1-beta_12.md) (2026-12-21)
 - [v2.6.0-beta.0](v2_6_0-beta_0.md) (2026-11-12)
 - [v2.5.0-beta.15](v2_5_0-beta_15.md) (2026-08-13)
 - [v2.5.0-beta.12](v2_5_0-beta_12.md) (2026-06-04)
