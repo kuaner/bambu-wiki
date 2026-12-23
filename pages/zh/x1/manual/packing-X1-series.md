@@ -4,11 +4,12 @@ title: "拓竹 X1/P1 combo 装箱指南"
 description: ""
 tags: ["x1", "p1"]
 created: 2023-08-17T11:11:54.990Z
-updated: 2026-12-07T07:40:44.610Z
+updated: 2026-12-22T09:58:48.161Z
 source: https://wiki.bambulab.com/zh/x1/manual/packing-X1-series
 ---
 
-X1和P1具有相同的尺寸和类似的结构，因此本文以X1系列打印机为例，描述如何装箱 X1/P1combo。
+> X1和P1具有相同的尺寸和类似的结构，因此本文以X1系列打印机为例，描述如何装箱 X1/P1 combo。  
+> P1 打印机仅在屏幕操作上与 X1 有所不同，可参考[P1 系列屏幕操作指南](../../p1/manual/screen-operation.md)了解 P1 屏幕操作方式。
 
 温馨提示：建议使用原包装打包产品,具有更好的保护性。
 

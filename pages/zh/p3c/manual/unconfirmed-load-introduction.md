@@ -4,7 +4,7 @@ title: "P3C 进料待确认状态介绍"
 description: ""
 tags: []
 created: 2026-11-24T14:01:59.438Z
-updated: 2026-12-10T07:49:04.960Z
+updated: 2026-12-22T07:03:02.869Z
 source: https://wiki.bambulab.com/zh/p3c/manual/unconfirmed-load-introduction
 ---
 
@@ -64,3 +64,21 @@ source: https://wiki.bambulab.com/zh/p3c/manual/unconfirmed-load-introduction
 - **AMS 3P 在线时，请勿将外挂耗材直接插入打印头**，以免打印机误识别为 AMS 3P 槽内耗材；此时请通过屏幕 **“外挂进料”** 入口进料。
 
 ![p3c__________-image-1.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/unconfirmed-load-introduction/zh/p3c__________-image-1.png)
+
+## 版本更新
+
+P3C **01.01.00.30** 及后续版本对进料待确认状态进行了更改，具体更新如下：
+
+1. 耗材插入打印头后，将橙色问号改为灰色**“i”**标识，旨在将报错提示优化为进料引导提示。
+
+![](https://wiki.bambulab.com/p3c/manual/unconfirmed-load-introduction/11.png)
+
+2. 耗材插入打印头后，弹框分两步引导：第一步确认耗材已插到位，第二步展示错误插入状态的示例。
+
+|  |  |
+| --- | --- |
+| p3c__________-image.png | p3c__________-screenshot_20261112_104220.png |
+
+3. **优化手动插料后的进料流程**：此前耗材直接插入打印头后，无法点击**“进料”**；现已支持点击。用户**可先将耗材插到位**，再点击**“进料”**或**“批量进料”**，机器将自动完成后续进料流程。
+
+![](https://wiki.bambulab.com/p3c/manual/unconfirmed-load-introduction/14.png)

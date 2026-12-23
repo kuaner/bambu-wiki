@@ -4,7 +4,7 @@ title: "拓竹铁氟龙料管介绍"
 description: "本文介绍了拓竹铁氟龙料管（PTFE 管）的基本信息，裁剪方法，及其在各机型上的安装位置、连接方式及更换教程。"
 tags: []
 created: 2026-04-23T02:40:11.051Z
-updated: 2026-12-08T12:19:39.911Z
+updated: 2026-12-22T08:12:14.671Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/ptfe-tube
 ---
 
@@ -12,7 +12,9 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/ptfe-tube
 
 **铁氟龙料管**（\* *下文简称“料管”*）是 3D 打印机的关键配件，主要用于**引导与输送耗材**，将耗材从自动供料系统（即 AMS）或外挂料盘支架引导至 3D 打印机工具头内部的挤出机。因铁氟龙材质**摩擦系数低**，能够显著**减少**耗材在输送过程中的**进料阻力**。
 
-- **直径**：外径 4 mm， 内径有 2 mm 和 2.5 mm 两种规格
+> H3C 和 P3C 的打印头料管为透明 FEP 材料。
+
+- **直径**：外径 4 mm， 内径有 2 mm (X2D 辅助挤出料管) 和 2.5 mm 两种规格
 - **长度**：不同的机型、连接位置、及连接配置有不同的料管长度要求，详情请见后文
 - **材质**：铁氟龙（即聚四氟乙烯）
 - **颜色**：白色、黑灰色
@@ -24,6 +26,45 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/ptfe-tube
 ## 料管规格速查
 
 👇 点击下方标题栏，查看对应机型所需料管的数量、长度、安装位置等信息。
+
+▸ H3C
+
+AMS 3H 系统共使用三种规格的料管：灰色、白色及打印头专用的透明款（FEP 管）。
+
+![001.jpeg](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-ptfe-tube/zh/001.jpeg)
+
+连接料管导向组件至主料管支架的料管（料管支架组件后方，白色与灰色共存，共 9 根）：
+
+| 管路位置 | 数量 | 长度 |
+| --- | --- | --- |
+| 经分叉料管连接件（5、6 号） | **2** | **565** mm |
+| 经直列料管连接件（1、2、3、4、7、8、9 号） | **7** | **540** mm |
+| 其中 1 号打印头料管被气动接头分为两段（已计入上行 7 根内） | — | 长段 **450** mm ／ 短段 **92** mm |
+
+![002.jpeg](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-ptfe-tube/zh/002.jpeg)
+
+打印头组件的 FEP 管：
+
+| 管路位置 | 数量 | 长度 |
+| --- | --- | --- |
+| 打印头组件料管（透明 FEP 管） | 9 | **350** mm |
+
+![003.jpeg](https://public-cdn.bblmw.com/wiki/new/h3c/maintenance/replace-ptfe-tube/zh/003.jpeg)
+
+▸ P3C
+
+料管支架组件后方的 PTFE 料管（共 7 根）：
+
+| 管路位置 | 数量 | 长度 |
+| --- | --- | --- |
+| 2～7 号料管 | **6** | **510** mm |
+| 1 号打印头料管（被气动接头分为两段） | **1** | 短段 **71±3** mm ／ 长段 **423±3** mm |
+
+打印头组件的 FEP 管：
+
+| 管路位置 | 数量 | 长度 |
+| --- | --- | --- |
+| 打印头组件料管 | — | **350** mm |
 
 ▸ A2L
 
@@ -175,6 +216,8 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc/ptfe-tube
 
 ## 不同机型料管更换指南
 
+- H3C
+- P3C
 - A2L
 - A1 系列
 - H2C / H2D

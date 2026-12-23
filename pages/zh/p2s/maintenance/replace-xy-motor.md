@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  XY 电机"
 description: ""
 tags: []
 created: 2025-10-14T13:14:02.903Z
-updated: 2026-12-07T07:47:16.178Z
+updated: 2026-12-22T15:42:36.000Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-xy-motor
 ---
 
@@ -164,6 +164,10 @@ XY 电机是安装在打印机背部，用于驱动工具头完成 XY 方向移�
 | rear_panel_screws_010.png | 背板螺丝.jpg |
 | --- | --- |
 | P2S | X2D |
+
+> 由于 X2D 的左侧内衬有添加结构胶，需要提前进行解除粘接状态，请参考 WIKI ：[更换 X2D 左侧板](../../x2d/maintenance/replace-left-side-panel.md) 移除腔温加热组件和左侧板  
+> ，然后用扳手将左侧涂布了结构胶的位置松开。  
+> ![press_to_unlock.png](https://wiki.bambulab.com/x2d/maintenance/inner_lining/press_to_unlock.png)
 
 #### 步骤 2：移除 AP 板盖
 

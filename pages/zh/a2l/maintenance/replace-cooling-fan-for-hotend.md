@@ -4,7 +4,7 @@ title: "A2L 更换热端风扇"
 description: "本文介绍了如何更换 A2L 热端风扇"
 tags: []
 created: 2026-06-01T13:07:17.334Z
-updated: 2026-12-07T07:50:49.407Z
+updated: 2026-12-22T11:35:08.902Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-cooling-fan-for-hotend
 ---
 
@@ -39,6 +39,8 @@ A2L 热端风扇
 > 因此，**在进行任何维护前，务必关闭打印机并断开电源**，以防止短路或损坏打印机的电子原件，从而确保维护工作安全有效地进行。如果您对本指南有任何疑问，请[点击这里提交工单](https://bambulab.com/zh/my/support/tickets?from=5)，我们将及时回复并提供帮助。
 
 ## 视频指南
+
+> **⚠️ 注意**：移除热端风扇插头前，需先用镊子**清理插头上的白胶**，避免损坏 TH 板。
 
 ## **拆除旧热端风扇**
 

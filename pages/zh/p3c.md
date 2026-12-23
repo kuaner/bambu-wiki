@@ -4,7 +4,7 @@ title: "P3C"
 description: ""
 tags: []
 created: 2026-11-24T14:11:32.521Z
-updated: 2026-12-11T09:33:35.750Z
+updated: 2026-12-22T09:35:33.517Z
 source: https://wiki.bambulab.com/zh/p3c
 ---
 
@@ -52,7 +52,6 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C AMS 套装开箱指南](manual/unboxing-p3c-ams-combo.md)
 - [P3C AMS 套装装箱指南](manual/packing-p3c-ams-combo.md)
 - [P3C 首次打印指南](manual/first-print.md)
-- [P3C 批量进退料指南](manual/batch-load-unload-filament-guide.md)
 - [P3C AMS 套装包装清单](manual/acc-in-the-box.md)
 - [P3C 部件介绍](manual/main-components.md)
 - [P3C 外接 AMS 指南](manual/ams-connection-guide.md)
@@ -65,6 +64,8 @@ source: https://wiki.bambulab.com/zh/p3c
 
 ## 🧩 打印机功能
 
+- [P3C 批量进退料指南](manual/batch-load-unload-filament-guide.md)
+- [P3C 完整退料指南](manual/deep-unload-guide.md)
 - [Swaptek 工作流程和功能介绍](h3c/manual/swaptek-workflow-and-function.md)
 - [P3C/拓竹H3C 空打检测与挤出电机阻力检测](h3c/manual/extruder-motor-resistance-detection-and-air-printing-detection.md)
 - [P3C 风扇介绍](manual/cooling-fan-system.md)
@@ -95,7 +96,7 @@ source: https://wiki.bambulab.com/zh/p3c
 ## 💡 故障排除
 
 - [P3C 打印机电路故障排查](troubleshooting/p3c-circuit-troubleshooting-guide.md)
-- [P3C 进料失败排查指南](troubleshooting/clear-filament-jam.md)
+- [P3C 断料清理指南](troubleshooting/clear-filament-jam.md)
 - [P3C/拓竹H3C 首层打印质量改善指南](h3c/troubleshooting/first-layer-quality-calibration.md)
 - [P3C/拓竹H3C 堵塞（挤出阻力异常或者空打）排查指南](h3c/troubleshooting/clogging.md)
 - [P3C/拓竹H3C 工具头挤出轮清理指南](h3c/troubleshooting/extruder-cleaning-guide.md)
@@ -139,6 +140,7 @@ source: https://wiki.bambulab.com/zh/p3c
 - [P3C 工具头后盖更换指南](h3c/maintenance/replace-toolhead-front-cover.md)
 - [P3C 部件冷却风扇更换指南](h3c/maintenance/replace-part-cooling-fan.md)
 - [P3C 打印头基座更换指南](h3c/maintenance/replace-printtool.md)
+- [P3C 打印头更换指南](maintenance/replace-printtool.md)
 - [P3C 热端硅胶套更换指南](h3c/maintenance/replace-silicone-sock-for-hotend.md)
 - [P3C 打印头切料组件更换指南](h3c/maintenance/replace-filament-cutter-assembly.md)
 - [P3C 工具头切料组件更换指南](h3c/maintenance/replace-cutter-push-arm-assembly.md)
@@ -160,7 +162,6 @@ source: https://wiki.bambulab.com/zh/p3c
 
 - [P3C 闪切挂架更换指南](maintenance/replace-swaptek-rack.md)
 - [P3C 闪切挂架框架与挂架升降电机更换指南](maintenance/replace-swaptek-rack-frame.md)
-- [P3C 打印头更换指南](maintenance/replace-printtool.md)
 - [P3C 料管导向组件更换指南](maintenance/replace-ptfe-tube-guide-assembly.md)
 - [P3C 闪切挂架控制板更换指南](maintenance/replace-swaptek-rack-control-board.md)
 - [P3C 泊位组件更换指南](h3c/maintenance/replace-dock-assembly.md)

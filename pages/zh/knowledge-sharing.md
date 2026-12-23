@@ -4,7 +4,7 @@ title: "知识分享"
 description: ""
 tags: []
 created: 2022-07-28T10:19:10.545Z
-updated: 2026-12-21T03:03:47.561Z
+updated: 2026-12-22T10:19:47.766Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing
 ---
 
@@ -12,17 +12,20 @@ source: https://wiki.bambulab.com/zh/knowledge-sharing
 
 每一件完成的作品背后，都有一段故事：从最初的设计灵感，到过程中遇到的意外挑战。 我们会分享这些故事、从中获得的经验，以及成品展示中未提及的细节。
 
-- [模型幕后故事 01： 当设计留下痕迹](behindtheprint/behind-the-print-01.md)
-- [模型幕后故事 02： 3D 打印草地的艺术](behindtheprint/behind-the-print-02.md)
-- [模型幕后故事 03：不完美之美](behindtheprint/behind-the-print-03.md)
-- [模型幕后故事 04：深入了解](behindtheprint/behind-the-print-04.md)
-- [模型幕后故事 05：光，让我们看到真相](behindtheprint/behind-the-print-05.md)
-- [模型幕后故事 06：隐藏的角度](behindtheprint/behind-the-print-06.md)
-- [模型幕后故事 07：跑道打印，一波三折](behindtheprint/behind-the-print-07.md)
-- [模型幕后故事 08：通往完美的崎岖之路](behindtheprint/behind-the-print-08.md)
+- [模型幕后故事 01： 当设计留下痕迹](https://makerworld.com.cn/zh/community/post/253529)
+- [模型幕后故事 02： 3D 打印草地的艺术](https://makerworld.com.cn/zh/community/post/254629)
+- [模型幕后故事 03：不完美之美](https://makerworld.com.cn/zh/community/post/255823)
+- [模型幕后故事 04：深入了解](https://makerworld.com.cn/zh/community/post/257054)
+- [模型幕后故事 05：光，让我们看到真相](https://makerworld.com.cn/zh/community/post/258265)
+- [模型幕后故事 06：隐藏的角度](https://makerworld.com.cn/zh/community/post/259545)
+- [模型幕后故事 07：跑道打印，一波三折](https://makerworld.com.cn/zh/community/post/260802)
+- [模型幕后故事 08: 通往完美的崎岖之路](https://makerworld.com.cn/zh/community/post/261912)
+- [模型幕后故事 09: "绒毛表面" 如何遮盖层纹](https://makerworld.com.cn/zh/community/post/264460)
 
 ## 3D 实用打印技巧
 
+- [FDM 叠色指南（上）：用「颜色匹配」告别缺色焦虑](https://makerworld.com.cn/zh/community/post/262847)
+- [FDM 叠色指南（下）：用「混色子层」做出自然渐变色彩](https://makerworld.com.cn/zh/community/post/263236)
 - [混色打印](bambu-studio/color-mixing.md)
 - [3 种优化平顶结构中桥接的方法](https://makerworld.com.cn/zh/community/post/110657)
 - [3 种解决悬空孔结构走线塌落的方法](https://makerworld.com.cn/zh/community/post/110643)

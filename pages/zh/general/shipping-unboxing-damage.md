@@ -1,10 +1,10 @@
 ---
 path: zh/general/shipping-unboxing-damage
 title: "设备开箱外壳或部件出现物理损坏异常处理指南"
-description: "本文介绍了拓竹设备运输或开箱破损处理的方法，包括保留原包装、拍摄外箱与设备受损照片并联系客服处理。"
+description: "本文介绍了拓竹设备运输或开箱破损处理的方法，包括保留原包装箱、拍摄外箱与设备受损照片并联系客服处理。"
 tags: []
 created: 2026-12-18T02:42:02.314Z
-updated: 2026-12-18T10:04:45.231Z
+updated: 2026-12-23T04:09:29.648Z
 source: https://wiki.bambulab.com/zh/general/shipping-unboxing-damage
 ---
 

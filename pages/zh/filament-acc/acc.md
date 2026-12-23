@@ -4,7 +4,7 @@ title: "配件"
 description: ""
 tags: []
 created: 2023-09-07T02:38:24.600Z
-updated: 2026-12-07T09:02:40.450Z
+updated: 2026-12-22T08:45:32.658Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc
 ---
 
@@ -139,6 +139,8 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc
   - [更换小抽屉](../bambu-station/maintenance/replace-small-drawer.md)
   - [更换大抽屉](../bambu-station/maintenance/replace-large-drawer.md)
   - [更换抽屉底板](../bambu-station/maintenance/replace-drawer-bottom-panel.md)
+  - [更换左右框架](../bambu-station/maintenance/replace-frame.md)
+  - [更换钣金组件](../bambu-station/maintenance/replace-sheet-metal-assembly.md)
 
 ## 💨 E1 空气净化器
 

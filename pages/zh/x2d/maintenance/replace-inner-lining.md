@@ -4,7 +4,7 @@ title: "更换 X2D 内衬"
 description: ""
 tags: []
 created: 2026-04-26T12:04:43.135Z
-updated: 2026-12-07T07:50:15.738Z
+updated: 2026-12-22T15:49:00.592Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-inner-lining
 ---
 
@@ -99,11 +99,11 @@ source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-inner-lining
 
 1. 使用 H2.0 内六角扳手移除 8 颗固定螺丝；
 
-> 热床不能下降到最底部，不然编号为 5 的螺丝会被热麻滑块遮挡住，
+> 热床不能下降到最底部，不然编号为 5 的螺丝会被热床滑块遮挡住，
 
 ![9_screws.png](https://wiki.bambulab.com/x2d/maintenance/inner_lining/9_screws.png)
 
-2. 用扳手将右侧涂布了结构胶的位置松开；  
+2. 用扳手将左侧涂布了结构胶的位置松开；  
    ![press_to_unlock.png](https://wiki.bambulab.com/x2d/maintenance/inner_lining/press_to_unlock.png)
 3. 在内衬上方将内衬向前门方向松出，然后可向您的右侧取出内衬。  
    ![loose_the_assy.png](https://wiki.bambulab.com/x2d/maintenance/inner_lining/loose_the_assy.png)  

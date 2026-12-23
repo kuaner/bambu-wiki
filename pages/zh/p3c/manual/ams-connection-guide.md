@@ -4,7 +4,7 @@ title: "P3C 连接多台 AMS 指南"
 description: "本文介绍如何为 P3C 连接多台 AMS。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:06.534Z
-updated: 2026-12-07T07:56:07.584Z
+updated: 2026-12-22T07:29:21.456Z
 source: https://wiki.bambulab.com/zh/p3c/manual/ams-connection-guide
 ---
 
@@ -137,6 +137,15 @@ AMS ID 由打印机根据线缆连接顺序自动分配。若连接时未按照*
 > 注：重新排序后，屏幕和软件中的 AMS 标识顺序可能发生变化，请确认当前使用的耗材槽位是否与实际一致。
 
 ## FAQ
+
+**Q: P3C 连接 AMS HT/ AMS 2 Pro 只用作烘干不进料的情况下,还需要买外接 AMS 缓冲器吗?**
+
+如果**仅使用**烘干功能，不使用进退料功能的话，不需要额外购买外接 AMS 缓冲器；
+
+温馨提示：
+
+- **AMS 2 Pro**：需接入电源适配器才能开启烘干。P3C 需为多个热端供电，**不支持 AMS 2 Pro 从打印机取电烘干**。
+- **AMS HT：** 需连接电源线才能开启烘干。
 
 **Q：P3C 能否只连接一/二代 AMS？**
 

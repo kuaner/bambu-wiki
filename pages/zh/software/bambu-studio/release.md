@@ -4,9 +4,30 @@ title: "Bambu Studio 版本说明"
 description: ""
 tags: ["bambu studio", "studio"]
 created: 2023-07-28T04:00:09.579Z
-updated: 2026-12-08T03:27:29.009Z
+updated: 2026-12-22T02:36:30.461Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release
 ---
+
+## 关于 Bambu Studio v2.8.4 及更早版本的公告
+
+各位用户：
+
+鉴于当前正在进行的专利诉讼，我们已决定停止分发部分旧版本的 Bambu Studio，同时继续专注于现有软件及产品的开发与支持。自 2026 年 12 月 28 日起，我们将不再通过任何渠道提供 Bambu Studio v2.8.4 及更早版本的下载，包括 GitHub Releases 和 Bambu Wiki。  
+我们将继续致力于为社区提供优质的产品与服务。
+
+Bambu Studio 团队  
+2026 年 12 月 21 日
+
+## 常见问题
+
+- 如果我目前已经在使用旧版本，是否必须在 12 月 28 日当天升级？  
+  不需要。本次变更仅影响下载渠道的可用性，不会删除或升级您计算机上已安装的软件。如果您是现有用户，正在使用旧版本 Bambu Studio 连接您的 Bambu 打印机，遇到问题时仍可联系 Bambu Lab 客户支持；但故障排查可能需要您升级至最新版本。我们强烈建议您升级至最新版本的 Bambu Studio，以获得最佳使用体验。
+- 如果我之后更换计算机或重装操作系统，是否仍可下载旧版本？  
+  不可以。2026 年 12 月 28 日之后，我们将不再通过任何渠道提供旧版本。请改用最新版本。
+- Bambu Studio 仍然是开源软件吗？  
+  是的。其源代码仍将在 GitHub 上公开。
+
+## 版本说明
 
 [Bambu Studio 2.9.2.65 版本说明](release-note-2-9-2-65.md)
 

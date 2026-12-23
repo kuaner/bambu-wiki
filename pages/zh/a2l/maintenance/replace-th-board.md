@@ -4,7 +4,7 @@ title: "A2L 更换 TH 板"
 description: "本文介绍了如何更换 A2L TH 板"
 tags: []
 created: 2026-06-01T13:07:57.143Z
-updated: 2026-12-07T07:50:51.984Z
+updated: 2026-12-22T11:31:53.254Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-th-board
 ---
 
@@ -14,9 +14,13 @@ source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-th-board
 
 ## 重要提醒
 
-TH板上的热端风扇、部件风扇和涡流线圈插头采用这种小型插头设计。**拔出插头时，请用手握住插头根部，垂直于 PCB 面方向用力抬起以解锁插头**。切勿在水平方向用力，以免损坏插头。
+TH 板上的涡流线圈1、热端风扇2、部件风扇3 插头采用图示的小型插头设计。拔出插头时，**请握住插头根部，垂直于 PCB 板面方向用力抬起以解锁插头**。切勿在水平方向用力，以免损坏插头。
 
-![插头.jpg](https://wiki.bambulab.com/h2/maintenance/laser-module-40w/%E6%8F%92%E5%A4%B4.jpg)
+> **⚠️ 注意**：拔出插头前，需先用镊子**清理插头上的白胶**，避免损坏 TH 板。
+
+|  |  |
+| --- | --- |
+|  |  |
 
 ## 所需的工具和材料
 
@@ -37,6 +41,8 @@ TH 板（请根据实际故障情况选择更换对应配件）
 
 ## 视频指南
 
+> **⚠️ 注意**：移除涡流线圈、热端风扇和部件风扇插头前，需先用镊子**清理插头上的白胶**，避免损坏 TH 板。
+
 ## 移除 TH 板
 
 ### 步骤 1：移除工具头后盖
@@ -49,7 +55,7 @@ TH 板（请根据实际故障情况选择更换对应配件）
 使用 H1.5 内六角螺丝刀拆下图示四颗螺丝，向上拔除工具头线缆。  
 ![gjtxl016.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-th-board/gjtxl016.jpg)![gjtxl004.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-x-axis-motor-cover/gjtxl004.webp)
 
-### 步骤 3：移除TH板部分插头
+### 步骤 3：移除 TH 板部分插头
 
 ![th009.jpg](https://public-cdn.bblmw.com/wiki/new/a2l/replace-th-board/th009.jpg)
 
@@ -59,7 +65,10 @@ TH 板（请根据实际故障情况选择更换对应配件）
 | 2 | 热端风扇 | 5 | 进料霍尔板 |
 | 3 | 部件风扇 | 6 | A3508挤出电机 |
 
-1、2、3号为同一类型连接器，拔出插头时，**请先清理插头上的胶水，然后用手握住插头根部，垂直于 PCB 面方向用力抬起以解锁插头**。切勿在水平方向用力，以免损坏插头。  
+1、2、3号为同一类型连接器，拔出插头时，**请先清理插头上的胶水，避免插头和母座粘在一起。然后用手握住插头根部，垂直于 PCB 面方向用力抬起以解锁插头**。切勿在水平方向用力，以免损坏插头。
+
+> **⚠️ 注意**：请用镊子**清理插头上的白胶**，避免损坏 TH 板。
+
 ![th007.webp](https://public-cdn.bblmw.com/wiki/new/a2l/replace-th-board/th007.webp)
 
 4号连接器可以直接向上拔出。  
