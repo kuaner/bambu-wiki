@@ -4,7 +4,7 @@ title: "R1 打印后激光切割指南"
 description: ""
 tags: []
 created: 2026-12-04T11:45:57.528Z
-updated: 2026-12-22T09:06:15.475Z
+updated: 2026-12-22T09:06:16.576Z
 source: https://wiki.bambulab.com/zh/r1/manual/post-printing-cutting
 ---
 

@@ -4,7 +4,7 @@ title: "更换 P2S 挤出机配件"
 description: "挤出机相关部件的拆解和安装指引"
 tags: []
 created: 2025-10-14T12:50:05.307Z
-updated: 2026-12-17T07:58:56.438Z
+updated: 2026-12-17T07:58:57.536Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-extruder-components
 ---
 

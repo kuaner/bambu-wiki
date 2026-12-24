@@ -4,7 +4,7 @@ title: "常见问题"
 description: ""
 tags: []
 created: 2022-08-03T03:01:56.447Z
-updated: 2026-12-18T06:32:46.064Z
+updated: 2026-12-18T06:32:47.163Z
 source: https://wiki.bambulab.com/zh/faq
 ---
 

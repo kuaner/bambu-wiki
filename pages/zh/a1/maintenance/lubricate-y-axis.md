@@ -4,7 +4,7 @@ title: "A1 润滑 Y 轴导轨操作指南"
 description: "本指南介绍了如何进行 A1 系列打印机的Y轴导轨润滑"
 tags: ["a1", "y轴"]
 created: 2024-01-16T09:55:39.201Z
-updated: 2026-12-07T07:41:24.599Z
+updated: 2026-12-23T02:14:53.574Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/lubricate-y-axis
 ---
 
@@ -43,7 +43,11 @@ A1 的 Y 轴采用了全金属导轮，这套导轨系统确保用户不需要�
 | --- | --- |
 |  | 少量这种包装的润滑脂漏贴了标签 |
 
-此外，除了机器附送的润滑油，您也可以使用"WD-40 多用途产品"（大瓶装和小瓶装均可）润滑 X 轴线轨，Y 轴导轨和 Z 轴丝杆。请购买正版“**WD-40 多用途产品**"。A1 和 A1 mini 都可以使用 WD-40 多用途产品进行润滑，它们的操作方法相同，请参考[拓竹 A1 系列Y轴导轨润滑(使用WD-40多用途产品) 以A1 mini 为例](../../a1-mini/maintenance/lubricate-y-axis-with-wd-40-multi-use-product.md)。
+此外，除了机器附送的润滑油，您也可以使用"WD-40 多用途产品"（大瓶装和小瓶装均可）润滑 X 轴线轨，Y 轴导轨和 Z 轴丝杆。
+
+> 由于润滑油易挥发，因此用于润滑丝杆时，需增加丝杆的维护频率，我们推荐您使用润滑脂润滑丝杆传动部件。
+
+请购买正版“**WD-40 多用途产品**"。A1 和 A1 mini 都可以使用 WD-40 多用途产品进行润滑，它们的操作方法相同，请参考[拓竹 A1 系列Y轴导轨润滑(使用WD-40多用途产品) 以A1 mini 为例](../../a1-mini/maintenance/lubricate-y-axis-with-wd-40-multi-use-product.md)。
 
 |  |  |
 | --- | --- |

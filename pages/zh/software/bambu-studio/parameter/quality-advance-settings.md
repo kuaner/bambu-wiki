@@ -4,7 +4,7 @@ title: "Bambu Studio 质量高级设置"
 description: "介绍 Bambu Studio 中质量相关的高级参数的作用"
 tags: ["bambu studio", "打印质量"]
 created: 2024-08-22T13:07:43.829Z
-updated: 2026-12-17T06:59:53.125Z
+updated: 2026-12-17T06:59:54.189Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/quality-advance-settings
 ---
 

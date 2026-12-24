@@ -4,11 +4,14 @@ title: "开箱 H2S AMS 套装 和 H2S 激光全能套装"
 description: ""
 tags: []
 created: 2025-08-26T06:12:33.936Z
-updated: 2026-12-08T11:48:55.380Z
+updated: 2026-12-23T08:37:48.378Z
 source: https://wiki.bambulab.com/zh/h2s/manual/unboxing-ams-combo-and-laser-full-combo
 ---
 
-> 包材、配件可能会不定时更新，请以收到的版本为准。
+> 📌 **开箱提示** ：
+>
+> - 打印机的包材、配件可能会不时更新，请以收到的版本为准。
+> - 如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ![dsc04100_compressed.jpg](https://public-cdn.bblmw.com/wiki/new/h2sc/h2s/unboxing-ams-combo-and-laser-full-combo/dsc04100_compressed.jpg)
 

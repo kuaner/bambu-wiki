@@ -4,7 +4,7 @@ title: "X1E 腔温设置指南"
 description: "学习三种设置 X1E 腔温的方式"
 tags: ["x1e", "腔温"]
 created: 2023-10-12T10:06:01.827Z
-updated: 2026-12-17T07:07:25.860Z
+updated: 2026-12-17T07:07:26.904Z
 source: https://wiki.bambulab.com/zh/x1/manual/X1E-chamber-temp-guide
 ---
 

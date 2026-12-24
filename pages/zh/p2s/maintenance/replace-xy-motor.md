@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  XY 电机"
 description: ""
 tags: []
 created: 2025-10-14T13:14:02.903Z
-updated: 2026-12-22T15:42:36.000Z
+updated: 2026-12-22T15:42:37.059Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-xy-motor
 ---
 

@@ -4,7 +4,7 @@ title: "AMS 3H 进/出气口组件更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:25:20.861Z
-updated: 2026-12-22T06:40:07.156Z
+updated: 2026-12-22T06:40:08.228Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-air-inlet-unit
 ---
 

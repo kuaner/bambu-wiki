@@ -4,7 +4,7 @@ title: "Bambu Studio腔温设置指南"
 description: ""
 tags: ["bambu studio", "x1e", "加热模块", "腔温"]
 created: 2023-10-11T02:42:01.600Z
-updated: 2026-12-17T06:51:08.517Z
+updated: 2026-12-17T06:51:09.503Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/chamber-temperature
 ---
 

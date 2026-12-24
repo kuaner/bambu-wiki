@@ -4,7 +4,7 @@ title: "Bambu Studio 版本说明"
 description: ""
 tags: ["bambu studio", "studio"]
 created: 2023-07-28T04:00:09.579Z
-updated: 2026-12-22T02:36:30.461Z
+updated: 2026-12-22T02:36:31.547Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/release
 ---
 

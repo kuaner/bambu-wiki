@@ -4,7 +4,7 @@ title: "拓竹H3C AMS 套装开箱指南"
 description: "本文介绍拓竹H3C 和 AMS 3H 的开箱及安装步骤。"
 tags: []
 created: 2026-11-03T12:11:10.268Z
-updated: 2026-12-17T07:35:59.896Z
+updated: 2026-12-23T08:24:44.378Z
 source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 ---
 
@@ -13,6 +13,8 @@ source: https://wiki.bambulab.com/zh/h3c/manual/unboxing-h3c-ams-combo
 建议保留所有包装材料和螺丝。如需运输打印机，原包装可以最大程度避免运输损坏。
 
 如果您购买了拓竹工作站 L，请参考[拓竹工作站 L 安装指南](bambu-station-installation-guide.md)，组装工作站后收纳打印机。
+
+如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 推荐预留空间
 

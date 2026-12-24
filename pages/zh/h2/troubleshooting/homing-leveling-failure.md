@@ -4,7 +4,7 @@ title: "H2D 回零&调平失败故障排查"
 description: "本文将详细为您介绍可能会导致 H2D 回零&调平失败的原因以及解决方案。"
 tags: []
 created: 2025-06-17T04:16:05.264Z
-updated: 2026-12-17T08:24:55.516Z
+updated: 2026-12-17T08:24:56.616Z
 source: https://wiki.bambulab.com/zh/h2/troubleshooting/homing-leveling-failure
 ---
 

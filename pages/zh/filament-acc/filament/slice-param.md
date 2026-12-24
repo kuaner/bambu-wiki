@@ -4,7 +4,7 @@ title: "切片时的参数选择和设置"
 description: ""
 tags: []
 created: 2023-09-07T07:28:02.332Z
-updated: 2026-12-17T06:55:29.455Z
+updated: 2026-12-17T06:55:30.541Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/slice-param
 ---
 

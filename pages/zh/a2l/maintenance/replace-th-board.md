@@ -4,7 +4,7 @@ title: "A2L 更换 TH 板"
 description: "本文介绍了如何更换 A2L TH 板"
 tags: []
 created: 2026-06-01T13:07:57.143Z
-updated: 2026-12-22T11:31:53.254Z
+updated: 2026-12-22T11:31:54.363Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-th-board
 ---
 

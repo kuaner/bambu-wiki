@@ -4,12 +4,13 @@ title: "P2S 开箱指南"
 description: "本文介绍 P2S 套装及单机的开箱步骤。"
 tags: []
 created: 2025-10-14T13:55:05.884Z
-updated: 2026-12-07T07:47:26.731Z
+updated: 2026-12-23T08:31:23.806Z
 source: https://wiki.bambulab.com/zh/p2s/manual/unboxing-p2s
 ---
 
 - 建议保留所有包装材料和螺丝。如需运输打印机，原包装可以最大程度避免运输损坏。
 - 包材、配件可能会不定时更新，请以收到的版本为准，更新详情见下方操作步骤。
+- 如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 视频指南
 

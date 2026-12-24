@@ -4,7 +4,7 @@ title: "A1 AC 板更换指南"
 description: "本指南详细介绍了如何卸下和安装A1的AC板。"
 tags: ["a1", "ac 电源板"]
 created: 2024-05-31T02:03:16.213Z
-updated: 2026-12-21T07:57:30.042Z
+updated: 2026-12-21T07:57:31.194Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/ac-board-replacement
 ---
 

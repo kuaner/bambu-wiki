@@ -4,7 +4,7 @@ title: "标记点使用教程"
 description: "扫描前使用标记点，可提高扫描拼接精度以及流利度。本文将介绍如何使用标记点。"
 tags: []
 created: 2026-11-26T14:00:42.317Z
-updated: 2026-12-07T08:15:22.745Z
+updated: 2026-12-23T04:07:42.185Z
 source: https://wiki.bambulab.com/zh/s1/manual/marker
 ---
 
@@ -39,7 +39,11 @@ source: https://wiki.bambulab.com/zh/s1/manual/marker
 
 ## 标记点扫描方式
 
-![003.png](https://public-cdn.bblmw.com/wiki/new/s1/manual/marker/zh/003.png)
+检查是否勾选“标记点拼接”，并选择合适的扫描方式。
+
+> 当前仅非彩色扫描时支持自动删除标记点，因此使用标记点时建议不开启“彩色扫描”功能。
+
+![pixpin_2026-12-23_09-58-47.jpg](https://wiki.bambulab.com/s1/manual/marker/pixpin_2026-12-23_09-58-47.jpg)
 
 ### 同步采集
 

@@ -4,7 +4,7 @@ title: "3D 打印炒面问题排查与解决方案"
 description: "本文介绍了首层炒面与打印过程中炒面的常见原因与针对性的排查方法。"
 tags: []
 created: 2026-05-29T06:49:55.699Z
-updated: 2026-12-17T06:36:17.315Z
+updated: 2026-12-17T06:36:18.392Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/spaghetti
 ---
 

@@ -4,7 +4,7 @@ title: "A2L 首次打印"
 description: "本文介绍了 A2L AMS 套装及单机的首次打印方法。引导您使用 AMS lite 或外挂料盘装载耗材并完成进料，通过打印机屏幕、Bambu Handy 和 Bambu Studio 软件发起打印任务。"
 tags: []
 created: 2026-06-01T13:02:09.025Z
-updated: 2026-12-18T06:31:14.498Z
+updated: 2026-12-18T06:31:15.574Z
 source: https://wiki.bambulab.com/zh/a2l/manual/first-print
 ---
 

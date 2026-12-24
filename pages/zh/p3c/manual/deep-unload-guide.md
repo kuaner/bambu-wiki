@@ -4,7 +4,7 @@ title: "P3C 完整退料指南"
 description: ""
 tags: []
 created: 2026-12-21T12:37:05.979Z
-updated: 2026-12-23T06:27:30.467Z
+updated: 2026-12-23T06:27:31.525Z
 source: https://wiki.bambulab.com/zh/p3c/manual/deep-unload-guide
 ---
 

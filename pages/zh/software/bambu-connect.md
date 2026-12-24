@@ -4,7 +4,7 @@ title: "Bambu Connect (beta)"
 description: "一款能连接和发送打印到 Bambu Lab 3D 打印机的精简工具"
 tags: []
 created: 2025-01-16T07:42:12.664Z
-updated: 2026-12-21T03:35:55.613Z
+updated: 2026-12-21T03:35:56.699Z
 source: https://wiki.bambulab.com/zh/software/bambu-connect
 ---
 

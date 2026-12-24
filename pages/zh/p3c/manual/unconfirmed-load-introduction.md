@@ -4,7 +4,7 @@ title: "P3C 进料待确认状态介绍"
 description: ""
 tags: []
 created: 2026-11-24T14:01:59.438Z
-updated: 2026-12-22T07:03:02.869Z
+updated: 2026-12-22T07:03:03.953Z
 source: https://wiki.bambulab.com/zh/p3c/manual/unconfirmed-load-introduction
 ---
 

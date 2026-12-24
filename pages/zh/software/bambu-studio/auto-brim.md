@@ -4,7 +4,7 @@ title: "Brim"
 description: "介绍在Bambu studio中brim的生成，手动和自动模式的区别"
 tags: []
 created: 2023-08-26T15:44:25.583Z
-updated: 2026-12-17T07:08:29.012Z
+updated: 2026-12-17T07:08:30.081Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/auto-brim
 ---
 

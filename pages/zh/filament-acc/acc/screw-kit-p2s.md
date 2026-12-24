@@ -4,7 +4,7 @@ title: "P2S 螺丝清单"
 description: "本文列出了 P2S 螺丝清单中的螺丝规格型号及其使用位置，为维修、组装提供参考。"
 tags: ["p2s"]
 created: 2026-07-30T04:21:23.748Z
-updated: 2026-12-22T07:11:29.935Z
+updated: 2026-12-22T07:11:30.997Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/screw-kit-p2s
 ---
 

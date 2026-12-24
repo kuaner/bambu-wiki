@@ -4,7 +4,7 @@ title: "补墨套装使用流程"
 description: ""
 tags: []
 created: 2026-11-03T12:12:11.307Z
-updated: 2026-12-18T09:49:14.574Z
+updated: 2026-12-18T09:49:15.688Z
 source: https://wiki.bambulab.com/zh/h3c/manual/marker-refill-guide
 ---
 

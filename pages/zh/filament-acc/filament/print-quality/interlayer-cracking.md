@@ -4,7 +4,7 @@ title: "模型层间开裂"
 description: ""
 tags: ["打印质量", "层间开裂"]
 created: 2023-12-10T06:00:38.438Z
-updated: 2026-12-17T07:03:15.473Z
+updated: 2026-12-17T07:03:16.541Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/interlayer-cracking
 ---
 

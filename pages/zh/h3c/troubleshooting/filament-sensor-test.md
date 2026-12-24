@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 打印头进料霍尔排查指南"
 description: ""
 tags: []
 created: 2026-11-03T12:08:51.669Z
-updated: 2026-12-22T09:21:22.222Z
+updated: 2026-12-22T09:21:23.282Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 ---
 

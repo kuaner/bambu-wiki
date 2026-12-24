@@ -4,7 +4,7 @@ title: "支撑耗材与支撑功能的介绍"
 description: ""
 tags: []
 created: 2023-03-14T14:00:57.625Z
-updated: 2026-12-17T06:19:39.734Z
+updated: 2026-12-17T06:19:40.879Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/support
 ---
 

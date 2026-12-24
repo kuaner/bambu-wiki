@@ -4,7 +4,7 @@ title: "混合喷嘴尺寸打印指南"
 description: ""
 tags: []
 created: 2026-11-03T12:10:48.721Z
-updated: 2026-12-17T09:25:17.472Z
+updated: 2026-12-17T09:25:18.498Z
 source: https://wiki.bambulab.com/zh/h3c/manual/mixed-nozzle-size-printing
 ---
 

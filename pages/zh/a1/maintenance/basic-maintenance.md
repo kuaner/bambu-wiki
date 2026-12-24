@@ -4,7 +4,7 @@ title: "A1 产品维护与保养"
 description: "关于A1 打印机的一些日常维护和保养建议"
 tags: ["保养", "产品维护", "产品保养"]
 created: 2023-12-13T14:13:58.500Z
-updated: 2026-12-07T07:41:18.994Z
+updated: 2026-12-23T02:19:33.067Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/basic-maintenance
 ---
 
@@ -72,6 +72,8 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/basic-maintenance
 ### 丝杆
 
 A1 采用了双丝杆结构，通过丝杆，Z 轴电机才能带动 X 轴沿 Z 轴方向上下的移动。适当的润滑将能保证 X 轴沿 Z 方向平稳的运行，并且能有效的降低丝杆运动带来的噪音。
+
+> 理论上，润滑油也可以用于润滑丝杆，但由于润滑油易挥发，使用润滑油会增加丝杆维护频率。因此，我们推荐您使用润滑脂润滑丝杆传动部件。
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

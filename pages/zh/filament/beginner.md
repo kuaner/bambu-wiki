@@ -4,7 +4,7 @@ title: "耗材新手入门指南"
 description: "耗材新手入门指南，帮助新手快速学会如何使用耗材。"
 tags: []
 created: 2025-09-29T09:08:23.945Z
-updated: 2026-12-17T06:31:49.650Z
+updated: 2026-12-17T06:31:50.720Z
 source: https://wiki.bambulab.com/zh/filament/beginner
 ---
 

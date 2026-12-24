@@ -4,7 +4,7 @@ title: "A 系列打印机堵塞排查指南"
 description: "本文介绍如何排查 A系列打印机的堵塞情况"
 tags: []
 created: 2026-06-01T13:02:59.702Z
-updated: 2026-12-17T08:26:14.932Z
+updated: 2026-12-17T08:26:15.976Z
 source: https://wiki.bambulab.com/zh/a2l/troubleshooting/clogging
 ---
 

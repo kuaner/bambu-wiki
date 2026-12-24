@@ -4,7 +4,7 @@ title: "P3C 断料清理指南"
 description: "当耗材断裂在 P3C 内部时，可参考本文进行排查并疏通。"
 tags: []
 created: 2026-11-24T14:06:13.429Z
-updated: 2026-12-22T09:34:16.827Z
+updated: 2026-12-22T09:34:17.940Z
 source: https://wiki.bambulab.com/zh/p3c/troubleshooting/clear-filament-jam
 ---
 

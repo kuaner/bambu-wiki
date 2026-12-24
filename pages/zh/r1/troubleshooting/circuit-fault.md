@@ -4,7 +4,7 @@ title: "R1 电路故障排查指南"
 description: ""
 tags: []
 created: 2026-12-18T08:47:53.180Z
-updated: 2026-12-22T01:32:43.887Z
+updated: 2026-12-22T01:32:44.999Z
 source: https://wiki.bambulab.com/zh/r1/troubleshooting/circuit-fault
 ---
 

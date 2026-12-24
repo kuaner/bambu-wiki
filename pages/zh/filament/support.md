@@ -4,7 +4,7 @@ title: "支撑耗材指南"
 description: ""
 tags: ["耗材"]
 created: 2025-10-10T01:49:27.982Z
-updated: 2026-12-17T06:35:22.590Z
+updated: 2026-12-17T06:35:23.656Z
 source: https://wiki.bambulab.com/zh/filament/support
 ---
 

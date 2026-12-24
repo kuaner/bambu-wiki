@@ -4,12 +4,15 @@ title: "P3C AMS 套装开箱指南"
 description: "本文介绍 P3C、AMS 3P 的开箱及安装方法。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:24.544Z
-updated: 2026-12-07T07:56:10.203Z
+updated: 2026-12-23T08:21:18.055Z
 source: https://wiki.bambulab.com/zh/p3c/manual/unboxing-p3c-ams-combo
 ---
 
-> 建议保留所有包装材料和螺丝。如需运输打印机，原包装可以最大程度避免运输损坏。  
-> 如果您购买了拓竹工作站，请参考[拓竹工作站安装指南](bambu-station-installation-guide.md)，组装工作站后收纳打印机。
+> 📌 **开箱提示** ：
+>
+> - 建议保留所有包装材料和螺丝。如需运输打印机，原包装可以最大程度避免运输损坏。
+> - 如果您购买了拓竹工作站，请参考[拓竹工作站安装指南](bambu-station-installation-guide.md)，组装工作站后收纳打印机。
+> - 如开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 推荐预留空间
 

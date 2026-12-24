@@ -4,7 +4,7 @@ title: "更换 X2D 内衬"
 description: ""
 tags: []
 created: 2026-04-26T12:04:43.135Z
-updated: 2026-12-22T15:49:00.592Z
+updated: 2026-12-22T15:49:01.736Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-inner-lining
 ---
 

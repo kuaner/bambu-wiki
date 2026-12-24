@@ -4,7 +4,7 @@ title: "更换 P1 系列打印机 AC 板"
 description: "拆装 P1 系列打印机 AC 板的操作步骤"
 tags: []
 created: 2022-12-15T15:01:21.248Z
-updated: 2026-12-22T03:39:19.008Z
+updated: 2026-12-22T03:39:20.095Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 ---
 

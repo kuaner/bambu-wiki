@@ -4,7 +4,7 @@ title: "PLA Basic 与 PETG HF、PETG Basic 互相支撑打印指南"
 description: "本文介绍了如何使用拓竹耗材 PLA Basic 与 PETG HF / PETG Basic 互相支撑打印，并提供了在 Bambu Studio 中设置参数的教程及预设参数文件的下载链接。"
 tags: ["petg hf"]
 created: 2024-08-02T02:11:38.792Z
-updated: 2026-12-17T06:34:14.573Z
+updated: 2026-12-17T06:34:15.691Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/h2d-pla-and-petg-mutual-support
 ---
 

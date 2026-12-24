@@ -4,7 +4,7 @@ title: "密封盒"
 description: "本文介绍了耗材密封盒（料桶）的基本信息，包括其功能作用、使用方法、耗材储存的湿度要求等。"
 tags: []
 created: 2023-09-05T09:51:23.300Z
-updated: 2026-12-17T06:58:30.455Z
+updated: 2026-12-17T06:58:31.545Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc/sealed-box
 ---
 

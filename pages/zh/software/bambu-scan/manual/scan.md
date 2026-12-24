@@ -4,7 +4,7 @@ title: "扫描配置和扫描相关功能"
 description: ""
 tags: []
 created: 2026-11-26T14:02:07.925Z
-updated: 2026-12-18T02:02:03.822Z
+updated: 2026-12-18T02:02:04.928Z
 source: https://wiki.bambulab.com/zh/software/bambu-scan/manual/scan
 ---
 

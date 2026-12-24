@@ -4,7 +4,7 @@ title: "自动流量比例校准注意事项"
 description: ""
 tags: ["自动流量"]
 created: 2023-08-01T09:47:12.851Z
-updated: 2026-12-17T06:59:11.336Z
+updated: 2026-12-17T06:59:12.293Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/flowrate-calibration-by-microlidar
 ---
 

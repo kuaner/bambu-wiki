@@ -4,7 +4,7 @@ title: "耗材烘干操作指南"
 description: ""
 tags: []
 created: 2023-09-18T12:14:02.019Z
-updated: 2026-12-17T07:01:36.365Z
+updated: 2026-12-23T06:43:48.110Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/dry-filament
 ---
 
@@ -71,7 +71,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/filament/dry-filament
 
 需为 AMS 2 Pro / AMS HT / AMS 3H / AMS 3P 连接电源，才可使用其烘干功能。请根据机型与 AMS 数量确认所需电源线数量。
 
-- **AMS HT**
-- **AMS 2 Pro**
-- **AMS 3H**
+- AMS 2 Pro
+- AMS HT
+- AMS 3H
 - AMS 3P

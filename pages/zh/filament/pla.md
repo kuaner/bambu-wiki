@@ -4,7 +4,7 @@ title: "PLA 使用指南"
 description: ""
 tags: ["耗材"]
 created: 2025-09-30T07:37:50.780Z
-updated: 2026-12-17T06:27:28.136Z
+updated: 2026-12-17T06:27:29.243Z
 source: https://wiki.bambulab.com/zh/filament/pla
 ---
 

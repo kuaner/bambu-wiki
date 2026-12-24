@@ -4,7 +4,7 @@ title: "X2D 耗材兼容性指南"
 description: "本文列出了 X2D 和耗材变轨器的耗材兼容性"
 tags: []
 created: 2026-04-14T13:20:31.079Z
-updated: 2026-12-17T06:44:55.991Z
+updated: 2026-12-17T06:44:57.113Z
 source: https://wiki.bambulab.com/zh/x2d/manual/filament-compatibility
 ---
 

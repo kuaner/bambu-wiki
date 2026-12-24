@@ -4,7 +4,7 @@ title: "常见打印质量问题和解决办法"
 description: ""
 tags: ["打印质量", "翘边", "拉丝", "漏料", "首层不粘"]
 created: 2023-03-26T06:01:12.450Z
-updated: 2026-12-17T07:05:40.923Z
+updated: 2026-12-17T07:05:41.901Z
 source: https://wiki.bambulab.com/zh/knowledge-sharing/common-print-quality-problem
 ---
 

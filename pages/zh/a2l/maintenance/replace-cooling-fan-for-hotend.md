@@ -4,7 +4,7 @@ title: "A2L 更换热端风扇"
 description: "本文介绍了如何更换 A2L 热端风扇"
 tags: []
 created: 2026-06-01T13:07:17.334Z
-updated: 2026-12-22T11:35:08.902Z
+updated: 2026-12-22T11:35:09.972Z
 source: https://wiki.bambulab.com/zh/a2l/maintenance/replace-cooling-fan-for-hotend
 ---
 

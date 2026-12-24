@@ -4,9 +4,11 @@ title: "H2D Combo 和 H2DL 开箱指南"
 description: ""
 tags: []
 created: 2025-03-26T07:23:26.383Z
-updated: 2026-12-07T07:43:41.765Z
+updated: 2026-12-23T08:32:53.679Z
 source: https://wiki.bambulab.com/zh/h2/manual/unboxing-ams-combo-and-laser-full-combo
 ---
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 包材、配件可能会不时更新，请以收到的版本为准。
 

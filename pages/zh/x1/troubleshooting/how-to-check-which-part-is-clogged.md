@@ -4,7 +4,7 @@ title: "X1/P1 打印机堵塞排查"
 description: "本指南介绍如何确认堵塞部位并进行排障处理。"
 tags: ["x1"]
 created: 2022-09-02T01:11:00.996Z
-updated: 2026-12-17T08:39:45.688Z
+updated: 2026-12-17T08:39:46.774Z
 source: https://wiki.bambulab.com/zh/x1/troubleshooting/how-to-check-which-part-is-clogged
 ---
 

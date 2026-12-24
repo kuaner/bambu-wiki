@@ -4,7 +4,7 @@ title: "模型翘边、脱落或倒塌"
 description: ""
 tags: ["打印质量", "翘边", "脱落", "倒塌"]
 created: 2023-12-10T05:42:42.482Z
-updated: 2026-12-17T07:02:48.737Z
+updated: 2026-12-17T07:02:49.811Z
 source: https://wiki.bambulab.com/zh/filament-acc/filament/print-quality/warping-falling-off-collapsing
 ---
 

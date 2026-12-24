@@ -4,7 +4,7 @@ title: "更换 X2D 挤出机配件"
 description: "本文介绍了如何更换 X2D 的挤出机前盖、挤出机齿轮组件、左霍尔检测板及右霍尔检测板"
 tags: []
 created: 2026-04-14T13:08:52.144Z
-updated: 2026-12-17T07:58:12.987Z
+updated: 2026-12-17T07:58:14.064Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/replace-extruder-components
 ---
 

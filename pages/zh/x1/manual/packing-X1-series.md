@@ -4,7 +4,7 @@ title: "拓竹 X1/P1 combo 装箱指南"
 description: ""
 tags: ["x1", "p1"]
 created: 2023-08-17T11:11:54.990Z
-updated: 2026-12-22T09:58:48.161Z
+updated: 2026-12-22T09:58:49.231Z
 source: https://wiki.bambulab.com/zh/x1/manual/packing-X1-series
 ---
 

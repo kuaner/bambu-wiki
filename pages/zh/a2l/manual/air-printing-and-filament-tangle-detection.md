@@ -4,7 +4,7 @@ title: "A2L 空打缠料检测介绍"
 description: "本文介绍了 A2L 的空打缠料检测功能"
 tags: []
 created: 2026-06-01T12:59:50.550Z
-updated: 2026-12-18T06:29:52.078Z
+updated: 2026-12-18T06:29:53.065Z
 source: https://wiki.bambulab.com/zh/a2l/manual/air-printing-and-filament-tangle-detection
 ---
 
