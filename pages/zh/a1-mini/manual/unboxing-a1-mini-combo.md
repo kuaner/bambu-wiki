@@ -4,7 +4,7 @@ title: "开箱 A1 mini 套装/单机"
 description: "A1 mini 套装/单机的开箱步骤和注意事项"
 tags: []
 created: 2023-09-17T16:02:52.101Z
-updated: 2026-12-16T12:16:00.808Z
+updated: 2026-12-24T09:41:10.832Z
 source: https://wiki.bambulab.com/zh/a1-mini/manual/unboxing-a1-mini-combo
 ---
 
@@ -19,6 +19,8 @@ source: https://wiki.bambulab.com/zh/a1-mini/manual/unboxing-a1-mini-combo
 如果您的打印机屏幕有 2 层膜，您可以撕掉外层。如果只有一层膜，您可以自行决定是否要撕掉这一层膜，可撕可不撕。但我们建议您保留最后一层，这样可以避免在使用屏幕时产生划痕。
 
 **最新包装的 A1 系列打印机已不再赠送色卡；配件物品包装由黑色塑料盒修改为透明塑料袋。**
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 安全须知
 

@@ -4,7 +4,7 @@ title: "开箱 P1S"
 description: "本指南提供开箱和组装 P1S 的详细步骤。"
 tags: ["p1s", "开箱", "单品", "配件", "清单"]
 created: 2023-07-05T13:32:19.698Z
-updated: 2026-12-07T07:40:38.806Z
+updated: 2026-12-24T09:39:42.671Z
 source: https://wiki.bambulab.com/zh/p1/manual/unboxing-p1s
 ---
 
@@ -14,6 +14,8 @@ source: https://wiki.bambulab.com/zh/p1/manual/unboxing-p1s
 
 > **⚠️ 注意**：因包装版本不同，视频与实际包装可能存在差异。请检查**工具头正前方框架**上是否有泡沫，若有请一并移除。  
 > ![p1s_package_revie.png](https://wiki.bambulab.com/p1/manual/p1s-combo-unboxing/p1s_package_revie.png)
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 第 1 步：开箱和拆除保护套
 

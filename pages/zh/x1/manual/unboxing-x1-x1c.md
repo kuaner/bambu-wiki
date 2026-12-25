@@ -4,9 +4,11 @@ title: "开箱 X1/X1C"
 description: "X1/X1C 和 X1C Combo的包装有些差异，我们为不带 AMS 的 X1/X1C 准备了这份开箱指南。"
 tags: ["x1"]
 created: 2022-07-29T07:15:43.836Z
-updated: 2026-12-07T07:39:45.706Z
+updated: 2026-12-24T09:41:55.771Z
 source: https://wiki.bambulab.com/zh/x1/manual/unboxing-x1-x1c
 ---
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 开箱
 

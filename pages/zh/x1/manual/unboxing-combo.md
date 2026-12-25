@@ -4,9 +4,11 @@ title: "开箱 X1C Combo"
 description: "本指南提供开箱 X1C Combo 的详细步骤。"
 tags: ["x1cc"]
 created: 2022-07-29T07:13:00.698Z
-updated: 2026-12-07T07:39:45.709Z
+updated: 2026-12-24T09:42:29.318Z
 source: https://wiki.bambulab.com/zh/x1/manual/unboxing-combo
 ---
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 开箱 X1C Combo
 

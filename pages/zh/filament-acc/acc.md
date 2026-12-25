@@ -4,7 +4,7 @@ title: "配件"
 description: ""
 tags: []
 created: 2023-09-07T02:38:24.600Z
-updated: 2026-12-22T08:45:33.721Z
+updated: 2026-12-24T09:31:34.147Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc
 ---
 
@@ -41,7 +41,7 @@ source: https://wiki.bambulab.com/zh/filament-acc/acc
 - [拓竹热端喷嘴介绍](nozzles.md)
 - [拓竹打印板介绍](plates.md)
 - [拓竹 3D 打印机风扇介绍](fans.md)
-- [铁氟龙料管介绍](ptfe-tube.md)
+- [料管介绍](ptfe-tube.md)
 - [料管拓展口使用指南](../parts-acc/ptfe_adapter.md)
 - [气动接头更换指南](replacing-the-pneumatic-connector.md)
 - [拓竹 3D 打印机常见螺钉](../knowledge-sharing/common-screws.md)

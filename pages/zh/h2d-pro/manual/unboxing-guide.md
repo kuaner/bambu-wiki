@@ -4,9 +4,11 @@ title: "H2D Pro 开箱指南"
 description: ""
 tags: []
 created: 2025-08-08T10:10:53.953Z
-updated: 2026-12-07T07:45:15.592Z
+updated: 2026-12-24T09:36:19.180Z
 source: https://wiki.bambulab.com/zh/h2d-pro/manual/unboxing-guide
 ---
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 H2D Pro 是一款专业级双头3D打印解决方案的产品。关于产品的参数和常见问题，您可以参考官网的产品页和官方 Wiki。如果您有相关需求，可以直接提交表单（[点击此处](https://bambulab.cn/zh-cn/dealer/inquiry)），我们会在短时间内与您联系。此外，您也可以联系您所在地区的官方渠道经销商。
 

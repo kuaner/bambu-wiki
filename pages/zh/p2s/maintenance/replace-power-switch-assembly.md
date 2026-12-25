@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  电源开关插座"
 description: "本文介绍了如何更换 P2S/X2D  电源开关插座"
 tags: []
 created: 2025-10-14T12:55:03.474Z
-updated: 2026-12-07T07:47:03.028Z
+updated: 2026-12-24T08:08:29.163Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-switch-assembly
 ---
 
@@ -68,7 +68,7 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-switch-assemb
 使用 H1.5 内六角扳手依次移除五颗 AC 板盖固定螺丝（BT2x5），然后将 AC 板盖取下放置在一旁（热床线无需从电源盖中取出），以便于后续移除电源；
 
 ![03_ac_board_cover_fixing_screw_003.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-supply/03_ac_board_cover_fixing_screw_003.png)  
-![05_remove_the_ac_board_cover_2_005.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-supply/05_remove_the_ac_board_cover_2_005.png)
+![cable-swap-6.png](https://wiki.bambulab.com/p2s/maintenance/replace-power-switch-assembly/cable-swap-6.png)
 
 ### 步骤 4：移除左侧板
 
@@ -82,11 +82,11 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-switch-assemb
 使用十字螺丝刀分别拧松 AC 板和电源上的螺丝，将线缆抽出。
 
 > **注意**：该单品不同批次细节有所变化，新版本取消一根地线（下图绿色标注），不影响其功能和使用。  
-> ![power_switch_wires.png](https://wiki.bambulab.com/p2s/maintenance/power_switch_wires.png)
+> ![cable-swap-1.png](https://wiki.bambulab.com/p2s/maintenance/replace-power-switch-assembly/cable-swap-1.png)
 
-![01_ac_board_power_cable_connector_1_001.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-switch-assembly/01_ac_board_power_cable_connector_1_001.png)
+![cable-swap-2.png](https://wiki.bambulab.com/p2s/maintenance/replace-power-switch-assembly/cable-swap-2.png)
 
-![03_power_supply_connector_1_003.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-switch-assembly/03_power_supply_connector_1_003.png)
+![20261224-160257.jpg](https://wiki.bambulab.com/p2s/maintenance/replace-power-switch-assembly/20261224-160257.jpg)
 
 ![04_power_supply_connector_2_004.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-switch-assembly/04_power_supply_connector_2_004.png)
 
@@ -145,9 +145,9 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-switch-assemb
 将线缆插入 AC 板和电源，并使用十字螺丝刀拧紧螺丝。
 
 > **注意**：该单品不同批次细节有所变化，新版本取消一根地线（下图绿色标注），不影响其功能和使用。  
-> ![power_switch_wires.png](https://wiki.bambulab.com/p2s/maintenance/power_switch_wires.png)
+> ![cable-swap-1.png](https://wiki.bambulab.com/p2s/maintenance/replace-power-switch-assembly/cable-swap-1.png)
 
-![18_connect_the_wires_018.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-switch-assembly/18_connect_the_wires_018.png)
+![cable-swap-4.png](https://wiki.bambulab.com/p2s/maintenance/replace-power-switch-assembly/cable-swap-4.png)
 
 ### 步骤 2：安装左侧板
 
@@ -158,7 +158,7 @@ source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-switch-assemb
 
 整理电源线缆，装线缆压入电源与内衬的间隙，然后安装电源保护盖，注意需要将电源线缆从盖底部的凹槽中穿出，使用 H1.5 内六角扳手依次拧紧五颗螺丝（BT2x5）。
 
-![20_cable_management_020.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-supply/20_cable_management_020.png)
+![cable-swap-5.png](https://wiki.bambulab.com/p2s/maintenance/replace-power-switch-assembly/cable-swap-5.png)
 
 ![21_install_the_ac_board_cover_021.png](https://public-cdn.bblmw.com/wiki/new/p2s/maintenance/replace-power-supply/21_install_the_ac_board_cover_021.png)
 

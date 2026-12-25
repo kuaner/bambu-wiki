@@ -4,7 +4,7 @@ title: "A1 单机/combo 开箱指南（新）"
 description: "A1 套装/单机新包装的开箱步骤"
 tags: ["a1"]
 created: 2024-07-09T06:35:03.748Z
-updated: 2026-12-16T12:02:22.373Z
+updated: 2026-12-24T09:40:47.883Z
 source: https://wiki.bambulab.com/zh/a1/manual/unboxing-a1-new
 ---
 
@@ -16,6 +16,8 @@ A1上市以来，不少用户反馈热床保护贴膜过粘不易撕取，另外
 
 > **A1 系列打印机已不再赠送色卡。**  
 > ![色卡.png](https://wiki.bambulab.com/a1/manual/unbox-new-package/%E8%89%B2%E5%8D%A1.png)
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 安全须知
 

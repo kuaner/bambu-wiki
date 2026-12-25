@@ -4,13 +4,15 @@ title: "开箱 P1P"
 description: "本指南提供开箱并组装 P1P 打印机的详细步骤。"
 tags: ["p1p"]
 created: 2022-12-13T13:49:50.694Z
-updated: 2026-12-07T07:40:01.524Z
+updated: 2026-12-24T09:39:03.355Z
 source: https://wiki.bambulab.com/zh/p1/manual/unboxing-p1p
 ---
 
 ![](https://wiki.bambulab.com/p1/manual/unboxing/p1p-unboxing-p1-cn.png)
 
 **完成自检后，我们强烈建议你将打印机的固件升级到最新版本（需要联网），然后开始您的 3D 打印之旅。**
+
+> 📌 **开箱提示** ：如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 开箱视频
 

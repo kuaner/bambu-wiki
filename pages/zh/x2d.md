@@ -4,7 +4,7 @@ title: "X2D"
 description: ""
 tags: []
 created: 2026-04-13T03:43:10.298Z
-updated: 2026-12-10T07:17:54.028Z
+updated: 2026-12-24T06:34:31.913Z
 source: https://wiki.bambulab.com/zh/x2d
 ---
 
@@ -82,6 +82,7 @@ source: https://wiki.bambulab.com/zh/x2d
 - [X2D 裹头处理指引](troubleshooting/hotend_blob.md)
 - [打印机电路故障排查-X2D](troubleshooting/x2d-circuit-fault-template.md)
 - [X2D 回零&调平失败故障排查](troubleshooting/homing-leveling-failure.md)
+- [X2D 缓冲器清洁指南](maintenance/x2d-buffer-cleaning.md)
 
 ### 远程诊断
 

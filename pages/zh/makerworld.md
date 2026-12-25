@@ -4,7 +4,7 @@ title: "MakerWorld"
 description: ""
 tags: ["makerworld"]
 created: 2023-11-14T01:31:46.524Z
-updated: 2026-10-23T02:10:58.566Z
+updated: 2026-12-24T07:32:02.473Z
 source: https://wiki.bambulab.com/zh/makerworld
 ---
 
@@ -39,7 +39,7 @@ source: https://wiki.bambulab.com/zh/makerworld
 
 ### 创作者荣誉
 
-- [MakerWorld 打印里程碑勋章（星火奖）发放 Guideline](print-spark-award-guidelines.md)
+- [MakerWorld 打印里程碑勋章与奖牌发放 Guideline](print-spark-award-guidelines.md)
 
 ### 创作者激励
 

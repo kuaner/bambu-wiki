@@ -4,12 +4,15 @@ title: "X2D 单机开箱指南"
 description: "本文介绍 X2D 单机的开箱步骤及注意事项"
 tags: []
 created: 2026-04-14T13:19:34.458Z
-updated: 2026-12-18T06:58:52.622Z
+updated: 2026-12-24T09:35:06.370Z
 source: https://wiki.bambulab.com/zh/x2d/manual/unboxing-x2d
 ---
 
+> 📌 **开箱提示** ：
+>
 > - 为保障您顺畅的退换货权益，建议您保留所有包装材料至少 30 天。
 > - 包材、配件可能会不定时更新，请以收到的版本为准，更新详情见操作步骤。
+> - 如在收货或开箱时发现外箱破损、设备磕碰或部件损坏，请参考 [设备开箱外壳或部件出现物理损坏异常处理指南](../../general/shipping-unboxing-damage.md) 联系客服处理。
 
 ## 视频指南
 
