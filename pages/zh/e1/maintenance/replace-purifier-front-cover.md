@@ -3,8 +3,8 @@ path: zh/e1/maintenance/replace-purifier-front-cover
 title: "E1 前壳更换指南"
 description: ""
 tags: []
-created: 2026-11-03T13:33:46.757Z
-updated: 2026-11-03T13:33:47.857Z
+created: 2026-12-25T06:16:09.422Z
+updated: 2026-12-25T06:16:09.422Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-front-cover
 ---
 

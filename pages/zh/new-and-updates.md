@@ -4,9 +4,83 @@ title: "Wiki 新页面和内容更新"
 description: "本页包含更新日志，显示最近 Wiki 里新发布或有更改的页面。"
 tags: ["更新"]
 created: 2024-05-06T08:21:04.998Z
-updated: 2026-12-18T10:19:49.183Z
+updated: 2026-12-25T10:20:22.620Z
 source: https://wiki.bambulab.com/zh/new-and-updates
 ---
+
+## 2026-W52
+
+### 新页面
+
+| 标题+URL | Wiki 简介 | 分类 |
+| --- | --- | --- |
+| [Bambu Connect (Beta) 版本说明 v2.7.1-beta.12](software/bambu-connect/releases/v2_7_1-beta_12.md) | 介绍 Bambu Connect v2.7.1-beta.12 的新增支持、功能优化与问题修复。 | P3C,AMS 3P,A 系列,P 系列,拓竹H3C |
+| [更换左右框架](bambu-station/maintenance/replace-frame.md) | 介绍拓竹工作站左右框架的更换流程，包含旧框架拆卸、新框架安装及相关安全提示。 | 拓竹工作站 |
+| [更换钣金组件](bambu-station/maintenance/replace-sheet-metal-assembly.md) | 介绍如何更换拓竹工作站的侧板、背板和顶部支撑条，并包含拆装注意事项。 | 拓竹工作站,P3C |
+| [HMS\_0500-0300-0002-0022：净化器固件版本不匹配，可能导致部分功能异常，请更新固件。](h2c/troubleshooting/hmscode/0500_0300_0002_0022.md) | 本页说明净化器固件版本不匹配的原因，并提供连接检查、固件升级与告警清除方法。 | H2C |
+| [HMS\_0300-E500-0002-0001: 检测到多次运动丢步，请先检查工具头是否存在异物阻挡或异响。可继续执行并观察状态，若出现明显错层，请参考Wiki进行维护。](x1/troubleshooting/hmscode/0300_E500_0002_0001.md) | 本页说明 HMS\_0300-E500-0002-0001 运动丢步报错的含义、可能原因及排查维护方法。 | X1 |
+| [X2D 缓冲器清洁指南](x2d/maintenance/x2d-buffer-cleaning.md) | 介绍如何清洁 X2D 缓冲器内碎屑，包括安全提示、准备工作与清洁操作。 | X2D |
+| [P3C 完整退料指南](p3c/manual/deep-unload-guide.md) | 介绍 P3C 的完整退料操作，涵盖手动插入热端等处理方法及关键注意事项。 | P3C,AMS |
+| [R1 电路故障排查指南](r1/troubleshooting/circuit-fault.md) | 本文介绍 R1 外部或内部供电异常时的电路故障排查方法，帮助通过主板灯语定位无法上电问题。 | R1 |
+| [HMS\_0300-3700-0001-0001：液冷风扇 1 转速过低，可能被异物阻塞，请及时处理。](r1/troubleshooting/hmscode/0300_3700_0001_0001.md) | 介绍 R1 设备出现液冷风扇 1 转速过低报警时的排查方法，包括检查指示灯、线缆连接及联系售后处理。 | R1 |
+
+### 更新页面
+
+| 标题+URL | 更新简要 | 关键词搜索 | 分类 |
+| --- | --- | --- | --- |
+| [P3C 常见问题](p3c/manual/faq.md) | 补充转印膜打印板与光面PEI/高温打印板兼容性说明 | 打印板兼容性 | P3C |
+| [更换 P2S/X2D XY 电机](p2s/maintenance/replace-xy-motor.md) | 补充 X2D 左侧内衬结构胶解除粘接的前置处理说明 | 结构胶 | P2S,X2D |
+| [更换 X2D 内衬](x2d/maintenance/replace-inner-lining.md) | 更新螺丝遮挡部件名称及结构胶松开位置说明 | 内衬 | X2D |
+| [拓竹H3C TPU 打印指南](h3c/manual/tpu-printing-guide.md) | 更新退料步骤，补充夹伤风险警告及料管复位说明 | TPU退料 | 耗材 |
+| [拓竹H3C/P3C 打印头进料霍尔排查指南](h3c/troubleshooting/filament-sensor-test.md) | 补充拆下线缆盖、按压摇臂/吸引磁铁及异常时联系售后的排查说明 | 进料霍尔 | 拓竹H3C,P3C |
+| [HMS\_0300-2700-0001-0008：喷嘴偏移校准传感器信号过弱，可能是喷嘴粘料或喷嘴在校准时没有运动到传感器上方，导致喷嘴与传感器的距离太远。](h3c/troubleshooting/hmscode/0300_2700_0001_0008.md) | 补充检查机箱泡棉等异物干涉工具头运动及损坏后售后处理说明 | 泡棉 | 拓竹H3C, AMS |
+| [HMS\_07F7-7000-0002-0003：耗材从 9 号打印头挤出失败。可能原因：料头未送入挤出轮、料头变形或偏出、热端堵塞。](h3c/troubleshooting/hmscode/07F7_7000_0002_0003.md) | 更新齿轮检查步骤，补充清理挤出轮/从动轮碎屑说明。 | 挤出轮 | 拓竹H3C |
+| [Bambu Connect (beta)](software/bambu-connect.md) | 更新 Bambu Connect beta 的 Windows 和 macOS 下载版本至 2.7.1-beta.12 | Bambu Connect | / |
+| [Bambu Connect 版本说明](software/bambu-connect/releases.md) | 补充 v2.7.1-beta.12 版本说明入口。 | v2.7.1-beta.12 | / |
+| [A1 产品维护与保养](a1/maintenance/basic-maintenance.md) | 补充丝杆润滑建议：推荐使用润滑脂，润滑油会增加维护频率 | 丝杆润滑 | A1 |
+| [A1 润滑 Y 轴导轨操作指南](a1/maintenance/lubricate-y-axis.md) | 补充使用 WD-40 润滑丝杆时需提高维护频率的说明 | WD-40 | A1 系列 |
+| [AMS 3H 进/出气口组件更换指南](ams3/maintenance/replace-air-inlet-unit.md) | 更新拆除 AMS 主板装饰盖的螺丝数量，由 4 颗改为 3 颗。 | 螺丝数量 | AMS 3H,AMS |
+| [知识分享](knowledge-sharing.md) | 更新模型幕后故事链接，并补充第09篇及两篇FDM叠色指南、开箱损坏处理指南 | 模型幕后故事 | / |
+| [挤出机维护指南：P1系列挤出机维护](p1/maintenance/extruder-cleaning-guide.md) | 更新大齿轮取出说明，补充避免螺丝刀直接接触轴承的提示。 | 大齿轮取出 | P1 系列 |
+| [标记点使用教程](s1/manual/marker.md) | 补充标记点拼接设置及非彩色扫描自动删点说明 | 标记点拼接 | S1 |
+| [高级编辑功能](software/bambu-scan/manual/advanced-editing.md) | 补充热力图与公差范围、搜索距离关系说明 | 热力图 | / |
+| [Bambu Studio 版本说明](software/bambu-studio/release.md) | 补充旧版 Bambu Studio 将于 2026 年 12 月 28 日停止下载及相关 FAQ。 | Bambu Studio | / |
+| [拓竹 X1/P1 combo 装箱指南](x1/manual/packing-X1-series.md) | 补充 P1 打印机屏幕操作参考指引 | P1 系列屏幕操作指南 | P1 系列,X1 |
+| [HMS\_0500-0300-0001-000D：挂架工作异常，请断电排查线路连接情况，并重启设备。](h3c/troubleshooting/hmscode/0500_0300_0001_000D.md) | 更新 MC 板排查时需检查的连接器编号，由 5 号改为 11 号。 | 11号连接器 | 拓竹H3C |
+| [P3C 进料待确认状态介绍](p3c/manual/unconfirmed-load-introduction.md) | 补充 P3C 01.01.00.30 版本进料待确认状态变更说明 | 进料待确认状态 | P3C |
+| [MakerWorld 打印里程碑勋章与奖牌发放 Guideline](makerworld/print-spark-award-guidelines.md) | 补充10万打印量实体奖牌的发放、配送及异常处理规则 | 实体奖牌 | / |
+| [A2L 更换热端风扇](a2l/maintenance/replace-cooling-fan-for-hotend.md) | 补充移除热端风扇插头前需清理白胶的注意事项 | 白胶 | A2L |
+| [A2L 更换部件冷却风扇](a2l/maintenance/replace-part-cooling-fan.md) | 补充移除风扇插头前需清理白胶的注意事项。 | 部件冷却风扇 | A2L |
+| [A2L 更换 TH 板](a2l/maintenance/replace-th-board.md) | 更新 TH 板插头拆卸说明，补充先清理白胶的注意事项。 | TH板 | A2L |
+| [更换 P1 系列打印机 AC 板](p1/maintenance/ac-board.md) | 补充热床线缆白色插簧绝缘保护套变更说明，并更新插头检查与安装表述 | 插簧绝缘保护套 | P1 系列,X1 |
+| [R1 打印后激光切割指南](r1/manual/post-printing-cutting.md) | 补充打印后激光切割的版本要求与常见问题说明 | 打印后激光切割 | R1 |
+| [开箱 A1 mini 套装/单机](a1-mini/manual/unboxing-a1-mini-combo.md) | 补充开箱发现外箱或部件物理损坏时的客服处理指引。 | 开箱损坏 | A1 mini |
+| [A1 单机/combo 开箱指南（新）](a1/manual/unboxing-a1-new.md) | 补充开箱发现外箱或部件物理损坏时的客服处理指引 | 开箱损坏 | A1 |
+| [A2L 单机开箱指南](a2l/manual/unboxing-a2l.md) | 补充开箱时发现外箱或部件物理损坏的处理指引。 | 开箱损坏 | A2L |
+| [A2L Combo 套装开箱指南](a2l/manual/unboxing-a2l-combo.md) | 补充开箱发现外箱或部件物理损坏时的客服处理指引。 | 开箱损坏 | A2L |
+| [配件](filament-acc/acc.md) | 更新料管条目名称，并补充拓竹工作站框架与钣金更换链接 | 料管介绍 | 耗材 |
+| [拓竹料管介绍](filament-acc/acc/ptfe-tube.md) | 更新料管材质与规格说明，并补充拓竹H3C、P3C料管信息。 | 料管 | 耗材 |
+| [PVA 打印指南](filament-acc/filament/pva-printing-guide.md) | 补充使用 PVA 支撑主体时的 XY 间距设置提示 | PVA | 耗材 |
+| [如何查找序列号及注册新序列号](general/find-sn.md) | 补充拓竹工作站序列号查找位置说明。 | 拓竹工作站序列号 | 拓竹工作站 |
+| [H2D Combo 和 H2DL 开箱指南](h2/manual/unboxing-ams-combo-and-laser-full-combo.md) | 补充开箱发现外箱或部件物理损坏时的处理指引。 | 开箱损坏 | H2D |
+| [H2D 单机版开箱指南](h2/manual/unboxing-h2d.md) | 补充收货或开箱发现外箱/部件损坏时的客服处理指引 | 开箱损坏 | H2D |
+| [H2C AMS 套装 和 H2C 多色激光套装开箱指南](h2c/manual/unboxing-h2c.md) | 补充开箱发现外箱或部件物理损坏时的处理指引。 | 物理损坏 | H2C,AMS |
+| [H2D Pro 开箱指南](h2d-pro/manual/unboxing-guide.md) | 补充开箱发现外箱或部件物理损坏时的客服处理指引。 | 开箱损坏 | H2D Pro |
+| [开箱 H2S AMS 套装 和 H2S 激光全能套装](h2s/manual/unboxing-ams-combo-and-laser-full-combo.md) | 补充开箱时外箱或部件损坏的客服处理指引 | 开箱损坏 | H2S,AMS |
+| [H2S 单机版开箱指南](h2s/manual/unboxing-h2s.md) | 补充开箱发现外箱或部件物理损坏时的处理指引 | 开箱损坏 | H2S |
+| [拓竹H3C 外接多台 AMS 指南](h3c/manual/ams-connection-guide.md) | 补充拓竹H3C连接 AMS HT/AMS 2 Pro仅烘干时无需外接 AMS 缓冲器，并说明供电要求 | AMS 缓冲器 | 拓竹H3C,AMS HT,AMS 2 Pro,AMS |
+| [拓竹H3C AMS 套装开箱指南](h3c/manual/unboxing-h3c-ams-combo.md) | 补充收货或开箱发现物理损坏时的客服处理指引。 | 开箱损坏 | 拓竹H3C,AMS |
+| [开箱 P1P](p1/manual/unboxing-p1p.md) | 补充开箱发现外箱或部件物理损坏时的处理指引 | 开箱损坏处理 | P1P |
+| [开箱 P1S](p1/manual/unboxing-p1s.md) | 补充开箱发现外箱或部件物理损坏时的处理指引 | 开箱提示 | P1S |
+| [开箱 P1S combo](p1/manual/unboxing-p1s_combo.md) | 补充开箱收货损坏时的异常处理指引链接 | 开箱提示 | P1S |
+| [P2S 开箱指南](p2s/manual/unboxing-p2s.md) | 补充开箱发现外箱或部件物理损坏时的客服处理指引。 | 开箱损坏 | P2S |
+| [P3C 连接多台 AMS 指南](p3c/manual/ams-connection-guide.md) | 补充P3C连接AMS HT/AMS 2 Pro仅烘干时是否需外接AMS缓冲器说明 | AMS缓冲器 | P3C,AMS HT,AMS 2 Pro,AMS |
+| [P3C AMS 套装开箱指南](p3c/manual/unboxing-p3c-ams-combo.md) | 补充开箱发现外箱或部件物理损坏时的处理指南链接 | 开箱损坏 | P3C, AMS, 拓竹工作站 |
+| [开箱 X1C Combo](x1/manual/unboxing-combo.md) | 补充开箱发现外箱或部件物理损坏时的客服处理指引。 | 开箱损坏 | X1C |
+| [开箱 X1/X1C](x1/manual/unboxing-x1-x1c.md) | 补充开箱发现外箱或部件物理损坏时的处理指引链接 | 开箱损坏 | X1,X1C |
+| [X2D 单机开箱指南](x2d/manual/unboxing-x2d.md) | 补充开箱发现外箱或部件物理损坏时的处理指引链接 | 开箱损坏 | X2D |
+| [X2D AMS 套装开箱指南](x2d/manual/unboxing-x2d-combo.md) | 补充外箱或部件物理损坏时的客服处理指引链接 | 开箱损坏 | X2D,AMS |
+| [HMS\_0300-AE00-0001-0005: 冷却液流速过低，请检查管路是否存在弯折或堵塞等异常。](r1/troubleshooting/hmscode/0300_AE00_0001_0005.md) | 补充报错常见原因含水泵故障，并更新排查后的故障判断。 | 水泵故障 | R1 |
 
 ## 2026-W51
 

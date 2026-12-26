@@ -4,13 +4,18 @@ title: "H2D 包装清单"
 description: "本文汇总 H2D多色打印套装\ H2D 激光全能套装\H2D单机版本的包装配件清单"
 tags: []
 created: 2025-04-01T13:06:45.557Z
-updated: 2026-12-07T07:44:07.046Z
+updated: 2026-12-25T04:07:25.622Z
 source: https://wiki.bambulab.com/zh/h2/manual/acc-in-the-box
 ---
 
 ## 包装清单
 
 **配件的种类、数量可能会随时发生变化，请您以实际收到的为准。**
+
+> 借助**刮刀**等工具取模时，请沿着底面各边角轻轻铲开模型，直到模型能取下。  
+> **刮刀**前端较为锋利，请勿将刮刀朝向自身或他人，注意使用安全。  
+> 请勿使用刮刀拆卸支撑，请选用更为安全、便利的尖嘴钳。  
+> ![](https://wiki.bambulab.com/filament-acc/print-finish-adv/remove_prints_with_scraper.webp)
 
 > 下方包装清单对应 **H2D 多色打印套装（标准版）**。若为 **H2D 多色打印套装 + AMS 2 Pro** 或 **H2D 多色打印套装 + AMS HT** 版本，请参见表格下方的说明。
 

@@ -4,13 +4,18 @@ title: "X2D 包装清单"
 description: "本文汇总 X2D AMS 套装和单机的包装配件清单"
 tags: []
 created: 2026-04-14T13:19:46.415Z
-updated: 2026-12-07T07:50:04.090Z
+updated: 2026-12-25T04:07:31.839Z
 source: https://wiki.bambulab.com/zh/x2d/manual/acc-in-the-box
 ---
 
 ## 包装清单
 
 > **配件的种类、数量可能会随时发生变化，请您以实际收到的为准。**
+
+> 借助**刮刀**等工具取模时，请沿着底面各边角轻轻铲开模型，直到模型能取下。  
+> **刮刀**前端较为锋利，请勿将刮刀朝向自身或他人，注意使用安全。  
+> 请勿使用刮刀拆卸支撑，请选用更为安全、便利的尖嘴钳。  
+> ![](https://wiki.bambulab.com/filament-acc/print-finish-adv/remove_prints_with_scraper.webp)
 
 | **X2D AMS 套装** | **X2D 单机** |
 | --- | --- |

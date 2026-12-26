@@ -4,7 +4,7 @@ title: "Fleet Hub 产品介绍"
 description: "本文介绍 Fleet Hub 的基本定位、硬件参数、使用协议、开发资源及集成接入方式。"
 tags: []
 created: 2026-05-13T11:03:48.092Z
-updated: 2026-12-07T07:50:21.249Z
+updated: 2026-12-25T08:20:44.855Z
 source: https://wiki.bambulab.com/zh/acc/manual/fleet-hub
 ---
 
@@ -16,7 +16,7 @@ FleetHub 通过有线网络接入局域网，最多支持管理同一网络下�
 
 ![](https://wiki.bambulab.com/part_acc/fleet-hub/006.png)
 
-> [Fleet Hub V01.01.00.00 固件版本说明](../../software/fleet-hub-firmware-release/v01-01-00-00.md)
+> [Fleet Hub 固件版本发布记录](../../software/fleet-hub-firmware-release/v01-01-00-00.md)
 
 ## 硬件参数
 

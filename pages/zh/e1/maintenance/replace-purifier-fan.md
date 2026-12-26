@@ -3,8 +3,8 @@ path: zh/e1/maintenance/replace-purifier-fan
 title: "E1 风扇更换指南"
 description: ""
 tags: []
-created: 2026-11-03T13:33:24.059Z
-updated: 2026-11-03T13:33:25.087Z
+created: 2026-12-25T06:16:08.621Z
+updated: 2026-12-25T06:16:08.621Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-fan
 ---
 

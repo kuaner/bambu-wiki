@@ -4,13 +4,18 @@ title: "包装清单补充说明"
 description: ""
 tags: []
 created: 2023-09-18T03:04:23.685Z
-updated: 2026-12-07T07:40:58.446Z
+updated: 2026-12-25T04:07:22.683Z
 source: https://wiki.bambulab.com/zh/a1-mini/manual/acc-in-the-box
 ---
 
 ## 包装清单
 
 **配件的种类、数量可能会随时发生变化，请您以实际收到的为准。**
+
+> 借助**刮刀**等工具取模时，请沿着底面各边角轻轻铲开模型，直到模型能取下。  
+> **刮刀**前端较为锋利，请勿将刮刀朝向自身或他人，注意使用安全。  
+> 请勿使用刮刀拆卸支撑，请选用更为安全、便利的尖嘴钳。  
+> ![](https://wiki.bambulab.com/filament-acc/print-finish-adv/remove_prints_with_scraper.webp)
 
 combo 版本：A1 mini 打印机、32 GB Micro SD 卡（已预装至打印机）、AMS lite 主体（包含 4-pin 线）、AMS lite 底座支架和安装螺丝、AMS lite 料盘卷轴、色卡、吐料组件及其螺丝、料盘支架及其底座和螺丝、特氟龙管（2 根 580 mm，2 根 700 mm）、纹理PEI板、耗材样品、通针、内六角螺丝刀（H2 和 H1.5）、料管集线器、刮刀刀片及其螺丝、润滑油、润滑脂、免责声明和安全指引。
 

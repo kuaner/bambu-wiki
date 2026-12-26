@@ -4,7 +4,7 @@ title: "挤出机维护指南：P1系列挤出机维护"
 description: "本指南提供 P1 系列挤出机堵塞清理、挤出机拆解与组装的详细步骤。"
 tags: []
 created: 2026-04-30T04:11:28.484Z
-updated: 2026-12-07T07:50:17.186Z
+updated: 2026-12-25T07:05:47.774Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/extruder-cleaning-guide
 ---
 
@@ -86,7 +86,7 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/extruder-cleaning-guide
 
 螺丝5用于张紧挤出机齿轮。拧松该螺丝以释放弹簧的张力，然后您可以将黄色齿轮向上轻轻拔出，另一侧的从动齿轮也采用同样的方法拆出。
 
-**若大齿轮无法取出，请参考该步骤。**
+**若大齿轮无法取出，请点击打开拓展页。**
 
 拧出一点侧边的压紧螺丝。
 
@@ -98,14 +98,14 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/extruder-cleaning-guide
 
 使用螺丝刀对准大齿轮的中轴。
 
-![pixpin_2026-08-26_18-09-43.jpg](https://wiki.bambulab.com/x1/troubleshooting/extruder-clog/pixpin_2026-08-26_18-09-43.jpg)
+![pixpin_2026-12-25_10-03-04.jpg](https://wiki.bambulab.com/p1/maintenance/extruder-maintenance/pixpin_2026-12-25_10-03-04.jpg)
 
-轻轻按压或用其他工具敲击，取下齿轮。
+轻轻按压或用其他工具敲击螺丝刀，顶出齿轮。
 
-> 敲击过程请观察螺丝刀，避免接触轴承，轴承受损可能导致挤出缺陷。  
+> 敲击过程请观察螺丝刀，避免直接接触轴承，轴承受损可能导致挤出缺陷。  
 > ![pixpin_2026-08-26_18-09-19.jpg](https://wiki.bambulab.com/x1/troubleshooting/extruder-clog/pixpin_2026-08-26_18-09-19.jpg)
 
-![pixpin_2026-08-26_18-09-33.jpg](https://wiki.bambulab.com/x1/troubleshooting/extruder-clog/pixpin_2026-08-26_18-09-33.jpg)
+![20261225-1501382.gif](https://wiki.bambulab.com/p1/maintenance/extruder-maintenance/20261225-1501382.gif)
 
 ![](https://wiki.bambulab.com/p1/maintenance/extruder-maintenance/%E6%8C%A4%E5%87%BA%E6%9C%BA4%E9%83%A8%E5%88%86%E3%80%81.jpg)
 

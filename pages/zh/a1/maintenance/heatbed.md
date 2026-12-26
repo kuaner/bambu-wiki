@@ -4,7 +4,7 @@ title: "A1 热床更换指引"
 description: "本文提供将 A1 热床拆装指引及注意事项。"
 tags: ["热床"]
 created: 2024-03-23T10:27:23.797Z
-updated: 2026-12-15T01:41:51.728Z
+updated: 2026-12-25T06:20:26.633Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 ---
 
@@ -49,10 +49,6 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 > 在您对打印机进行维护或故障排查时，请先确认热端和热床的温度，避免在高温状态下操作，如果必须在高温状态下操作，请佩戴好隔热手套，以确保安全有效地执行维护工作。
 >
 > 如果您对本指南有任何疑问，请[点击这里提交工单](https://bambulab.cn/zh/sign-in?to=%2Fmy%2Fsupport%2Ftickets)，我们将及时回复并为您提供所需的帮助。
-
-## 拆装视频
-
-为了正确地完成热床的更换操作，建议您先完整地观看一次视频（或WIKI）内容。
 
 ## 拆除旧热床
 
@@ -106,7 +102,7 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 
 ### 步骤5:  断开热床线缆
 
-用手按压绝缘胶套，解锁加热线插头，断开2根热床加热线 ，然后断开4PIN的热床信号线，并将其从黑色胶布和白色硅胶中松出；
+用手按压绝缘胶套，**解锁加热线插头的卡扣**，断开2根热床加热线 。然后断开4PIN的热床信号线，并将其从黑色胶布和白色硅胶中松出；
 
 |  |  |  |
 | --- | --- | --- |
@@ -118,7 +114,7 @@ source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 | --- | --- | --- |
 |  |  |  |
 
-> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](https://wiki.bambulab.com/zh/filament-acc/acc/terminal-insulating-sleeve-change)。  
+> **ℹ️ 提示**：热床的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
 > ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### 步骤6:  正放打印机

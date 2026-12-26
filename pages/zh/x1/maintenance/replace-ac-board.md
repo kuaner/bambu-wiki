@@ -4,7 +4,7 @@ title: "更换 X1 系列打印机 AC 板"
 description: "本指南介绍更换 X1 系列打印机 AC 板的详细步骤。"
 tags: ["x1", "ac 电源板"]
 created: 2022-08-04T14:12:57.818Z
-updated: 2026-12-03T02:41:32.235Z
+updated: 2026-12-25T06:30:44.096Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replace-ac-board
 ---
 
@@ -29,6 +29,8 @@ source: https://wiki.bambulab.com/zh/x1/maintenance/replace-ac-board
 关闭电源，从电源插座上拔下电源线。
 
 ## 操作指南
+
+## 移除 AC 板
 
 ### 步骤 1 - 断开电源线
 
@@ -76,11 +78,17 @@ source: https://wiki.bambulab.com/zh/x1/maintenance/replace-ac-board
 
 ### 步骤 5 -移除保护盖
 
-拆下 6 颗螺丝，将电源模块保护盖移到一边，并断开加热床的电源线。
+拆下 6 颗螺丝，将电源模块保护盖移到一边。
 
 |  |  |
 | --- | --- |
 |  |  |
+
+移除保护胶套，用镊子协助解除锁扣，移除 2 根热床电源线。
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
 
 ### 步骤 6 -断开电缆
 
@@ -95,6 +103,8 @@ source: https://wiki.bambulab.com/zh/x1/maintenance/replace-ac-board
 |  |  |
 | --- | --- |
 |  |  |
+
+## 安装 AC 板
 
 ### 步骤 8 - 安装 AC 电源电路板
 

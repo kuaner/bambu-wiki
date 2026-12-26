@@ -3,8 +3,8 @@ path: zh/e1/maintenance/replace-purifier-power-supply
 title: "E1 电源更换指南"
 description: ""
 tags: []
-created: 2026-11-03T13:33:52.236Z
-updated: 2026-11-03T13:33:53.261Z
+created: 2026-12-25T06:16:10.607Z
+updated: 2026-12-25T06:16:10.607Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-power-supply
 ---
 

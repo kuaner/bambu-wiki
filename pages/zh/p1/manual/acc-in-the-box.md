@@ -4,11 +4,16 @@ title: "P1P 单机配件清单的补充说明"
 description: "此页面对 P1P 单机的配件清单进行说明。"
 tags: ["p1p"]
 created: 2022-12-15T09:04:28.825Z
-updated: 2025-12-24T12:18:39.659Z
+updated: 2026-12-25T04:07:18.294Z
 source: https://wiki.bambulab.com/zh/p1/manual/acc-in-the-box
 ---
 
 **配件的种类、数量可能会随时发生变化，请您以实际收到的为准。**
+
+> 借助**刮刀**等工具取模时，请沿着底面各边角轻轻铲开模型，直到模型能取下。  
+> **刮刀**前端较为锋利，请勿将刮刀朝向自身或他人，注意使用安全。  
+> 请勿使用刮刀拆卸支撑，请选用更为安全、便利的尖嘴钳。  
+> ![](https://wiki.bambulab.com/filament-acc/print-finish-adv/remove_prints_with_scraper.webp)
 
 P1P 配件清单中包含屏幕、32 GB Micro SD 卡（已预装至 打印机）、料盘架、料卷、备用喷嘴组件、喷嘴擦拭组件、电源线、通针、特氟龙管、热床刮刀刀片、六角扳手（H1.5 和 H2.0）、进料管固定器、PEI 纹理打印板（已预安装在热床上）。
 

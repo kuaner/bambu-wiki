@@ -4,13 +4,19 @@ title: "拓竹打印机内置模型"
 description: ""
 tags: []
 created: 2023-03-13T04:21:53.769Z
-updated: 2026-12-07T07:40:05.514Z
+updated: 2026-12-25T07:24:04.174Z
 source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 ---
 
 在这篇文章中，我们将分享所有在拓竹打印机中保存好的内置模型切片文件以及 STL 模型链接。用户可以在拓竹打印机上直接对这些内置文件发起打印。
 
 我们感谢所有制作这些模型并公开分享它们的创作者！
+
+## 注意事项
+
+> 借助**刮刀**等工具取模时，请沿着底面各边角轻轻铲开模型，直到模型能取下。  
+> **刮刀**前端较为锋利，请勿将刮刀朝向自身或他人，注意使用安全。  
+> ![](https://wiki.bambulab.com/filament-acc/print-finish-adv/remove_prints_with_scraper.webp)
 
 ## 拓竹 X1 系列打印机
 
@@ -378,7 +384,7 @@ source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 
 #### H2C
 
-[点击此处](https://public-cdn.bambulab.com/wiki/model/H2C-internal-sliced-files.zip)下载拓竹 H2C 系列打印机的内置切片文件
+[点击此处](https://public-cdn.bambulab.com/wiki/model/H2C-internal-sliced-files.zip)下载拓竹 H2C 打印机的内置切片文件
 
 #### H2D
 
@@ -386,7 +392,7 @@ source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 
 #### H2S
 
-[点击此处](https://public-cdn.bambulab.com/wiki/model/H2S-internal-sliced-files.zip)下载拓竹 H2S 系列打印机的内置切片文件
+[点击此处](https://public-cdn.bambulab.com/wiki/model/H2S-internal-sliced-files.zip)下载拓竹 H2S 打印机的内置切片文件
 
 ### STL 文件
 

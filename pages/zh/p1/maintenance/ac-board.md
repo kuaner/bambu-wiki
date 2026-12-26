@@ -4,7 +4,7 @@ title: "更换 P1 系列打印机 AC 板"
 description: "拆装 P1 系列打印机 AC 板的操作步骤"
 tags: []
 created: 2022-12-15T15:01:21.248Z
-updated: 2026-12-22T03:39:20.095Z
+updated: 2026-12-25T03:50:05.226Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 ---
 
@@ -37,9 +37,14 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 移除保护胶套，用镊子协助解除锁扣，拔出 2 根热床电源线。
 
-> 各类线缆接头的拆装方式，可参考[打印机连接线缆的插头拆装](../../knowledge-sharing/printer-electronic-connectors-guide.md)
-
 ![](https://wiki.bambulab.com/p1/maintenance/ac-board/disconnect_power_sockets.jpg)
+
+|  |  |
+| --- | --- |
+|  |  |
+
+> **ℹ️ 提示**：热床线缆的**插簧绝缘保护套**（位于 AC 板上），已由原来的透明/蓝色变更为白色，部分保护套的安装方式有所变化。如您的机器使用白色保护套，请参考 [插簧绝缘保护套变更说明](../../filament-acc/acc/terminal-insulating-sleeve-change.md)。  
+> ![note-type.png](https://wiki.bambulab.com/filament-acc/acc/terminal-insulating-sleeve-change/note-type.png)
 
 ### **第 3 步 -** 断开 AC 板电源线
 
@@ -69,7 +74,7 @@ source: https://wiki.bambulab.com/zh/p1/maintenance/ac-board
 
 ### **第 3 步 -** 连接热床电源线
 
-检查热床电源线插头，如有问题需要先进行处理。然后插到 AC 板对应接口上，装好保护胶套。
+检查热床电源线插头，确认卡扣状态正确。然后将插簧插到 AC 板对应接口上，将保护胶套安装到位。
 
 |  |  |
 | --- | --- |

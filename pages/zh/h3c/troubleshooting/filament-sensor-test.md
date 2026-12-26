@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 打印头进料霍尔排查指南"
 description: ""
 tags: []
 created: 2026-11-03T12:08:51.669Z
-updated: 2026-12-22T09:21:23.282Z
+updated: 2026-12-25T03:21:54.439Z
 source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 ---
 
@@ -91,3 +91,5 @@ source: https://wiki.bambulab.com/zh/h3c/troubleshooting/filament-sensor-test
 |  |  |
 | --- | --- |
 | 图 | 图 |
+
+若发现摇臂回弹异常，或者磁铁状态异常，可以参考文末的方式联系售后技术支持说明情况。
