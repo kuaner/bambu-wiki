@@ -4,7 +4,7 @@ title: "更换 P2S/X2D  电源开关插座"
 description: "本文介绍了如何更换 P2S/X2D  电源开关插座"
 tags: []
 created: 2025-10-14T12:55:03.474Z
-updated: 2026-12-24T08:08:29.163Z
+updated: 2026-12-24T08:08:30.085Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/replace-power-switch-assembly
 ---
 

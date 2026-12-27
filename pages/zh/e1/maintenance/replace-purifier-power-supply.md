@@ -4,7 +4,7 @@ title: "E1 电源更换指南"
 description: ""
 tags: []
 created: 2026-12-25T06:16:10.607Z
-updated: 2026-12-25T06:16:10.607Z
+updated: 2026-12-25T06:16:11.640Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-power-supply
 ---
 

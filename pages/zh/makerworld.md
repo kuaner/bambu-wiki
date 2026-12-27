@@ -4,7 +4,7 @@ title: "MakerWorld"
 description: ""
 tags: ["makerworld"]
 created: 2023-11-14T01:31:46.524Z
-updated: 2026-12-24T07:32:02.473Z
+updated: 2026-12-24T07:32:03.387Z
 source: https://wiki.bambulab.com/zh/makerworld
 ---
 

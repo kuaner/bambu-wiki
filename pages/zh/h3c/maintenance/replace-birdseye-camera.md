@@ -4,7 +4,7 @@ title: "拓竹H3C 俯视摄像头更换指南"
 description: "本文介绍在拓竹H3C 上加装和拆卸俯视摄像头的具体操作方式。"
 tags: []
 created: 2026-11-03T12:38:02.460Z
-updated: 2026-12-24T06:06:33.247Z
+updated: 2026-12-24T06:06:34.130Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-birdseye-camera
 ---
 

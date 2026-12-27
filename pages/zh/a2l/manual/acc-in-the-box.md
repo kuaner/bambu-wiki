@@ -4,7 +4,7 @@ title: "A2L 包装清单"
 description: "本文汇总 A2L AMS 套装和单机的包装配件清单"
 tags: []
 created: 2026-06-01T13:01:54.760Z
-updated: 2026-12-25T04:07:24.102Z
+updated: 2026-12-25T04:07:24.988Z
 source: https://wiki.bambulab.com/zh/a2l/manual/acc-in-the-box
 ---
 

@@ -4,7 +4,7 @@ title: "E1 风扇更换指南"
 description: ""
 tags: []
 created: 2026-12-25T06:16:08.621Z
-updated: 2026-12-25T06:16:08.621Z
+updated: 2026-12-25T06:16:09.572Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-fan
 ---
 

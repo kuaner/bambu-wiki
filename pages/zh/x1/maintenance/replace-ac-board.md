@@ -4,7 +4,7 @@ title: "更换 X1 系列打印机 AC 板"
 description: "本指南介绍更换 X1 系列打印机 AC 板的详细步骤。"
 tags: ["x1", "ac 电源板"]
 created: 2022-08-04T14:12:57.818Z
-updated: 2026-12-25T06:30:44.096Z
+updated: 2026-12-25T06:30:45.019Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replace-ac-board
 ---
 

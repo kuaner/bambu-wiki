@@ -4,7 +4,7 @@ title: "A2L 单机开箱指南"
 description: "本文介绍 A2L 单机的开箱步骤。"
 tags: []
 created: 2026-06-01T13:01:09.653Z
-updated: 2026-12-24T09:34:04.892Z
+updated: 2026-12-24T09:34:05.780Z
 source: https://wiki.bambulab.com/zh/a2l/manual/unboxing-a2l
 ---
 

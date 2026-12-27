@@ -4,7 +4,7 @@ title: "H2C 包装清单"
 description: ""
 tags: []
 created: 2025-11-18T12:39:57.583Z
-updated: 2026-12-25T04:07:27.133Z
+updated: 2026-12-25T04:07:28.059Z
 source: https://wiki.bambulab.com/zh/h2c/acc-in-the-box
 ---
 

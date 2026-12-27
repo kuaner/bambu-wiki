@@ -4,7 +4,7 @@ title: "P3C 常见问题"
 description: "本文收录关于 P3C 性能、配件、使用及维护相关的常见问题。"
 tags: []
 created: 2026-11-24T14:00:56.065Z
-updated: 2026-12-24T06:30:09.472Z
+updated: 2026-12-24T06:30:10.502Z
 source: https://wiki.bambulab.com/zh/p3c/manual/faq
 ---
 

@@ -4,7 +4,7 @@ title: "H2D 包装清单"
 description: "本文汇总 H2D多色打印套装\ H2D 激光全能套装\H2D单机版本的包装配件清单"
 tags: []
 created: 2025-04-01T13:06:45.557Z
-updated: 2026-12-25T04:07:25.622Z
+updated: 2026-12-25T04:07:26.500Z
 source: https://wiki.bambulab.com/zh/h2/manual/acc-in-the-box
 ---
 

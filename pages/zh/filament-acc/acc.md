@@ -4,7 +4,7 @@ title: "配件"
 description: ""
 tags: []
 created: 2023-09-07T02:38:24.600Z
-updated: 2026-12-24T09:31:34.147Z
+updated: 2026-12-24T09:31:35.059Z
 source: https://wiki.bambulab.com/zh/filament-acc/acc
 ---
 

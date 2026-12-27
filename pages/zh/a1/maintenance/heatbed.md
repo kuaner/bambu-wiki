@@ -4,7 +4,7 @@ title: "A1 热床更换指引"
 description: "本文提供将 A1 热床拆装指引及注意事项。"
 tags: ["热床"]
 created: 2024-03-23T10:27:23.797Z
-updated: 2026-12-25T06:20:26.633Z
+updated: 2026-12-25T06:20:27.504Z
 source: https://wiki.bambulab.com/zh/a1/maintenance/heatbed
 ---
 

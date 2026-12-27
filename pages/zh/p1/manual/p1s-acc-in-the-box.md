@@ -4,7 +4,7 @@ title: "P1S 单机配件清单的补充说明"
 description: "此页面对 P1S 单机的配件清单进行说明。"
 tags: ["p1s", "开箱", "配件清单"]
 created: 2023-07-05T09:33:04.588Z
-updated: 2026-12-25T04:07:19.749Z
+updated: 2026-12-25T04:07:20.563Z
 source: https://wiki.bambulab.com/zh/p1/manual/p1s-acc-in-the-box
 ---
 

@@ -4,7 +4,7 @@ title: "X1C单机和套装包装内配件的补充说明"
 description: "配件箱内小配件的介绍"
 tags: ["x1"]
 created: 2022-10-19T07:42:19.592Z
-updated: 2026-12-25T04:07:16.741Z
+updated: 2026-12-25T04:07:17.632Z
 source: https://wiki.bambulab.com/zh/x1/manual/acc-in-the-box
 ---
 

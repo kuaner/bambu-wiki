@@ -4,7 +4,7 @@ title: "R1 激光工作异常故障排查"
 description: "本文介绍 R1 激光出光异常的排查方法。"
 tags: []
 created: 2026-12-25T10:58:37.740Z
-updated: 2026-12-25T12:28:13.127Z
+updated: 2026-12-25T12:28:14.059Z
 source: https://wiki.bambulab.com/zh/r1/troubleshooting/laser-emission-fault
 ---
 

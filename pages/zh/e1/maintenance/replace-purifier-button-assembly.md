@@ -4,7 +4,7 @@ title: "E1 按键板和 6-pin 接口板更换指南"
 description: ""
 tags: []
 created: 2026-12-25T06:16:09.719Z
-updated: 2026-12-25T06:16:09.719Z
+updated: 2026-12-25T06:16:10.702Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-button-assembly
 ---
 

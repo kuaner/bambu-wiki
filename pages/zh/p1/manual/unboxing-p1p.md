@@ -4,7 +4,7 @@ title: "开箱 P1P"
 description: "本指南提供开箱并组装 P1P 打印机的详细步骤。"
 tags: ["p1p"]
 created: 2022-12-13T13:49:50.694Z
-updated: 2026-12-24T09:39:03.355Z
+updated: 2026-12-24T09:39:04.269Z
 source: https://wiki.bambulab.com/zh/p1/manual/unboxing-p1p
 ---
 

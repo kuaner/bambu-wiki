@@ -4,7 +4,7 @@ title: "E1 空气净化器开箱和安装指南"
 description: "本文介绍了拓竹 E1 空气净化器的开箱步骤、安装与连接教程、使用方法以及相关注意事项。"
 tags: []
 created: 2026-11-03T13:52:29.027Z
-updated: 2026-12-25T07:48:40.272Z
+updated: 2026-12-25T07:48:41.183Z
 source: https://wiki.bambulab.com/zh/e1/manual/unboxing-installation-guide
 ---
 

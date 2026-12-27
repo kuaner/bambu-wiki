@@ -4,7 +4,7 @@ title: "H2D Pro 开箱指南"
 description: ""
 tags: []
 created: 2025-08-08T10:10:53.953Z
-updated: 2026-12-24T09:36:19.180Z
+updated: 2026-12-24T09:36:20.074Z
 source: https://wiki.bambulab.com/zh/h2d-pro/manual/unboxing-guide
 ---
 

@@ -4,7 +4,7 @@ title: "A1 单机/combo 开箱指南（新）"
 description: "A1 套装/单机新包装的开箱步骤"
 tags: ["a1"]
 created: 2024-07-09T06:35:03.748Z
-updated: 2026-12-24T09:40:47.883Z
+updated: 2026-12-24T09:40:48.799Z
 source: https://wiki.bambulab.com/zh/a1/manual/unboxing-a1-new
 ---
 

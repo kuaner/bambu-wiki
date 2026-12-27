@@ -4,7 +4,7 @@ title: "E1 主板更换指南"
 description: ""
 tags: []
 created: 2026-12-25T06:16:10.913Z
-updated: 2026-12-25T06:16:10.913Z
+updated: 2026-12-25T06:16:11.922Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-main-board
 ---
 

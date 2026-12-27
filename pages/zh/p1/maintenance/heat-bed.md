@@ -4,7 +4,7 @@ title: "P1 系列热床拆装指引"
 description: "拆装 P1 打印机热床的操作步骤"
 tags: ["热床", "p1"]
 created: 2022-12-11T15:41:56.410Z
-updated: 2026-12-25T03:44:48.982Z
+updated: 2026-12-25T03:44:49.953Z
 source: https://wiki.bambulab.com/zh/p1/maintenance/heat-bed
 ---
 

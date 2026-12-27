@@ -4,7 +4,7 @@ title: "开箱 X1C Combo"
 description: "本指南提供开箱 X1C Combo 的详细步骤。"
 tags: ["x1cc"]
 created: 2022-07-29T07:13:00.698Z
-updated: 2026-12-24T09:42:29.318Z
+updated: 2026-12-24T09:42:30.253Z
 source: https://wiki.bambulab.com/zh/x1/manual/unboxing-combo
 ---
 

@@ -4,7 +4,7 @@ title: "开箱 P1S"
 description: "本指南提供开箱和组装 P1S 的详细步骤。"
 tags: ["p1s", "开箱", "单品", "配件", "清单"]
 created: 2023-07-05T13:32:19.698Z
-updated: 2026-12-24T09:39:42.671Z
+updated: 2026-12-24T09:39:43.554Z
 source: https://wiki.bambulab.com/zh/p1/manual/unboxing-p1s
 ---
 

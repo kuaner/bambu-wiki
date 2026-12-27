@@ -4,7 +4,7 @@ title: "P1P 单机配件清单的补充说明"
 description: "此页面对 P1P 单机的配件清单进行说明。"
 tags: ["p1p"]
 created: 2022-12-15T09:04:28.825Z
-updated: 2026-12-25T04:07:18.294Z
+updated: 2026-12-25T04:07:19.108Z
 source: https://wiki.bambulab.com/zh/p1/manual/acc-in-the-box
 ---
 

@@ -4,7 +4,7 @@ title: "X2D"
 description: ""
 tags: []
 created: 2026-04-13T03:43:10.298Z
-updated: 2026-12-24T06:34:31.913Z
+updated: 2026-12-24T06:34:32.828Z
 source: https://wiki.bambulab.com/zh/x2d
 ---
 

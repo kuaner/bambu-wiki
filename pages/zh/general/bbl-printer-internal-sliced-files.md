@@ -4,7 +4,7 @@ title: "拓竹打印机内置模型"
 description: ""
 tags: []
 created: 2023-03-13T04:21:53.769Z
-updated: 2026-12-25T07:24:04.174Z
+updated: 2026-12-25T07:24:05.109Z
 source: https://wiki.bambulab.com/zh/general/bbl-printer-internal-sliced-files
 ---
 

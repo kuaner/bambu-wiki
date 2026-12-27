@@ -4,7 +4,7 @@ title: "拓竹H3C 配件清单"
 description: "本文汇总拓竹H3C 与 AMS 3H 的包装配件清单。"
 tags: []
 created: 2026-11-03T12:11:28.253Z
-updated: 2026-12-25T04:07:30.173Z
+updated: 2026-12-25T04:07:31.082Z
 source: https://wiki.bambulab.com/zh/h3c/manual/acc-in-the-box
 ---
 

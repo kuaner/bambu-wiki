@@ -4,7 +4,7 @@ title: "X2D 缓冲器清洁指南"
 description: "本文将介绍如何清洁 X2D 缓冲器内碎屑。"
 tags: []
 created: 2026-12-24T03:05:39.971Z
-updated: 2026-12-24T06:33:48.386Z
+updated: 2026-12-24T06:33:49.277Z
 source: https://wiki.bambulab.com/zh/x2d/maintenance/x2d-buffer-cleaning
 ---
 

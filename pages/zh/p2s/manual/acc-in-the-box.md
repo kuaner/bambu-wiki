@@ -4,7 +4,7 @@ title: "P2S 包装清单"
 description: "本文汇总 P2S 多色打印套装\单机版本的包装配件清单"
 tags: []
 created: 2025-10-14T13:15:10.600Z
-updated: 2026-12-25T04:07:33.345Z
+updated: 2026-12-25T04:07:34.231Z
 source: https://wiki.bambulab.com/zh/p2s/manual/acc-in-the-box
 ---
 
