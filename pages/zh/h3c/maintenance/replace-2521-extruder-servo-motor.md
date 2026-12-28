@@ -4,7 +4,7 @@ title: "拓竹H3C/P3C 挤出电机更换指南"
 description: ""
 tags: []
 created: 2026-11-03T12:47:57.310Z
-updated: 2026-12-07T07:53:39.777Z
+updated: 2026-12-27T13:33:24.708Z
 source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2521-extruder-servo-motor
 ---
 
@@ -69,12 +69,12 @@ source: https://wiki.bambulab.com/zh/h3c/maintenance/replace-2521-extruder-servo
 
 ### 第 4 步 移除挤出电机
 
-用 H1.5 内六角扳手移除 1 颗轴承螺丝（含垫圈）和 3 颗电机固定螺丝。
+用 H1.5 内六角扳手移除 1 颗轴承螺丝（含弹片）和 3 颗电机固定螺丝。
 
 > 重要：
 >
-> 1. 轴承螺丝上的弹片不可缺少，请注意保管，并确保在组装时有带上弹片；
-> 2. 弹片的方向：触点必须朝向轴承。
+> 1. 弹片的安装方向：触点必须朝向轴承。
+> 2. 弹片如不慎丢失，可正常锁回螺丝使用，如使用有异常，请联系 Bambu Lab 服务团队寻求进一步帮助。
 
 |  |  |
 | --- | --- |
