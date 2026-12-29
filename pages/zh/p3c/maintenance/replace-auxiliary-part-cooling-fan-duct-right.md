@@ -4,7 +4,7 @@ title: "P3C 右辅助部件冷却风扇风道"
 description: "本文介绍了如何更换 P3C 右辅助部件冷却风扇及风道"
 tags: []
 created: 2026-11-24T14:06:14.821Z
-updated: 2026-12-07T07:56:16.904Z
+updated: 2026-12-28T05:02:49.999Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right
 ---
 
@@ -41,7 +41,7 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-auxiliary-part-cool
 
 ### 步骤 1. 移除背板
 
-您可以参考WIKI：[P3C 背板更换指南](replace-back-panel.md) ，完成 6-pin 接口板/缓冲器和背板的移除。
+您可以参考 Wiki：[P3C 背板更换指南](replace-back-panel.md) ，完成 6-pin 接口板/缓冲器和背板的移除。
 
 ![003.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right/zh/003.png)
 
@@ -57,7 +57,7 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-auxiliary-part-cool
 
 ![005.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right/zh/005.png)
 
-使用 H1.5 内六角扳手移除风道与打印机金属框架连接的 2 颗螺丝；
+使用 H2.0 内六角扳手移除风道与打印机金属框架连接的 2 颗螺丝；
 
 ![006.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right/zh/006.png)
 
@@ -126,7 +126,7 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-auxiliary-part-cool
 
 ![025.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right/zh/025.png)
 
-使用 H1.5 内六角扳手移除风道与打印机金属框架连接的 2 颗螺丝；
+使用 H2.0 内六角扳手锁入风道与打印机金属框架连接的 2 颗螺丝；
 
 ![026.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-auxiliary-part-cooling-fan-duct-right/zh/026.png)
 

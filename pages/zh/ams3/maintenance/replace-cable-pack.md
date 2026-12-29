@@ -4,7 +4,7 @@ title: "AMS 3H 线材包更换指南"
 description: "本文介绍了AMS 3H 线材包更换指南"
 tags: []
 created: 2026-11-06T10:13:06.983Z
-updated: 2026-12-07T07:55:12.413Z
+updated: 2026-12-29T03:03:49.703Z
 source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-cable-pack
 ---
 
@@ -14,12 +14,12 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-cable-pack
 
 | 编号 | 用途 / 连接对象 | 实物图示 |
 | --- | --- | --- |
-| 1 | AMS 主板 - AMS AC 板连接线 | Image |
-| 2 | AMS 主板 - 6pin接口板连接线 （24 V 电源） |  |
-| 3 | AMS 主板 - 接口板连接线 |  |
+| 1 | AMS 主板 - AMS AC 板连接线 | ams_cables_1.jpg |
+| 2 | AMS 主板 - 接口板连接线 |  |
+| 3 | AMS 3H 选料位置传感器连接线 |  |
 | 5 | 入料口组件连接线 （ H8 用） |  |
 | 5 | 入料口组件连接线 （ 非 H8 用） |  |
-| 6 | AMS 3H 自动进料组件指示灯连接线 |  |
+| 6 | AMS 3H 指示灯板连接线 |  |
 
 ## 何时更换
 
@@ -67,47 +67,22 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-cable-pack
 
 将新的线缆分别连接到接口板和主板的连接器，并将线缆整理入卡扣中，即完成连接线的更换。
 
-### 第 5 步 更换 AMS 主板 到 6 pin 接口板连接线
-
-按压AMS 主板电源线插头锁扣并拔出，然后将线缆从卡扣中松出。
-
-![006.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/006.jpg)
-
-从电源插座边角处用力扳开尾板并取下；将线缆继续从卡扣中松出，用 H2.0 内六角扳手移除两颗螺丝。
-
-|  |  |
-| --- | --- |
-| 007.jpg | 008.jpg |
-
-将电源插座松出，可从 6 pin 接口板背面将线缆断开，并移除。换上新的线缆，安装电源插座并锁上螺丝，将上面的操作顺序反过来，可安装好新的线缆。
-
-|  |  |
-| --- | --- |
-| 009.jpg | 010.jpg |
-
-### 第 6 步 更换入料口线缆/ AMS 状态指示灯板线缆
+### 第 5 步 更换入料口线缆
 
 1. 翻转 AMS 舱体， 使其正面朝上，并打上盖。参考 WIKI: [AMS 3H 自动进料组件上盖更换指南](replace-auto-filament-loader-cover.md)，移除自动进料组件上盖。
 
 ![011.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/011.jpg)
 
-2. 根据要更换的线缆，按压插头解除锁定并断开连接（入料口/指示灯板端），断开的线缆会自然向后掉落。(下图是指示灯板和 H7\H9 三根线缆的位置示意图，选 H7 和 H9 是因为刚好两个入料口靠近，且分别连接到 AMS 主板和 接口板。)
-
-|  |  |
-| --- | --- |
-| 012.jpg | 013.jpg |
+2. 根据要更换的线缆，按压插头解除锁定并断开入料口处的连接线缆，断开的线缆会自然向后掉落。(下图 H7\H9 两根线缆的位置示意图，选 H7 和 H9 是因为刚好两个入料口靠近，且分别连接到 AMS 主板和 接口板。)  
+   ![013.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/013.jpg)
 
 然后接上新的线缆，并从原线缆位置穿过过线孔。
 
 ![014.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/014.jpg)
 
-3. 参考 WIKI: [AMS 3H 自动进料组件上盖更换指南](replace-auto-filament-loader-cover.md)，安装好自动进料组件上盖。
+3. 将 AMS 舱体底面朝上翻转放置，断开主板或接口板上的旧连接线并接入新线，随后严格沿原布线路径整理固定，确保线缆平整。
 
-![015.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/015.jpg)
-
-4. 将 AMS 舱体底面朝上翻转放置，断开主板或接口板上的旧连接线并接入新线，随后严格沿原布线路径整理固定，确保线缆平整。
-
-![016.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/016.jpg)
+![h_cables_1.jpg](https://wiki.bambulab.com/ams-3h/replacement/h_cables_1.jpg)
 
 > 注意：
 >
@@ -115,9 +90,25 @@ source: https://wiki.bambulab.com/zh/ams3/maintenance/replace-cable-pack
 >
 > ![017.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/017.jpg)
 
+### 第 6 步 更换 AMS 3H 选料位置传感器连接线 / AMS 3H 指示灯板连接线
+
+1. 选料位置传感器连接器和AMS 3H 指示灯板连接线的连接器比较接近，可以根据需求断开连接线，并接上新的连接线，并将新连接线从原位置穿过过线孔。
+
+|  |  |
+| --- | --- |
+|  | 012.jpg |
+
+2. 将 AMS 舱体底面朝上翻转放置，断开主板或接口板上的旧连接线并接入新线，随后严格沿原布线路径整理固定，确保线缆平整。
+
+![selector_cable_1.jpg](https://wiki.bambulab.com/ams-3h/replacement/selector_cable_1.jpg)
+
+3. 参考 WIKI: [AMS 3H 自动进料组件上盖更换指南](replace-auto-filament-loader-cover.md)，安装好自动进料组件上盖。
+
+![015.jpg](https://public-cdn.bblmw.com/wiki/new/ams3/maintenance/replace-cable-pack/zh/015.jpg)
+
 ### 第 7 步 安装 AMS 主板/ 接口板装饰盖
 
-检查线缆，确诊已整理好，然后装上 AMS 主板 装饰盖和接口板装饰盖，分别锁入螺丝固定。
+检查线缆，确认已整理好，然后装上 AMS 主板 装饰盖和接口板装饰盖，分别锁入螺丝固定。
 
 |  |  |
 | --- | --- |

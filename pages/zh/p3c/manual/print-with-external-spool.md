@@ -4,7 +4,7 @@ title: "P3C 外挂进料指南"
 description: "本文介绍如何使用 P3C 外挂料盘进料。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:09.668Z
-updated: 2026-12-07T07:56:08.811Z
+updated: 2026-12-28T07:08:25.679Z
 source: https://wiki.bambulab.com/zh/p3c/manual/print-with-external-spool
 ---
 
@@ -36,7 +36,7 @@ source: https://wiki.bambulab.com/zh/p3c/manual/print-with-external-spool
 
 ![004.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/print-with-external-spool/zh/004.png)
 
-2. 从配件盒里取出料盘支架接头和螺丝，将螺丝放进接头中；
+2. 取出料盘支架接头和螺丝，将螺丝放进接头中；
 
 ![005.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/print-with-external-spool/zh/005.png)
 

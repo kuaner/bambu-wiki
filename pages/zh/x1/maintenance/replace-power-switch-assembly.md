@@ -4,7 +4,7 @@ title: "更换电源开关座"
 description: "本文章介绍了X1系列电源开关座的更换步骤"
 tags: ["x1", "x1c", "x1e"]
 created: 2023-12-05T02:55:25.226Z
-updated: 2026-12-07T07:41:14.626Z
+updated: 2026-12-28T01:55:15.856Z
 source: https://wiki.bambulab.com/zh/x1/maintenance/replace-power-switch-assembly
 ---
 
@@ -143,7 +143,7 @@ source: https://wiki.bambulab.com/zh/x1/maintenance/replace-power-switch-assembl
 
 |  |  |
 | --- | --- |
-|  | 去掉图片箭头_(1)1.png |
+|  | pixpin_2026-12-28_09-52-33.jpg |
 
 ### 步骤4 - 安装保护盖
 

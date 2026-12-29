@@ -4,9 +4,26 @@ title: "P3C 固件发布记录"
 description: "本文记录 P3C 固件版本的更新内容。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:00:51.781Z
-updated: 2026-12-07T07:56:05.149Z
+updated: 2026-12-28T13:14:50.092Z
 source: https://wiki.bambulab.com/zh/p3c/manual/firmware-release-history
 ---
+
+## 01.01.01.01（20261228）
+
+### 新功能
+
+1. 新增 “完整退料” 功能，选择此功能后，退料过程中不再切断耗材。退料后请手动剪平料头，方便后续更快捷进料。更多信息请参考Wiki：[P3C 完整退料指南](deep-unload-guide.md)
+
+![p3c-unload.jpg](https://wiki.bambulab.com/p3c/manual/p3c-unload.jpg)
+
+### 功能优化
+
+1. 优化挤出补偿控制策略，提升底层打印质量。
+2. 优化开箱后首次进料体验。
+
+### 问题修复
+
+1. 修复部分场景下切换耗材入口时，批量退料界面偶发误显示 “未进料” 的问题。
 
 ## 01.01.00.00（20261124）
 

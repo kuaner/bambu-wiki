@@ -4,7 +4,7 @@ title: "P3C 打印头组件更换指南"
 description: ""
 tags: []
 created: 2026-11-24T14:06:20.420Z
-updated: 2026-12-14T01:46:27.145Z
+updated: 2026-12-28T08:47:35.267Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 ---
 
@@ -26,10 +26,8 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 
 ## 安全提示
 
-> - 在对 AMS 及其内部电子设备进行任何维护工作之前，请关闭 AMS 及打印机电源，并断开电源连接，以避免发生电路短路从而引起额外的电子设备损坏和安全隐患。
->
-> ![001.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/001.png)
->
+> - 在对 AMS 及其内部电子设备进行任何维护工作之前，请关闭 AMS 及打印机电源，并断开电源连接，以避免发生电路短路从而引起额外的电子设备损坏和安全隐患。  
+>   ![001.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/001.png)
 > - 拆装过程中请避免暴力操作，防止造成零部件或连接结构的二次损伤。
 > - 拆除部件前，请妥善保管拆除的固定螺丝，以免丢失。
 > - 在您对打印机进行维护或故障排查时，请先确认热端和热床的温度，避免在高温状态下操作，如果必须在高温状态下操作，请佩戴好隔热手套，以确保安全有效地执行维护工作。
@@ -91,7 +89,9 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 
 然后将料管从卡扣及橡胶圈上松出，移除料管。
 
-![013.jpeg](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/013.jpeg)
+|  |  |
+| --- | --- |
+| 021.jpeg | 013.jpeg |
 
 用 H1.5 内六角扳手按下图标记的顺序移除 3 颗螺丝，然后拔出热端。
 
@@ -101,7 +101,7 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 
 ## 安装打印头组件
 
-> \*\*温馨提示：\*\*在您准备拧热端螺丝时，请注意观察螺丝孔边上是否有很靠近的连接线并进行避让，避免损坏线缆导致热端加热异常。
+> **⚠️ 注意**：固定热端螺丝前，请检查螺丝孔旁是否有很靠近的连接线并进行避让，以免损伤线缆，导致热端加热异常。
 >
 > ![016.jpg](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/016.jpg)
 
@@ -139,19 +139,27 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 | --- | --- |
 | 024.png | 025.png |
 
-向前移动滑块,将料管连接到料管支架上。
+向前移动滑块，将料管连接到料管支架上。
 
 ![026.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/026.png)
 
-将 6-pin 线插头穿到另一侧，并将线缆固定到卡扣上。
+将工具头线缆（6-pin 线）插头穿到另一侧。
 
 ![027.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/027.png)
 
-**为确保打印头线缆长度适宜并防止工具头运动时发生干涉，请将中间卡扣对准空心橙色丝印中心。**
+> **ℹ️ 提示**：工具头线缆有两个版本，过线扣外观和橙色丝印位置有所不同。请参考下图识别线缆版本，再按对应方法安装。  
+> ![version-zh.jpg](https://wiki.bambulab.com/p3c/maintenance/replace-printtool/version-zh.jpg)
 
-![028.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/028.png)
+**为确保打印头线缆长度适宜，防止工具头运动时发生干涉**，请根据线缆版本定位并安装：
 
-连接 6-pin 线，可通过 6-pin 线的位置是否对齐来判断线缆是否插到位。
+- **版本一**：橙色丝印**中心对准中间的卡扣**，理顺线缆并卡入各卡扣。  
+  ![028.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/028.png)
+- **版本二**：橙色丝印**以后方的卡扣为参照（见右下方示意图）**，理顺线缆并卡入各卡扣。  
+  ![v2-install-diagram-zh.jpg](https://wiki.bambulab.com/p3c/maintenance/replace-printtool/v2-install-diagram-zh.jpg)
+
+  
+
+连接工具头线缆，可通过 6-pin 线的位置是否对齐来判断线缆是否插到位。
 
 ![029.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/replace-printtool/zh/029.png)
 
@@ -196,7 +204,3 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-printtool
 您可以通过 6-pin 插头的位置是否对齐来判断线缆是否插到位。
 
 ![check_cable_fully_seated.png](https://wiki.bambulab.com/h3c/troubleshooting/hmscode/0300_0200_0001_000b/check_cable_fully_seated.png)
-
-## 所涉及到的螺丝（非必要）
-
-更多关于螺丝相关内容介绍可参考 [Bambu Lab 常见螺钉](../../knowledge-sharing/common-screws.md)。
