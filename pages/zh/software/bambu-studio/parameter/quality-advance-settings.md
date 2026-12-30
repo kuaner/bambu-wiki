@@ -4,7 +4,7 @@ title: "Bambu Studio 质量高级设置"
 description: "介绍 Bambu Studio 中质量相关的高级参数的作用"
 tags: ["bambu studio", "打印质量"]
 created: 2024-08-22T13:07:43.829Z
-updated: 2026-12-17T06:59:54.189Z
+updated: 2026-12-29T12:33:54.357Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/quality-advance-settings
 ---
 
@@ -153,3 +153,44 @@ Bambu Studio 1.9.4版本引入了平滑速度的选项。悬垂和非悬垂区�
 - **外墙速度本身就稳定的模型**：如标准方块、统一截面的简单几何体，无明显速度突变。
 - **细小模型**：外墙面积小，肉眼几乎无法察觉差异，收益有限。
 - **打样调参 / 频繁切片迭代时**：启用该功能后切片耗时会增加，影响调试效率。
+
+## 切片间隙闭合半径
+
+![Slice gap closing radius in the Precision group](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/slice-gap-closing-radius-setting.png)
+
+**设置位置：** 在**质量**选项卡的**精度**组中。
+
+### 功能说明
+
+有些模型表面存在细小的裂缝或间隙。切片时，宽度小于该设定值两倍的间隙会被填补。
+
+默认值为 0.049 mm，因此宽度小于约 0.1 mm 的间隙会闭合。例如，间距为 0.08 mm 的两个零件会被切片为一个整体。
+
+下图展示了同样三个方块在两种设置下的切片结果。第一个与第二个方块相距 0.08 mm，第二个与第三个方块相距 0.15 mm。使用默认值时，前两个方块会合为一体；设为 0 时，三个方块均保持分离。
+
+![Three blocks sliced with the default value and with 0](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/slice-gap-closing-radius-preview.png)
+
+闭合间隙可能会降低最终的打印分辨率，因此建议将此值保持在较低水平。
+
+**适用场景：** 大多数模型可保留默认值。如果模型中有宽度小于约 0.1 mm 且必须保留的间隙，请调低此值。部分打印指南也会指定不同的值：遥控模型打印指南将其设为 0，发泡 ASA 打印指南将其设为 0.02 mm。
+
+> **💡 提示**
+>
+> - 如果两个本应分离的零件在**预览**中连在一起，可能是因为两者之间的间隙小于设定值的两倍。可增大模型中的间隙，或调低此值。
+> - 将此值设为 0，即可关闭间隙闭合功能。
+
+**了解更多：** [使用发泡 PLA 打印遥控模型的说明](../../../knowledge-sharing/studio-settings-for-rc-models.md)、[发泡 ASA 打印指南](../../../filament-acc/filament/asa-aero-printing-guide.md)
+
+## 精准外墙尺寸
+
+![slice_gap_closing_radius_zh.png](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/slice_gap_closing_radius_zh.png)
+
+**设置位置：** 在**质量**选项卡的**精度**组中。此选项仅在启用**开发者模式**后显示。打开**偏好设置**，进入**其他**，然后在**开发者模式**区域勾选**开发者模式**。
+
+### 功能说明
+
+精准外墙尺寸通过调整外墙与相邻内墙之间的间距，提高外壳的尺寸精度，同时改善层与层之间的一致性。
+
+外墙位置不变，相邻内墙与外墙的间距略微增大。
+
+仅当**墙顺序**设为**内墙/外墙**时，精准外墙尺寸才会生效。使用其他顺序时，软件会忽略此设置并显示警告。

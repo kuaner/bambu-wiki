@@ -4,7 +4,7 @@ title: "自动圆形轴孔补偿功能"
 description: "关于自动圆形轴孔补偿功能"
 tags: []
 created: 2025-03-25T06:05:32.378Z
-updated: 2025-09-04T04:26:42.766Z
+updated: 2026-12-29T12:22:50.954Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/manual/auto-circle-contour-compensation
 ---
 
@@ -25,6 +25,30 @@ Studio的切片算法能够识别符合特定条件的圆孔/圆轴特 **（仅�
 通过轴孔补偿打印出来的模型圆孔和轴的精度更高，无论是和标准件（例如轴承）还是和其他打印件进行组装，都能实现紧凑的装配。
 
 ![](https://wiki.bambulab.com/h2/manual/auto-circle-contour-compensation/image-1.png)
+
+## 用户自设定补偿
+
+![user_customized_offset_zh.png](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/user_customized_offset_zh.png)
+
+**设置位置：** 在**质量**选项卡的**精度**组中。勾选**自动圆形轴孔补偿**后，才会显示此选项。
+
+### 功能说明
+
+自动圆形轴孔补偿可提高圆孔和圆形外轮廓的尺寸精度，使打印件能够相互配合。用户自设定补偿可进一步调节配合的松紧程度。
+
+- 设为正值时，圆柱销的直径减小，圆孔的直径增大，配合更松。
+- 设为负值时，圆柱销的直径增大，圆孔的直径减小，配合更紧。
+
+补偿值对应的是直径变化量。例如，设为 0.1 mm 时，圆柱销的直径减小 0.1 mm，圆孔的直径增大 0.1 mm。
+
+**适用场景：** 启用自动圆形轴孔补偿后，如果打印件装配时仍然过紧或过松，可使用此选项微调。
+
+> **💡 提示**
+>
+> - 以 0.02 mm 为步长调整。
+> - 在相同设置下，干燥耗材打印的零件配合较松，受潮耗材打印的零件配合较紧。请先烘干耗材，再微调此补偿值。
+> - 此选项仅对水平面上的完整圆形生效。
+> - 勾选自动圆形轴孔补偿后，**X-Y 内轮廓尺寸补偿**和**X-Y 外轮廓尺寸补偿**会变为灰色，无法调整。
 
 ## 注意事项
 

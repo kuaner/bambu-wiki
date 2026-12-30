@@ -4,9 +4,32 @@ title: "A2L 固件发布记录"
 description: ""
 tags: []
 created: 2026-06-01T13:03:14.734Z
-updated: 2026-12-07T07:50:35.249Z
+updated: 2026-12-29T11:13:41.713Z
 source: https://wiki.bambulab.com/zh/a2l/manual/a2l-firmware-release-history
 ---
+
+## 01.02.00.00（20261228）
+
+### 新增功能
+
+1. **新增支持拓竹 2.85mm TPU 高流量打印套装：** 配合 2.85mm 线径的拓竹 TPU 75A 耗材，可以打印更柔软的 TPU 模型，最大体积流量最高可达传统 TPU 的 3 倍。TPU 高流量打印套装预计 2027 年 2 月上线销售，具体时间以官方通告为准。
+2. **支持拓竹增稳低温打印板：** 满足更低温度的打印，增稳低温打印板需配合 Bambu Studio 2.9.1.70 及以上版本和 Bambu Handy 4.4.0 及以上版本使用。
+
+![01.02.00.00-supertack-zh.png](https://wiki.bambulab.com/a2l/manual/a2l-firmware-release-history/01.02.00.00-supertack-zh.png)
+
+3. **新增多款“打印后刀切”预设材料支持：** 需配合 Bambu Suite 01.06.01.00 及以上版本使用。
+
+![01.02.00.00-print-then-cut-zh.jpg](https://wiki.bambulab.com/a2l/manual/a2l-firmware-release-history/01.02.00.00-print-then-cut-zh.jpg)
+
+### 功能优化
+
+1. **AMS 读取 RFID 温度保护：** 优化 AMS 读取 RFID 的温度保护机制，降低高仓温下由于耗材软化引发的读取 RFID 期间送料异常的风险。
+2. **进退料界面温度显示：** 优化进退料界面温度显示，使用橙色数字指示工具头升温状态。
+
+### 问题修复
+
+1. 修复部分场景下模型表面可能出现层纹的问题。
+2. 修复偶发屏幕无响应的问题。
 
 ## 01.01.06.00（20261117）
 

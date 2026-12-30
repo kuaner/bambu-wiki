@@ -4,7 +4,7 @@ title: "桥接设置"
 description: ""
 tags: []
 created: 2023-12-15T11:21:17.538Z
-updated: 2026-05-06T02:24:07.888Z
+updated: 2026-12-29T12:31:30.952Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/bridge
 ---
 
@@ -161,6 +161,40 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/parameter/bridge
 
   
 
+## 沉孔搭桥
+
+![bridge_counterbore_holes_zh.png](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/bridge_counterbore_holes_zh.png)
+
+**设置位置：** 在**质量**选项卡的**高级**组中。
+
+### 功能说明
+
+沉孔是一端孔径较大的孔，较宽的一段可用于容纳螺钉头。当大径端朝向打印板时，上方小孔的起始层悬空，下方没有材料承托。
+
+**沉孔搭桥**会在这一层生成桥接路径，使沉孔无需添加支撑即可打印。
+
+**适用场景：** 如果模型中的沉孔大径端朝向打印板，且希望在不添加支撑的情况下打印，可使用此选项。
+
+### 选项
+
+| 选项 | 功能说明 |
+| --- | --- |
+| **无** | 不生成桥接。这是默认选项。 |
+| **部分桥接** | 仅对部分悬空区域进行桥接，不封住小孔。 |
+| **牺牲层** | 在整个大径区域生成一层完整的桥接层，同时封住小孔。 |
+
+![The three options compared in Preview](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/bridge-counterbore-holes-preview_zh.png)
+
+> **💡 提示**
+>
+> - 使用**牺牲层**时，小孔会被一层薄层封住。打印完成后，去除封住小孔的薄层即可打开小孔。
+> - 在**预览**中查看大径区域上方的第一层，对比各选项的效果。
+> - 桥接线条在悬空状态下打印，没有下方层的承托。因此，孔内的桥接表面可能出现明显的线纹，线条之间也可能有细小缝隙。桥接表面比直接在已有层上打印的表面更粗糙。
+> - 如需改善桥接表面质量，请参考本页说明，根据所用耗材调整**桥接流量**和**桥接速度**。
+> - 此选项可针对单个对象设置。在工艺设置中从**全局**切换到**对象**，选中目标对象，然后在其**质量**选项卡中修改此选项。
+
+  
+
 ## 实用建议
 
   
@@ -248,13 +282,3 @@ Bambu Studio 项目有 3 个测试行，每行有不同的桥接流量：1.4、1
 - 超过一定长度的非常长的桥接仍然会下垂
 - 结果取决于耗材类型和冷却性能
 - 结果可能因模型几何形状而异
-
-  
-
-## **结束语**
-
-> 希望我们提供的详细指南对您有所帮助且内容丰富。
->
-> 如果本指南无法解决您的问题，请提交 [技术工单](https://bambulab.com/zh/my/support/tickets/create?from=5)。我们将回答您的问题并提供帮助。
->
-> 如果您对本 Wiki 有任何建议或反馈，请在评论区留言。感谢您的支持和关注！

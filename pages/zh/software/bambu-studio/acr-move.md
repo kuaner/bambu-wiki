@@ -4,7 +4,7 @@ title: "圆弧运动"
 description: ""
 tags: ["bambu studio"]
 created: 2023-07-26T13:23:08.666Z
-updated: 2026-12-07T07:40:41.367Z
+updated: 2026-12-29T12:16:04.747Z
 source: https://wiki.bambulab.com/zh/software/bambu-studio/acr-move
 ---
 
@@ -44,18 +44,65 @@ source: https://wiki.bambulab.com/zh/software/bambu-studio/acr-move
 
 ![](https://wiki.bambulab.com/software/bambu-studio/arc-move/%E5%88%86%E8%BE%A8%E7%8E%87%E8%AE%BE%E7%BD%AE.png)
 
-以下是调节不同分辨率后模型圆弧表面的对比：
+以下对比了不同分辨率设置下模型圆弧表面的效果。
 
-![](https://wiki.bambulab.com/software/bambu-studio/arc-move/%E9%BB%98%E8%AE%A4%E5%88%86%E8%BE%A8%E7%8E%87%E6%8B%9F%E5%90%88.png)
+| 圆弧表面对比 |
+| --- |
+| 默认分辨率下的圆弧表面 **默认分辨率** |
+| 分辨率为 0.03 mm 时的圆弧表面 **分辨率：0.03 mm** |
+| 分辨率为 1 mm 时的圆弧表面 **分辨率：1 mm** |
 
-**默认分辨率**
+将分辨率参数设为 `1 mm` 这类较大的值，会降低拟合精度。不同层拟合出的弧线形状可能不一致，导致模型表面出现错位或破损。
 
-![](https://wiki.bambulab.com/software/bambu-studio/arc-move/0.03%E5%88%86%E8%BE%A8%E7%8E%87%E6%8B%9F%E5%90%88.png)
+### 圆弧拟合设置
 
-**分辨率0.03mm**
+![arc_fitting_setting_zh.png](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/arc_fitting_setting_zh.png)
 
-如果强行降低分辨率，把它设为一个较大值，不同层拟合的弧线会形状不一导致模型表面错位破损：
+**设置位置：** 在**质量**选项卡的**精度**组中。
 
-![](https://wiki.bambulab.com/software/bambu-studio/arc-move/1mm%E5%88%86%E8%BE%A8%E7%8E%87%E6%8B%9F%E5%90%88.png)
+**功能说明：** 圆弧拟合将曲线上连续的短直线移动替换为圆弧移动，在 G-code 中以 G2 和 G3 指令表示。拟合后的圆弧与原始路径之间的偏差不超过**分辨率**设定值。
 
-**分辨率1mm**
+因此，圆形模型的 G-code 文件会明显缩小。以一个 20 mm 的圆形测试件为例，约 13,900 条直线移动指令减少到约 2,500 条移动指令，其中约一半是圆弧移动指令。
+
+下面的示例对比了同一个圆孔在同一层上的孔壁路径，两次切片分别关闭和启用圆弧拟合。关闭时需要 69 条直线移动指令；启用后只需 11 条移动指令，其中两条 G3 圆弧指令就能覆盖整个圆周。
+
+```
+; Arc fitting off: 69 moves, the first three shown
+G1 X170.833 Y159.396 E.01312
+G1 X170.911 Y158.999 E.0127
+G1 X171.031 Y158.594 E.01325
+
+; Arc fitting on: two arcs cover the circle
+G3 X174.798 Y155.795 I.184 J-4.206 E.40254
+G3 X175.202 Y164.204 I.018 J4.21 E.40886
+```
+
+**适用场景：** 对于带有曲面壁的模型，可启用圆弧拟合，用圆弧替代大量短直线移动，从而缩小 G-code 文件。
+
+> **💡 提示**
+>
+> - 圆弧拟合是否默认启用取决于打印机预设。选择打印机后，请查看该选项是否已勾选。
+> - 如果模型网格精度较低，或**分辨率**设得过小，圆弧拟合可能失败。要拟合出更多圆弧，请以 STEP 文件格式导入模型，并保留默认分辨率。
+> - 对于 3D 扫描模型等表面不平整的模型，启用圆弧拟合往往会影响打印效果。建议对此类模型关闭圆弧拟合。
+
+**了解更多：** [高速高质量打印](high-speed-print-at-quality.md)、[修复模型](fix-model.md)
+
+### 分辨率设置
+
+![resolution_setting_zh.png](https://wiki.bambulab.com/bambu-studio/parameter/process-quality-settings/resolution_setting_zh.png)
+
+**设置位置：** 在**质量**选项卡的**精度**组中。
+
+**功能说明：** 模型的曲面轮廓由许多短线段近似表示。分辨率决定了打印路径与这些线段的贴合程度。生成 G-code 前，切片软件会简化每层轮廓，只保留打印所需的点。
+
+数值越小，保留的细节越多，但 G-code 行数也会增加，切片耗时更长。数值越大，文件越小，但曲线和孔的形状可能会失真。
+
+所有 Bambu Lab 工艺预设的分辨率均为 0.012 mm。最小可设为 0.001 mm。
+
+分辨率也是**圆弧拟合**使用的公差。
+
+**适用场景：** 大多数打印任务建议保留默认值，以保留更多模型细节，并让圆弧拟合生成更多圆弧。
+
+> **💡 提示**
+>
+> - 在一个 20 mm 的圆形测试件上，将分辨率从 0.012 mm 调高到 0.1 mm 后，G-code 移动指令减少了一半以上，但孔的尺寸也略有变化。如果对孔和曲线的精度有要求，请保留预设值。

@@ -4,7 +4,7 @@ title: "P2S 外排风扇加装指南"
 description: "本指南将为您详细介绍为 P2S 打印机加装外排风扇套件的步骤和注意事项。"
 tags: []
 created: 2025-12-02T14:20:55.153Z
-updated: 2026-12-07T07:48:46.486Z
+updated: 2026-12-29T06:50:22.711Z
 source: https://wiki.bambulab.com/zh/p2s/manual/external-exhaust-fan-kit
 ---
 
@@ -58,7 +58,8 @@ H2.0 螺丝刀、H1.5 螺丝刀
 
 以下打印部件推荐使用 PETG 或者 ABS、PC 等高温耗材打印。
 
-模型下载链接：[P2S 专用外排风扇套件](https://makerworld.com.cn/zh/models/1857875-p2szhuan-yong-wai-pai-tao-jian-da-yin-mo-xing#profileId-2056503)。
+模型：[external\_exhaust\_fan.3mf](https://wiki.bambulab.com/p2s/manual/external-exhaust-fan-kit/external_exhaust_fan.3mf)  
+Makerworld 链接：[P2S 专用外排风扇套件](https://makerworld.com.cn/zh/models/1857875-p2szhuan-yong-wai-pai-tao-jian-da-yin-mo-xing#profileId-2056503)。
 
 外排风扇外壳：
 

@@ -4,7 +4,7 @@ title: "P3C 手动调平"
 description: ""
 tags: []
 created: 2026-11-24T14:06:30.435Z
-updated: 2026-12-07T07:56:19.466Z
+updated: 2026-12-29T02:50:05.786Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/manual-bed-tramming
 ---
 
@@ -16,7 +16,7 @@ Bambu Lab 打印机的热床在出厂时已调整好，按照手册的指引操�
 
 - H2.0 内六角扳手
 - 2 mm 辅助调平块（您可以使用其他高度为 2 mm 的垫块），该辅助工具可以在调平的时候将热端和热床之间保持一定距离，避免在手动调平过程中刮伤热床。  
-  [附件：手动调平辅助块.3mf](https://wiki.bambulab.com/h3c/maintenance/manual-bed-tramming/zh/manual-bed-tramming-block.3mf)
+  [手动调平辅助块.3mf](https://public-cdn.bblmw.com/wiki/new/a2l/fuzhu.3mf)
 
 ![001.png](https://public-cdn.bblmw.com/wiki/new/p3c/maintenance/manual-bed-tramming/zh/001.png)
 
