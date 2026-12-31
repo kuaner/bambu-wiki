@@ -4,7 +4,7 @@ title: "拓竹H3C"
 description: ""
 tags: []
 created: 2026-11-02T07:17:52.824Z
-updated: 2026-12-08T06:31:27.286Z
+updated: 2026-12-30T07:53:54.036Z
 source: https://wiki.bambulab.com/zh/h3c
 ---
 
@@ -194,6 +194,7 @@ source: https://wiki.bambulab.com/zh/h3c
 - [更换拓竹H3C 惰轮组件](maintenance/replace-idler-pulley.md)
 - [更换拓竹H3C Z 电机](maintenance/replace-z-motor.md)
 - [更换拓竹H3C Z 轴张紧器/Z 惰轮/Z 皮带](maintenance/replace-z-axis-tensioner.md)
+- [拓竹H3C Z 轴丝杆套件更换指南](maintenance/replace-z-axis-leadscrew-kit.md)
 
 ### 配件
 

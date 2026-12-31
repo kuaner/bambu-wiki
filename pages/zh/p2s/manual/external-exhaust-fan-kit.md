@@ -4,9 +4,11 @@ title: "P2S 外排风扇加装指南"
 description: "本指南将为您详细介绍为 P2S 打印机加装外排风扇套件的步骤和注意事项。"
 tags: []
 created: 2025-12-02T14:20:55.153Z
-updated: 2026-12-29T06:50:22.711Z
+updated: 2026-12-30T09:49:13.201Z
 source: https://wiki.bambulab.com/zh/p2s/manual/external-exhaust-fan-kit
 ---
+
+> 更换 P3C 滤芯请跳转至[P3C 空气滤芯更换指南](../../p3c/maintenance/replace-air-filter.md)
 
 P2S 打印机默认采用内部循环式废气处理设计，依托内部活性炭滤芯实现废气过滤。加装外排风扇套件后，设备将新增主动外排功能，为有严格外排要求的用户提供解决方案。对于具备外排条件的用户，该套件可将打印废气直接引至室外或指定区域。
 

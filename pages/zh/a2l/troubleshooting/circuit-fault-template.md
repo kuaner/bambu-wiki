@@ -4,7 +4,7 @@ title: "电路故障排查-A2L"
 description: "当设备正常通电后却无法开机工作时，请参考本文进行排查。"
 tags: []
 created: 2026-06-01T13:05:14.134Z
-updated: 2026-12-07T07:50:40.303Z
+updated: 2026-12-30T04:04:38.916Z
 source: https://wiki.bambulab.com/zh/a2l/troubleshooting/circuit-fault-template
 ---
 
@@ -29,6 +29,16 @@ source: https://wiki.bambulab.com/zh/a2l/troubleshooting/circuit-fault-template
 
 > 在对打印机及其电子设备（包括工具头线缆）进行任何维护工作之前，请关闭打印机电源并断开电源连接，以避免发生屏幕误触或电路短路从而引起额外的电子设备损坏和安全隐患。  
 > 观察灯语时主板上的元器件会裸露在外，请勿直接触碰元器件或带电拔插任意接头。
+
+## 排查流程
+
+设备无法上电的现象，通常会有两种可能性。
+
+1. 市电输入设备时存在异常，如电源开关故障、电源线故障等。
+2. 设备内部电源输出存在异常，如某一组件短路导致相连的主板或其他主板进入保护状态，暂停工作。
+
+因此可按照下图顺序进行排查。  
+![a2l-circuit-flow.png](https://wiki.bambulab.com/a2l/troubleshooting/circuit-fault-template/a2l-circuit-flow.png)
 
 ## 现象一：电源开关指示灯无法亮起
 

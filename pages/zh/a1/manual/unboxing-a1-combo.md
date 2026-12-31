@@ -4,7 +4,7 @@ title: "A1 combo 开箱指南（旧）"
 description: "本指南提供旧版 A1 combo 的开箱操作。"
 tags: ["a1 combo"]
 created: 2023-12-12T14:29:25.833Z
-updated: 2026-12-21T04:02:13.340Z
+updated: 2026-12-30T02:12:32.309Z
 source: https://wiki.bambulab.com/zh/a1/manual/unboxing-a1-combo
 ---
 
@@ -107,6 +107,9 @@ A1 上市以来，不少用户反馈热床保护贴膜过粘不易撕取，另�
 ### 2. 将底座左右倾斜约 45 度，以穿过打印机框架。建议将屏幕的一侧抬高，提高操作的便利性。
 
 ![](https://wiki.bambulab.com/a1/manual/unboxing-combo/step4-3.png)
+
+> 注意检查 Z 电机线缆是否朝向前方，并及时调整。  
+> ![pixpin_2026-12-30_10-10-19.jpg](https://wiki.bambulab.com/a1/manual/unboxing-combo/pixpin_2026-12-30_10-10-19.jpg)
 
 ### 3. 将侧面卡槽与打印机龙门架对齐
 

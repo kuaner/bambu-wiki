@@ -4,7 +4,7 @@ title: "R1 一键准备功能介绍"
 description: "本文介绍了 R1 一键准备功能"
 tags: []
 created: 2026-09-22T12:48:17.224Z
-updated: 2026-12-07T07:52:02.452Z
+updated: 2026-12-30T07:00:50.683Z
 source: https://wiki.bambulab.com/zh/r1/manual/measure-feature-introduction
 ---
 
@@ -182,7 +182,7 @@ source: https://wiki.bambulab.com/zh/r1/manual/measure-feature-introduction
 
 ### 俯视摄像头拍照精度误差
 
-正常情况下，机器在图上雕刻图案的位置，和软件里预览时摆放的位置偏差不会超过 \*\* 0.6mm\*\*；可以在加工完成后再次进行拍照，来判断实际雕刻位置与您设计的位置的偏差：
+正常情况下，机器在图上雕刻图案的位置，和软件里预览时摆放的位置偏差不会超过 **0.6mm**；可以在加工完成后再次进行拍照，来判断实际雕刻位置与您设计的位置的偏差：
 
 ![024.png](https://public-cdn.bblmw.com/wiki/new/r1/manual/measure-feature-introduction/zh/024.png)
 
