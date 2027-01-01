@@ -4,7 +4,7 @@ title: "P3C 连接多台 AMS 指南"
 description: "本文介绍如何为 P3C 连接多台 AMS。"
 tags: ["manual", "p3c"]
 created: 2026-11-24T14:02:06.534Z
-updated: 2026-12-22T07:29:22.510Z
+updated: 2026-12-31T11:01:46.007Z
 source: https://wiki.bambulab.com/zh/p3c/manual/ams-connection-guide
 ---
 
@@ -14,7 +14,7 @@ P3C 支持**单独连接一/二代 AMS**，且支持**同时连接一/二/三代
 
 > 注：标配 5 个打印头最多可实现 20 色打印；如需实现最高 22 色打印，则需另购 2 个打印头。
 
-![001.jpg](https://public-cdn.bblmw.com/wiki/new/p3c/manual/ams-connection-guide/zh/001.jpg)
+![p3c_ams_cable.jpg](https://wiki.bambulab.com/p3c/manual/p3c_ams_cable.jpg)
 
 本指南将详细介绍最高 22 色配置的连接方法、配件需求及 AMS ID 分配规则。
 
@@ -41,7 +41,7 @@ P3C 支持**单独连接一/二代 AMS**，且支持**同时连接一/二/三代
 
 连接开始前，请先**关闭打印机电源**，并按照下图建议摆放 AMS。
 
-![005.jpg](https://public-cdn.bblmw.com/wiki/new/p3c/manual/ams-connection-guide/zh/005.jpg)
+![p3c_ams_cable.jpg](https://wiki.bambulab.com/p3c/manual/p3c_ams_cable.jpg)
 
 ### 步骤一：移除 6-pin 接口板
 
@@ -69,11 +69,11 @@ P3C 支持**单独连接一/二代 AMS**，且支持**同时连接一/二/三代
 
 ### 步骤三：连接 AMS 线缆
 
-参考下图，使用 4 根 6-pin 线将打印机与 4 台 AMS 连接，AMS 间通过线缆串联。
+参考下图，使用 4 根 6-pin 线将打印机， AMS 3P 以及 4 台 AMS 连接，AMS 间通过线缆串联。
 
 > 注：可根据打印机位置摆放自行选择合适长度的线缆。
 
-![011.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/ams-connection-guide/zh/011.png)
+![p3c_ams_cable_without.png](https://wiki.bambulab.com/p3c/manual/p3c_ams_cable_without.png)
 
 ### 步骤四：连接 AMS 料管
 
@@ -95,7 +95,7 @@ P3C 支持**单独连接一/二代 AMS**，且支持**同时连接一/二/三代
 
 ![016.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/ams-connection-guide/zh/016.png)
 
-> \*\*注意：\*\*如果将 4 台 AMS 放在机器同侧，则推荐的料管长度为：靠近打印机的两台 AMS：约 \*\*700 mm；\*\*远离打印机的两台 AMS：约 **1100 mm。**
+> **注意**：如果将 4 台 AMS 放在机器同侧，则推荐的料管长度为：靠近打印机的两台 AMS：约 \*\*700 mm；\*\*远离打印机的两台 AMS：约 **1100 mm。**
 >
 > ![017.png](https://public-cdn.bblmw.com/wiki/new/p3c/manual/ams-connection-guide/zh/017.png)
 

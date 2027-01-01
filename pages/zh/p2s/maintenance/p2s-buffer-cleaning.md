@@ -4,9 +4,11 @@ title: "P2S 缓冲器清洁指南"
 description: "本指南指导如何清洁 P2S 缓冲器内部的碎屑。"
 tags: ["p2s", "buffer"]
 created: 2025-12-23T03:53:22.474Z
-updated: 2026-12-07T07:48:54.114Z
+updated: 2026-12-31T01:28:02.582Z
 source: https://wiki.bambulab.com/zh/p2s/maintenance/p2s-buffer-cleaning
 ---
+
+> 拓竹H3C 和 P3C 的缓冲器堵塞问题，也可参考本文进行清洁。
 
 ## 何时清洁
 

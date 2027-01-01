@@ -1,14 +1,14 @@
 ---
 path: zh/ams3p/maintenance/replace-right-panel
 title: "P3C AMS 3P 支架外壳更换指南"
-description: "本文介绍了如何更换 P3C AMS 3P 支架外壳"
+description: "本文介绍了如何更换 P3C 的 AMS 右侧板 / AMS 左侧板 / AMS 前面板 / AMS 背板"
 tags: []
 created: 2026-11-24T14:09:03.123Z
-updated: 2026-12-07T07:56:31.174Z
+updated: 2026-12-31T06:19:57.298Z
 source: https://wiki.bambulab.com/zh/ams3p/maintenance/replace-right-panel
 ---
 
-## AMS 右侧板
+## AMS 3P 外壳
 
 简述：AMS 外壳包含 AMS 右侧板、AMS 左侧板、AMS 前面板和 AMS 背板，它们共同构成 AMS 3P 支架的外部封闭结构。其中，左右侧板采用磁吸方式固定；前面板通过卡扣结构与前横梁和框架连接；背板通过 4 颗螺丝进行固定。
 

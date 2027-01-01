@@ -4,7 +4,7 @@ title: "P3C AMS 烘干组件更换指南"
 description: "本文介绍了如何更换 P3C AMS 烘干组件"
 tags: []
 created: 2026-11-24T14:06:38.119Z
-updated: 2026-12-07T07:56:23.248Z
+updated: 2026-12-31T03:00:00.524Z
 source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-optional-filament-dryer
 ---
 
@@ -16,7 +16,7 @@ source: https://wiki.bambulab.com/zh/p3c/maintenance/replace-optional-filament-d
 
 ## 首次安装提示
 
-\*\*重要提醒：\*\*烘干模块为选配套件，不搭配烘干模块使用时，AMS舱体底部的进气孔由贴纸覆盖以保证密闭性；\*\*首次安装烘干模块前，必须完整撕下附着在AMS舱体进气孔上的贴纸，否则烘干模块可能过热导致损坏！\*\*由于工艺设计变更，贴纸存在 2 个版本。
+**重要提醒**：烘干模块为选配套件，不搭配烘干模块使用时，AMS舱体底部的进气孔由贴纸覆盖以保证密闭性；**首次安装烘干模块前，必须完整撕下附着在AMS舱体进气孔上的贴纸，否则烘干模块可能过热导致损坏**！ 由于工艺设计变更，贴纸存在 2 个版本。
 
 **版本一：**
 

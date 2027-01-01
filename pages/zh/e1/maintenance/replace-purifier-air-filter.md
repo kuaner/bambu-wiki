@@ -4,7 +4,7 @@ title: "E1 滤芯更换指南"
 description: ""
 tags: []
 created: 2026-11-03T13:32:50.913Z
-updated: 2026-12-07T07:54:05.574Z
+updated: 2026-12-31T02:20:06.383Z
 source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-air-filter
 ---
 
@@ -23,6 +23,9 @@ source: https://wiki.bambulab.com/zh/e1/maintenance/replace-purifier-air-filter
 
 - 打印 ABS 高频使用时（每天24小时持续使用），建议每 15 天更换一次滤芯；
 - 若使用频率较低（每天使用时长小于6小时），可适当延长更换周期，最长不宜超过 1 个月。
+
+> 复合滤芯和增强滤芯可通过拉手区分，复合滤芯的拉手为黑色，而增强滤芯拉手为灰色。  
+> ![1.png](https://wiki.bambulab.com/e1/maintenance/replace-purifier-air-filter/1.png)
 
 ## 所需工具和材料
 
